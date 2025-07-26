@@ -1,18 +1,6 @@
-
-FROM node:20-slim
-
+FROM python:3.9-slim
 WORKDIR /app
-
-COPY package*.json ./
-
-RUN npm install
-
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
 COPY . .
-
-ENV NODE_ENV production
-
-RUN npm run build
-
-EXPOSE 3000
-
-CMD ["npm", "start"]
+CMD ["python", "main.py"]

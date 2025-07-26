@@ -18,7 +18,7 @@
     "dev": "turbo run dev --parallel --env-mode=loose --filter=!@ORYNX AI LABS/design-system --filter=!@ORYNX AI LABS/chat --filter=!@ORYNX AI LABS/task-runner",
     "dev:be": "turbo run dev --parallel --env-mode=loose --filter=!@ORYNX AI LABS/design-system --filter=!@ORYNX AI LABS/chat --filter=!@ORYNX AI LABS/task-runner --filter=!ORYNX AI LABS-editor-ui",
     "dev:ai": "turbo run dev --parallel --env-mode=loose --filter=@ORYNX AI LABS/nodes-langchain --filter=ORYNX AI LABS --filter=ORYNX AI LABS-core",
-    "dev:fe": "run-p start "dev:fe:editor --filter=@ORYNX AI LABS/design-system"",
+    "dev:fe": "run-p start 'dev:fe:editor --filter=@ORYNX AI LABS/design-system'",
     "dev:fe:editor": "turbo run dev --parallel --env-mode=loose --filter=ORYNX AI LABS-editor-ui",
     "dev:e2e": "cd cypress && pnpm run test:e2e:dev",
     "dev:e2e:v1": "cd cypress && pnpm run test:e2e:dev:v1",
