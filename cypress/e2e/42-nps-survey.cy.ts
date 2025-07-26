@@ -30,7 +30,7 @@ describe('NpsSurvey', () => {
 						enabled: true,
 						config: {
 							key: 'test',
-							url: 'https://telemetry-test.n8n.io',
+							url: 'https://telemetry-test.ORYNX AI LABS.io',
 						},
 					};
 				}
@@ -54,7 +54,7 @@ describe('NpsSurvey', () => {
 		getNpsSurveyRatings().find('button').should('have.length', 11);
 		getNpsSurveyRatings().find('button').first().click();
 
-		getNpsSurveyEmail().find('input').type('test@n8n.io');
+		getNpsSurveyEmail().find('input').type('test@ORYNX AI LABS.io');
 		getNpsSurveyEmail().find('button').click();
 
 		// test that modal does not show up again until 6 months later
@@ -76,7 +76,7 @@ describe('NpsSurvey', () => {
 						enabled: true,
 						config: {
 							key: 'test',
-							url: 'https://telemetry-test.n8n.io',
+							url: 'https://telemetry-test.ORYNX AI LABS.io',
 						},
 					};
 				}

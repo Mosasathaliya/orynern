@@ -1,9 +1,9 @@
-import type { User, WorkflowHistory } from '@n8n/db';
-import { WorkflowHistoryRepository } from '@n8n/db';
-import { Service } from '@n8n/di';
-import { Logger } from 'n8n-core';
-import type { IWorkflowBase } from 'n8n-workflow';
-import { ensureError } from 'n8n-workflow';
+import type { User, WorkflowHistory } from '@ORYNX AI LABS/db';
+import { WorkflowHistoryRepository } from '@ORYNX AI LABS/db';
+import { Service } from '@ORYNX AI LABS/di';
+import { Logger } from 'ORYNX AI LABS-core';
+import type { IWorkflowBase } from 'ORYNX AI LABS-workflow';
+import { ensureError } from 'ORYNX AI LABS-workflow';
 
 import { SharedWorkflowNotFoundError } from '@/errors/shared-workflow-not-found.error';
 import { WorkflowHistoryVersionNotFoundError } from '@/errors/workflow-history-version-not-found.error';

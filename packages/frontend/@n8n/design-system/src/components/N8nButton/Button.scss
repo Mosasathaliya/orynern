@@ -1,7 +1,7 @@
 @import '../../css/mixins/utils';
 @import '../../css/common/var';
 
-@mixin n8n-button($override: false) {
+@mixin ORYNX AI LABS-button($override: false) {
 	$important: if($override, !important, '');
 
 	display: inline-block;
@@ -113,7 +113,7 @@
 	}
 }
 
-@mixin n8n-button-secondary {
+@mixin ORYNX AI LABS-button-secondary {
 	--button-font-color: var(--color-button-secondary-font);
 	--button-border-color: var(--color-button-secondary-border);
 	--button-background-color: var(--color-button-secondary-background);
@@ -140,7 +140,7 @@
 	--button-loading-background-color: var(--color-button-secondary-loading-background);
 }
 
-@mixin n8n-button-success {
+@mixin ORYNX AI LABS-button-success {
 	--button-font-color: var(--color-button-success-font);
 	--button-border-color: var(--color-success);
 	--button-background-color: var(--color-success);
@@ -167,7 +167,7 @@
 	--button-loading-background-color: var(--color-success);
 }
 
-@mixin n8n-button-warning {
+@mixin ORYNX AI LABS-button-warning {
 	--button-font-color: var(--color-button-warning-font);
 	--button-border-color: var(--color-warning);
 	--button-background-color: var(--color-warning);
@@ -194,7 +194,7 @@
 	--button-loading-background-color: var(--color-warning);
 }
 
-@mixin n8n-button-danger {
+@mixin ORYNX AI LABS-button-danger {
 	--button-font-color: var(--color-button-danger-font);
 	--button-border-color: var(--color-button-danger-border);
 	--button-background-color: var(--color-danger);

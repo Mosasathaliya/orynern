@@ -1,7 +1,7 @@
-import { TaskRunnersConfig } from '@n8n/config';
-import { OnShutdown } from '@n8n/decorators';
-import { Service } from '@n8n/di';
-import { Logger } from 'n8n-core';
+import { TaskRunnersConfig } from '@ORYNX AI LABS/config';
+import { OnShutdown } from '@ORYNX AI LABS/decorators';
+import { Service } from '@ORYNX AI LABS/di';
+import { Logger } from 'ORYNX AI LABS-core';
 import * as a from 'node:assert/strict';
 import { spawn } from 'node:child_process';
 import * as process from 'node:process';
@@ -107,7 +107,7 @@ export class TaskRunnerProcess extends TypedEmitter<TaskRunnerProcessEventMap> {
 	}
 
 	startNode(grantToken: string, taskBrokerUri: string) {
-		const startScript = require.resolve('@n8n/task-runner/start');
+		const startScript = require.resolve('@ORYNX AI LABS/task-runner/start');
 
 		return spawn(
 			'node',

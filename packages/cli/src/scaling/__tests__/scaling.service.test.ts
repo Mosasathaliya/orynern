@@ -1,9 +1,9 @@
-import { GlobalConfig } from '@n8n/config';
-import { Container } from '@n8n/di';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
+import { Container } from '@ORYNX AI LABS/di';
 import * as BullModule from 'bull';
 import { mock } from 'jest-mock-extended';
-import { InstanceSettings } from 'n8n-core';
-import { ApplicationError, ExecutionCancelledError } from 'n8n-workflow';
+import { InstanceSettings } from 'ORYNX AI LABS-core';
+import { ApplicationError, ExecutionCancelledError } from 'ORYNX AI LABS-workflow';
 
 import { mockInstance, mockLogger } from '@test/mocking';
 

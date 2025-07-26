@@ -3,7 +3,7 @@ import type {
 	ICredentialTestRequest,
 	ICredentialType,
 	INodeProperties,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 export class SolarWindsIpamApi implements ICredentialType {
 	name = 'solarWindsIpamApi';

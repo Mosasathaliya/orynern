@@ -1,6 +1,6 @@
-import type { IWorkflowDb } from '@n8n/db';
+import type { IWorkflowDb } from '@ORYNX AI LABS/db';
 import { mock } from 'jest-mock-extended';
-import type { INode, IRun, IWorkflowBase } from 'n8n-workflow';
+import type { INode, IRun, IWorkflowBase } from 'ORYNX AI LABS-workflow';
 
 import type { MessageEventBus } from '@/eventbus/message-event-bus/message-event-bus';
 import { EventService } from '@/events/event.service';
@@ -21,7 +21,7 @@ describe('LogStreamingEventRelay', () => {
 			const event: RelayEventMap['workflow-created'] = {
 				user: {
 					id: '123',
-					email: 'john@n8n.io',
+					email: 'john@ORYNX AI LABS.io',
 					firstName: 'John',
 					lastName: 'Doe',
 					role: 'owner',
@@ -38,10 +38,10 @@ describe('LogStreamingEventRelay', () => {
 			eventService.emit('workflow-created', event);
 
 			expect(eventBus.sendAuditEvent).toHaveBeenCalledWith({
-				eventName: 'n8n.audit.workflow.created',
+				eventName: 'ORYNX AI LABS.audit.workflow.created',
 				payload: {
 					userId: '123',
-					_email: 'john@n8n.io',
+					_email: 'john@ORYNX AI LABS.io',
 					_firstName: 'John',
 					_lastName: 'Doe',
 					globalRole: 'owner',
@@ -55,7 +55,7 @@ describe('LogStreamingEventRelay', () => {
 			const event: RelayEventMap['workflow-archived'] = {
 				user: {
 					id: '456',
-					email: 'jane@n8n.io',
+					email: 'jane@ORYNX AI LABS.io',
 					firstName: 'Jane',
 					lastName: 'Smith',
 					role: 'user',
@@ -67,10 +67,10 @@ describe('LogStreamingEventRelay', () => {
 			eventService.emit('workflow-archived', event);
 
 			expect(eventBus.sendAuditEvent).toHaveBeenCalledWith({
-				eventName: 'n8n.audit.workflow.archived',
+				eventName: 'ORYNX AI LABS.audit.workflow.archived',
 				payload: {
 					userId: '456',
-					_email: 'jane@n8n.io',
+					_email: 'jane@ORYNX AI LABS.io',
 					_firstName: 'Jane',
 					_lastName: 'Smith',
 					globalRole: 'user',
@@ -83,7 +83,7 @@ describe('LogStreamingEventRelay', () => {
 			const event: RelayEventMap['workflow-unarchived'] = {
 				user: {
 					id: '456',
-					email: 'jane@n8n.io',
+					email: 'jane@ORYNX AI LABS.io',
 					firstName: 'Jane',
 					lastName: 'Smith',
 					role: 'user',
@@ -95,10 +95,10 @@ describe('LogStreamingEventRelay', () => {
 			eventService.emit('workflow-unarchived', event);
 
 			expect(eventBus.sendAuditEvent).toHaveBeenCalledWith({
-				eventName: 'n8n.audit.workflow.unarchived',
+				eventName: 'ORYNX AI LABS.audit.workflow.unarchived',
 				payload: {
 					userId: '456',
-					_email: 'jane@n8n.io',
+					_email: 'jane@ORYNX AI LABS.io',
 					_firstName: 'Jane',
 					_lastName: 'Smith',
 					globalRole: 'user',
@@ -111,7 +111,7 @@ describe('LogStreamingEventRelay', () => {
 			const event: RelayEventMap['workflow-deleted'] = {
 				user: {
 					id: '456',
-					email: 'jane@n8n.io',
+					email: 'jane@ORYNX AI LABS.io',
 					firstName: 'Jane',
 					lastName: 'Smith',
 					role: 'user',
@@ -123,10 +123,10 @@ describe('LogStreamingEventRelay', () => {
 			eventService.emit('workflow-deleted', event);
 
 			expect(eventBus.sendAuditEvent).toHaveBeenCalledWith({
-				eventName: 'n8n.audit.workflow.deleted',
+				eventName: 'ORYNX AI LABS.audit.workflow.deleted',
 				payload: {
 					userId: '456',
-					_email: 'jane@n8n.io',
+					_email: 'jane@ORYNX AI LABS.io',
 					_firstName: 'Jane',
 					_lastName: 'Smith',
 					globalRole: 'user',
@@ -139,7 +139,7 @@ describe('LogStreamingEventRelay', () => {
 			const event: RelayEventMap['workflow-saved'] = {
 				user: {
 					id: '789',
-					email: 'alex@n8n.io',
+					email: 'alex@ORYNX AI LABS.io',
 					firstName: 'Alex',
 					lastName: 'Johnson',
 					role: 'editor',
@@ -151,10 +151,10 @@ describe('LogStreamingEventRelay', () => {
 			eventService.emit('workflow-saved', event);
 
 			expect(eventBus.sendAuditEvent).toHaveBeenCalledWith({
-				eventName: 'n8n.audit.workflow.updated',
+				eventName: 'ORYNX AI LABS.audit.workflow.updated',
 				payload: {
 					userId: '789',
-					_email: 'alex@n8n.io',
+					_email: 'alex@ORYNX AI LABS.io',
 					_firstName: 'Alex',
 					_lastName: 'Johnson',
 					globalRole: 'editor',
@@ -183,7 +183,7 @@ describe('LogStreamingEventRelay', () => {
 			eventService.emit('workflow-pre-execute', event);
 
 			expect(eventBus.sendWorkflowEvent).toHaveBeenCalledWith({
-				eventName: 'n8n.workflow.started',
+				eventName: 'ORYNX AI LABS.workflow.started',
 				payload: {
 					executionId: 'exec123',
 					userId: undefined,
@@ -212,7 +212,7 @@ describe('LogStreamingEventRelay', () => {
 			const { runData: _, workflow: __, ...rest } = payload;
 
 			expect(eventBus.sendWorkflowEvent).toHaveBeenCalledWith({
-				eventName: 'n8n.workflow.success',
+				eventName: 'ORYNX AI LABS.workflow.success',
 				payload: {
 					...rest,
 					success: true, // same as finished
@@ -253,7 +253,7 @@ describe('LogStreamingEventRelay', () => {
 			const { runData: _, workflow: __, ...rest } = event;
 
 			expect(eventBus.sendWorkflowEvent).toHaveBeenCalledWith({
-				eventName: 'n8n.workflow.failed',
+				eventName: 'ORYNX AI LABS.workflow.failed',
 				payload: {
 					...rest,
 					success: false, // same as finished
@@ -284,7 +284,7 @@ describe('LogStreamingEventRelay', () => {
 			eventService.emit('user-updated', event);
 
 			expect(eventBus.sendAuditEvent).toHaveBeenCalledWith({
-				eventName: 'n8n.audit.user.updated',
+				eventName: 'ORYNX AI LABS.audit.user.updated',
 				payload: {
 					userId: 'user456',
 					_email: 'updated@example.com',
@@ -300,7 +300,7 @@ describe('LogStreamingEventRelay', () => {
 			const event: RelayEventMap['user-deleted'] = {
 				user: {
 					id: '123',
-					email: 'john@n8n.io',
+					email: 'john@ORYNX AI LABS.io',
 					firstName: 'John',
 					lastName: 'Doe',
 					role: 'some-role',
@@ -315,10 +315,10 @@ describe('LogStreamingEventRelay', () => {
 			eventService.emit('user-deleted', event);
 
 			expect(eventBus.sendAuditEvent).toHaveBeenCalledWith({
-				eventName: 'n8n.audit.user.deleted',
+				eventName: 'ORYNX AI LABS.audit.user.deleted',
 				payload: {
 					userId: '123',
-					_email: 'john@n8n.io',
+					_email: 'john@ORYNX AI LABS.io',
 					_firstName: 'John',
 					_lastName: 'Doe',
 					globalRole: 'some-role',
@@ -344,7 +344,7 @@ describe('LogStreamingEventRelay', () => {
 			eventService.emit('user-invited', event);
 
 			expect(eventBus.sendAuditEvent).toHaveBeenCalledWith({
-				eventName: 'n8n.audit.user.invited',
+				eventName: 'ORYNX AI LABS.audit.user.invited',
 				payload: {
 					userId: 'user101',
 					_email: 'inviter@example.com',
@@ -371,7 +371,7 @@ describe('LogStreamingEventRelay', () => {
 			eventService.emit('user-reinvited', event);
 
 			expect(eventBus.sendAuditEvent).toHaveBeenCalledWith({
-				eventName: 'n8n.audit.user.reinvited',
+				eventName: 'ORYNX AI LABS.audit.user.reinvited',
 				payload: {
 					userId: 'user202',
 					_email: 'reinviter@example.com',
@@ -399,7 +399,7 @@ describe('LogStreamingEventRelay', () => {
 			eventService.emit('user-signed-up', event);
 
 			expect(eventBus.sendAuditEvent).toHaveBeenCalledWith({
-				eventName: 'n8n.audit.user.signedup',
+				eventName: 'ORYNX AI LABS.audit.user.signedup',
 				payload: {
 					userId: 'user303',
 					_email: 'newuser@example.com',
@@ -425,7 +425,7 @@ describe('LogStreamingEventRelay', () => {
 			eventService.emit('user-logged-in', event);
 
 			expect(eventBus.sendAuditEvent).toHaveBeenCalledWith({
-				eventName: 'n8n.audit.user.login.success',
+				eventName: 'ORYNX AI LABS.audit.user.login.success',
 				payload: {
 					userId: 'user404',
 					_email: 'loggedin@example.com',
@@ -453,7 +453,7 @@ describe('LogStreamingEventRelay', () => {
 			eventService.emit('user-password-reset-request-click', event);
 
 			expect(eventBus.sendAuditEvent).toHaveBeenCalledWith({
-				eventName: 'n8n.audit.user.reset.requested',
+				eventName: 'ORYNX AI LABS.audit.user.reset.requested',
 				payload: {
 					userId: 'user101',
 					_email: 'user101@example.com',
@@ -468,14 +468,14 @@ describe('LogStreamingEventRelay', () => {
 			const event: RelayEventMap['user-invite-email-click'] = {
 				inviter: {
 					id: '123',
-					email: 'john@n8n.io',
+					email: 'john@ORYNX AI LABS.io',
 					firstName: 'John',
 					lastName: 'Doe',
 					role: 'some-role',
 				},
 				invitee: {
 					id: '456',
-					email: 'jane@n8n.io',
+					email: 'jane@ORYNX AI LABS.io',
 					firstName: 'Jane',
 					lastName: 'Doe',
 					role: 'some-other-role',
@@ -485,18 +485,18 @@ describe('LogStreamingEventRelay', () => {
 			eventService.emit('user-invite-email-click', event);
 
 			expect(eventBus.sendAuditEvent).toHaveBeenCalledWith({
-				eventName: 'n8n.audit.user.invitation.accepted',
+				eventName: 'ORYNX AI LABS.audit.user.invitation.accepted',
 				payload: {
 					inviter: {
 						userId: '123',
-						_email: 'john@n8n.io',
+						_email: 'john@ORYNX AI LABS.io',
 						_firstName: 'John',
 						_lastName: 'Doe',
 						globalRole: 'some-role',
 					},
 					invitee: {
 						userId: '456',
-						_email: 'jane@n8n.io',
+						_email: 'jane@ORYNX AI LABS.io',
 						_firstName: 'Jane',
 						_lastName: 'Doe',
 						globalRole: 'some-other-role',
@@ -519,7 +519,7 @@ describe('LogStreamingEventRelay', () => {
 			eventService.emit('user-password-reset-email-click', event);
 
 			expect(eventBus.sendAuditEvent).toHaveBeenCalledWith({
-				eventName: 'n8n.audit.user.reset',
+				eventName: 'ORYNX AI LABS.audit.user.reset',
 				payload: {
 					userId: 'user505',
 					_email: 'resetuser@example.com',
@@ -541,14 +541,14 @@ describe('LogStreamingEventRelay', () => {
 					{
 						id: 'node1',
 						name: 'Start Node',
-						type: 'n8n-nodes-base.start',
+						type: 'ORYNX AI LABS-nodes-base.start',
 						typeVersion: 1,
 						position: [100, 200],
 					},
 					{
 						id: 'node2',
 						name: 'HTTP Request',
-						type: 'n8n-nodes-base.httpRequest',
+						type: 'ORYNX AI LABS-nodes-base.httpRequest',
 						typeVersion: 1,
 						position: [300, 200],
 					},
@@ -566,13 +566,13 @@ describe('LogStreamingEventRelay', () => {
 			eventService.emit('node-pre-execute', event);
 
 			expect(eventBus.sendNodeEvent).toHaveBeenCalledWith({
-				eventName: 'n8n.node.started',
+				eventName: 'ORYNX AI LABS.node.started',
 				payload: {
 					executionId: 'exec456',
 					nodeName: 'HTTP Request',
 					workflowId: 'wf303',
 					workflowName: 'Test Workflow with Nodes',
-					nodeType: 'n8n-nodes-base.httpRequest',
+					nodeType: 'ORYNX AI LABS-nodes-base.httpRequest',
 				},
 			});
 		});
@@ -586,14 +586,14 @@ describe('LogStreamingEventRelay', () => {
 					{
 						id: 'node1',
 						name: 'Start Node',
-						type: 'n8n-nodes-base.start',
+						type: 'ORYNX AI LABS-nodes-base.start',
 						typeVersion: 1,
 						position: [100, 200],
 					},
 					{
 						id: 'node2',
 						name: 'HTTP Response',
-						type: 'n8n-nodes-base.httpResponse',
+						type: 'ORYNX AI LABS-nodes-base.httpResponse',
 						typeVersion: 1,
 						position: [300, 200],
 					},
@@ -611,13 +611,13 @@ describe('LogStreamingEventRelay', () => {
 			eventService.emit('node-post-execute', event);
 
 			expect(eventBus.sendNodeEvent).toHaveBeenCalledWith({
-				eventName: 'n8n.node.finished',
+				eventName: 'ORYNX AI LABS.node.finished',
 				payload: {
 					executionId: 'exec789',
 					nodeName: 'HTTP Response',
 					workflowId: 'wf404',
 					workflowName: 'Test Workflow with Completed Node',
-					nodeType: 'n8n-nodes-base.httpResponse',
+					nodeType: 'ORYNX AI LABS-nodes-base.httpResponse',
 				},
 			});
 		});
@@ -643,7 +643,7 @@ describe('LogStreamingEventRelay', () => {
 			eventService.emit('credentials-shared', event);
 
 			expect(eventBus.sendAuditEvent).toHaveBeenCalledWith({
-				eventName: 'n8n.audit.user.credentials.shared',
+				eventName: 'ORYNX AI LABS.audit.user.credentials.shared',
 				payload: {
 					userId: 'user123',
 					_email: 'sharer@example.com',
@@ -678,7 +678,7 @@ describe('LogStreamingEventRelay', () => {
 			eventService.emit('credentials-created', event);
 
 			expect(eventBus.sendAuditEvent).toHaveBeenCalledWith({
-				eventName: 'n8n.audit.user.credentials.created',
+				eventName: 'ORYNX AI LABS.audit.user.credentials.created',
 				payload: {
 					userId: 'user123',
 					_email: 'user@example.com',
@@ -710,7 +710,7 @@ describe('LogStreamingEventRelay', () => {
 			eventService.emit('credentials-deleted', event);
 
 			expect(eventBus.sendAuditEvent).toHaveBeenCalledWith({
-				eventName: 'n8n.audit.user.credentials.deleted',
+				eventName: 'ORYNX AI LABS.audit.user.credentials.deleted',
 				payload: {
 					userId: 'user707',
 					_email: 'creduser@example.com',
@@ -739,7 +739,7 @@ describe('LogStreamingEventRelay', () => {
 			eventService.emit('credentials-updated', event);
 
 			expect(eventBus.sendAuditEvent).toHaveBeenCalledWith({
-				eventName: 'n8n.audit.user.credentials.updated',
+				eventName: 'ORYNX AI LABS.audit.user.credentials.updated',
 				payload: {
 					userId: 'user808',
 					_email: 'updatecred@example.com',
@@ -764,7 +764,7 @@ describe('LogStreamingEventRelay', () => {
 			eventService.emit('user-login-failed', event);
 
 			expect(eventBus.sendAuditEvent).toHaveBeenCalledWith({
-				eventName: 'n8n.audit.user.login.failed',
+				eventName: 'ORYNX AI LABS.audit.user.login.failed',
 				payload: {
 					userEmail: 'user@example.com',
 					authenticationMethod: 'email',
@@ -784,7 +784,7 @@ describe('LogStreamingEventRelay', () => {
 					lastName: 'Updater',
 					role: 'global:admin',
 				},
-				packageName: 'n8n-nodes-awesome-package',
+				packageName: 'ORYNX AI LABS-nodes-awesome-package',
 				packageVersionCurrent: '1.0.0',
 				packageVersionNew: '1.1.0',
 				packageNodeNames: ['AwesomeNode1', 'AwesomeNode2'],
@@ -795,14 +795,14 @@ describe('LogStreamingEventRelay', () => {
 			eventService.emit('community-package-updated', event);
 
 			expect(eventBus.sendAuditEvent).toHaveBeenCalledWith({
-				eventName: 'n8n.audit.package.updated',
+				eventName: 'ORYNX AI LABS.audit.package.updated',
 				payload: {
 					userId: 'user202',
 					_email: 'packageupdater@example.com',
 					_firstName: 'Package',
 					_lastName: 'Updater',
 					globalRole: 'global:admin',
-					packageName: 'n8n-nodes-awesome-package',
+					packageName: 'ORYNX AI LABS-nodes-awesome-package',
 					packageVersionCurrent: '1.0.0',
 					packageVersionNew: '1.1.0',
 					packageNodeNames: ['AwesomeNode1', 'AwesomeNode2'],
@@ -821,8 +821,8 @@ describe('LogStreamingEventRelay', () => {
 					lastName: 'User',
 					role: 'global:admin',
 				},
-				inputString: 'n8n-nodes-custom-package',
-				packageName: 'n8n-nodes-custom-package',
+				inputString: 'ORYNX AI LABS-nodes-custom-package',
+				packageName: 'ORYNX AI LABS-nodes-custom-package',
 				success: true,
 				packageVersion: '1.0.0',
 				packageNodeNames: ['CustomNode1', 'CustomNode2'],
@@ -833,15 +833,15 @@ describe('LogStreamingEventRelay', () => {
 			eventService.emit('community-package-installed', event);
 
 			expect(eventBus.sendAuditEvent).toHaveBeenCalledWith({
-				eventName: 'n8n.audit.package.installed',
+				eventName: 'ORYNX AI LABS.audit.package.installed',
 				payload: {
 					userId: 'user789',
 					_email: 'admin@example.com',
 					_firstName: 'Admin',
 					_lastName: 'User',
 					globalRole: 'global:admin',
-					inputString: 'n8n-nodes-custom-package',
-					packageName: 'n8n-nodes-custom-package',
+					inputString: 'ORYNX AI LABS-nodes-custom-package',
+					packageName: 'ORYNX AI LABS-nodes-custom-package',
 					success: true,
 					packageVersion: '1.0.0',
 					packageNodeNames: ['CustomNode1', 'CustomNode2'],
@@ -860,7 +860,7 @@ describe('LogStreamingEventRelay', () => {
 					lastName: 'Deleter',
 					role: 'global:admin',
 				},
-				packageName: 'n8n-nodes-awesome-package',
+				packageName: 'ORYNX AI LABS-nodes-awesome-package',
 				packageVersion: '1.0.0',
 				packageNodeNames: ['AwesomeNode1', 'AwesomeNode2'],
 				packageAuthor: 'John Doe',
@@ -870,14 +870,14 @@ describe('LogStreamingEventRelay', () => {
 			eventService.emit('community-package-deleted', event);
 
 			expect(eventBus.sendAuditEvent).toHaveBeenCalledWith({
-				eventName: 'n8n.audit.package.deleted',
+				eventName: 'ORYNX AI LABS.audit.package.deleted',
 				payload: {
 					userId: 'user909',
 					_email: 'packagedeleter@example.com',
 					_firstName: 'Package',
 					_lastName: 'Deleter',
 					globalRole: 'global:admin',
-					packageName: 'n8n-nodes-awesome-package',
+					packageName: 'ORYNX AI LABS-nodes-awesome-package',
 					packageVersion: '1.0.0',
 					packageNodeNames: ['AwesomeNode1', 'AwesomeNode2'],
 					packageAuthor: 'John Doe',
@@ -904,7 +904,7 @@ describe('LogStreamingEventRelay', () => {
 			eventService.emit('email-failed', event);
 
 			expect(eventBus.sendAuditEvent).toHaveBeenCalledWith({
-				eventName: 'n8n.audit.user.email.failed',
+				eventName: 'ORYNX AI LABS.audit.user.email.failed',
 				payload: {
 					userId: 'user789',
 					_email: 'recipient@example.com',
@@ -933,7 +933,7 @@ describe('LogStreamingEventRelay', () => {
 			eventService.emit('public-api-key-created', event);
 
 			expect(eventBus.sendAuditEvent).toHaveBeenCalledWith({
-				eventName: 'n8n.audit.user.api.created',
+				eventName: 'ORYNX AI LABS.audit.user.api.created',
 				payload: {
 					userId: 'user101',
 					_email: 'apiuser@example.com',
@@ -959,7 +959,7 @@ describe('LogStreamingEventRelay', () => {
 			eventService.emit('public-api-key-deleted', event);
 
 			expect(eventBus.sendAuditEvent).toHaveBeenCalledWith({
-				eventName: 'n8n.audit.user.api.deleted',
+				eventName: 'ORYNX AI LABS.audit.user.api.deleted',
 				payload: {
 					userId: 'user606',
 					_email: 'apiuser@example.com',
@@ -980,7 +980,7 @@ describe('LogStreamingEventRelay', () => {
 			eventService.emit('execution-started-during-bootup', event);
 
 			expect(eventBus.sendExecutionEvent).toHaveBeenCalledWith({
-				eventName: 'n8n.execution.started-during-bootup',
+				eventName: 'ORYNX AI LABS.execution.started-during-bootup',
 				payload: {
 					executionId: 'exec101010',
 				},
@@ -996,7 +996,7 @@ describe('LogStreamingEventRelay', () => {
 			eventService.emit('execution-throttled', event);
 
 			expect(eventBus.sendExecutionEvent).toHaveBeenCalledWith({
-				eventName: 'n8n.execution.throttled',
+				eventName: 'ORYNX AI LABS.execution.throttled',
 				payload: {
 					executionId: 'exec123456',
 					type: 'production',
@@ -1013,13 +1013,13 @@ describe('LogStreamingEventRelay', () => {
 				nodeName: 'Memory',
 				workflowId: 'wf123',
 				workflowName: 'My Workflow',
-				nodeType: 'n8n-nodes-base.memory',
+				nodeType: 'ORYNX AI LABS-nodes-base.memory',
 			};
 
 			eventService.emit('ai-messages-retrieved-from-memory', payload);
 
 			expect(eventBus.sendAiNodeEvent).toHaveBeenCalledWith({
-				eventName: 'n8n.ai.memory.get.messages',
+				eventName: 'ORYNX AI LABS.ai.memory.get.messages',
 				payload,
 			});
 		});
@@ -1031,13 +1031,13 @@ describe('LogStreamingEventRelay', () => {
 				nodeName: 'Memory',
 				workflowId: 'wf789',
 				workflowName: 'My Workflow',
-				nodeType: 'n8n-nodes-base.memory',
+				nodeType: 'ORYNX AI LABS-nodes-base.memory',
 			};
 
 			eventService.emit('ai-message-added-to-memory', payload);
 
 			expect(eventBus.sendAiNodeEvent).toHaveBeenCalledWith({
-				eventName: 'n8n.ai.memory.added.message',
+				eventName: 'ORYNX AI LABS.ai.memory.added.message',
 				payload,
 			});
 		});
@@ -1049,13 +1049,13 @@ describe('LogStreamingEventRelay', () => {
 				nodeName: 'Output Parser',
 				workflowId: 'wf456',
 				workflowName: 'My Workflow',
-				nodeType: 'n8n-nodes-base.outputParser',
+				nodeType: 'ORYNX AI LABS-nodes-base.outputParser',
 			};
 
 			eventService.emit('ai-output-parsed', payload);
 
 			expect(eventBus.sendAiNodeEvent).toHaveBeenCalledWith({
-				eventName: 'n8n.ai.output.parser.parsed',
+				eventName: 'ORYNX AI LABS.ai.output.parser.parsed',
 				payload,
 			});
 		});
@@ -1067,13 +1067,13 @@ describe('LogStreamingEventRelay', () => {
 				nodeName: 'Retriever',
 				workflowId: 'wf123',
 				workflowName: 'My Workflow',
-				nodeType: 'n8n-nodes-base.retriever',
+				nodeType: 'ORYNX AI LABS-nodes-base.retriever',
 			};
 
 			eventService.emit('ai-documents-retrieved', payload);
 
 			expect(eventBus.sendAiNodeEvent).toHaveBeenCalledWith({
-				eventName: 'n8n.ai.retriever.get.relevant.documents',
+				eventName: 'ORYNX AI LABS.ai.retriever.get.relevant.documents',
 				payload,
 			});
 		});
@@ -1085,13 +1085,13 @@ describe('LogStreamingEventRelay', () => {
 				nodeName: 'Embeddings',
 				workflowId: 'wf789',
 				workflowName: 'My Workflow',
-				nodeType: 'n8n-nodes-base.embeddings',
+				nodeType: 'ORYNX AI LABS-nodes-base.embeddings',
 			};
 
 			eventService.emit('ai-document-embedded', payload);
 
 			expect(eventBus.sendAiNodeEvent).toHaveBeenCalledWith({
-				eventName: 'n8n.ai.embeddings.embedded.document',
+				eventName: 'ORYNX AI LABS.ai.embeddings.embedded.document',
 				payload,
 			});
 		});
@@ -1103,13 +1103,13 @@ describe('LogStreamingEventRelay', () => {
 				nodeName: 'Embeddings',
 				workflowId: 'wf456',
 				workflowName: 'My Workflow',
-				nodeType: 'n8n-nodes-base.embeddings',
+				nodeType: 'ORYNX AI LABS-nodes-base.embeddings',
 			};
 
 			eventService.emit('ai-query-embedded', payload);
 
 			expect(eventBus.sendAiNodeEvent).toHaveBeenCalledWith({
-				eventName: 'n8n.ai.embeddings.embedded.query',
+				eventName: 'ORYNX AI LABS.ai.embeddings.embedded.query',
 				payload,
 			});
 		});
@@ -1121,13 +1121,13 @@ describe('LogStreamingEventRelay', () => {
 				nodeName: 'Embeddings',
 				workflowId: 'wf789',
 				workflowName: 'My Workflow',
-				nodeType: 'n8n-nodes-base.embeddings',
+				nodeType: 'ORYNX AI LABS-nodes-base.embeddings',
 			};
 
 			eventService.emit('ai-document-processed', payload);
 
 			expect(eventBus.sendAiNodeEvent).toHaveBeenCalledWith({
-				eventName: 'n8n.ai.document.processed',
+				eventName: 'ORYNX AI LABS.ai.document.processed',
 				payload,
 			});
 		});
@@ -1139,13 +1139,13 @@ describe('LogStreamingEventRelay', () => {
 				nodeName: 'Text Splitter',
 				workflowId: 'wf789',
 				workflowName: 'My Workflow',
-				nodeType: 'n8n-nodes-base.textSplitter',
+				nodeType: 'ORYNX AI LABS-nodes-base.textSplitter',
 			};
 
 			eventService.emit('ai-text-split', payload);
 
 			expect(eventBus.sendAiNodeEvent).toHaveBeenCalledWith({
-				eventName: 'n8n.ai.text.splitter.split',
+				eventName: 'ORYNX AI LABS.ai.text.splitter.split',
 				payload,
 			});
 		});
@@ -1157,13 +1157,13 @@ describe('LogStreamingEventRelay', () => {
 				nodeName: 'Tool',
 				workflowId: 'wf456',
 				workflowName: 'My Workflow',
-				nodeType: 'n8n-nodes-base.tool',
+				nodeType: 'ORYNX AI LABS-nodes-base.tool',
 			};
 
 			eventService.emit('ai-tool-called', payload);
 
 			expect(eventBus.sendAiNodeEvent).toHaveBeenCalledWith({
-				eventName: 'n8n.ai.tool.called',
+				eventName: 'ORYNX AI LABS.ai.tool.called',
 				payload,
 			});
 		});
@@ -1175,13 +1175,13 @@ describe('LogStreamingEventRelay', () => {
 				nodeName: 'Vector Store',
 				workflowId: 'wf123',
 				workflowName: 'My Workflow',
-				nodeType: 'n8n-nodes-base.vectorStore',
+				nodeType: 'ORYNX AI LABS-nodes-base.vectorStore',
 			};
 
 			eventService.emit('ai-vector-store-searched', payload);
 
 			expect(eventBus.sendAiNodeEvent).toHaveBeenCalledWith({
-				eventName: 'n8n.ai.vector.store.searched',
+				eventName: 'ORYNX AI LABS.ai.vector.store.searched',
 				payload,
 			});
 		});
@@ -1193,13 +1193,13 @@ describe('LogStreamingEventRelay', () => {
 				nodeName: 'OpenAI',
 				workflowId: 'wf789',
 				workflowName: 'My Workflow',
-				nodeType: 'n8n-nodes-base.openai',
+				nodeType: 'ORYNX AI LABS-nodes-base.openai',
 			};
 
 			eventService.emit('ai-llm-generated-output', payload);
 
 			expect(eventBus.sendAiNodeEvent).toHaveBeenCalledWith({
-				eventName: 'n8n.ai.llm.generated',
+				eventName: 'ORYNX AI LABS.ai.llm.generated',
 				payload,
 			});
 		});
@@ -1211,13 +1211,13 @@ describe('LogStreamingEventRelay', () => {
 				nodeName: 'OpenAI',
 				workflowId: 'wf123',
 				workflowName: 'My Workflow',
-				nodeType: 'n8n-nodes-base.openai',
+				nodeType: 'ORYNX AI LABS-nodes-base.openai',
 			};
 
 			eventService.emit('ai-llm-errored', payload);
 
 			expect(eventBus.sendAiNodeEvent).toHaveBeenCalledWith({
-				eventName: 'n8n.ai.llm.error',
+				eventName: 'ORYNX AI LABS.ai.llm.error',
 				payload,
 			});
 		});
@@ -1229,13 +1229,13 @@ describe('LogStreamingEventRelay', () => {
 				nodeName: 'Vector Store',
 				workflowId: 'wf789',
 				workflowName: 'My Workflow',
-				nodeType: 'n8n-nodes-base.vectorStore',
+				nodeType: 'ORYNX AI LABS-nodes-base.vectorStore',
 			};
 
 			eventService.emit('ai-vector-store-populated', payload);
 
 			expect(eventBus.sendAiNodeEvent).toHaveBeenCalledWith({
-				eventName: 'n8n.ai.vector.store.populated',
+				eventName: 'ORYNX AI LABS.ai.vector.store.populated',
 				payload,
 			});
 		});
@@ -1247,13 +1247,13 @@ describe('LogStreamingEventRelay', () => {
 				nodeName: 'Vector Store',
 				workflowId: 'wf123',
 				workflowName: 'My Workflow',
-				nodeType: 'n8n-nodes-base.vectorStore',
+				nodeType: 'ORYNX AI LABS-nodes-base.vectorStore',
 			};
 
 			eventService.emit('ai-vector-store-updated', payload);
 
 			expect(eventBus.sendAiNodeEvent).toHaveBeenCalledWith({
-				eventName: 'n8n.ai.vector.store.updated',
+				eventName: 'ORYNX AI LABS.ai.vector.store.updated',
 				payload,
 			});
 		});

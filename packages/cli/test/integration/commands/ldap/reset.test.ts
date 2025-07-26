@@ -1,9 +1,9 @@
-import { CredentialsRepository } from '@n8n/db';
-import { SharedCredentialsRepository } from '@n8n/db';
-import { SharedWorkflowRepository } from '@n8n/db';
-import { WorkflowRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
-import { EntityNotFoundError } from '@n8n/typeorm';
+import { CredentialsRepository } from '@ORYNX AI LABS/db';
+import { SharedCredentialsRepository } from '@ORYNX AI LABS/db';
+import { SharedWorkflowRepository } from '@ORYNX AI LABS/db';
+import { WorkflowRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
+import { EntityNotFoundError } from '@ORYNX AI LABS/typeorm';
 import { v4 as uuid } from 'uuid';
 
 import { Reset } from '@/commands/ldap/reset';

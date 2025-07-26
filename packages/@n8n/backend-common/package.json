@@ -1,5 +1,5 @@
 {
-  "name": "@n8n/backend-common",
+  "name": "@ORYNX AI LABS/backend-common",
   "version": "0.3.0",
   "scripts": {
     "clean": "rimraf dist .turbo",
@@ -21,12 +21,12 @@
     "dist/**/*"
   ],
   "dependencies": {
-    "@n8n/constants": "workspace:^",
-    "@n8n/di": "workspace:^",
-    "n8n-workflow": "workspace:^",
+    "@ORYNX AI LABS/constants": "workspace:^",
+    "@ORYNX AI LABS/di": "workspace:^",
+    "ORYNX AI LABS-workflow": "workspace:^",
     "reflect-metadata": "catalog:"
   },
   "devDependencies": {
-    "@n8n/typescript-config": "workspace:*"
+    "@ORYNX AI LABS/typescript-config": "workspace:*"
   }
 }

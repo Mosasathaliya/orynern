@@ -1,7 +1,7 @@
-import { GlobalConfig } from '@n8n/config';
-import { Container, Service } from '@n8n/di';
-import type { SelectQueryBuilder } from '@n8n/typeorm';
-import { DataSource, LessThanOrEqual, Repository } from '@n8n/typeorm';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
+import { Container, Service } from '@ORYNX AI LABS/di';
+import type { SelectQueryBuilder } from '@ORYNX AI LABS/typeorm';
+import { DataSource, LessThanOrEqual, Repository } from '@ORYNX AI LABS/typeorm';
 import { DateTime } from 'luxon';
 import { z } from 'zod';
 

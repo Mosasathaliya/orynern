@@ -7,13 +7,13 @@
 			"cache": false
 		},
 		"build:backend": {
-			"dependsOn": ["n8n#build"]
+			"dependsOn": ["ORYNX AI LABS#build"]
 		},
 		"build:frontend": {
-			"dependsOn": ["n8n-editor-ui#build"]
+			"dependsOn": ["ORYNX AI LABS-editor-ui#build"]
 		},
 		"build:nodes": {
-			"dependsOn": ["n8n-nodes-base#build", "@n8n/n8n-nodes-langchain#build"]
+			"dependsOn": ["ORYNX AI LABS-nodes-base#build", "@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain#build"]
 		},
 		"build": {
 			"dependsOn": ["^build"],
@@ -26,78 +26,78 @@
 		"format:check": {},
 		"lint:backend": {
 			"dependsOn": [
-				"@n8n/api-types#lint",
-				"@n8n/config#lint",
-				"@n8n/decorators#lint",
-				"@n8n/constants#lint",
-				"@n8n/backend-common#lint",
-				"@n8n/integration-test-utils#lint",
-				"@n8n/db#lint",
-				"@n8n/di#lint",
-				"@n8n/client-oauth2#lint",
-				"@n8n/imap#lint",
-				"@n8n/permissions#lint",
-				"@n8n/task-runner#lint",
-				"n8n-workflow#lint",
-				"n8n-core#lint",
-				"n8n-node-dev#lint",
-				"n8n#lint"
+				"@ORYNX AI LABS/api-types#lint",
+				"@ORYNX AI LABS/config#lint",
+				"@ORYNX AI LABS/decorators#lint",
+				"@ORYNX AI LABS/constants#lint",
+				"@ORYNX AI LABS/backend-common#lint",
+				"@ORYNX AI LABS/integration-test-utils#lint",
+				"@ORYNX AI LABS/db#lint",
+				"@ORYNX AI LABS/di#lint",
+				"@ORYNX AI LABS/client-oauth2#lint",
+				"@ORYNX AI LABS/imap#lint",
+				"@ORYNX AI LABS/permissions#lint",
+				"@ORYNX AI LABS/task-runner#lint",
+				"ORYNX AI LABS-workflow#lint",
+				"ORYNX AI LABS-core#lint",
+				"ORYNX AI LABS-node-dev#lint",
+				"ORYNX AI LABS#lint"
 			]
 		},
 		"lint:frontend": {
 			"dependsOn": [
-				"@n8n/chat#lint",
-				"@n8n/codemirror-lang#lint",
-				"@n8n/storybook#lint",
-				"n8n-cypress#lint",
-				"@n8n/composables#build",
-				"@n8n/design-system#lint",
-				"n8n-editor-ui#lint"
+				"@ORYNX AI LABS/chat#lint",
+				"@ORYNX AI LABS/codemirror-lang#lint",
+				"@ORYNX AI LABS/storybook#lint",
+				"ORYNX AI LABS-cypress#lint",
+				"@ORYNX AI LABS/composables#build",
+				"@ORYNX AI LABS/design-system#lint",
+				"ORYNX AI LABS-editor-ui#lint"
 			]
 		},
 		"lint:nodes": {
 			"dependsOn": [
-				"n8n-nodes-base#lint",
-				"@n8n/n8n-nodes-langchain#lint",
-				"@n8n/json-schema-to-zod#lint"
+				"ORYNX AI LABS-nodes-base#lint",
+				"@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain#lint",
+				"@ORYNX AI LABS/json-schema-to-zod#lint"
 			]
 		},
 		"lint": {},
 		"lintfix": {},
 		"test:backend": {
 			"dependsOn": [
-				"@n8n/api-types#test",
-				"@n8n/config#test",
-				"@n8n/decorators#test",
-				"@n8n/db#test",
-				"@n8n/di#test",
-				"@n8n/client-oauth2#test",
-				"@n8n/imap#test",
-				"@n8n/permissions#test",
-				"@n8n/task-runner#test",
-				"n8n-workflow#test",
-				"n8n-core#test",
-				"n8n#test"
+				"@ORYNX AI LABS/api-types#test",
+				"@ORYNX AI LABS/config#test",
+				"@ORYNX AI LABS/decorators#test",
+				"@ORYNX AI LABS/db#test",
+				"@ORYNX AI LABS/di#test",
+				"@ORYNX AI LABS/client-oauth2#test",
+				"@ORYNX AI LABS/imap#test",
+				"@ORYNX AI LABS/permissions#test",
+				"@ORYNX AI LABS/task-runner#test",
+				"ORYNX AI LABS-workflow#test",
+				"ORYNX AI LABS-core#test",
+				"ORYNX AI LABS#test"
 			],
 			"outputs": ["coverage/**"],
 			"inputs": ["jest.config.js"]
 		},
 		"test:frontend": {
 			"dependsOn": [
-				"@n8n/chat#test",
-				"@n8n/codemirror-lang#test",
-				"@n8n/composables#build",
-				"@n8n/design-system#test",
-				"n8n-editor-ui#test"
+				"@ORYNX AI LABS/chat#test",
+				"@ORYNX AI LABS/codemirror-lang#test",
+				"@ORYNX AI LABS/composables#build",
+				"@ORYNX AI LABS/design-system#test",
+				"ORYNX AI LABS-editor-ui#test"
 			],
 			"outputs": ["coverage/**"],
 			"inputs": ["jest.config.js"]
 		},
 		"test:nodes": {
 			"dependsOn": [
-				"n8n-nodes-base#test",
-				"@n8n/n8n-nodes-langchain#test",
-				"@n8n/json-schema-to-zod#test"
+				"ORYNX AI LABS-nodes-base#test",
+				"@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain#test",
+				"@ORYNX AI LABS/json-schema-to-zod#test"
 			],
 			"outputs": ["coverage/**"],
 			"inputs": ["jest.config.js"]

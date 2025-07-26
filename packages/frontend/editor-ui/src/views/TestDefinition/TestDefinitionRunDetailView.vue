@@ -8,11 +8,11 @@ import { VIEWS } from '@/constants';
 import type { BaseTextKey } from '@/plugins/i18n';
 import { useTestDefinitionStore } from '@/stores/testDefinition.store.ee';
 import { convertToDisplayDate } from '@/utils/typesUtils';
-import { N8nActionToggle, N8nButton, N8nText, N8nTooltip } from '@n8n/design-system';
+import { N8nActionToggle, N8nButton, N8nText, N8nTooltip } from '@ORYNX AI LABS/design-system';
 import { computed, onMounted, ref } from 'vue';
 import { useRouter } from 'vue-router';
 
-// TODO: replace with n8n-api type
+// TODO: replace with ORYNX AI LABS-api type
 const TEST_CASE_EXECUTION_ERROR_CODE = {
 	MOCKED_NODE_DOES_NOT_EXIST: 'MOCKED_NODE_DOES_NOT_EXIST',
 	TRIGGER_NO_LONGER_EXISTS: 'TRIGGER_NO_LONGER_EXISTS',
@@ -215,11 +215,11 @@ onMounted(async () => {
 		<div :class="$style.header">
 			<button :class="$style.backButton" @click="router.back()">
 				<i class="mr-xs"><font-awesome-icon icon="arrow-left" /></i>
-				<n8n-heading size="large" :bold="true">{{ test?.name }}</n8n-heading>
+				<ORYNX AI LABS-heading size="large" :bold="true">{{ test?.name }}</ORYNX AI LABS-heading>
 				<i class="ml-xs mr-xs"><font-awesome-icon icon="chevron-right" /></i>
-				<n8n-heading size="large" :bold="true">
+				<ORYNX AI LABS-heading size="large" :bold="true">
 					{{ locale.baseText('testDefinition.listRuns.runNumber') }}{{ run?.id }}
-				</n8n-heading>
+				</ORYNX AI LABS-heading>
 			</button>
 		</div>
 		<el-scrollbar always :class="$style.scrollableSummary" class="mb-m">
@@ -263,7 +263,7 @@ onMounted(async () => {
 			</div>
 		</el-scrollbar>
 		<div v-if="isLoading" :class="$style.loading">
-			<n8n-loading :loading="true" :rows="5" />
+			<ORYNX AI LABS-loading :loading="true" :rows="5" />
 		</div>
 
 		<TestTableBase

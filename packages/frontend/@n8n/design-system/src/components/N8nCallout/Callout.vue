@@ -1,7 +1,7 @@
 <script lang="ts" setup>
 import { computed, useCssModule } from 'vue';
 
-import type { IconSize } from '@n8n/design-system/types/icon';
+import type { IconSize } from '@ORYNX AI LABS/design-system/types/icon';
 
 import N8nIcon from '../N8nIcon';
 import N8nText from '../N8nText';
@@ -34,7 +34,7 @@ const props = withDefaults(defineProps<CalloutProps>(), {
 
 const $style = useCssModule();
 const classes = computed(() => [
-	'n8n-callout',
+	'ORYNX AI LABS-callout',
 	$style.callout,
 	$style[props.theme],
 	props.slim ? $style.slim : '',

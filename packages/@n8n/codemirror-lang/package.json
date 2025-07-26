@@ -1,7 +1,7 @@
 {
-  "name": "@n8n/codemirror-lang",
+  "name": "@ORYNX AI LABS/codemirror-lang",
   "version": "0.3.0",
-  "description": "Language support package for CodeMirror 6 in n8n",
+  "description": "Language support package for CodeMirror 6 in ORYNX AI LABS",
   "private": true,
   "sideEffects": false,
   "main": "dist/index.js",
@@ -33,7 +33,7 @@
     "@lezer/lr": "^1.4.0"
   },
   "devDependencies": {
-    "@n8n/typescript-config": "workspace:*",
+    "@ORYNX AI LABS/typescript-config": "workspace:*",
     "@lezer/generator": "^1.7.0"
   }
 }

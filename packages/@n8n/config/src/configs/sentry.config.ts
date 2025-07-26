@@ -11,7 +11,7 @@ export class SentryConfig {
 	frontendDsn: string = '';
 
 	/**
-	 * Environment of the n8n instance.
+	 * Environment of the ORYNX AI LABS instance.
 	 *
 	 * @example 'production'
 	 */

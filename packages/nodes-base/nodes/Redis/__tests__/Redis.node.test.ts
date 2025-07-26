@@ -3,8 +3,8 @@ import type {
 	ICredentialsDecrypted,
 	ICredentialTestFunctions,
 	IExecuteFunctions,
-} from 'n8n-workflow';
-import { NodeOperationError } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { NodeOperationError } from 'ORYNX AI LABS-workflow';
 
 const mockClient = mock<RedisClient>();
 const createClient = jest.fn().mockReturnValue(mockClient);

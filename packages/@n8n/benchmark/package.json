@@ -1,7 +1,7 @@
 {
-  "name": "@n8n/n8n-benchmark",
+  "name": "@ORYNX AI LABS/ORYNX AI LABS-benchmark",
   "version": "1.15.0",
-  "description": "Cli for running benchmark tests for n8n",
+  "description": "Cli for running benchmark tests for ORYNX AI LABS",
   "main": "dist/index",
   "scripts": {
     "build": "tsc -p tsconfig.build.json && tsc-alias -p tsconfig.build.json",
@@ -9,7 +9,7 @@
     "format:check": "biome ci .",
     "lint": "eslint .",
     "lintfix": "eslint . --fix",
-    "start": "./bin/n8n-benchmark",
+    "start": "./bin/ORYNX AI LABS-benchmark",
     "test": "echo \"Error: no test specified\" && exit 1",
     "typecheck": "tsc --noEmit",
     "benchmark": "zx scripts/run.mjs",
@@ -27,7 +27,7 @@
     "automation",
     "IaaS",
     "iPaaS",
-    "n8n",
+    "ORYNX AI LABS",
     "workflow",
     "benchmark",
     "performance"
@@ -40,15 +40,15 @@
     "zx": "^8.1.4"
   },
   "devDependencies": {
-    "@n8n/typescript-config": "workspace:*",
+    "@ORYNX AI LABS/typescript-config": "workspace:*",
     "@types/convict": "^6.1.1",
     "@types/k6": "^0.52.0"
   },
   "bin": {
-    "n8n-benchmark": "./bin/n8n-benchmark"
+    "ORYNX AI LABS-benchmark": "./bin/ORYNX AI LABS-benchmark"
   },
   "oclif": {
-    "bin": "n8n-benchmark",
+    "bin": "ORYNX AI LABS-benchmark",
     "commands": "./dist/commands",
     "topicSeparator": " "
   }

@@ -1,8 +1,8 @@
-import type { User } from '@n8n/db';
-import { CredentialsRepository } from '@n8n/db';
-import { SharedCredentialsRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
-import { randomString } from 'n8n-workflow';
+import type { User } from '@ORYNX AI LABS/db';
+import { CredentialsRepository } from '@ORYNX AI LABS/db';
+import { SharedCredentialsRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
+import { randomString } from 'ORYNX AI LABS-workflow';
 
 import { createTeamProject } from '@test-integration/db/projects';
 

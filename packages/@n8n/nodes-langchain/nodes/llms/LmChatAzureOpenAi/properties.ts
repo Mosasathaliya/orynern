@@ -1,12 +1,12 @@
-import type { INodeProperties } from 'n8n-workflow';
-import { NodeConnectionTypes } from 'n8n-workflow';
+import type { INodeProperties } from 'ORYNX AI LABS-workflow';
+import { NodeConnectionTypes } from 'ORYNX AI LABS-workflow';
 
 import { getConnectionHintNoticeField } from '@utils/sharedFields';
 
 import { AuthenticationType } from './types';
 
 export const properties: INodeProperties[] = [
-	// eslint-disable-next-line n8n-nodes-base/node-param-default-missing
+	// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-default-missing
 	{
 		displayName: 'Authentication',
 		name: 'authentication',

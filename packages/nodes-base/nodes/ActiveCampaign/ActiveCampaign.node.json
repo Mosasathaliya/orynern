@@ -1,5 +1,5 @@
 {
-	"node": "n8n-nodes-base.activeCampaign",
+	"node": "ORYNX AI LABS-nodes-base.activeCampaign",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"details": "ActiveCampaign is a cloud software platform that allows customer experience automation, which combines email marketing, marketing automation, sales automation, and CRM categories. Use this node when you want to interact with your ActiveCampaign account.",
@@ -7,12 +7,12 @@
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/credentials/activeCampaign/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/credentials/activeCampaign/"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.activecampaign/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/app-nodes/ORYNX AI LABS-nodes-base.activecampaign/"
 			}
 		]
 	}

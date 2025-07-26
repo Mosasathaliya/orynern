@@ -6,8 +6,8 @@ import type {
 	IExecuteFunctions,
 	INodeExecutionData,
 	INodeProperties,
-} from 'n8n-workflow';
-import { deepCopy, NodeOperationError } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { deepCopy, NodeOperationError } from 'ORYNX AI LABS-workflow';
 
 import { updateDisplayOptions } from '@utils/utilities';
 

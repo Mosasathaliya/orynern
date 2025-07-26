@@ -1,9 +1,9 @@
-import type { WorkflowEntity } from '@n8n/db';
-import type { FolderRepository } from '@n8n/db';
-import type { WorkflowRepository } from '@n8n/db';
+import type { WorkflowEntity } from '@ORYNX AI LABS/db';
+import type { FolderRepository } from '@ORYNX AI LABS/db';
+import type { WorkflowRepository } from '@ORYNX AI LABS/db';
 import * as fastGlob from 'fast-glob';
 import { mock } from 'jest-mock-extended';
-import { type InstanceSettings } from 'n8n-core';
+import { type InstanceSettings } from 'ORYNX AI LABS-core';
 import fsp from 'node:fs/promises';
 
 import { SourceControlImportService } from '../source-control-import.service.ee';
@@ -32,7 +32,7 @@ describe('SourceControlImportService', () => {
 		mock(),
 		mock(),
 		folderRepository,
-		mock<InstanceSettings>({ n8nFolder: '/mock/n8n' }),
+		mock<InstanceSettings>({ ORYNX AI LABSFolder: '/mock/ORYNX AI LABS' }),
 	);
 
 	const globMock = fastGlob.default as unknown as jest.Mock<Promise<string[]>, string[]>;

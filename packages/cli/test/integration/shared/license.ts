@@ -1,5 +1,5 @@
-import type { LicenseProvider, LicenseState } from '@n8n/backend-common';
-import type { BooleanLicenseFeature, NumericLicenseFeature } from '@n8n/constants';
+import type { LicenseProvider, LicenseState } from '@ORYNX AI LABS/backend-common';
+import type { BooleanLicenseFeature, NumericLicenseFeature } from '@ORYNX AI LABS/constants';
 
 import type { License } from '@/license';
 

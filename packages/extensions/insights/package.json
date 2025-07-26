@@ -1,19 +1,19 @@
 {
-  "name": "@n8n/n8n-extension-insights",
+  "name": "@ORYNX AI LABS/ORYNX AI LABS-extension-insights",
   "version": "0.2.0",
   "type": "module",
   "files": [
     "dist",
-    "n8n.manifest.json",
+    "ORYNX AI LABS.manifest.json",
     "LICENSE",
     "README.md"
   ],
-  "main": "./n8n.manifest.json",
-  "module": "./n8n.manifest.json",
+  "main": "./ORYNX AI LABS.manifest.json",
+  "module": "./ORYNX AI LABS.manifest.json",
   "exports": {
     ".": {
-      "import": "./n8n.manifest.json",
-      "require": "./n8n.manifest.json"
+      "import": "./ORYNX AI LABS.manifest.json",
+      "require": "./ORYNX AI LABS.manifest.json"
     },
     "./backend": {
       "types": "./dist/backend/index.d.ts",
@@ -41,10 +41,10 @@
     "vue-router": "catalog:frontend"
   },
   "dependencies": {
-    "@n8n/extension-sdk": "workspace:*"
+    "@ORYNX AI LABS/extension-sdk": "workspace:*"
   },
   "devDependencies": {
-    "@n8n/typescript-config": "workspace:*",
+    "@ORYNX AI LABS/typescript-config": "workspace:*",
     "@vitejs/plugin-vue": "catalog:frontend",
     "@vue/tsconfig": "catalog:frontend",
     "rimraf": "catalog:",

@@ -1,5 +1,5 @@
-import type { IDataObject, INodeExecutionData, NodeConnectionType } from 'n8n-workflow';
-import { isObjectEmpty, NodeConnectionTypes } from 'n8n-workflow';
+import type { IDataObject, INodeExecutionData, NodeConnectionType } from 'ORYNX AI LABS-workflow';
+import { isObjectEmpty, NodeConnectionTypes } from 'ORYNX AI LABS-workflow';
 
 interface MemoryMessage {
 	lc: number;

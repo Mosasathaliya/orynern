@@ -2,13 +2,13 @@
 import Close from 'virtual:icons/mdi/close';
 import { computed, nextTick, onMounted } from 'vue';
 
-import GetStarted from '@n8n/chat/components/GetStarted.vue';
-import GetStartedFooter from '@n8n/chat/components/GetStartedFooter.vue';
-import Input from '@n8n/chat/components/Input.vue';
-import Layout from '@n8n/chat/components/Layout.vue';
-import MessagesList from '@n8n/chat/components/MessagesList.vue';
-import { useI18n, useChat, useOptions } from '@n8n/chat/composables';
-import { chatEventBus } from '@n8n/chat/event-buses';
+import GetStarted from '@ORYNX AI LABS/chat/components/GetStarted.vue';
+import GetStartedFooter from '@ORYNX AI LABS/chat/components/GetStartedFooter.vue';
+import Input from '@ORYNX AI LABS/chat/components/Input.vue';
+import Layout from '@ORYNX AI LABS/chat/components/Layout.vue';
+import MessagesList from '@ORYNX AI LABS/chat/components/MessagesList.vue';
+import { useI18n, useChat, useOptions } from '@ORYNX AI LABS/chat/composables';
+import { chatEventBus } from '@ORYNX AI LABS/chat/event-buses';
 
 const { t } = useI18n();
 const chatStore = useChat();

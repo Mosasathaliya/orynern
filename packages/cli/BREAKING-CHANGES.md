@@ -1,4 +1,4 @@
-# n8n Breaking Changes
+# ORYNX AI LABS Breaking Changes
 
 This list shows all the versions which include breaking changes and how to upgrade.
 
@@ -38,17 +38,17 @@ If you are setting the env var `N8N_LOG_LEVEL=verbose`, please update your log l
 
 ### What changed?
 
-The `N8N_BLOCK_FILE_ACCESS_TO_N8N_FILES` environment variable now also blocks access to n8n's static cache directory at `~/.cache/n8n/public`.
+The `N8N_BLOCK_FILE_ACCESS_TO_N8N_FILES` environment variable now also blocks access to ORYNX AI LABS's static cache directory at `~/.cache/ORYNX AI LABS/public`.
 
 ### When is action necessary?
 
-If you are writing to or reading from a file at n8n's static cache directory via a node, e.g. `Read/Write Files from Disk`, please update your node to use a different path.
+If you are writing to or reading from a file at ORYNX AI LABS's static cache directory via a node, e.g. `Read/Write Files from Disk`, please update your node to use a different path.
 
 ## 1.52.0
 
 ### What changed?
 
-Prometheus metrics enabled via `N8N_METRICS_INCLUDE_DEFAULT_METRICS` and `N8N_METRICS_INCLUDE_API_ENDPOINTS` were fixed to include the default `n8n_` prefix.
+Prometheus metrics enabled via `N8N_METRICS_INCLUDE_DEFAULT_METRICS` and `N8N_METRICS_INCLUDE_API_ENDPOINTS` were fixed to include the default `ORYNX AI LABS_` prefix.
 
 ### When is action necessary?
 
@@ -90,24 +90,24 @@ If you have scripts relying on the `--file` flag for the `execute` CLI command, 
 
 ### What changed?
 
-n8n auth cookie has `Secure` flag set by default now.
+ORYNX AI LABS auth cookie has `Secure` flag set by default now.
 
 ### When is action necessary?
 
-If you are running n8n without HTTP**S** on a domain other than `localhost`, you need to either setup HTTPS, or you can disable the secure flag by setting the env variable `N8N_SECURE_COOKIE` to `false`.
+If you are running ORYNX AI LABS without HTTP**S** on a domain other than `localhost`, you need to either setup HTTPS, or you can disable the secure flag by setting the env variable `N8N_SECURE_COOKIE` to `false`.
 
 ## 1.27.0
 
 ### What changed?
 
 The execution mode `own` was removed.
-If `EXECUTIONS_PROCESS` is set to `main` or if `executions.process` in a config file is set to `main` n8n will print a warning, but start up normally.
-If `EXECUTIONS_PROCESS` is set to `own` or if `executions.process` in a config file is set to `own` n8n will print an error message and refuse to start up.
+If `EXECUTIONS_PROCESS` is set to `main` or if `executions.process` in a config file is set to `main` ORYNX AI LABS will print a warning, but start up normally.
+If `EXECUTIONS_PROCESS` is set to `own` or if `executions.process` in a config file is set to `own` ORYNX AI LABS will print an error message and refuse to start up.
 
 ### When is action necessary?
 
 If you use `own` mode and need the isolation and performance gains, please consider using queue mode instead, otherwise switch to main mode by removing the environment variable or config field.
-If you have the environment variable `EXECUTIONS_PROCESS` or the config field `executions.process` set, please remove them. The environment variable has no effect anymore and the configuration field will be removed in future releases, prevent n8n from starting if it is still set.
+If you have the environment variable `EXECUTIONS_PROCESS` or the config field `executions.process` set, please remove them. The environment variable has no effect anymore and the configuration field will be removed in future releases, prevent ORYNX AI LABS from starting if it is still set.
 
 ## 1.25.0
 
@@ -125,7 +125,7 @@ If passing an `N8N_ENCRYPTION_KEY` environment variable to the main instance, ma
 
 The flag `N8N_CACHE_ENABLED` was removed. The cache is now always enabled.
 
-Additionally, expressions in credentials now follow the paired item, so if you have multiple input items, n8n will try to pair the matching row to fill in the credential details.
+Additionally, expressions in credentials now follow the paired item, so if you have multiple input items, ORYNX AI LABS will try to pair the matching row to fill in the credential details.
 
 In the Monday.com Node, due to API changes, the data structure of entries in `column_values` array has changed
 
@@ -133,7 +133,7 @@ In the Monday.com Node, due to API changes, the data structure of entries in `co
 
 If you are using the flag `N8N_CACHE_ENABLED`, remove it from your settings.
 
-In regards to credentials, if you use expression in credentials, you might want to revisit them. Previously, n8n would stick to the first item only, but now it will try to match the proper paired item.
+In regards to credentials, if you use expression in credentials, you might want to revisit them. Previously, ORYNX AI LABS would stick to the first item only, but now it will try to match the proper paired item.
 
 If you are using the Monday.com node and refering to `column_values` property, check in table below if you are using any of the affected properties of its entries.
 
@@ -165,9 +165,9 @@ If you are using `.hash` helpers in expressions with hash algorithm `ripemd160`,
 
 ### What changed?
 
-Until now, in main mode, n8n used to deregister webhooks at shutdown and reregister them at startup. Queue mode and the flag `N8N_SKIP_WEBHOOK_DEREGISTRATION_SHUTDOWN` skipped webhook deregistration.
+Until now, in main mode, ORYNX AI LABS used to deregister webhooks at shutdown and reregister them at startup. Queue mode and the flag `N8N_SKIP_WEBHOOK_DEREGISTRATION_SHUTDOWN` skipped webhook deregistration.
 
-As from now, in both main and queue modes, n8n no longer deregisters webhooks at startup and shutdown, and the flag `N8N_SKIP_WEBHOOK_DEREGISTRATION_SHUTDOWN` is removed. n8n assumes that third-party services will retry unhandled webhook requests.
+As from now, in both main and queue modes, ORYNX AI LABS no longer deregisters webhooks at startup and shutdown, and the flag `N8N_SKIP_WEBHOOK_DEREGISTRATION_SHUTDOWN` is removed. ORYNX AI LABS assumes that third-party services will retry unhandled webhook requests.
 
 ### When is action necessary?
 
@@ -192,7 +192,7 @@ const binaryStream = await this.helpers.getBinaryStream(id); // since 1.9.0
 
 ### What changed?
 
-The env vars `N8N_BINARY_DATA_TTL` and `EXECUTIONS_DATA_PRUNE_TIMEOUT` no longer have any effect and can be safely removed. Instead of relying on a TTL system for binary data, n8n currently cleans up binary data together with executions during pruning.
+The env vars `N8N_BINARY_DATA_TTL` and `EXECUTIONS_DATA_PRUNE_TIMEOUT` no longer have any effect and can be safely removed. Instead of relying on a TTL system for binary data, ORYNX AI LABS currently cleans up binary data together with executions during pruning.
 
 ### When is action necessary?
 
@@ -202,7 +202,7 @@ If using these flags, remove them from your settings and be mindful of the new b
 
 ### What changed?
 
-The env var `N8N_PERSISTED_BINARY_DATA_TTL` no longer has any effect and can be removed. This legacy flag was originally introduced to support ephemeral executions (see [details](https://github.com/n8n-io/n8n/pull/7046)), which are no longer supported.
+The env var `N8N_PERSISTED_BINARY_DATA_TTL` no longer has any effect and can be removed. This legacy flag was originally introduced to support ephemeral executions (see [details](https://github.com/ORYNX AI LABS-io/ORYNX AI LABS/pull/7046)), which are no longer supported.
 
 ### When is action necessary?
 
@@ -232,11 +232,11 @@ If you were using `Low`, you were setting a priority of `Normal`, so please doub
 
 ### What changed?
 
-The minimum Node.js version required for n8n is now v18.
+The minimum Node.js version required for ORYNX AI LABS is now v18.
 
 ### When is action necessary?
 
-If you're using n8n via npm or PM2 or if you're contributing to n8n.
+If you're using ORYNX AI LABS via npm or PM2 or if you're contributing to ORYNX AI LABS.
 
 ### How to upgrade:
 
@@ -248,12 +248,12 @@ Update the Node.js version to v18 or above.
 
 This release introduces two irreversible changes:
 
-- The n8n database will use strings instead of numeric values to identify workflows and credentials
+- The ORYNX AI LABS database will use strings instead of numeric values to identify workflows and credentials
 - Execution data is split into a separate database table
 
 ### When is action necessary?
 
-It will not be possible to read a n8n@0.234.0 database with older versions of n8n, so we recommend that you take a full backup before migrating.
+It will not be possible to read a ORYNX AI LABS@0.234.0 database with older versions of ORYNX AI LABS, so we recommend that you take a full backup before migrating.
 
 ## 0.232.0
 
@@ -299,11 +299,11 @@ If you're using the `extractDomain` or `isDomain` functions and expect them to n
 
 ### What changed?
 
-The minimum Node.js version required for n8n is now v16.
+The minimum Node.js version required for ORYNX AI LABS is now v16.
 
 ### When is action necessary?
 
-If you're using n8n via npm or PM2 or if you're contributing to n8n.
+If you're using ORYNX AI LABS via npm or PM2 or if you're contributing to ORYNX AI LABS.
 
 ### How to upgrade:
 
@@ -327,7 +327,7 @@ Switched from NPM to PNPM for development.
 
 ### When is action necessary?
 
-If you are contributing to n8n.
+If you are contributing to ORYNX AI LABS.
 
 ### How to upgrade:
 
@@ -397,7 +397,7 @@ The in-node core methods for credentials and binary data have changed.
 
 ### When is action necessary?
 
-If you are using custom n8n nodes.
+If you are using custom ORYNX AI LABS nodes.
 
 ### How to upgrade:
 
@@ -465,11 +465,11 @@ If you are using `lead:create` with "Company" or "Address", reset the parameters
 
 ### What changed?
 
-The minimum Node.js version required for n8n is now v14.
+The minimum Node.js version required for ORYNX AI LABS is now v14.
 
 ### When is action necessary?
 
-If you're using n8n via npm or PM2 or if you're contributing to n8n.
+If you're using ORYNX AI LABS via npm or PM2 or if you're contributing to ORYNX AI LABS.
 
 ### How to upgrade:
 
@@ -483,7 +483,7 @@ In the Postgres, CrateDB, QuestDB and TimescaleDB nodes the `Execute Query` oper
 
 ### When is action necessary?
 
-If you use any of the above mentioned nodes with the `Execute Query` operation and the result is relevant to you, you are encouraged to revisit your logic. The node output may now contain more information than before. This change was made so that the behavior is more consistent across n8n where input with multiple rows should yield results acccording all input data instead of only one. Please note: n8n was already running multiple queries based on input. Only the output was changed.
+If you use any of the above mentioned nodes with the `Execute Query` operation and the result is relevant to you, you are encouraged to revisit your logic. The node output may now contain more information than before. This change was made so that the behavior is more consistent across ORYNX AI LABS where input with multiple rows should yield results acccording all input data instead of only one. Please note: ORYNX AI LABS was already running multiple queries based on input. Only the output was changed.
 
 ## 0.117.0
 
@@ -493,7 +493,7 @@ Removed the "Activation Trigger" node. This node was replaced by two other nodes
 
 The "Activation Trigger" node was added on version 0.113.0 but was not fully compliant to UX, so we decided to refactor and change it ASAP so it affects the least possible users.
 
-The new nodes are "n8n Trigger" and "Workflow Trigger". Behavior-wise, the nodes do the same, we just split the functionality to make it more intuitive to users.
+The new nodes are "ORYNX AI LABS Trigger" and "Workflow Trigger". Behavior-wise, the nodes do the same, we just split the functionality to make it more intuitive to users.
 
 ### When is action necessary?
 
@@ -509,7 +509,7 @@ Changed the behavior for nodes that use Postgres Wire Protocol: Postgres, QuestD
 
 All nodes have been standardized and now follow the same patterns. Behavior will be the same for most cases, but new added functionality can now be explored.
 
-You can now also inform how you would like n8n to execute queries. Default mode is `Multiple queries` which translates to previous behavior, but you can now run them `Independently` or `Transaction`. Also, `Continue on Fail` now plays a major role for the new modes.
+You can now also inform how you would like ORYNX AI LABS to execute queries. Default mode is `Multiple queries` which translates to previous behavior, but you can now run them `Independently` or `Transaction`. Also, `Continue on Fail` now plays a major role for the new modes.
 
 The node output for `insert` operations now rely on the new parameter `Return fields`, just like `update` operations did previously.
 
@@ -571,26 +571,26 @@ Open the Hubspot Trigger and set the events again. Also open the credentials `Hu
 
 ### What changed?
 
-Support for MongoDB as a database for n8n has been dropped as MongoDB had problems saving large amounts of data in a document, among other issues.
+Support for MongoDB as a database for ORYNX AI LABS has been dropped as MongoDB had problems saving large amounts of data in a document, among other issues.
 
 ### When is action necessary?
 
-If you have been using MongoDB as a database for n8n. Please note that this is not related to the MongoDB node.
+If you have been using MongoDB as a database for ORYNX AI LABS. Please note that this is not related to the MongoDB node.
 
 ### How to upgrade:
 
-Before upgrading, you can [export](https://docs.n8n.io/hosting/cli-commands/#export-workflows-and-credentials) all your credentials and workflows using the CLI.
+Before upgrading, you can [export](https://docs.ORYNX AI LABS.io/hosting/cli-commands/#export-workflows-and-credentials) all your credentials and workflows using the CLI.
 
 ```
-n8n export:workflow --backup --output=backups/latest/
-n8n export:credentials --backup --output=backups/latest/
+ORYNX AI LABS export:workflow --backup --output=backups/latest/
+ORYNX AI LABS export:credentials --backup --output=backups/latest/
 ```
 
-You can then change the database to one of the supported databases mentioned [here](https://docs.n8n.io/hosting/configuration/supported-databases-settings). Finally, you can upgrade n8n and [import](https://docs.n8n.io/hosting/cli-commands/#import-workflows-and-credentials) all your credentials and workflows back into n8n.
+You can then change the database to one of the supported databases mentioned [here](https://docs.ORYNX AI LABS.io/hosting/configuration/supported-databases-settings). Finally, you can upgrade ORYNX AI LABS and [import](https://docs.ORYNX AI LABS.io/hosting/cli-commands/#import-workflows-and-credentials) all your credentials and workflows back into ORYNX AI LABS.
 
 ```
-n8n import:workflow --separate --input=backups/latest/
-n8n import:credentials --separate --input=backups/latest/
+ORYNX AI LABS import:workflow --separate --input=backups/latest/
+ORYNX AI LABS import:credentials --separate --input=backups/latest/
 ```
 
 ## 0.102.0
@@ -685,7 +685,7 @@ The "Authentication" field has been renamed to "Incoming Authentication". Please
 
 ### What changed?
 
-Node.js version 12.9 or newer is required to run n8n.
+Node.js version 12.9 or newer is required to run ORYNX AI LABS.
 
 ### When is action necessary?
 
@@ -836,24 +836,24 @@ For the nodes mentioned above, you'll need to give them access to the credential
 
 After upgrading, select the whole workflow in the editor, copy it, and paste it into a text editor. In the JSON, change the node types manually by replacing the values for "type" as follows:
 
-- "n8n-nodes-base.amqpSender" -> "n8n-nodes-base.amqp"
-- "n8n-nodes-base.bitbucket" -> "n8n-nodes-base.bitbucketTrigger"
-- "n8n-nodes-base.Coda" -> "n8n-nodes-base.coda"
-- "n8n-nodes-base.eventbrite" -> "n8n-nodes-base.eventbriteTrigger"
-- "n8n-nodes-base.Flow" -> "n8n-nodes-base.flow"
-- "n8n-nodes-base.flow" -> "n8n-nodes-base.flowTrigger"
-- "n8n-nodes-base.gumroad" -> "n8n-nodes-base.gumroadTrigger"
-- "n8n-nodes-base.Jira Software Cloud" -> "n8n-nodes-base.jira"
-- "n8n-nodes-base.Mailchimp" -> "n8n-nodes-base.mailchimpTrigger"
-- "n8n-nodes-base.PayPal" -> "n8n-nodes-base.payPalTrigger"
-- "n8n-nodes-base.Read PDF" -> "n8n-nodes-base.readPDF"
-- "n8n-nodes-base.Rocketchat" -> "n8n-nodes-base.rocketchat"
-- "n8n-nodes-base.shopify" -> "n8n-nodes-base.shopifyTrigger"
-- "n8n-nodes-base.shopifyNode" -> "n8n-nodes-base.shopify"
-- "n8n-nodes-base.stripe" -> "n8n-nodes-base.stripeTrigger"
-- "n8n-nodes-base.toggl" -> "n8n-nodes-base.togglTrigger"
+- "ORYNX AI LABS-nodes-base.amqpSender" -> "ORYNX AI LABS-nodes-base.amqp"
+- "ORYNX AI LABS-nodes-base.bitbucket" -> "ORYNX AI LABS-nodes-base.bitbucketTrigger"
+- "ORYNX AI LABS-nodes-base.Coda" -> "ORYNX AI LABS-nodes-base.coda"
+- "ORYNX AI LABS-nodes-base.eventbrite" -> "ORYNX AI LABS-nodes-base.eventbriteTrigger"
+- "ORYNX AI LABS-nodes-base.Flow" -> "ORYNX AI LABS-nodes-base.flow"
+- "ORYNX AI LABS-nodes-base.flow" -> "ORYNX AI LABS-nodes-base.flowTrigger"
+- "ORYNX AI LABS-nodes-base.gumroad" -> "ORYNX AI LABS-nodes-base.gumroadTrigger"
+- "ORYNX AI LABS-nodes-base.Jira Software Cloud" -> "ORYNX AI LABS-nodes-base.jira"
+- "ORYNX AI LABS-nodes-base.Mailchimp" -> "ORYNX AI LABS-nodes-base.mailchimpTrigger"
+- "ORYNX AI LABS-nodes-base.PayPal" -> "ORYNX AI LABS-nodes-base.payPalTrigger"
+- "ORYNX AI LABS-nodes-base.Read PDF" -> "ORYNX AI LABS-nodes-base.readPDF"
+- "ORYNX AI LABS-nodes-base.Rocketchat" -> "ORYNX AI LABS-nodes-base.rocketchat"
+- "ORYNX AI LABS-nodes-base.shopify" -> "ORYNX AI LABS-nodes-base.shopifyTrigger"
+- "ORYNX AI LABS-nodes-base.shopifyNode" -> "ORYNX AI LABS-nodes-base.shopify"
+- "ORYNX AI LABS-nodes-base.stripe" -> "ORYNX AI LABS-nodes-base.stripeTrigger"
+- "ORYNX AI LABS-nodes-base.toggl" -> "ORYNX AI LABS-nodes-base.togglTrigger"
 
-Then delete all existing nodes, and then paste the changed JSON directly into n8n. It should then recreate all the nodes and connections again, this time with working nodes.
+Then delete all existing nodes, and then paste the changed JSON directly into ORYNX AI LABS. It should then recreate all the nodes and connections again, this time with working nodes.
 
 ## 0.62.0
 
@@ -964,12 +964,12 @@ After upgrading open all workflows which contain the concerning Webhook-Nodes an
 
 ### What changed?
 
-Because the CLI library n8n used was not maintained anymore and included
+Because the CLI library ORYNX AI LABS used was not maintained anymore and included
 packages with security vulnerabilities we had to switch to a different one.
 
 ### When is action necessary?
 
-When you currently start n8n in your setup directly via its JavaScript file.
+When you currently start ORYNX AI LABS in your setup directly via its JavaScript file.
 For example like this:
 
 ```
@@ -981,5 +981,5 @@ For example like this:
 Change the path to its new location:
 
 ```
-/usr/local/bin/node bin/n8n start
+/usr/local/bin/node bin/ORYNX AI LABS start
 ```

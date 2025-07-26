@@ -17,7 +17,7 @@ const STATUS_NO_RETRY = [
  * @param error
  */
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
-export const n8nDefaultFailedAttemptHandler = (error: any) => {
+export const ORYNX AI LABSDefaultFailedAttemptHandler = (error: any) => {
 	if (
 		// eslint-disable-next-line @typescript-eslint/no-unsafe-member-access,@typescript-eslint/no-unsafe-call
 		error?.message?.startsWith?.('Cancel') ||

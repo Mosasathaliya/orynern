@@ -5,8 +5,8 @@ import type {
 	INodeExecutionData,
 	INodeType,
 	INodeTypeDescription,
-} from 'n8n-workflow';
-import { NodeConnectionTypes } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { NodeConnectionTypes } from 'ORYNX AI LABS-workflow';
 
 import { spontitApiRequest } from './GenericFunctions';
 import { pushFields, pushOperations } from './PushDescription';
@@ -15,7 +15,7 @@ export class Spontit implements INodeType {
 	description: INodeTypeDescription = {
 		displayName: 'Spontit',
 		name: 'spontit',
-		// eslint-disable-next-line n8n-nodes-base/node-class-description-icon-not-svg
+		// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-class-description-icon-not-svg
 		icon: 'file:spontit.png',
 		group: ['output'],
 		version: 1,

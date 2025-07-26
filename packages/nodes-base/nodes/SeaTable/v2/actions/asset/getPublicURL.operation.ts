@@ -4,7 +4,7 @@ import {
 	type INodeProperties,
 	type IExecuteFunctions,
 	updateDisplayOptions,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import { seaTableApiRequest } from '../../GenericFunctions';
 

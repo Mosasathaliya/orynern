@@ -5,7 +5,7 @@ import { useClipboard } from '@/composables/useClipboard';
 import { useToast } from '@/composables/useToast';
 import { useNodeTypesStore } from '@/stores/nodeTypes.store';
 import { useNDVStore } from '@/stores/ndv.store';
-import { useRootStore } from '@n8n/stores/useRootStore';
+import { useRootStore } from '@ORYNX AI LABS/stores/useRootStore';
 import type {
 	IDataObject,
 	INodeProperties,
@@ -14,17 +14,17 @@ import type {
 	NodeApiError,
 	NodeError,
 	NodeOperationError,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import { sanitizeHtml } from '@/utils/htmlUtils';
 import { MAX_DISPLAY_DATA_SIZE, NEW_ASSISTANT_SESSION_MODAL } from '@/constants';
 import type { BaseTextKey } from '@/plugins/i18n';
 import { useAssistantStore } from '@/stores/assistant.store';
 import type { ChatRequest } from '@/types/assistant.types';
-import InlineAskAssistantButton from '@n8n/design-system/components/InlineAskAssistantButton/InlineAskAssistantButton.vue';
+import InlineAskAssistantButton from '@ORYNX AI LABS/design-system/components/InlineAskAssistantButton/InlineAskAssistantButton.vue';
 import { useUIStore } from '@/stores/ui.store';
 import { isCommunityPackageName } from '@/utils/nodeTypesUtils';
 import { useAIAssistantHelpers } from '@/composables/useAIAssistantHelpers';
-import { N8nIconButton } from '@n8n/design-system';
+import { N8nIconButton } from '@ORYNX AI LABS/design-system';
 
 type Props = {
 	// TODO: .node can be undefined
@@ -66,11 +66,11 @@ const parameters = computed<INodeProperties[]>(() => {
 	return nodeType.properties;
 });
 
-const n8nVersion = computed(() => {
+const ORYNX AI LABSVersion = computed(() => {
 	const baseUrl = rootStore.urlBaseEditor;
 	let instanceType = 'Self Hosted';
 
-	if (baseUrl.includes('n8n.cloud')) {
+	if (baseUrl.includes('ORYNX AI LABS.cloud')) {
 		instanceType = 'Cloud';
 	}
 
@@ -317,55 +317,55 @@ function copyErrorDetails() {
 
 	errorInfo.errorDetails = errorDetails;
 
-	//add n8n details
-	const n8nDetails: IDataObject = {};
+	//add ORYNX AI LABS details
+	const ORYNX AI LABSDetails: IDataObject = {};
 
 	if (error.node) {
-		n8nDetails.nodeName = error.node.name;
-		n8nDetails.nodeType = error.node.type;
-		n8nDetails.nodeVersion = error.node.typeVersion;
+		ORYNX AI LABSDetails.nodeName = error.node.name;
+		ORYNX AI LABSDetails.nodeType = error.node.type;
+		ORYNX AI LABSDetails.nodeVersion = error.node.typeVersion;
 
 		if (error.node?.parameters?.resource) {
-			n8nDetails.resource = error.node.parameters.resource;
+			ORYNX AI LABSDetails.resource = error.node.parameters.resource;
 		}
 		if (error?.node?.parameters?.operation) {
-			n8nDetails.operation = error.node.parameters.operation;
+			ORYNX AI LABSDetails.operation = error.node.parameters.operation;
 		}
 	}
 
 	if (error.context) {
 		if (error.context.itemIndex !== undefined) {
-			n8nDetails.itemIndex = error.context.itemIndex;
+			ORYNX AI LABSDetails.itemIndex = error.context.itemIndex;
 		}
 
 		if (error.context.runIndex !== undefined) {
-			n8nDetails.runIndex = error.context.runIndex;
+			ORYNX AI LABSDetails.runIndex = error.context.runIndex;
 		}
 
 		if (error.context.parameter !== undefined) {
-			n8nDetails.parameter = error.context.parameter;
+			ORYNX AI LABSDetails.parameter = error.context.parameter;
 		}
 
 		if (error.context.causeDetailed) {
-			n8nDetails.causeDetailed = error.context.causeDetailed;
+			ORYNX AI LABSDetails.causeDetailed = error.context.causeDetailed;
 		}
 	}
 
 	if (error.timestamp) {
-		n8nDetails.time = new Date(error.timestamp).toLocaleString();
+		ORYNX AI LABSDetails.time = new Date(error.timestamp).toLocaleString();
 	}
 
-	n8nDetails.n8nVersion = n8nVersion.value;
+	ORYNX AI LABSDetails.ORYNX AI LABSVersion = ORYNX AI LABSVersion.value;
 
-	n8nDetails.binaryDataMode = rootStore.binaryDataMode;
+	ORYNX AI LABSDetails.binaryDataMode = rootStore.binaryDataMode;
 
 	if (error.cause) {
-		n8nDetails.cause = error.cause;
+		ORYNX AI LABSDetails.cause = error.cause;
 	}
 
-	n8nDetails.stackTrace = error.stack?.split('\n');
+	ORYNX AI LABSDetails.stackTrace = error.stack?.split('\n');
 
-	errorInfo.n8nDetails = n8nDetails;
+	errorInfo.ORYNX AI LABSDetails = ORYNX AI LABSDetails;
 
 	void clipboard.copy(JSON.stringify(errorInfo, null, 2));
 	copySuccess();
@@ -426,13 +426,13 @@ async function onAskAssistantClick() {
 			</div>
 			<div
 				v-if="(error.description || error.context?.descriptionKey) && !isSubNodeError"
-				v-n8n-html="getErrorDescription()"
+				v-ORYNX AI LABS-html="getErrorDescription()"
 				data-test-id="node-error-description"
 				class="node-error-view__header-description"
 			></div>
 
 			<div v-if="isSubNodeError">
-				<n8n-button
+				<ORYNX AI LABS-button
 					icon="arrow-right"
 					type="secondary"
 					:label="i18n.baseText('pushConnection.executionError.openNode')"
@@ -455,7 +455,7 @@ async function onAskAssistantClick() {
 				<p class="node-error-view__info-title">
 					{{ i18n.baseText('nodeErrorView.details.title') }}
 				</p>
-				<n8n-tooltip
+				<ORYNX AI LABS-tooltip
 					class="item"
 					:content="i18n.baseText('nodeErrorView.copyToClipboard.tooltip')"
 					placement="left"
@@ -470,7 +470,7 @@ async function onAskAssistantClick() {
 							@click="copyErrorDetails"
 						/>
 					</div>
-				</n8n-tooltip>
+				</ORYNX AI LABS-tooltip>
 			</div>
 
 			<div class="node-error-view__info-content">
@@ -602,10 +602,10 @@ async function onAskAssistantClick() {
 
 						<div class="node-error-view__details-row">
 							<p class="node-error-view__details-label">
-								{{ i18n.baseText('nodeErrorView.details.n8nVersion') }}
+								{{ i18n.baseText('nodeErrorView.details.ORYNX AI LABSVersion') }}
 							</p>
 							<p class="node-error-view__details-value">
-								<code>{{ n8nVersion }}</code>
+								<code>{{ ORYNX AI LABSVersion }}</code>
 							</p>
 						</div>
 

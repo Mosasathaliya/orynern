@@ -6,8 +6,8 @@ import type {
 	JsonObject,
 	IRequestOptions,
 	IHttpRequestMethods,
-} from 'n8n-workflow';
-import { NodeApiError, NodeOperationError } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { NodeApiError, NodeOperationError } from 'ORYNX AI LABS-workflow';
 
 import type { Zammad } from './types';
 

@@ -1,4 +1,4 @@
-import type { INodeProperties } from 'n8n-workflow';
+import type { INodeProperties } from 'ORYNX AI LABS-workflow';
 
 import { invoiceAdditionalFieldsOptions } from './InvoiceAdditionalFieldsOptions';
 
@@ -64,7 +64,7 @@ export const invoiceFields: INodeProperties[] = [
 		type: 'options',
 		required: true,
 		description:
-			'The ID of the customer who the invoice is for. Choose from the list, or specify an ID using an <a href="https://docs.n8n.io/code/expressions/">expression</a>.',
+			'The ID of the customer who the invoice is for. Choose from the list, or specify an ID using an <a href="https://docs.ORYNX AI LABS.io/code/expressions/">expression</a>.',
 		default: [],
 		typeOptions: {
 			loadOptionsMethod: 'getCustomers',
@@ -124,7 +124,7 @@ export const invoiceFields: INodeProperties[] = [
 				name: 'itemId',
 				type: 'options',
 				description:
-					'Choose from the list, or specify an ID using an <a href="https://docs.n8n.io/code/expressions/">expression</a>',
+					'Choose from the list, or specify an ID using an <a href="https://docs.ORYNX AI LABS.io/code/expressions/">expression</a>',
 				default: [],
 				typeOptions: {
 					loadOptionsMethod: 'getItems',
@@ -142,7 +142,7 @@ export const invoiceFields: INodeProperties[] = [
 				name: 'TaxCodeRef',
 				type: 'options',
 				description:
-					'Choose from the list, or specify an ID using an <a href="https://docs.n8n.io/code/expressions/">expression</a>',
+					'Choose from the list, or specify an ID using an <a href="https://docs.ORYNX AI LABS.io/code/expressions/">expression</a>',
 				default: [],
 				typeOptions: {
 					loadOptionsMethod: 'getTaxCodeRefs',

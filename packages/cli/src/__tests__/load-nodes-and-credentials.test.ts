@@ -1,7 +1,7 @@
 import { mock } from 'jest-mock-extended';
-import type { DirectoryLoader } from 'n8n-core';
-import type { INodeProperties, INodeTypeDescription } from 'n8n-workflow';
-import { NodeConnectionTypes } from 'n8n-workflow';
+import type { DirectoryLoader } from 'ORYNX AI LABS-core';
+import type { INodeProperties, INodeTypeDescription } from 'ORYNX AI LABS-workflow';
+import { NodeConnectionTypes } from 'ORYNX AI LABS-workflow';
 
 import { LoadNodesAndCredentials } from '../load-nodes-and-credentials';
 
@@ -241,7 +241,7 @@ describe('LoadNodesAndCredentials', () => {
 
 		beforeEach(() => {
 			instance = new LoadNodesAndCredentials(mock(), mock(), mock(), mock());
-			instance.knownNodes['n8n-nodes-base.test'] = {
+			instance.knownNodes['ORYNX AI LABS-nodes-base.test'] = {
 				className: 'Test',
 				sourcePath: '/nodes-base/dist/nodes/Test/Test.node.js',
 			};
@@ -249,7 +249,7 @@ describe('LoadNodesAndCredentials', () => {
 
 		it('should return undefined if the node is not known', () => {
 			const result = instance.resolveSchema({
-				node: 'n8n-nodes-base.doesNotExist',
+				node: 'ORYNX AI LABS-nodes-base.doesNotExist',
 				version: '1.0.0',
 				resource: 'account',
 				operation: 'get',
@@ -259,7 +259,7 @@ describe('LoadNodesAndCredentials', () => {
 
 		it('should return the correct path if the node is known', () => {
 			const result = instance.resolveSchema({
-				node: 'n8n-nodes-base.test',
+				node: 'ORYNX AI LABS-nodes-base.test',
 				version: '1.0.0',
 				resource: 'account',
 				operation: 'get',
@@ -269,7 +269,7 @@ describe('LoadNodesAndCredentials', () => {
 
 		it('should return the correct path if there is no resource or operation', () => {
 			const result = instance.resolveSchema({
-				node: 'n8n-nodes-base.test',
+				node: 'ORYNX AI LABS-nodes-base.test',
 				version: '1.0.0',
 			});
 			expect(result).toEqual('/nodes-base/dist/nodes/Test/__schema__/v1.0.0.json');

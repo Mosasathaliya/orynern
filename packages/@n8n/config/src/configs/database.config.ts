@@ -54,7 +54,7 @@ class PostgresSSLConfig {
 class PostgresConfig {
 	/** Postgres database name */
 	@Env('DB_POSTGRESDB_DATABASE')
-	database: string = 'n8n';
+	database: string = 'ORYNX AI LABS';
 
 	/** Postgres database host */
 	@Env('DB_POSTGRESDB_HOST')
@@ -92,7 +92,7 @@ class PostgresConfig {
 class MysqlConfig {
 	/** @deprecated MySQL database name */
 	@Env('DB_MYSQLDB_DATABASE')
-	database: string = 'n8n';
+	database: string = 'ORYNX AI LABS';
 
 	/** MySQL database host */
 	@Env('DB_MYSQLDB_HOST')

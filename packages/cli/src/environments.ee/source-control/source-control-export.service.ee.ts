@@ -1,5 +1,5 @@
-import type { SourceControlledFile } from '@n8n/api-types';
-import type { IWorkflowDb } from '@n8n/db';
+import type { SourceControlledFile } from '@ORYNX AI LABS/api-types';
+import type { IWorkflowDb } from '@ORYNX AI LABS/db';
 import {
 	FolderRepository,
 	TagRepository,
@@ -7,13 +7,13 @@ import {
 	SharedCredentialsRepository,
 	SharedWorkflowRepository,
 	WorkflowRepository,
-} from '@n8n/db';
-import { Service } from '@n8n/di';
-// eslint-disable-next-line n8n-local-rules/misplaced-n8n-typeorm-import
-import { In } from '@n8n/typeorm';
+} from '@ORYNX AI LABS/db';
+import { Service } from '@ORYNX AI LABS/di';
+// eslint-disable-next-line ORYNX AI LABS-local-rules/misplaced-ORYNX AI LABS-typeorm-import
+import { In } from '@ORYNX AI LABS/typeorm';
 import { rmSync } from 'fs';
-import { Credentials, InstanceSettings, Logger } from 'n8n-core';
-import { UnexpectedError, type ICredentialDataDecryptedObject } from 'n8n-workflow';
+import { Credentials, InstanceSettings, Logger } from 'ORYNX AI LABS-core';
+import { UnexpectedError, type ICredentialDataDecryptedObject } from 'ORYNX AI LABS-workflow';
 import { writeFile as fsWriteFile, rm as fsRm } from 'node:fs/promises';
 import path from 'path';
 
@@ -58,7 +58,7 @@ export class SourceControlExportService {
 		private readonly folderRepository: FolderRepository,
 		instanceSettings: InstanceSettings,
 	) {
-		this.gitFolder = path.join(instanceSettings.n8nFolder, SOURCE_CONTROL_GIT_FOLDER);
+		this.gitFolder = path.join(instanceSettings.ORYNX AI LABSFolder, SOURCE_CONTROL_GIT_FOLDER);
 		this.workflowExportFolder = path.join(this.gitFolder, SOURCE_CONTROL_WORKFLOW_EXPORT_FOLDER);
 		this.credentialExportFolder = path.join(
 			this.gitFolder,

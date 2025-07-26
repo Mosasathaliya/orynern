@@ -3,7 +3,7 @@ import { createComponentRenderer } from '@/__tests__/render';
 import NodeErrorView from '@/components/Error/NodeErrorView.vue';
 
 import { createTestingPinia } from '@pinia/testing';
-import type { NodeError } from 'n8n-workflow';
+import type { NodeError } from 'ORYNX AI LABS-workflow';
 import { useAssistantStore } from '@/stores/assistant.store';
 import { useNodeTypesStore } from '@/stores/nodeTypes.store';
 import { mockedStore } from '@/__tests__/utils';
@@ -48,7 +48,7 @@ describe('NodeErrorView.vue', () => {
 				},
 				id: 'd1ce5dc9-f9ae-4ac6-84e5-0696ba175dd9',
 				name: 'ErrorCode',
-				type: 'n8n-nodes-base.code',
+				type: 'ORYNX AI LABS-nodes-base.code',
 				typeVersion: 2,
 				position: [940, 240],
 			},
@@ -92,7 +92,7 @@ describe('NodeErrorView.vue', () => {
 	it('should not render AI assistant button when error happens in deprecated function node', async () => {
 		//@ts-expect-error
 		mockNodeTypeStore.getNodeType = vi.fn(() => ({
-			type: 'n8n-nodes-base.function',
+			type: 'ORYNX AI LABS-nodes-base.function',
 			typeVersion: 1,
 			hidden: true,
 		}));
@@ -104,7 +104,7 @@ describe('NodeErrorView.vue', () => {
 				error: {
 					node: {
 						...error.node,
-						type: 'n8n-nodes-base.function',
+						type: 'ORYNX AI LABS-nodes-base.function',
 						typeVersion: 1,
 					},
 				},

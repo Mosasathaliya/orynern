@@ -1,4 +1,4 @@
-import type { ICredentialType, INodeProperties } from 'n8n-workflow';
+import type { ICredentialType, INodeProperties } from 'ORYNX AI LABS-workflow';
 
 // https://bitwarden.com/help/article/public-api/#authentication
 

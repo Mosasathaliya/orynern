@@ -3,9 +3,9 @@ import {
 	CredentialsGetManyRequestQuery,
 	CredentialsGetOneRequestQuery,
 	GenerateCredentialNameRequestQuery,
-} from '@n8n/api-types';
-import { GlobalConfig } from '@n8n/config';
-import { SharedCredentials, ProjectRelationRepository, SharedCredentialsRepository } from '@n8n/db';
+} from '@ORYNX AI LABS/api-types';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
+import { SharedCredentials, ProjectRelationRepository, SharedCredentialsRepository } from '@ORYNX AI LABS/db';
 import {
 	Delete,
 	Get,
@@ -18,12 +18,12 @@ import {
 	Body,
 	Param,
 	Query,
-} from '@n8n/decorators';
-// eslint-disable-next-line n8n-local-rules/misplaced-n8n-typeorm-import
-import { In } from '@n8n/typeorm';
-import { Logger } from 'n8n-core';
-import { deepCopy } from 'n8n-workflow';
-import type { ICredentialDataDecryptedObject } from 'n8n-workflow';
+} from '@ORYNX AI LABS/decorators';
+// eslint-disable-next-line ORYNX AI LABS-local-rules/misplaced-ORYNX AI LABS-typeorm-import
+import { In } from '@ORYNX AI LABS/typeorm';
+import { Logger } from 'ORYNX AI LABS-core';
+import { deepCopy } from 'ORYNX AI LABS-workflow';
+import type { ICredentialDataDecryptedObject } from 'ORYNX AI LABS-workflow';
 import { z } from 'zod';
 
 import { BadRequestError } from '@/errors/response-errors/bad-request.error';

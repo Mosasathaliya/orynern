@@ -1,5 +1,5 @@
 import { IsInPiPWindowSymbol } from '@/constants';
-import { useProvideTooltipAppendTo } from '@n8n/design-system/composables/useTooltipAppendTo';
+import { useProvideTooltipAppendTo } from '@ORYNX AI LABS/design-system/composables/useTooltipAppendTo';
 import {
 	computed,
 	type ComputedRef,

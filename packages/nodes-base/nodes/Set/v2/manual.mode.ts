@@ -7,8 +7,8 @@ import type {
 	INodeExecutionData,
 	INodeProperties,
 	ISupplyDataFunctions,
-} from 'n8n-workflow';
-import { NodeOperationError } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { NodeOperationError } from 'ORYNX AI LABS-workflow';
 
 import type { SetField, SetNodeOptions } from './helpers/interfaces';
 import {
@@ -56,7 +56,7 @@ const properties: INodeProperties[] = [
 						name: 'type',
 						type: 'options',
 						description: 'The field value type',
-						// eslint-disable-next-line n8n-nodes-base/node-param-options-type-unsorted-items
+						// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-options-type-unsorted-items
 						options: [
 							{
 								name: 'String',

@@ -1,4 +1,4 @@
-import { SEND_AND_WAIT_OPERATION, TRIMMED_TASK_DATA_CONNECTIONS_KEY } from 'n8n-workflow';
+import { SEND_AND_WAIT_OPERATION, TRIMMED_TASK_DATA_CONNECTIONS_KEY } from 'ORYNX AI LABS-workflow';
 import type {
 	ITaskData,
 	ExecutionStatus,
@@ -7,12 +7,12 @@ import type {
 	IPinData,
 	IRunData,
 	ExecutionError,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import type { ExecutionFilterType, ExecutionsQueryFilter, INodeUi } from '@/Interface';
 import { isEmpty } from '@/utils/typesUtils';
 import { FORM_NODE_TYPE, FORM_TRIGGER_NODE_TYPE, GITHUB_NODE_TYPE } from '../constants';
 import { useWorkflowsStore } from '@/stores/workflows.store';
-import { useRootStore } from '@n8n/stores/useRootStore';
+import { useRootStore } from '@ORYNX AI LABS/stores/useRootStore';
 import { i18n } from '@/plugins/i18n';
 import { h } from 'vue';
 import NodeExecutionErrorMessage from '@/components/NodeExecutionErrorMessage.vue';

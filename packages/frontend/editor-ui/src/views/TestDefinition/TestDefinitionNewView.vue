@@ -4,10 +4,10 @@ import { useTelemetry } from '@/composables/useTelemetry';
 import { useToast } from '@/composables/useToast';
 import { VIEWS } from '@/constants';
 import { useExecutionsStore } from '@/stores/executions.store';
-import { useRootStore } from '@n8n/stores/useRootStore';
+import { useRootStore } from '@ORYNX AI LABS/stores/useRootStore';
 import { useAnnotationTagsStore } from '@/stores/tags.store';
 import { useTestDefinitionStore } from '@/stores/testDefinition.store.ee';
-import { N8nLoading } from '@n8n/design-system';
+import { N8nLoading } from '@ORYNX AI LABS/design-system';
 import { useRoute, useRouter } from 'vue-router';
 
 const props = defineProps<{

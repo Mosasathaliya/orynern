@@ -1,8 +1,8 @@
-import type { AuthIdentity } from '@n8n/db';
-import { generateNanoId } from '@n8n/db';
-import { User } from '@n8n/db';
-import { AuthIdentityRepository } from '@n8n/db';
-import { UserRepository } from '@n8n/db';
+import type { AuthIdentity } from '@ORYNX AI LABS/db';
+import { generateNanoId } from '@ORYNX AI LABS/db';
+import { User } from '@ORYNX AI LABS/db';
+import { AuthIdentityRepository } from '@ORYNX AI LABS/db';
+import { UserRepository } from '@ORYNX AI LABS/db';
 
 import * as helpers from '@/sso.ee/saml/saml-helpers';
 import type { SamlUserAttributes } from '@/sso.ee/saml/types';

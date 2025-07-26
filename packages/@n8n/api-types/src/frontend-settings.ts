@@ -1,4 +1,4 @@
-import type { LogLevel, WorkflowSettings } from 'n8n-workflow';
+import type { LogLevel, WorkflowSettings } from 'ORYNX AI LABS-workflow';
 
 import { type InsightsDateRange } from './schemas/insights.schema';
 
@@ -61,7 +61,7 @@ export interface FrontendSettings {
 	};
 	binaryDataMode: 'default' | 'filesystem' | 's3';
 	releaseChannel: 'stable' | 'beta' | 'nightly' | 'dev';
-	n8nMetadata?: {
+	ORYNX AI LABSMetadata?: {
 		userId?: string;
 		[key: string]: string | number | undefined;
 	};

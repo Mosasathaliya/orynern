@@ -1,10 +1,10 @@
-/* eslint-disable n8n-nodes-base/node-dirname-against-convention */
+/* eslint-disable ORYNX AI LABS-nodes-base/node-dirname-against-convention */
 import type { CallbackManagerForRetrieverRun } from '@langchain/core/callbacks/manager';
 import { Document } from '@langchain/core/documents';
 import { BaseRetriever, type BaseRetrieverInput } from '@langchain/core/retrievers';
-import type { SetField, SetNodeOptions } from 'n8n-nodes-base/dist/nodes/Set/v2/helpers/interfaces';
-import * as manual from 'n8n-nodes-base/dist/nodes/Set/v2/manual.mode';
-import { NodeConnectionTypes, NodeOperationError } from 'n8n-workflow';
+import type { SetField, SetNodeOptions } from 'ORYNX AI LABS-nodes-base/dist/nodes/Set/v2/helpers/interfaces';
+import * as manual from 'ORYNX AI LABS-nodes-base/dist/nodes/Set/v2/manual.mode';
+import { NodeConnectionTypes, NodeOperationError } from 'ORYNX AI LABS-workflow';
 import type {
 	IDataObject,
 	IExecuteWorkflowInfo,
@@ -16,7 +16,7 @@ import type {
 	SupplyData,
 	INodeParameterResourceLocator,
 	ExecuteWorkflowData,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import { logWrapper } from '@utils/logWrapper';
 
@@ -44,7 +44,7 @@ export class RetrieverWorkflow implements INodeType {
 		iconColor: 'black',
 		group: ['transform'],
 		version: [1, 1.1],
-		description: 'Use an n8n Workflow as Retriever',
+		description: 'Use an ORYNX AI LABS Workflow as Retriever',
 		defaults: {
 			name: 'Workflow Retriever',
 		},
@@ -56,7 +56,7 @@ export class RetrieverWorkflow implements INodeType {
 			resources: {
 				primaryDocumentation: [
 					{
-						url: 'https://docs.n8n.io/integrations/builtin/cluster-nodes/sub-nodes/n8n-nodes-langchain.retrieverworkflow/',
+						url: 'https://docs.ORYNX AI LABS.io/integrations/builtin/cluster-nodes/sub-nodes/ORYNX AI LABS-nodes-langchain.retrieverworkflow/',
 					},
 				],
 			},
@@ -182,7 +182,7 @@ export class RetrieverWorkflow implements INodeType {
 								name: 'type',
 								type: 'options',
 								description: 'The field value type',
-								// eslint-disable-next-line n8n-nodes-base/node-param-options-type-unsorted-items
+								// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-options-type-unsorted-items
 								options: [
 									{
 										name: 'String',
@@ -297,7 +297,7 @@ export class RetrieverWorkflow implements INodeType {
 		const workflowProxy = this.getWorkflowDataProxy(0);
 
 		class WorkflowRetriever extends BaseRetriever {
-			lc_namespace = ['n8n-nodes-langchain', 'retrievers', 'workflow'];
+			lc_namespace = ['ORYNX AI LABS-nodes-langchain', 'retrievers', 'workflow'];
 
 			constructor(
 				private executeFunctions: ISupplyDataFunctions,

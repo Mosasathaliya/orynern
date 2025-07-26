@@ -63,7 +63,7 @@ jobs:
         run: pnpm publish -r --publish-branch ${{github.event.pull_request.base.ref}} --access public --tag rc --no-git-checks
 
       - name: Cleanup rc tag
-        run: npm dist-tag rm n8n rc
+        run: npm dist-tag rm ORYNX AI LABS rc
         continue-on-error: true
 
       - id: set-release
@@ -107,7 +107,7 @@ jobs:
           DOCKER_BUILD_SUMMARY: false
         with:
           context: .
-          file: docker/images/n8n/Dockerfile
+          file: docker/images/ORYNX AI LABS/Dockerfile
           build-args: |
             N8N_VERSION=${{ needs.publish-to-npm.outputs.release }}
             N8N_RELEASE_TYPE=stable
@@ -117,8 +117,8 @@ jobs:
           provenance: false
           push: true
           tags: |
-            ${{ secrets.DOCKER_USERNAME }}/n8n:${{ needs.publish-to-npm.outputs.release }}
-            ghcr.io/${{ github.repository_owner }}/n8n:${{ needs.publish-to-npm.outputs.release }}
+            ${{ secrets.DOCKER_USERNAME }}/ORYNX AI LABS:${{ needs.publish-to-npm.outputs.release }}
+            ghcr.io/${{ github.repository_owner }}/ORYNX AI LABS:${{ needs.publish-to-npm.outputs.release }}
 
   create-github-release:
     name: Create a GitHub Release
@@ -136,7 +136,7 @@ jobs:
         uses: ncipollo/release-action@440c8c1cb0ed28b9f43e4d1d670870f059653174 # v1
         with:
           commit: ${{github.event.pull_request.base.ref}}
-          tag: 'n8n@${{ needs.publish-to-npm.outputs.release }}'
+          tag: 'ORYNX AI LABS@${{ needs.publish-to-npm.outputs.release }}'
           prerelease: true
           makeLatest: false
           body: ${{github.event.pull_request.body}}
@@ -164,7 +164,7 @@ jobs:
         continue-on-error: true
         with:
           projects: ${{ secrets.SENTRY_FRONTEND_PROJECT }}
-          version: n8n@${{ needs.publish-to-npm.outputs.release }}
+          version: ORYNX AI LABS@${{ needs.publish-to-npm.outputs.release }}
           sourcemaps: packages/frontend/editor-ui/dist
 
       - name: Create a backend release
@@ -172,16 +172,16 @@ jobs:
         continue-on-error: true
         with:
           projects: ${{ secrets.SENTRY_BACKEND_PROJECT }}
-          version: n8n@${{ needs.publish-to-npm.outputs.release }}
-          sourcemaps: packages/cli/dist packages/core/dist packages/nodes-base/dist packages/@n8n/n8n-nodes-langchain/dist
+          version: ORYNX AI LABS@${{ needs.publish-to-npm.outputs.release }}
+          sourcemaps: packages/cli/dist packages/core/dist packages/nodes-base/dist packages/@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain/dist
 
       - name: Create a task runner release
         uses: getsentry/action-release@e769183448303de84c5a06aaaddf9da7be26d6c7 # v1.7.0
         continue-on-error: true
         with:
           projects: ${{ secrets.SENTRY_TASK_RUNNER_PROJECT }}
-          version: n8n@${{ needs.publish-to-npm.outputs.release }}
-          sourcemaps: packages/core/dist packages/workflow/dist packages/@n8n/task-runner/dist
+          version: ORYNX AI LABS@${{ needs.publish-to-npm.outputs.release }}
+          sourcemaps: packages/core/dist packages/workflow/dist packages/@ORYNX AI LABS/task-runner/dist
 
   trigger-release-note:
     name: Trigger a release note
@@ -190,7 +190,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Trigger a release note
-        run: curl -u docsWorkflows:${{ secrets.N8N_WEBHOOK_DOCS_PASSWORD }} --request GET 'https://internal.users.n8n.cloud/webhook/trigger-release-note' --header 'Content-Type:application/json' --data '{"version":"${{ needs.publish-to-npm.outputs.release }}"}'
+        run: curl -u docsWorkflows:${{ secrets.N8N_WEBHOOK_DOCS_PASSWORD }} --request GET 'https://internal.users.ORYNX AI LABS.cloud/webhook/trigger-release-note' --header 'Content-Type:application/json' --data '{"version":"${{ needs.publish-to-npm.outputs.release }}"}'
 
   # merge-back-into-master:
   #   name: Merge back into master
@@ -205,6 +205,6 @@ jobs:
   #         git checkout --track origin/master
   #         git config user.name "github-actions[bot]"
   #         git config user.email 41898282+github-actions[bot]@users.noreply.github.com
-  #         git merge --ff n8n@${{ needs.publish-to-npm.outputs.release }}
+  #         git merge --ff ORYNX AI LABS@${{ needs.publish-to-npm.outputs.release }}
   #         git push origin master
   #         git push origin :${{github.event.pull_request.base.ref}}

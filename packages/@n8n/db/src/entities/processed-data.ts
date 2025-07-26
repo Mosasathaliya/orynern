@@ -1,5 +1,5 @@
-import { Entity, PrimaryColumn } from '@n8n/typeorm';
-import type { IProcessedDataEntries, IProcessedDataLatest } from 'n8n-workflow';
+import { Entity, PrimaryColumn } from '@ORYNX AI LABS/typeorm';
+import type { IProcessedDataEntries, IProcessedDataLatest } from 'ORYNX AI LABS-workflow';
 
 import { JsonColumn, WithTimestamps } from './abstract-entity';
 import { objectRetriever } from '../utils/transformers';

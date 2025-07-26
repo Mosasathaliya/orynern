@@ -1,5 +1,5 @@
-import { Service } from '@n8n/di';
-import { ApplicationError } from 'n8n-workflow';
+import { Service } from '@ORYNX AI LABS/di';
+import { ApplicationError } from 'ORYNX AI LABS-workflow';
 import type {
 	Workflow,
 	INode,
@@ -12,7 +12,7 @@ import type {
 	IDeferredPromise,
 	IExecuteResponsePromiseData,
 	IRun,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import assert from 'node:assert';
 
 import type { IGetExecuteTriggerFunctions } from './interfaces';

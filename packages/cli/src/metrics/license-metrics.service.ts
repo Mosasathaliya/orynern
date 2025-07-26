@@ -1,5 +1,5 @@
-import { LicenseMetricsRepository, WorkflowRepository } from '@n8n/db';
-import { Service } from '@n8n/di';
+import { LicenseMetricsRepository, WorkflowRepository } from '@ORYNX AI LABS/db';
+import { Service } from '@ORYNX AI LABS/di';
 
 @Service()
 export class LicenseMetricsService {

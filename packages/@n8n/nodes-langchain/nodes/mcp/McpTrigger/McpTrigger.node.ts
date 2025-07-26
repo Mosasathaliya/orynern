@@ -1,7 +1,7 @@
-import { WebhookAuthorizationError } from 'n8n-nodes-base/dist/nodes/Webhook/error';
-import { validateWebhookAuthentication } from 'n8n-nodes-base/dist/nodes/Webhook/utils';
-import type { INodeTypeDescription, IWebhookFunctions, IWebhookResponseData } from 'n8n-workflow';
-import { NodeConnectionTypes, Node } from 'n8n-workflow';
+import { WebhookAuthorizationError } from 'ORYNX AI LABS-nodes-base/dist/nodes/Webhook/error';
+import { validateWebhookAuthentication } from 'ORYNX AI LABS-nodes-base/dist/nodes/Webhook/utils';
+import type { INodeTypeDescription, IWebhookFunctions, IWebhookResponseData } from 'ORYNX AI LABS-workflow';
+import { NodeConnectionTypes, Node } from 'ORYNX AI LABS-workflow';
 
 import { getConnectedTools } from '@utils/helpers';
 
@@ -22,7 +22,7 @@ export class McpTrigger extends Node {
 		},
 		group: ['trigger'],
 		version: 1,
-		description: 'Expose n8n tools as an MCP Server endpoint',
+		description: 'Expose ORYNX AI LABS tools as an MCP Server endpoint',
 		activationMessage: 'You can now connect your MCP Clients to the SSE URL.',
 		defaults: {
 			name: 'MCP Server Trigger',
@@ -37,7 +37,7 @@ export class McpTrigger extends Node {
 			resources: {
 				primaryDocumentation: [
 					{
-						url: 'https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-langchain.mcptrigger/',
+						url: 'https://docs.ORYNX AI LABS.io/integrations/builtin/core-nodes/ORYNX AI LABS-nodes-langchain.mcptrigger/',
 					},
 				],
 			},
@@ -62,7 +62,7 @@ export class McpTrigger extends Node {
 		outputs: [],
 		credentials: [
 			{
-				// eslint-disable-next-line n8n-nodes-base/node-class-description-credentials-name-unsuffixed
+				// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-class-description-credentials-name-unsuffixed
 				name: 'httpBearerAuth',
 				required: true,
 				displayOptions: {

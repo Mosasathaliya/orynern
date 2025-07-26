@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { i18n } from '@/plugins/i18n';
 
-import { N8nText, N8nLink } from '@n8n/design-system';
+import { N8nText, N8nLink } from '@ORYNX AI LABS/design-system';
 
 export interface Props {
 	packageName: string;

@@ -1,5 +1,5 @@
-import type { User } from '@n8n/db';
-import type { UserRepository } from '@n8n/db';
+import type { User } from '@ORYNX AI LABS/db';
+import type { UserRepository } from '@ORYNX AI LABS/db';
 import { mock } from 'jest-mock-extended';
 
 import type { EventService } from '@/events/event.service';

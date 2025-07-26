@@ -50,7 +50,7 @@ const i18n = useI18n();
 					{{ i18n.baseText('updatesPanel.behindTheLatest') }}
 				</p>
 
-				<n8n-button
+				<ORYNX AI LABS-button
 					v-if="versionsStore.infoUrl"
 					:text="true"
 					type="primary"
@@ -63,7 +63,7 @@ const i18n = useI18n();
 					<span>
 						{{ i18n.baseText('updatesPanel.howToUpdateYourN8nVersion') }}
 					</span>
-				</n8n-button>
+				</ORYNX AI LABS-button>
 			</section>
 			<section :class="$style.versions">
 				<div

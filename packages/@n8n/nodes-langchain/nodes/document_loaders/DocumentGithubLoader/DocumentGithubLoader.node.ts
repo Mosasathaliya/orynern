@@ -1,4 +1,4 @@
-/* eslint-disable n8n-nodes-base/node-dirname-against-convention */
+/* eslint-disable ORYNX AI LABS-nodes-base/node-dirname-against-convention */
 import { GithubRepoLoader } from '@langchain/community/document_loaders/web/github';
 import type { CharacterTextSplitter } from '@langchain/textsplitters';
 import {
@@ -7,7 +7,7 @@ import {
 	type INodeTypeDescription,
 	type ISupplyDataFunctions,
 	type SupplyData,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import { logWrapper } from '@utils/logWrapper';
 import { getConnectionHintNoticeField } from '@utils/sharedFields';
@@ -31,7 +31,7 @@ export class DocumentGithubLoader implements INodeType {
 			resources: {
 				primaryDocumentation: [
 					{
-						url: 'https://docs.n8n.io/integrations/builtin/cluster-nodes/sub-nodes/n8n-nodes-langchain.documentgithubloader/',
+						url: 'https://docs.ORYNX AI LABS.io/integrations/builtin/cluster-nodes/sub-nodes/ORYNX AI LABS-nodes-langchain.documentgithubloader/',
 					},
 				],
 			},
@@ -42,7 +42,7 @@ export class DocumentGithubLoader implements INodeType {
 				required: true,
 			},
 		],
-		// eslint-disable-next-line n8n-nodes-base/node-class-description-inputs-wrong-regular-node
+		// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-class-description-inputs-wrong-regular-node
 		inputs: [
 			{
 				displayName: 'Text Splitter',
@@ -51,7 +51,7 @@ export class DocumentGithubLoader implements INodeType {
 			},
 		],
 		inputNames: ['Text Splitter'],
-		// eslint-disable-next-line n8n-nodes-base/node-class-description-outputs-wrong
+		// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-class-description-outputs-wrong
 		outputs: [NodeConnectionTypes.AiDocument],
 		outputNames: ['Document'],
 		properties: [

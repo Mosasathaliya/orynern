@@ -1,4 +1,4 @@
-/* eslint-disable n8n-nodes-base/node-param-display-name-miscased */
+/* eslint-disable ORYNX AI LABS-nodes-base/node-param-display-name-miscased */
 import { NodeTestHarness } from '@nodes-testing/node-test-harness';
 import nock from 'nock';
 
@@ -8,7 +8,7 @@ describe('Test SendGrid Node', () => {
 			.post(
 				'/mail/send',
 				(body: { reply_to_list?: [{ email: string }] }) =>
-					body?.reply_to_list?.[0]?.email === 'test-reply-to@n8n.io',
+					body?.reply_to_list?.[0]?.email === 'test-reply-to@ORYNX AI LABS.io',
 			)
 			.reply(202);
 

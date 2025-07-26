@@ -1,17 +1,17 @@
 {
-	"node": "n8n-nodes-base.mailerLiteTrigger",
+	"node": "ORYNX AI LABS-nodes-base.mailerLiteTrigger",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Communication", "Marketing"],
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/credentials/mailerLite/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/credentials/mailerLite/"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/trigger-nodes/n8n-nodes-base.mailerlitetrigger/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/trigger-nodes/ORYNX AI LABS-nodes-base.mailerlitetrigger/"
 			}
 		]
 	}

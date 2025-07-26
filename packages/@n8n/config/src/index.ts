@@ -82,23 +82,23 @@ export class GlobalConfig {
 	@Nested
 	sentry: SentryConfig;
 
-	/** Path n8n is deployed to */
+	/** Path ORYNX AI LABS is deployed to */
 	@Env('N8N_PATH')
 	path: string = '/';
 
-	/** Host name n8n can be reached */
+	/** Host name ORYNX AI LABS can be reached */
 	@Env('N8N_HOST')
 	host: string = 'localhost';
 
-	/** HTTP port n8n can be reached */
+	/** HTTP port ORYNX AI LABS can be reached */
 	@Env('N8N_PORT')
 	port: number = 5678;
 
-	/** IP address n8n should listen on */
+	/** IP address ORYNX AI LABS should listen on */
 	@Env('N8N_LISTEN_ADDRESS')
 	listen_address: string = '0.0.0.0';
 
-	/** HTTP Protocol via which n8n can be reached */
+	/** HTTP Protocol via which ORYNX AI LABS can be reached */
 	@Env('N8N_PROTOCOL', protocolSchema)
 	protocol: Protocol = 'http';
 

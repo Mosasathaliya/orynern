@@ -1,4 +1,4 @@
-import type { IExecuteSingleFunctions, IHttpRequestOptions } from 'n8n-workflow';
+import type { IExecuteSingleFunctions, IHttpRequestOptions } from 'ORYNX AI LABS-workflow';
 
 import { splitTagsPreSendAction } from '../GenericFunctions';
 

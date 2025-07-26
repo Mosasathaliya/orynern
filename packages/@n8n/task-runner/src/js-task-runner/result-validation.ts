@@ -1,5 +1,5 @@
-import { normalizeItems } from 'n8n-core';
-import type { INodeExecutionData } from 'n8n-workflow';
+import { normalizeItems } from 'ORYNX AI LABS-core';
+import type { INodeExecutionData } from 'ORYNX AI LABS-workflow';
 
 import { ValidationError } from './errors/validation-error';
 import { isObject } from './obj-utils';
@@ -71,10 +71,10 @@ export function validateRunForAllItemsOutput(
 		}
 
 		/**
-		 * If at least one top-level key is an n8n item key (`json`, `binary`, etc.),
-		 * then require all item keys to be an n8n item key.
+		 * If at least one top-level key is an ORYNX AI LABS item key (`json`, `binary`, etc.),
+		 * then require all item keys to be an ORYNX AI LABS item key.
 		 *
-		 * If no top-level key is an n8n key, then skip this check, allowing non-n8n
+		 * If no top-level key is an ORYNX AI LABS key, then skip this check, allowing non-ORYNX AI LABS
 		 * item keys to be wrapped in `json` when normalizing items below.
 		 */
 		const mustHaveTopLevelN8nKey = executionResult.some((item) =>

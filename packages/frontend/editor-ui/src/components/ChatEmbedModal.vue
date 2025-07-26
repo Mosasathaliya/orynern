@@ -1,10 +1,10 @@
 <script lang="ts" setup>
 import { computed, ref } from 'vue';
-import type { EventBus } from '@n8n/utils/event-bus';
-import { createEventBus } from '@n8n/utils/event-bus';
+import type { EventBus } from '@ORYNX AI LABS/utils/event-bus';
+import { createEventBus } from '@ORYNX AI LABS/utils/event-bus';
 import Modal from './Modal.vue';
 import { CHAT_EMBED_MODAL_KEY, CHAT_TRIGGER_NODE_TYPE, WEBHOOK_NODE_TYPE } from '../constants';
-import { useRootStore } from '@n8n/stores/useRootStore';
+import { useRootStore } from '@ORYNX AI LABS/stores/useRootStore';
 import { useWorkflowsStore } from '@/stores/workflows.store';
 import HtmlEditor from '@/components/HtmlEditor/HtmlEditor.vue';
 import JsEditor from '@/components/JsEditor/JsEditor.vue';
@@ -84,18 +84,18 @@ function indentLines(code: string, indent: string = '	') {
 
 const importCode = 'import'; // To avoid vite from parsing the import statement
 const commonCode = computed(() => ({
-	import: `${importCode} '@n8n/chat/style.css';
-${importCode} { createChat } from '@n8n/chat';`,
+	import: `${importCode} '@ORYNX AI LABS/chat/style.css';
+${importCode} { createChat } from '@ORYNX AI LABS/chat';`,
 	createChat: `createChat({
 	webhookUrl: '${webhookUrl.value}'
 });`,
-	install: 'npm install @n8n/chat',
+	install: 'npm install @ORYNX AI LABS/chat',
 }));
 
 const cdnCode = computed(
-	() => `<link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" rel="stylesheet" />
+	() => `<link href="https://cdn.jsdelivr.net/npm/@ORYNX AI LABS/chat/dist/style.css" rel="stylesheet" />
 <script type="module">
-${importCode} { createChat } from 'https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js';
+${importCode} { createChat } from 'https://cdn.jsdelivr.net/npm/@ORYNX AI LABS/chat/dist/chat.bundle.es.js';
 
 ${commonCode.value.createChat}
 </${'script'}>`,
@@ -148,25 +148,25 @@ function closeDialog() {
 	>
 		<template #content>
 			<div :class="$style.container">
-				<n8n-tabs v-model="currentTab" :options="tabs" />
+				<ORYNX AI LABS-tabs v-model="currentTab" :options="tabs" />
 
 				<div v-if="currentTab !== 'cdn'">
 					<div class="mb-s">
-						<n8n-text>
+						<ORYNX AI LABS-text>
 							{{ i18n.baseText('chatEmbed.install') }}
-						</n8n-text>
+						</ORYNX AI LABS-text>
 					</div>
 					<HtmlEditor :model-value="commonCode.install" is-read-only />
 				</div>
 
 				<div class="mb-s">
-					<n8n-text>
+					<ORYNX AI LABS-text>
 						<i18n-t :keypath="`chatEmbed.paste.${currentTab}`">
 							<template #code>
 								<code>{{ i18n.baseText(`chatEmbed.paste.${currentTab}.file`) }}</code>
 							</template>
 						</i18n-t>
-					</n8n-text>
+					</ORYNX AI LABS-text>
 				</div>
 
 				<HtmlEditor v-if="currentTab === 'cdn'" :model-value="cdnCode" is-read-only />
@@ -174,22 +174,22 @@ function closeDialog() {
 				<JsEditor v-if="currentTab === 'react'" :model-value="reactCode" is-read-only />
 				<JsEditor v-if="currentTab === 'other'" :model-value="otherCode" is-read-only />
 
-				<n8n-text>
+				<ORYNX AI LABS-text>
 					{{ i18n.baseText('chatEmbed.packageInfo.description') }}
-					<n8n-link :href="i18n.baseText('chatEmbed.url')" new-window bold>
+					<ORYNX AI LABS-link :href="i18n.baseText('chatEmbed.url')" new-window bold>
 						{{ i18n.baseText('chatEmbed.packageInfo.link') }}
-					</n8n-link>
-				</n8n-text>
+					</ORYNX AI LABS-link>
+				</ORYNX AI LABS-text>
 
-				<n8n-info-tip class="mt-s">
+				<ORYNX AI LABS-info-tip class="mt-s">
 					{{ i18n.baseText('chatEmbed.chatTriggerNode') }}
-				</n8n-info-tip>
+				</ORYNX AI LABS-info-tip>
 			</div>
 		</template>
 
 		<template #footer>
 			<div class="action-buttons">
-				<n8n-button float="right" :label="i18n.baseText('chatEmbed.close')" @click="closeDialog" />
+				<ORYNX AI LABS-button float="right" :label="i18n.baseText('chatEmbed.close')" @click="closeDialog" />
 			</div>
 		</template>
 	</Modal>

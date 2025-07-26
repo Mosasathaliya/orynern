@@ -1,4 +1,4 @@
-import type { BooleanLicenseFeature, NumericLicenseFeature } from '@n8n/constants';
+import type { BooleanLicenseFeature, NumericLicenseFeature } from '@ORYNX AI LABS/constants';
 
 export type FeatureReturnType = Partial<
 	{

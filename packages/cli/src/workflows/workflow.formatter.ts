@@ -1,4 +1,4 @@
-import type { IWorkflowBase } from 'n8n-workflow';
+import type { IWorkflowBase } from 'ORYNX AI LABS-workflow';
 
 /**
  * Display a workflow in a user-friendly format

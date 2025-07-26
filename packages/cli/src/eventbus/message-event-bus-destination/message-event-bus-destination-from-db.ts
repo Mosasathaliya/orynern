@@ -1,7 +1,7 @@
-import type { EventDestinations } from '@n8n/db';
-import { Container } from '@n8n/di';
-import { Logger } from 'n8n-core';
-import { MessageEventBusDestinationTypeNames } from 'n8n-workflow';
+import type { EventDestinations } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
+import { Logger } from 'ORYNX AI LABS-core';
+import { MessageEventBusDestinationTypeNames } from 'ORYNX AI LABS-workflow';
 
 import { MessageEventBusDestinationSentry } from './message-event-bus-destination-sentry.ee';
 import { MessageEventBusDestinationSyslog } from './message-event-bus-destination-syslog.ee';

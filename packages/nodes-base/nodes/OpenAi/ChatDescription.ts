@@ -1,4 +1,4 @@
-import type { INodeExecutionData, INodeProperties } from 'n8n-workflow';
+import type { INodeExecutionData, INodeProperties } from 'ORYNX AI LABS-workflow';
 
 import { sendErrorPostReceive } from './GenericFunctions';
 

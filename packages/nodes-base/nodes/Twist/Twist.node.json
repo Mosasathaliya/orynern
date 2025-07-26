@@ -1,17 +1,17 @@
 {
-	"node": "n8n-nodes-base.twist",
+	"node": "ORYNX AI LABS-nodes-base.twist",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Communication"],
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/credentials/twist/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/credentials/twist/"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.twist/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/app-nodes/ORYNX AI LABS-nodes-base.twist/"
 			}
 		]
 	}

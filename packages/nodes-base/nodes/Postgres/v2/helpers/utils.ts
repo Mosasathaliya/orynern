@@ -5,8 +5,8 @@ import type {
 	INodeExecutionData,
 	INodePropertyOptions,
 	NodeParameterValueType,
-} from 'n8n-workflow';
-import { NodeOperationError, jsonParse } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { NodeOperationError, jsonParse } from 'ORYNX AI LABS-workflow';
 
 import type {
 	ColumnInfo,

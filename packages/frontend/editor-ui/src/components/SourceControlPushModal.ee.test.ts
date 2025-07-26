@@ -4,8 +4,8 @@ import { useRoute } from 'vue-router';
 import { createComponentRenderer } from '@/__tests__/render';
 import SourceControlPushModal from '@/components/SourceControlPushModal.ee.vue';
 import { createTestingPinia } from '@pinia/testing';
-import { createEventBus } from '@n8n/utils/event-bus';
-import type { SourceControlledFile } from '@n8n/api-types';
+import { createEventBus } from '@ORYNX AI LABS/utils/event-bus';
+import type { SourceControlledFile } from '@ORYNX AI LABS/api-types';
 import { useSourceControlStore } from '@/stores/sourceControl.store';
 import { mockedStore } from '@/__tests__/utils';
 import { VIEWS } from '@/constants';
@@ -102,7 +102,7 @@ describe('SourceControlPushModal', () => {
 				status: 'created',
 				location: 'local',
 				conflict: false,
-				file: '/home/user/.n8n/git/workflows/gTbbBkkYTnNyX1jD.json',
+				file: '/home/user/.ORYNX AI LABS/git/workflows/gTbbBkkYTnNyX1jD.json',
 				updatedAt: '2024-09-20T10:31:40.000Z',
 			},
 			{
@@ -112,7 +112,7 @@ describe('SourceControlPushModal', () => {
 				status: 'created',
 				location: 'local',
 				conflict: false,
-				file: '/home/user/.n8n/git/workflows/JIGKevgZagmJAnM6.json',
+				file: '/home/user/.ORYNX AI LABS/git/workflows/JIGKevgZagmJAnM6.json',
 				updatedAt: '2024-09-20T14:42:51.968Z',
 			},
 		];
@@ -211,7 +211,7 @@ describe('SourceControlPushModal', () => {
 				status: 'modified',
 				location: 'local',
 				conflict: false,
-				file: '/Users/raul/.n8n/git/tags.json',
+				file: '/Users/raul/.ORYNX AI LABS/git/tags.json',
 				updatedAt: '2024-12-04T11:29:22.095Z',
 			},
 			{
@@ -221,7 +221,7 @@ describe('SourceControlPushModal', () => {
 				status: 'modified',
 				location: 'local',
 				conflict: false,
-				file: '/Users/raul/.n8n/git/folders.json',
+				file: '/Users/raul/.ORYNX AI LABS/git/folders.json',
 				updatedAt: '2024-12-04T11:29:22.095Z',
 			},
 		];
@@ -268,7 +268,7 @@ describe('SourceControlPushModal', () => {
 				status: 'created',
 				location: 'local',
 				conflict: false,
-				file: '/home/user/.n8n/git/workflows/gTbbBkkYTnNyX1jD.json',
+				file: '/home/user/.ORYNX AI LABS/git/workflows/gTbbBkkYTnNyX1jD.json',
 				updatedAt: '2024-09-20T10:31:40.000Z',
 			},
 			{
@@ -278,7 +278,7 @@ describe('SourceControlPushModal', () => {
 				status: 'created',
 				location: 'local',
 				conflict: false,
-				file: '/home/user/.n8n/git/workflows/JIGKevgZagmJAnM6.json',
+				file: '/home/user/.ORYNX AI LABS/git/workflows/JIGKevgZagmJAnM6.json',
 				updatedAt: '2024-09-20T14:42:51.968Z',
 			},
 		];
@@ -318,7 +318,7 @@ describe('SourceControlPushModal', () => {
 					status: 'created',
 					location: 'local',
 					conflict: false,
-					file: '/home/user/.n8n/git/workflows/gTbbBkkYTnNyX1jD.json',
+					file: '/home/user/.ORYNX AI LABS/git/workflows/gTbbBkkYTnNyX1jD.json',
 					updatedAt: '2024-09-20T10:31:40.000Z',
 				},
 				{
@@ -328,7 +328,7 @@ describe('SourceControlPushModal', () => {
 					status: 'created',
 					location: 'local',
 					conflict: false,
-					file: '/home/user/.n8n/git/workflows/JIGKevgZagmJAnM6.json',
+					file: '/home/user/.ORYNX AI LABS/git/workflows/JIGKevgZagmJAnM6.json',
 					updatedAt: '2024-09-20T14:42:51.968Z',
 				},
 			];
@@ -362,7 +362,7 @@ describe('SourceControlPushModal', () => {
 					status: 'created',
 					location: 'local',
 					conflict: false,
-					file: '/home/user/.n8n/git/workflows/gTbbBkkYTnNyX1jD.json',
+					file: '/home/user/.ORYNX AI LABS/git/workflows/gTbbBkkYTnNyX1jD.json',
 					updatedAt: '2024-09-20T10:31:40.000Z',
 				},
 				{
@@ -372,7 +372,7 @@ describe('SourceControlPushModal', () => {
 					status: 'modified',
 					location: 'local',
 					conflict: false,
-					file: '/home/user/.n8n/git/workflows/JIGKevgZagmJAnM6.json',
+					file: '/home/user/.ORYNX AI LABS/git/workflows/JIGKevgZagmJAnM6.json',
 					updatedAt: '2024-09-20T14:42:51.968Z',
 				},
 			];
@@ -423,7 +423,7 @@ describe('SourceControlPushModal', () => {
 					status: 'modified',
 					location: 'local',
 					conflict: false,
-					file: '/home/user/.n8n/git/workflows/JIGKevgZagmJAnM6.json',
+					file: '/home/user/.ORYNX AI LABS/git/workflows/JIGKevgZagmJAnM6.json',
 					updatedAt: '2024-09-20T14:42:51.968Z',
 				},
 			];

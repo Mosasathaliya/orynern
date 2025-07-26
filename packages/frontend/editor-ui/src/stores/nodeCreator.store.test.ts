@@ -8,7 +8,7 @@ import {
 } from '@/constants';
 import type { INodeCreateElement } from '@/Interface';
 import { parseCanvasConnectionHandleString } from '@/utils/canvasUtils';
-import { NodeConnectionTypes } from 'n8n-workflow';
+import { NodeConnectionTypes } from 'ORYNX AI LABS-workflow';
 import { CanvasConnectionMode } from '@/types';
 
 const workflow_id = 'workflow-id';
@@ -48,7 +48,7 @@ vi.mock('@/stores/workflows.store', () => {
 			workflowId: 'dummy-workflow-id',
 			getCurrentWorkflow: vi.fn(() => ({
 				getNode: vi.fn(() => ({
-					type: 'n8n-node.example',
+					type: 'ORYNX AI LABS-node.example',
 					typeVersion: 1,
 				})),
 			})),
@@ -276,9 +276,9 @@ describe('useNodeCreatorStore', () => {
 		const title = 'title';
 
 		const mockTrigger = {
-			key: 'n8n-node.exampleTrigger',
+			key: 'ORYNX AI LABS-node.exampleTrigger',
 			properties: {
-				name: 'n8n-node.exampleTrigge',
+				name: 'ORYNX AI LABS-node.exampleTrigge',
 				displayName: 'Example Trigger',
 			},
 		} as INodeCreateElement;
@@ -291,7 +291,7 @@ describe('useNodeCreatorStore', () => {
 		} as INodeCreateElement;
 
 		const mockRegular = {
-			key: 'n8n-node.example',
+			key: 'ORYNX AI LABS-node.example',
 			properties: {},
 		} as INodeCreateElement;
 

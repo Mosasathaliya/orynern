@@ -1,9 +1,9 @@
-import type { GlobalConfig } from '@n8n/config';
-import type { Project } from '@n8n/db';
-import type { User } from '@n8n/db';
-import type { WorkflowEntity } from '@n8n/db';
+import type { GlobalConfig } from '@ORYNX AI LABS/config';
+import type { Project } from '@ORYNX AI LABS/db';
+import type { User } from '@ORYNX AI LABS/db';
+import type { WorkflowEntity } from '@ORYNX AI LABS/db';
 import { mock } from 'jest-mock-extended';
-import type { INode, Workflow } from 'n8n-workflow';
+import type { INode, Workflow } from 'ORYNX AI LABS-workflow';
 import { v4 as uuid } from 'uuid';
 
 import {
@@ -165,7 +165,7 @@ describe('SubworkflowPolicyChecker', () => {
 			ownershipService.getPersonalProjectOwnerCached.mockResolvedValueOnce(subworkflowProjectOwner);
 			accessService.hasReadAccess.mockResolvedValueOnce(true);
 
-			const instanceUrl = 'https://n8n.test.com';
+			const instanceUrl = 'https://ORYNX AI LABS.test.com';
 			urlService.getInstanceBaseUrl.mockReturnValueOnce(instanceUrl);
 
 			const check = checker.check(

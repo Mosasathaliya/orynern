@@ -1,7 +1,7 @@
-import { DataSource } from '@n8n/typeorm';
+import { DataSource } from '@ORYNX AI LABS/typeorm';
 import * as fs from 'fs';
-import type { IExecuteFunctions, INodeExecutionData } from 'n8n-workflow';
-import { BINARY_ENCODING, NodeOperationError } from 'n8n-workflow';
+import type { IExecuteFunctions, INodeExecutionData } from 'ORYNX AI LABS-workflow';
+import { BINARY_ENCODING, NodeOperationError } from 'ORYNX AI LABS-workflow';
 import * as sqlite3 from 'sqlite3';
 import * as temp from 'temp';
 

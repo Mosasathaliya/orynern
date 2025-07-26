@@ -57,12 +57,12 @@ const onProjectMouseUp = () => {
 		@mouseenter="onHover"
 		@mouseup="isDragging ? onProjectMouseUp() : null"
 	>
-		<n8n-link :to="`/projects/${currentProject.id}`" :class="[$style['project-link']]">
+		<ORYNX AI LABS-link :to="`/projects/${currentProject.id}`" :class="[$style['project-link']]">
 			<ProjectIcon :icon="projectIcon" :border-less="true" size="mini" :title="projectName" />
 			<N8nText size="medium" color="text-base" :class="$style['project-label']">
 				{{ projectName }}
 			</N8nText>
-		</n8n-link>
+		</ORYNX AI LABS-link>
 	</div>
 </template>
 
@@ -82,18 +82,18 @@ const onProjectMouseUp = () => {
 		}
 	}
 
-	&:hover :global(.n8n-text) {
+	&:hover :global(.ORYNX AI LABS-text) {
 		color: var(--color-text-dark);
 	}
 }
 
-.project-link :global(.n8n-text) {
+.project-link :global(.ORYNX AI LABS-text) {
 	display: flex;
 	align-items: center;
 	gap: var(--spacing-4xs);
 }
 
-:global(.n8n-text).project-label {
+:global(.ORYNX AI LABS-text).project-label {
 	@media (max-width: $breakpoint-sm) {
 		display: none;
 	}

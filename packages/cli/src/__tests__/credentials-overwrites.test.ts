@@ -1,7 +1,7 @@
-import type { GlobalConfig } from '@n8n/config';
+import type { GlobalConfig } from '@ORYNX AI LABS/config';
 import { mock } from 'jest-mock-extended';
-import { UnrecognizedCredentialTypeError, type Logger } from 'n8n-core';
-import type { ICredentialType } from 'n8n-workflow';
+import { UnrecognizedCredentialTypeError, type Logger } from 'ORYNX AI LABS-core';
+import type { ICredentialType } from 'ORYNX AI LABS-workflow';
 
 import type { CredentialTypes } from '@/credential-types';
 import { CredentialsOverwrites } from '@/credentials-overwrites';

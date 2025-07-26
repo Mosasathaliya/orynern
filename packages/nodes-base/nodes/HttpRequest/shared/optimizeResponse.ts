@@ -9,7 +9,7 @@ import {
 	NodeOperationError,
 	type IDataObject,
 	type IExecuteFunctions,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 type ResponseOptimizerFn = (
 	x: IDataObject | IDataObject[] | string,

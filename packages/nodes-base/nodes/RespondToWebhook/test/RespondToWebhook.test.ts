@@ -1,6 +1,6 @@
 import type { DeepMockProxy } from 'jest-mock-extended';
 import { mock, mockDeep } from 'jest-mock-extended';
-import { constructExecutionMetaData } from 'n8n-core';
+import { constructExecutionMetaData } from 'ORYNX AI LABS-core';
 import {
 	BINARY_ENCODING,
 	WAIT_NODE_TYPE,
@@ -8,7 +8,7 @@ import {
 	type INode,
 	type INodeExecutionData,
 	type NodeTypeAndVersion,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import { RespondToWebhook } from '../RespondToWebhook.node';
 
@@ -28,7 +28,7 @@ describe('RespondToWebhook Node', () => {
 			mockExecuteFunctions.getInputData.mockReturnValue([]);
 			mockExecuteFunctions.getNode.mockReturnValue(mock<INode>({ typeVersion: 1.1 }));
 			mockExecuteFunctions.getParentNodes.mockReturnValue([
-				mock<NodeTypeAndVersion>({ type: 'n8n-nodes-base.someNode' }),
+				mock<NodeTypeAndVersion>({ type: 'ORYNX AI LABS-nodes-base.someNode' }),
 			]);
 
 			await expect(respondToWebhook.execute.call(mockExecuteFunctions)).rejects.toThrow(
@@ -178,13 +178,13 @@ describe('RespondToWebhook Node', () => {
 			mockExecuteFunctions.getNodeParameter.mockImplementation((paramName) => {
 				if (paramName === 'respondWith') return 'redirect';
 				if (paramName === 'options') return {};
-				if (paramName === 'redirectURL') return 'https://n8n.io';
+				if (paramName === 'redirectURL') return 'https://ORYNX AI LABS.io';
 			});
 			mockExecuteFunctions.sendResponse.mockReturnValue();
 
 			await expect(respondToWebhook.execute.call(mockExecuteFunctions)).resolves.not.toThrow();
 			expect(mockExecuteFunctions.sendResponse).toHaveBeenCalledWith({
-				headers: { location: 'https://n8n.io' },
+				headers: { location: 'https://ORYNX AI LABS.io' },
 				statusCode: 307,
 			});
 		});
@@ -272,7 +272,7 @@ describe('RespondToWebhook Node', () => {
 			]);
 			mockExecuteFunctions.getNodeParameter.mockImplementation((paramName) => {
 				if (paramName === 'respondWith') return 'redirect';
-				if (paramName === 'redirectURL') return 'n8n.io';
+				if (paramName === 'redirectURL') return 'ORYNX AI LABS.io';
 				if (paramName === 'options') return {};
 			});
 			mockExecuteFunctions.sendResponse.mockReturnValue();
@@ -300,7 +300,7 @@ describe('RespondToWebhook Node', () => {
 						json: {
 							response: {
 								headers: {
-									location: 'n8n.io',
+									location: 'ORYNX AI LABS.io',
 								},
 								statusCode: 307,
 							},

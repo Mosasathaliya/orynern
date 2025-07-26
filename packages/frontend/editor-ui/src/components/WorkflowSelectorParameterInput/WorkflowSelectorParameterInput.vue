@@ -2,14 +2,14 @@
 import type { ComponentInstance } from 'vue';
 import { computed, ref, onMounted, onUnmounted, watch } from 'vue';
 import { useWorkflowsStore } from '@/stores/workflows.store';
-import type { EventBus } from '@n8n/utils/event-bus';
-import { createEventBus } from '@n8n/utils/event-bus';
+import type { EventBus } from '@ORYNX AI LABS/utils/event-bus';
+import { createEventBus } from '@ORYNX AI LABS/utils/event-bus';
 import type {
 	INodeParameterResourceLocator,
 	INodeProperties,
 	NodeParameterValue,
 	ResourceLocatorModes,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import { useI18n } from '@/composables/useI18n';
 import ResourceLocatorDropdown from '@/components/ResourceLocator/ResourceLocatorDropdown.vue';
 import ParameterIssues from '@/components/ParameterIssues.vue';
@@ -306,9 +306,9 @@ const onAddResourceClicked = async () => {
 		>
 			<template #error>
 				<div :class="$style.error" data-test-id="rlc-error-container">
-					<n8n-text color="text-dark" align="center" tag="div">
+					<ORYNX AI LABS-text color="text-dark" align="center" tag="div">
 						{{ i18n.baseText('resourceLocator.mode.list.error.title') }}
-					</n8n-text>
+					</ORYNX AI LABS-text>
 				</div>
 			</template>
 			<div
@@ -325,7 +325,7 @@ const onAddResourceClicked = async () => {
 					}"
 				/>
 				<div :class="$style.modeSelector">
-					<n8n-select
+					<ORYNX AI LABS-select
 						:model-value="selectedMode"
 						:size="inputSize"
 						:disabled="isReadOnly"
@@ -333,7 +333,7 @@ const onAddResourceClicked = async () => {
 						data-test-id="rlc-mode-selector"
 						@update:model-value="onModeSwitched"
 					>
-						<n8n-option
+						<ORYNX AI LABS-option
 							v-for="mode in supportedModes"
 							:key="mode.name"
 							:value="mode.name"
@@ -346,8 +346,8 @@ const onAddResourceClicked = async () => {
 							"
 						>
 							{{ getModeLabel(mode) }}
-						</n8n-option>
-					</n8n-select>
+						</ORYNX AI LABS-option>
+					</ORYNX AI LABS-select>
 				</div>
 
 				<div :class="$style.inputContainer" data-test-id="rlc-input-container">
@@ -376,7 +376,7 @@ const onAddResourceClicked = async () => {
 									@update:model-value="onInputChange"
 									@modal-opener-click="emit('modalOpenerClick')"
 								/>
-								<n8n-input
+								<ORYNX AI LABS-input
 									v-else
 									ref="input"
 									:class="{ [$style.selectInput]: isListMode }"
@@ -402,7 +402,7 @@ const onAddResourceClicked = async () => {
 											}"
 										/>
 									</template>
-								</n8n-input>
+								</ORYNX AI LABS-input>
 							</div>
 						</template>
 					</DraggableTarget>
@@ -417,9 +417,9 @@ const onAddResourceClicked = async () => {
 						:class="$style.openResourceLink"
 						data-test-id="rlc-open-resource-link"
 					>
-						<n8n-link theme="text" @click.stop="openWorkflow()">
+						<ORYNX AI LABS-link theme="text" @click.stop="openWorkflow()">
 							<font-awesome-icon icon="external-link-alt" :title="'Open resource link'" />
-						</n8n-link>
+						</ORYNX AI LABS-link>
 					</div>
 				</div>
 			</div>

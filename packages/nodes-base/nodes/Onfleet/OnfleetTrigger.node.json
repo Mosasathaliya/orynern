@@ -1,17 +1,17 @@
 {
-	"node": "n8n-nodes-base.onfleetTrigger",
+	"node": "ORYNX AI LABS-nodes-base.onfleetTrigger",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Miscellaneous"],
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/credentials/onfleet/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/credentials/onfleet/"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/trigger-nodes/n8n-nodes-base.onfleettrigger/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/trigger-nodes/ORYNX AI LABS-nodes-base.onfleettrigger/"
 			}
 		]
 	}

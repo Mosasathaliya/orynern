@@ -1,4 +1,4 @@
-/* eslint-disable n8n-nodes-base/node-dirname-against-convention */
+/* eslint-disable ORYNX AI LABS-nodes-base/node-dirname-against-convention */
 import { DynamicTool } from '@langchain/core/tools';
 import type {
 	INodeType,
@@ -7,12 +7,12 @@ import type {
 	SupplyData,
 	IHttpRequestMethods,
 	IHttpRequestOptions,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import {
 	NodeConnectionTypes,
 	NodeOperationError,
 	tryToParseAlphanumericString,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import { N8nTool } from '@utils/N8nTool';
 import { getConnectionHintNoticeField } from '@utils/sharedFields';
@@ -58,16 +58,16 @@ export class ToolHttpRequest implements INodeType {
 			resources: {
 				primaryDocumentation: [
 					{
-						url: 'https://docs.n8n.io/integrations/builtin/cluster-nodes/sub-nodes/n8n-nodes-langchain.toolhttprequest/',
+						url: 'https://docs.ORYNX AI LABS.io/integrations/builtin/cluster-nodes/sub-nodes/ORYNX AI LABS-nodes-langchain.toolhttprequest/',
 					},
 				],
 			},
 		},
 		// Replaced by a `usableAsTool` version of the standalone HttpRequest node
 		hidden: true,
-		// eslint-disable-next-line n8n-nodes-base/node-class-description-inputs-wrong-regular-node
+		// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-class-description-inputs-wrong-regular-node
 		inputs: [],
-		// eslint-disable-next-line n8n-nodes-base/node-class-description-outputs-wrong
+		// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-class-description-outputs-wrong
 		outputs: [NodeConnectionTypes.AiTool],
 		outputNames: ['Tool'],
 		properties: [
@@ -280,7 +280,7 @@ export class ToolHttpRequest implements INodeType {
 			url: this.getNodeParameter('url', itemIndex) as string,
 			qs: {},
 			headers: {
-				// FIXME: This is a workaround to prevent the node from sending a default User-Agent (`n8n`) when the header is not set.
+				// FIXME: This is a workaround to prevent the node from sending a default User-Agent (`ORYNX AI LABS`) when the header is not set.
 				//  Needs to be replaced with a proper fix after NODE-1777 is resolved
 				'User-Agent': undefined,
 			},

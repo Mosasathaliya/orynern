@@ -1,6 +1,6 @@
-# @n8n/composables
+# @ORYNX AI LABS/composables
 
-A collection of Vue composables that provide common functionality across n8n's Front-End packages.
+A collection of Vue composables that provide common functionality across ORYNX AI LABS's Front-End packages.
 
 ## Table of Contents
 

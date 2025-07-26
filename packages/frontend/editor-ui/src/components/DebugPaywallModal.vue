@@ -13,19 +13,19 @@ const i18n = useI18n();
 <template>
 	<Modal width="500px" :title="props.data.title" :name="props.modalName">
 		<template #content>
-			<n8n-text>
+			<ORYNX AI LABS-text>
 				{{ i18n.baseText('executionsList.debug.paywall.content') }}
 				<br />
-				<n8n-link :to="i18n.baseText('executionsList.debug.paywall.link.url')" new-window>
+				<ORYNX AI LABS-link :to="i18n.baseText('executionsList.debug.paywall.link.url')" new-window>
 					{{ i18n.baseText('executionsList.debug.paywall.link.text') }}
-				</n8n-link>
-			</n8n-text>
+				</ORYNX AI LABS-link>
+			</ORYNX AI LABS-text>
 		</template>
 		<template #footer>
 			<div :class="$style.footer">
-				<n8n-button @click="props.data.footerButtonAction">
+				<ORYNX AI LABS-button @click="props.data.footerButtonAction">
 					{{ i18n.baseText('generic.seePlans') }}
-				</n8n-button>
+				</ORYNX AI LABS-button>
 			</div>
 		</template>
 	</Modal>

@@ -1,4 +1,4 @@
-import { Service } from '@n8n/di';
+import { Service } from '@ORYNX AI LABS/di';
 import OTPAuth from 'otpauth';
 
 @Service()
@@ -8,7 +8,7 @@ export class TOTPService {
 	}
 
 	generateTOTPUri({
-		issuer = 'n8n',
+		issuer = 'ORYNX AI LABS',
 		secret,
 		label,
 	}: {

@@ -1,4 +1,4 @@
-import { Entity, JoinColumn, ManyToOne, PrimaryColumn } from '@n8n/typeorm';
+import { Entity, JoinColumn, ManyToOne, PrimaryColumn } from '@ORYNX AI LABS/typeorm';
 
 import type { Folder } from './folder';
 import type { TagEntity } from './tag-entity';

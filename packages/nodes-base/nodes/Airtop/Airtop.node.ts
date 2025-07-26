@@ -1,5 +1,5 @@
-import { NodeConnectionTypes } from 'n8n-workflow';
-import type { IExecuteFunctions, INodeType, INodeTypeDescription } from 'n8n-workflow';
+import { NodeConnectionTypes } from 'ORYNX AI LABS-workflow';
+import type { IExecuteFunctions, INodeType, INodeTypeDescription } from 'ORYNX AI LABS-workflow';
 
 import * as extraction from './actions/extraction/Extraction.resource';
 import * as interaction from './actions/interaction/Interaction.resource';

@@ -1,15 +1,15 @@
-import type { User } from '@n8n/db';
-import { ProjectRelationRepository, SharedWorkflowRepository } from '@n8n/db';
-import { Service } from '@n8n/di';
+import type { User } from '@ORYNX AI LABS/db';
+import { ProjectRelationRepository, SharedWorkflowRepository } from '@ORYNX AI LABS/db';
+import { Service } from '@ORYNX AI LABS/di';
 import {
 	hasGlobalScope,
 	rolesWithScope,
 	type ProjectRole,
 	type WorkflowSharingRole,
 	type Scope,
-} from '@n8n/permissions';
-// eslint-disable-next-line n8n-local-rules/misplaced-n8n-typeorm-import
-import { In } from '@n8n/typeorm';
+} from '@ORYNX AI LABS/permissions';
+// eslint-disable-next-line ORYNX AI LABS-local-rules/misplaced-ORYNX AI LABS-typeorm-import
+import { In } from '@ORYNX AI LABS/typeorm';
 
 import { RoleService } from '@/services/role.service';
 

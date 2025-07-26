@@ -5,34 +5,34 @@ import { EventMessageWorkflow } from '@/eventbus/event-message-classes/event-mes
 export const setupMessages = (executionId: string, workflowName: string): EventMessage[] => {
 	return [
 		new EventMessageWorkflow({
-			eventName: 'n8n.workflow.started',
+			eventName: 'ORYNX AI LABS.workflow.started',
 			payload: { executionId },
 		}),
 		new EventMessageNode({
-			eventName: 'n8n.node.started',
+			eventName: 'ORYNX AI LABS.node.started',
 			payload: {
 				executionId,
 				workflowName,
 				nodeName: 'When clicking "Execute workflow"',
-				nodeType: 'n8n-nodes-base.manualTrigger',
+				nodeType: 'ORYNX AI LABS-nodes-base.manualTrigger',
 			},
 		}),
 		new EventMessageNode({
-			eventName: 'n8n.node.finished',
+			eventName: 'ORYNX AI LABS.node.finished',
 			payload: {
 				executionId,
 				workflowName,
 				nodeName: 'When clicking "Execute workflow"',
-				nodeType: 'n8n-nodes-base.manualTrigger',
+				nodeType: 'ORYNX AI LABS-nodes-base.manualTrigger',
 			},
 		}),
 		new EventMessageNode({
-			eventName: 'n8n.node.started',
+			eventName: 'ORYNX AI LABS.node.started',
 			payload: {
 				executionId,
 				workflowName,
 				nodeName: 'DebugHelper',
-				nodeType: 'n8n-nodes-base.debugHelper',
+				nodeType: 'ORYNX AI LABS-nodes-base.debugHelper',
 			},
 		}),
 	];

@@ -1,4 +1,4 @@
-import type { ICredentialType, INodeProperties } from 'n8n-workflow';
+import type { ICredentialType, INodeProperties } from 'ORYNX AI LABS-workflow';
 
 export class ZammadTokenAuthApi implements ICredentialType {
 	name = 'zammadTokenAuthApi';
@@ -13,7 +13,7 @@ export class ZammadTokenAuthApi implements ICredentialType {
 			name: 'baseUrl',
 			type: 'string',
 			default: '',
-			placeholder: 'https://n8n-helpdesk.zammad.com',
+			placeholder: 'https://ORYNX AI LABS-helpdesk.zammad.com',
 			required: true,
 		},
 		{

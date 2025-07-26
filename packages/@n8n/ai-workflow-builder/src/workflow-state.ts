@@ -11,7 +11,7 @@ export const WorkflowState = Annotation.Root({
 	prompt: Annotation<string>({ reducer: (x, y) => y ?? x ?? '' }),
 	// The list of logically derived workflow steps.
 	steps: Annotation<string[]>({ reducer: (x, y) => y ?? x ?? [] }),
-	// The list of candidate or selected n8n node names.
+	// The list of candidate or selected ORYNX AI LABS node names.
 	nodes: Annotation<string[]>({ reducer: (x, y) => y ?? x ?? [] }),
 	// The JSON representation of the workflow being built.
 	workflowJSON: Annotation<SimpleWorkflow>({

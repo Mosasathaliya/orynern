@@ -1,15 +1,15 @@
-import type { CreateCredentialDto } from '@n8n/api-types';
+import type { CreateCredentialDto } from '@ORYNX AI LABS/api-types';
 import {
 	AiChatRequestDto,
 	AiApplySuggestionRequestDto,
 	AiAskRequestDto,
 	AiFreeCreditsRequestDto,
 	AiBuilderChatRequestDto,
-} from '@n8n/api-types';
-import { Body, Post, RestController } from '@n8n/decorators';
-import type { AiAssistantSDK } from '@n8n_io/ai-assistant-sdk';
+} from '@ORYNX AI LABS/api-types';
+import { Body, Post, RestController } from '@ORYNX AI LABS/decorators';
+import type { AiAssistantSDK } from '@ORYNX AI LABS_io/ai-assistant-sdk';
 import { Response } from 'express';
-import { OPEN_AI_API_CREDENTIAL_TYPE } from 'n8n-workflow';
+import { OPEN_AI_API_CREDENTIAL_TYPE } from 'ORYNX AI LABS-workflow';
 import { strict as assert } from 'node:assert';
 import { WritableStream } from 'node:stream/web';
 

@@ -1,7 +1,7 @@
-import { GlobalConfig } from '@n8n/config';
-import { MultiMainMetadata } from '@n8n/decorators';
-import { Container, Service } from '@n8n/di';
-import { InstanceSettings, Logger } from 'n8n-core';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
+import { MultiMainMetadata } from '@ORYNX AI LABS/decorators';
+import { Container, Service } from '@ORYNX AI LABS/di';
+import { InstanceSettings, Logger } from 'ORYNX AI LABS-core';
 
 import config from '@/config';
 import { Time } from '@/constants';

@@ -9,7 +9,7 @@ import {
 	type INode,
 	type NodeParameterValue,
 	type FilterOptionsValue,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import { computed, reactive, watch } from 'vue';
 import { useNDVStore } from '@/stores/ndv.store';
 import {
@@ -157,7 +157,7 @@ function getIssues(index: number): string[] {
 		:class="{ [$style.filter]: true, [$style.single]: singleCondition }"
 		:data-test-id="`filter-${parameter.name}`"
 	>
-		<n8n-input-label
+		<ORYNX AI LABS-input-label
 			v-if="!singleCondition"
 			:label="parameter.displayName"
 			:underline="true"
@@ -166,7 +166,7 @@ function getIssues(index: number): string[] {
 			size="small"
 			color="text-dark"
 		>
-		</n8n-input-label>
+		</ORYNX AI LABS-input-label>
 		<div :class="$style.content">
 			<div :class="$style.conditions">
 				<Draggable
@@ -206,7 +206,7 @@ function getIssues(index: number): string[] {
 				</Draggable>
 			</div>
 			<div v-if="!singleCondition && !readOnly" :class="$style.addConditionWrapper">
-				<n8n-button
+				<ORYNX AI LABS-button
 					type="tertiary"
 					block
 					:class="$style.addCondition"

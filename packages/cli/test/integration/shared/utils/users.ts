@@ -1,5 +1,5 @@
-import type { User } from '@n8n/db';
-import type { PublicUser } from '@n8n/db';
+import type { User } from '@ORYNX AI LABS/db';
+import type { PublicUser } from '@ORYNX AI LABS/db';
 
 export const validateUser = (user: PublicUser) => {
 	expect(typeof user.id).toBe('string');

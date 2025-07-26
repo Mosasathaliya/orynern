@@ -1,8 +1,8 @@
-import { TaskRunnersConfig } from '@n8n/config';
-import { OnShutdown } from '@n8n/decorators';
-import { Container, Service } from '@n8n/di';
-import { ErrorReporter, Logger } from 'n8n-core';
-import { sleep } from 'n8n-workflow';
+import { TaskRunnersConfig } from '@ORYNX AI LABS/config';
+import { OnShutdown } from '@ORYNX AI LABS/decorators';
+import { Container, Service } from '@ORYNX AI LABS/di';
+import { ErrorReporter, Logger } from 'ORYNX AI LABS-core';
+import { sleep } from 'ORYNX AI LABS-workflow';
 import * as a from 'node:assert/strict';
 
 import type { TaskRunnerRestartLoopError } from '@/task-runners/errors/task-runner-restart-loop-error';
@@ -16,7 +16,7 @@ import type { LocalTaskRequester } from './task-managers/local-task-requester';
 
 /**
  * Module responsible for loading and starting task runner. Task runner can be
- * run either internally (=launched by n8n as a child process) or externally
+ * run either internally (=launched by ORYNX AI LABS as a child process) or externally
  * (=launched by some other orchestrator)
  */
 @Service()

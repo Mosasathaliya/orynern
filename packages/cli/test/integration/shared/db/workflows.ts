@@ -1,15 +1,15 @@
-import type { SharedWorkflow } from '@n8n/db';
-import type { IWorkflowDb } from '@n8n/db';
-import { Project } from '@n8n/db';
-import { User } from '@n8n/db';
-import { ProjectRepository } from '@n8n/db';
-import { SharedWorkflowRepository } from '@n8n/db';
-import { WorkflowRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
-import type { WorkflowSharingRole } from '@n8n/permissions';
-import type { DeepPartial } from '@n8n/typeorm';
-import type { IWorkflowBase } from 'n8n-workflow';
-import { NodeConnectionTypes } from 'n8n-workflow';
+import type { SharedWorkflow } from '@ORYNX AI LABS/db';
+import type { IWorkflowDb } from '@ORYNX AI LABS/db';
+import { Project } from '@ORYNX AI LABS/db';
+import { User } from '@ORYNX AI LABS/db';
+import { ProjectRepository } from '@ORYNX AI LABS/db';
+import { SharedWorkflowRepository } from '@ORYNX AI LABS/db';
+import { WorkflowRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
+import type { WorkflowSharingRole } from '@ORYNX AI LABS/permissions';
+import type { DeepPartial } from '@ORYNX AI LABS/typeorm';
+import type { IWorkflowBase } from 'ORYNX AI LABS-workflow';
+import { NodeConnectionTypes } from 'ORYNX AI LABS-workflow';
 import { v4 as uuid } from 'uuid';
 
 export async function createManyWorkflows(
@@ -36,7 +36,7 @@ export function newWorkflow(attributes: Partial<IWorkflowDb> = {}): IWorkflowDb 
 				name: 'Schedule Trigger',
 				parameters: {},
 				position: [-20, 260],
-				type: 'n8n-nodes-base.scheduleTrigger',
+				type: 'ORYNX AI LABS-nodes-base.scheduleTrigger',
 				typeVersion: 1,
 			},
 		],
@@ -141,7 +141,7 @@ export async function createWorkflowWithTrigger(
 					id: 'uuid-1',
 					parameters: {},
 					name: 'Start',
-					type: 'n8n-nodes-base.start',
+					type: 'ORYNX AI LABS-nodes-base.start',
 					typeVersion: 1,
 					position: [240, 300],
 				},
@@ -149,7 +149,7 @@ export async function createWorkflowWithTrigger(
 					id: 'uuid-2',
 					parameters: { triggerTimes: { item: [{ mode: 'everyMinute' }] } },
 					name: 'Cron',
-					type: 'n8n-nodes-base.cron',
+					type: 'ORYNX AI LABS-nodes-base.cron',
 					typeVersion: 1,
 					position: [500, 300],
 				},
@@ -157,7 +157,7 @@ export async function createWorkflowWithTrigger(
 					id: 'uuid-3',
 					parameters: { options: {} },
 					name: 'Set',
-					type: 'n8n-nodes-base.set',
+					type: 'ORYNX AI LABS-nodes-base.set',
 					typeVersion: 1,
 					position: [780, 300],
 				},

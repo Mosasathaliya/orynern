@@ -3,7 +3,7 @@ import { ref, computed, onMounted, onBeforeUnmount, watchEffect } from 'vue';
 import { useDebounce } from '@/composables/useDebounce';
 import type { IChatResizeStyles } from '../types/chat';
 import { useStorage } from '@/composables/useStorage';
-import { type ResizeData } from '@n8n/design-system';
+import { type ResizeData } from '@ORYNX AI LABS/design-system';
 
 export const LOCAL_STORAGE_PANEL_HEIGHT = 'N8N_CANVAS_CHAT_HEIGHT';
 export const LOCAL_STORAGE_PANEL_WIDTH = 'N8N_CANVAS_CHAT_WIDTH';

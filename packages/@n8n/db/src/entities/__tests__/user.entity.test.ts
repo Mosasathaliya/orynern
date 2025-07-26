@@ -17,10 +17,10 @@ describe('User Entity', () => {
 
 	describe('createPersonalProjectName', () => {
 		test.each([
-			['Nathan', 'Nathaniel', 'nathan@nathaniel.n8n', 'Nathan Nathaniel <nathan@nathaniel.n8n>'],
-			[undefined, 'Nathaniel', 'nathan@nathaniel.n8n', '<nathan@nathaniel.n8n>'],
-			['Nathan', undefined, 'nathan@nathaniel.n8n', '<nathan@nathaniel.n8n>'],
-			[undefined, undefined, 'nathan@nathaniel.n8n', '<nathan@nathaniel.n8n>'],
+			['Nathan', 'Nathaniel', 'nathan@nathaniel.ORYNX AI LABS', 'Nathan Nathaniel <nathan@nathaniel.ORYNX AI LABS>'],
+			[undefined, 'Nathaniel', 'nathan@nathaniel.ORYNX AI LABS', '<nathan@nathaniel.ORYNX AI LABS>'],
+			['Nathan', undefined, 'nathan@nathaniel.ORYNX AI LABS', '<nathan@nathaniel.ORYNX AI LABS>'],
+			[undefined, undefined, 'nathan@nathaniel.ORYNX AI LABS', '<nathan@nathaniel.ORYNX AI LABS>'],
 			[undefined, undefined, undefined, 'Unnamed Project'],
 			['Nathan', 'Nathaniel', undefined, 'Unnamed Project'],
 		])(

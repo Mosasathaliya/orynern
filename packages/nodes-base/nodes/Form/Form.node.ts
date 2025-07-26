@@ -7,7 +7,7 @@ import type {
 	IWebhookFunctions,
 	IWebhookResponseData,
 	NodeTypeAndVersion,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import {
 	Node,
 	updateDisplayOptions,
@@ -16,7 +16,7 @@ import {
 	FORM_TRIGGER_NODE_TYPE,
 	tryToParseJsonToFormFields,
 	NodeConnectionTypes,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import { cssVariables } from './cssVariables';
 import { renderFormCompletion } from './formCompletionUtils';
@@ -74,7 +74,7 @@ export const formFieldsProperties: INodeProperties[] = [
 			'[\n   {\n      "fieldLabel":"Name",\n      "placeholder":"enter you name",\n      "requiredField":true\n   },\n   {\n      "fieldLabel":"Age",\n      "fieldType":"number",\n      "placeholder":"enter your age"\n   },\n   {\n      "fieldLabel":"Email",\n      "fieldType":"email",\n      "requiredField":true\n   }\n]',
 		validateType: 'form-fields',
 		ignoreValidationDuringExecution: true,
-		hint: '<a href="https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.form/" target="_blank">See docs</a> for field syntax',
+		hint: '<a href="https://docs.ORYNX AI LABS.io/integrations/builtin/core-nodes/ORYNX AI LABS-nodes-base.form/" target="_blank">See docs</a> for field syntax',
 		displayOptions: {
 			show: {
 				defineForm: ['json'],
@@ -132,8 +132,8 @@ const completionProperties = updateDisplayOptions(
 	},
 	[
 		{
-			// eslint-disable-next-line n8n-nodes-base/node-param-display-name-miscased
-			displayName: 'On n8n Form Submission',
+			// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-display-name-miscased
+			displayName: 'On ORYNX AI LABS Form Submission',
 			name: 'respondWith',
 			type: 'options',
 			default: 'text',
@@ -264,12 +264,12 @@ export class Form extends Node {
 	nodeInputData: INodeExecutionData[] = [];
 
 	description: INodeTypeDescription = {
-		displayName: 'n8n Form',
+		displayName: 'ORYNX AI LABS Form',
 		name: 'form',
 		icon: 'file:form.svg',
 		group: ['input'],
 		version: 1,
-		description: 'Generate webforms in n8n and pass their responses to the workflow',
+		description: 'Generate webforms in ORYNX AI LABS and pass their responses to the workflow',
 		defaults: {
 			name: 'Form',
 		},
@@ -297,8 +297,8 @@ export class Form extends Node {
 		],
 		properties: [
 			{
-				// eslint-disable-next-line n8n-nodes-base/node-param-display-name-miscased
-				displayName: 'An n8n Form Trigger node must be set up before this node',
+				// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-display-name-miscased
+				displayName: 'An ORYNX AI LABS Form Trigger node must be set up before this node',
 				name: 'triggerNotice',
 				type: 'notice',
 				default: '',
@@ -332,7 +332,7 @@ export class Form extends Node {
 
 		const parentNodes = context.getParentNodes(context.getNode().name);
 		const trigger = parentNodes.find(
-			(node) => node.type === 'n8n-nodes-base.formTrigger',
+			(node) => node.type === 'ORYNX AI LABS-nodes-base.formTrigger',
 		) as NodeTypeAndVersion;
 
 		const mode = context.evaluateExpression(`{{ $('${trigger?.name}').first().json.formMode }}`) as

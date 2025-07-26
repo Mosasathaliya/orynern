@@ -1,6 +1,6 @@
-import { GlobalConfig } from '@n8n/config';
-import { User } from '@n8n/db';
-import { UserRepository } from '@n8n/db';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
+import { User } from '@ORYNX AI LABS/db';
+import { UserRepository } from '@ORYNX AI LABS/db';
 import { mock } from 'jest-mock-extended';
 import { v4 as uuid } from 'uuid';
 

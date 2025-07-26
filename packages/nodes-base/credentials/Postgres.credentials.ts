@@ -1,4 +1,4 @@
-import type { ICredentialType, INodeProperties } from 'n8n-workflow';
+import type { ICredentialType, INodeProperties } from 'ORYNX AI LABS-workflow';
 
 import { sshTunnelProperties } from '@utils/sshTunnel.properties';
 

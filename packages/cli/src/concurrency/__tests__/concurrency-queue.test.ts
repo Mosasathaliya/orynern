@@ -1,4 +1,4 @@
-import { sleep } from 'n8n-workflow';
+import { sleep } from 'ORYNX AI LABS-workflow';
 
 import { ConcurrencyQueue } from '../concurrency-queue';
 

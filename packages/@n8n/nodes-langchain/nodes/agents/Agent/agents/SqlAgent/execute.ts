@@ -1,6 +1,6 @@
 import type { BaseChatMemory } from '@langchain/community/memory/chat_memory';
 import type { BaseLanguageModel } from '@langchain/core/language_models/base';
-import type { DataSource } from '@n8n/typeorm';
+import type { DataSource } from '@ORYNX AI LABS/typeorm';
 import type { SqlCreatePromptArgs } from 'langchain/agents/toolkits/sql';
 import { SqlToolkit, createSqlAgent } from 'langchain/agents/toolkits/sql';
 import { SqlDatabase } from 'langchain/sql_db';
@@ -10,7 +10,7 @@ import {
 	NodeConnectionTypes,
 	NodeOperationError,
 	type IDataObject,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import { getPromptInputByType, serializeChatHistory } from '@utils/helpers';
 import { getTracingConfig } from '@utils/tracing';

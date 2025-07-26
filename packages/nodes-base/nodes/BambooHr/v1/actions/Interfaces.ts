@@ -1,4 +1,4 @@
-import type { AllEntities, Entity, PropertiesOf } from 'n8n-workflow';
+import type { AllEntities, Entity, PropertiesOf } from 'ORYNX AI LABS-workflow';
 
 type BambooHrMap = {
 	employee: 'create' | 'get' | 'getAll' | 'update';

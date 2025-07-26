@@ -1,12 +1,12 @@
 import { mock } from 'jest-mock-extended';
-import { type INode, type INodeTypes, NodeConnectionTypes } from 'n8n-workflow';
+import { type INode, type INodeTypes, NodeConnectionTypes } from 'ORYNX AI LABS-workflow';
 
 import { isTool } from '../is-tool';
 
 describe('isTool', () => {
 	const mockNode = mock<INode>({
 		id: '1',
-		type: 'n8n-nodes-base.openAi',
+		type: 'ORYNX AI LABS-nodes-base.openAi',
 		typeVersion: 1,
 		parameters: {},
 	});
@@ -55,7 +55,7 @@ describe('isTool', () => {
 	});
 
 	it('returns true for a vectore store node in retrieve-as-tool mode', () => {
-		mockNode.type = 'n8n-nodes-base.vectorStore';
+		mockNode.type = 'ORYNX AI LABS-nodes-base.vectorStore';
 		mockNode.parameters = { mode: 'retrieve-as-tool' };
 		mockNodeTypes.getByNameAndVersion.mockReturnValue({
 			description: {
@@ -78,7 +78,7 @@ describe('isTool', () => {
 	});
 
 	it('returns false for node with no AiTool output', () => {
-		mockNode.type = 'n8n-nodes-base.someTool';
+		mockNode.type = 'ORYNX AI LABS-nodes-base.someTool';
 		mockNode.parameters = {};
 		mockNodeTypes.getByNameAndVersion.mockReturnValue({
 			description: {

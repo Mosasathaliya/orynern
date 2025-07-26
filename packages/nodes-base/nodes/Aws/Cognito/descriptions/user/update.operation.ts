@@ -1,5 +1,5 @@
-import type { INodeProperties } from 'n8n-workflow';
-import { updateDisplayOptions } from 'n8n-workflow';
+import type { INodeProperties } from 'ORYNX AI LABS-workflow';
+import { updateDisplayOptions } from 'ORYNX AI LABS-workflow';
 
 import { preSendAttributes } from '../../helpers/utils';
 import { userPoolResourceLocator, userResourceLocator } from '../common.description';

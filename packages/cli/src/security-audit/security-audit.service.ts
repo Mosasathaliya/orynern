@@ -1,6 +1,6 @@
-import { SecurityConfig } from '@n8n/config';
-import { WorkflowRepository } from '@n8n/db';
-import { Container, Service } from '@n8n/di';
+import { SecurityConfig } from '@ORYNX AI LABS/config';
+import { WorkflowRepository } from '@ORYNX AI LABS/db';
+import { Container, Service } from '@ORYNX AI LABS/di';
 
 import config from '@/config';
 import { RISK_CATEGORIES } from '@/security-audit/constants';

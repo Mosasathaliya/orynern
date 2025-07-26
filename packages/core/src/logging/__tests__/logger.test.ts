@@ -1,11 +1,11 @@
-jest.mock('n8n-workflow', () => ({
-	...jest.requireActual('n8n-workflow'),
+jest.mock('ORYNX AI LABS-workflow', () => ({
+	...jest.requireActual('ORYNX AI LABS-workflow'),
 	LoggerProxy: { init: jest.fn() },
 }));
 
-import type { GlobalConfig, InstanceSettingsConfig } from '@n8n/config';
+import type { GlobalConfig, InstanceSettingsConfig } from '@ORYNX AI LABS/config';
 import { mock } from 'jest-mock-extended';
-import { LoggerProxy } from 'n8n-workflow';
+import { LoggerProxy } from 'ORYNX AI LABS-workflow';
 
 import { Logger } from '../logger';
 
@@ -66,12 +66,12 @@ describe('Logger', () => {
 					file: {
 						fileSizeMax: 100,
 						fileCountMax: 16,
-						location: 'logs/n8n.log',
+						location: 'logs/ORYNX AI LABS.log',
 					},
 				},
 			});
 
-			const logger = new Logger(globalConfig, mock<InstanceSettingsConfig>({ n8nFolder: '/tmp' }));
+			const logger = new Logger(globalConfig, mock<InstanceSettingsConfig>({ ORYNX AI LABSFolder: '/tmp' }));
 
 			const { transports } = logger.getInternalLogger();
 

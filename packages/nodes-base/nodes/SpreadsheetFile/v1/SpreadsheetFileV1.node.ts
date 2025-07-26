@@ -5,8 +5,8 @@ import type {
 	INodeType,
 	INodeTypeBaseDescription,
 	INodeTypeDescription,
-} from 'n8n-workflow';
-import { BINARY_ENCODING, NodeConnectionTypes, NodeOperationError } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { BINARY_ENCODING, NodeConnectionTypes, NodeOperationError } from 'ORYNX AI LABS-workflow';
 import type {
 	JSON2SheetOpts,
 	ParsingOptions,

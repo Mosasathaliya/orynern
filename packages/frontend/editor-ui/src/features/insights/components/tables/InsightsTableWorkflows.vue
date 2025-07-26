@@ -6,12 +6,12 @@ import {
 	transformInsightsFailureRate,
 	transformInsightsTimeSaved,
 } from '@/features/insights/insights.utils';
-import type { InsightsByWorkflow } from '@n8n/api-types';
-import { N8nTooltip } from '@n8n/design-system';
+import type { InsightsByWorkflow } from '@ORYNX AI LABS/api-types';
+import { N8nTooltip } from '@ORYNX AI LABS/design-system';
 import N8nDataTableServer, {
 	type TableHeader,
-} from '@n8n/design-system/components/N8nDataTableServer/N8nDataTableServer.vue';
-import { smartDecimal } from '@n8n/utils/number/smartDecimal';
+} from '@ORYNX AI LABS/design-system/components/N8nDataTableServer/N8nDataTableServer.vue';
+import { smartDecimal } from '@ORYNX AI LABS/utils/number/smartDecimal';
 import { useTelemetry } from '@/composables/useTelemetry';
 import { VIEWS } from '@/constants';
 import { computed, ref, watch } from 'vue';

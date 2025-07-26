@@ -9,7 +9,7 @@ defineProps<Props>();
 </script>
 
 <template>
-	<n8n-node-creator-node
+	<ORYNX AI LABS-node-creator-node
 		:class="$style.view"
 		:title="view.title"
 		:tag="view.tag"
@@ -18,9 +18,9 @@ defineProps<Props>();
 		:show-action-arrow="true"
 	>
 		<template #icon>
-			<n8n-node-icon type="icon" :name="view.icon" :circle="false" :show-tooltip="false" />
+			<ORYNX AI LABS-node-icon type="icon" :name="view.icon" :circle="false" :show-tooltip="false" />
 		</template>
-	</n8n-node-creator-node>
+	</ORYNX AI LABS-node-creator-node>
 </template>
 
 <style lang="scss" module>

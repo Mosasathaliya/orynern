@@ -10,7 +10,7 @@ const getNodeTypes = vi.fn();
 const installPackage = vi.fn();
 const getAllNodeCreateElements = vi.fn(() => [
 	{
-		key: 'n8n-nodes-test.OtherNode',
+		key: 'ORYNX AI LABS-nodes-test.OtherNode',
 		properties: {
 			defaults: {
 				name: 'OtherNode',
@@ -18,12 +18,12 @@ const getAllNodeCreateElements = vi.fn(() => [
 			description: 'Other node description',
 			displayName: 'Other Node',
 			group: ['transform'],
-			name: 'n8n-nodes-test.OtherNode',
+			name: 'ORYNX AI LABS-nodes-test.OtherNode',
 			outputs: ['main'],
 		},
 		subcategory: '*',
 		type: 'node',
-		uuid: 'n8n-nodes-test.OtherNode-32f238f0-2b05-47ce-b43d-7fab6d7ba3cb',
+		uuid: 'ORYNX AI LABS-nodes-test.OtherNode-32f238f0-2b05-47ce-b43d-7fab6d7ba3cb',
 	},
 ]);
 
@@ -81,15 +81,15 @@ vi.mock('../composables/useViewStacks', () => ({
 			communityNodeDetails: {
 				description: 'Other node description',
 				installed: false,
-				key: 'n8n-nodes-preview-test.OtherNode',
+				key: 'ORYNX AI LABS-nodes-preview-test.OtherNode',
 				nodeIcon: undefined,
-				packageName: 'n8n-nodes-test',
+				packageName: 'ORYNX AI LABS-nodes-test',
 				title: 'Other Node',
 			},
 			hasSearch: false,
 			items: [
 				{
-					key: 'n8n-nodes-preview-test.OtherNode',
+					key: 'ORYNX AI LABS-nodes-preview-test.OtherNode',
 					properties: {
 						defaults: {
 							name: 'OtherNode',
@@ -97,12 +97,12 @@ vi.mock('../composables/useViewStacks', () => ({
 						description: 'Other node description',
 						displayName: 'Other Node',
 						group: ['transform'],
-						name: 'n8n-nodes-preview-test.OtherNode',
+						name: 'ORYNX AI LABS-nodes-preview-test.OtherNode',
 						outputs: ['main'],
 					},
 					subcategory: '*',
 					type: 'node',
-					uuid: 'n8n-nodes-preview-test.OtherNode-32f238f0-2b05-47ce-b43d-7fab6d7ba3cb',
+					uuid: 'ORYNX AI LABS-nodes-preview-test.OtherNode-32f238f0-2b05-47ce-b43d-7fab6d7ba3cb',
 				},
 			],
 			mode: 'community-node',
@@ -141,8 +141,8 @@ describe('CommunityNodeDetails', () => {
 
 		await waitFor(() => expect(removeNodeFromMergedNodes).toHaveBeenCalled());
 
-		expect(getCommunityNodeAttributes).toHaveBeenCalledWith('n8n-nodes-preview-test.OtherNode');
-		expect(installPackage).toHaveBeenCalledWith('n8n-nodes-test', true, '1.0.0');
+		expect(getCommunityNodeAttributes).toHaveBeenCalledWith('ORYNX AI LABS-nodes-preview-test.OtherNode');
+		expect(installPackage).toHaveBeenCalledWith('ORYNX AI LABS-nodes-test', true, '1.0.0');
 		expect(fetchCredentialTypes).toHaveBeenCalledWith(true);
 		expect(getAllNodeCreateElements).toHaveBeenCalled();
 		expect(popViewStack).toHaveBeenCalled();
@@ -151,15 +151,15 @@ describe('CommunityNodeDetails', () => {
 				communityNodeDetails: {
 					description: 'Other node description',
 					installed: true,
-					key: 'n8n-nodes-test.OtherNode',
+					key: 'ORYNX AI LABS-nodes-test.OtherNode',
 					nodeIcon: undefined,
-					packageName: 'n8n-nodes-test',
+					packageName: 'ORYNX AI LABS-nodes-test',
 					title: 'Other Node',
 				},
 				hasSearch: false,
 				items: [
 					{
-						key: 'n8n-nodes-test.OtherNode',
+						key: 'ORYNX AI LABS-nodes-test.OtherNode',
 						properties: {
 							defaults: {
 								name: 'OtherNode',
@@ -167,12 +167,12 @@ describe('CommunityNodeDetails', () => {
 							description: 'Other node description',
 							displayName: 'Other Node',
 							group: ['transform'],
-							name: 'n8n-nodes-test.OtherNode',
+							name: 'ORYNX AI LABS-nodes-test.OtherNode',
 							outputs: ['main'],
 						},
 						subcategory: '*',
 						type: 'node',
-						uuid: 'n8n-nodes-test.OtherNode-32f238f0-2b05-47ce-b43d-7fab6d7ba3cb',
+						uuid: 'ORYNX AI LABS-nodes-test.OtherNode-32f238f0-2b05-47ce-b43d-7fab6d7ba3cb',
 					},
 				],
 				mode: 'community-node',

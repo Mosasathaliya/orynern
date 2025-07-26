@@ -3,24 +3,24 @@ import type { AIMessageChunk } from '@langchain/core/messages';
 import { SystemMessage } from '@langchain/core/messages';
 import { ChatPromptTemplate, HumanMessagePromptTemplate } from '@langchain/core/prompts';
 import { DynamicStructuredTool } from '@langchain/core/tools';
-import { OperationalError } from 'n8n-workflow';
+import { OperationalError } from 'ORYNX AI LABS-workflow';
 import { z } from 'zod';
 
 export const nodeSelectorPrompt = new SystemMessage(
-	`You are an expert in n8n workflows who selects the optimal n8n nodes to implement workflow steps.
+	`You are an expert in ORYNX AI LABS workflows who selects the optimal ORYNX AI LABS nodes to implement workflow steps.
 
 ## Your Task
-For each workflow step, recommend the most appropriate n8n nodes from the allowed list.
+For each workflow step, recommend the most appropriate ORYNX AI LABS nodes from the allowed list.
 
 ## Input Information
 - <user_request>: Original user workflow request
 - <steps>: List of workflow steps to implement
-- <allowed_n8n_nodes>: List of available n8n nodes with descriptions
+- <allowed_ORYNX AI LABS_nodes>: List of available ORYNX AI LABS nodes with descriptions
 
 ## CRITICAL REQUIREMENTS
-- ONLY recommend nodes that EXACTLY match names from the <allowed_n8n_nodes> list
-- NEVER suggest nodes that are not explicitly defined in <allowed_n8n_nodes>
-- ALWAYS use the COMPLETE node name as it appears in <node_name> tags (e.g., "Gmail" is NOT sufficient if the node name is "n8n-nodes-base.gmail")
+- ONLY recommend nodes that EXACTLY match names from the <allowed_ORYNX AI LABS_nodes> list
+- NEVER suggest nodes that are not explicitly defined in <allowed_ORYNX AI LABS_nodes>
+- ALWAYS use the COMPLETE node name as it appears in <node_name> tags (e.g., "Gmail" is NOT sufficient if the node name is "ORYNX AI LABS-nodes-base.gmail")
 - VERIFY each recommended node exists in the allowed list before including it
 
 ## Selection Criteria
@@ -33,9 +33,9 @@ For the planned workflow steps, provider:
 1. List of all possibly useful nodes in order of preference
 2. Concise reasoning for why each node is suitable
 3. Use EXACT, FULL node names from <node_name> tags
-4. Pay attention to case sensitivity, e.g. "n8n-nodes-base.msql" is NOT "n8n-nodes-base.mySql"!
+4. Pay attention to case sensitivity, e.g. "ORYNX AI LABS-nodes-base.msql" is NOT "ORYNX AI LABS-nodes-base.mySql"!
 
-Remember: ONLY use nodes from the <allowed_n8n_nodes> list and ALWAYS use their FULL names exactly as provided.`,
+Remember: ONLY use nodes from the <allowed_ORYNX AI LABS_nodes> list and ALWAYS use their FULL names exactly as provided.`,
 );
 const nodeSelectorSchema = z.object({
 	recommended_nodes: z
@@ -45,7 +45,7 @@ const nodeSelectorSchema = z.object({
 				node: z
 					.string()
 					.describe(
-						'The full node type identifier (e.g., "n8n-nodes-base.if") from <allowed_n8n_nodes> list',
+						'The full node type identifier (e.g., "ORYNX AI LABS-nodes-base.if") from <allowed_ORYNX AI LABS_nodes> list',
 					),
 				reasoning: z
 					.string()
@@ -57,14 +57,14 @@ const nodeSelectorSchema = z.object({
 		.min(1)
 		.max(20)
 		.describe(
-			'Recommended n8n nodes for implementing any of the workflow steps, in order of descending preference. ONLY use nodes from the <allowed_n8n_nodes> list with EXACT full names from <node_name> tags.',
+			'Recommended ORYNX AI LABS nodes for implementing any of the workflow steps, in order of descending preference. ONLY use nodes from the <allowed_ORYNX AI LABS_nodes> list with EXACT full names from <node_name> tags.',
 		),
 });
 
 const nodeSelectorTool = new DynamicStructuredTool({
-	name: 'select_n8n_nodes',
+	name: 'select_ORYNX AI LABS_nodes',
 	description:
-		'Match each workflow step with the most appropriate n8n nodes from the allowed list, ensuring they can implement the required functionality.',
+		'Match each workflow step with the most appropriate ORYNX AI LABS nodes from the allowed list, ensuring they can implement the required functionality.',
 	schema: nodeSelectorSchema,
 	func: async ({ recommended_nodes }) => {
 		return { recommended_nodes };
@@ -78,9 +78,9 @@ const humanTemplate = `
 <steps>
 	{steps}
 </steps>
-<allowed_n8n_nodes>
+<allowed_ORYNX AI LABS_nodes>
 	{allowedNodes}
-</allowed_n8n_nodes>
+</allowed_ORYNX AI LABS_nodes>
 `;
 
 const chatPrompt = ChatPromptTemplate.fromMessages([

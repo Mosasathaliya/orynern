@@ -194,11 +194,11 @@ const onCheckboxChange = (index: number) => {
 </script>
 
 <template>
-	<div class="n8n-markdown">
+	<div class="ORYNX AI LABS-markdown">
 		<div
 			v-if="!loading"
 			ref="editor"
-			v-n8n-html="htmlContent"
+			v-ORYNX AI LABS-html="htmlContent"
 			:class="$style[theme]"
 			@click="onClick"
 			@mousedown="onMouseDown"

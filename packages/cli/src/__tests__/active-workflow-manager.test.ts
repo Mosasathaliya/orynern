@@ -1,15 +1,15 @@
-import type { WorkflowEntity } from '@n8n/db';
-import type { WorkflowRepository } from '@n8n/db';
+import type { WorkflowEntity } from '@ORYNX AI LABS/db';
+import type { WorkflowRepository } from '@ORYNX AI LABS/db';
 import { mock } from 'jest-mock-extended';
-import type { InstanceSettings } from 'n8n-core';
+import type { InstanceSettings } from 'ORYNX AI LABS-core';
 import type {
 	WorkflowParameters,
 	INode,
 	INodeType,
 	INodeTypeDescription,
 	WorkflowActivateMode,
-} from 'n8n-workflow';
-import { Workflow } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { Workflow } from 'ORYNX AI LABS-workflow';
 
 import { ActiveWorkflowManager } from '@/active-workflow-manager';
 import type { NodeTypes } from '@/node-types';
@@ -93,7 +93,7 @@ describe('ActiveWorkflowManager', () => {
 			});
 
 			test('should return `true` for `init`', () => {
-				// ensure webhooks are populated on init: https://github.com/n8n-io/n8n/pull/8830
+				// ensure webhooks are populated on init: https://github.com/ORYNX AI LABS-io/ORYNX AI LABS/pull/8830
 				const result = activeWorkflowManager.shouldAddWebhooks('init');
 				expect(result).toBe(true);
 			});

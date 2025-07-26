@@ -1,7 +1,7 @@
 import { createTestNode, createTestTaskData, createTestWorkflow } from '@/__tests__/mocks';
 import { restoreChatHistory } from '@/components/CanvasChat/utils';
 import { AGENT_NODE_TYPE, CHAT_TRIGGER_NODE_TYPE } from '@/constants';
-import { NodeConnectionTypes } from 'n8n-workflow';
+import { NodeConnectionTypes } from 'ORYNX AI LABS-workflow';
 
 describe(restoreChatHistory, () => {
 	it('should return extracted chat input and bot message from workflow execution data', () => {

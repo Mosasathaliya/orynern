@@ -1,6 +1,6 @@
-import { Column, Entity, ManyToOne, PrimaryColumn } from '@n8n/typeorm';
-import { IConnections } from 'n8n-workflow';
-import type { INode } from 'n8n-workflow';
+import { Column, Entity, ManyToOne, PrimaryColumn } from '@ORYNX AI LABS/typeorm';
+import { IConnections } from 'ORYNX AI LABS-workflow';
+import type { INode } from 'ORYNX AI LABS-workflow';
 
 import { JsonColumn, WithTimestamps } from './abstract-entity';
 import { WorkflowEntity } from './workflow-entity';

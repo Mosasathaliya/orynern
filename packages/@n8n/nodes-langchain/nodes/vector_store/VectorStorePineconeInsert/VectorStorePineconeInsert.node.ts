@@ -8,7 +8,7 @@ import {
 	type INodeTypeDescription,
 	type INodeExecutionData,
 	NodeConnectionTypes,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import type { N8nJsonLoader } from '@utils/N8nJsonLoader';
 
@@ -28,7 +28,7 @@ export class VectorStorePineconeInsert implements INodeType {
 		description: 'Insert data into Pinecone Vector Store index',
 		defaults: {
 			name: 'Pinecone: Insert',
-			// eslint-disable-next-line n8n-nodes-base/node-class-description-non-core-color-present
+			// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-class-description-non-core-color-present
 			color: '#1321A7',
 		},
 		codex: {
@@ -39,7 +39,7 @@ export class VectorStorePineconeInsert implements INodeType {
 			resources: {
 				primaryDocumentation: [
 					{
-						url: 'https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.vectorstorepinecone/',
+						url: 'https://docs.ORYNX AI LABS.io/integrations/builtin/cluster-nodes/root-nodes/ORYNX AI LABS-nodes-langchain.vectorstorepinecone/',
 					},
 				],
 			},

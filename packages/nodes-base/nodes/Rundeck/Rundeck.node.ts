@@ -4,8 +4,8 @@ import type {
 	INodeExecutionData,
 	INodeType,
 	INodeTypeDescription,
-} from 'n8n-workflow';
-import { NodeConnectionTypes, NodeOperationError } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { NodeConnectionTypes, NodeOperationError } from 'ORYNX AI LABS-workflow';
 
 import { RundeckApi } from './RundeckApi';
 
@@ -13,7 +13,7 @@ export class Rundeck implements INodeType {
 	description: INodeTypeDescription = {
 		displayName: 'Rundeck',
 		name: 'rundeck',
-		// eslint-disable-next-line n8n-nodes-base/node-class-description-icon-not-svg
+		// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-class-description-icon-not-svg
 		icon: 'file:rundeck.png',
 		group: ['transform'],
 		version: 1,

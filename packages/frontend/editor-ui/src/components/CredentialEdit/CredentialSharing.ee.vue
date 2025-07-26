@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import type { AllRolesMap } from '@n8n/permissions';
+import type { AllRolesMap } from '@ORYNX AI LABS/permissions';
 import ProjectSharing from '@/components/Projects/ProjectSharing.vue';
 import { useI18n } from '@/composables/useI18n';
 import { usePageRedirectionHelper } from '@/composables/usePageRedirectionHelper';
@@ -14,8 +14,8 @@ import { useUsersStore } from '@/stores/users.store';
 import type { ProjectListItem, ProjectSharingData } from '@/types/projects.types';
 import { ProjectTypes } from '@/types/projects.types';
 import { splitName } from '@/utils/projects.utils';
-import type { EventBus } from '@n8n/utils/event-bus';
-import type { ICredentialDataDecryptedObject } from 'n8n-workflow';
+import type { EventBus } from '@ORYNX AI LABS/utils/event-bus';
+import type { ICredentialDataDecryptedObject } from 'ORYNX AI LABS-workflow';
 import { computed, onMounted, ref, watch } from 'vue';
 
 type Props = {

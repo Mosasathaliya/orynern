@@ -1,14 +1,14 @@
-/* eslint-disable n8n-nodes-base/node-dirname-against-convention */
+/* eslint-disable ORYNX AI LABS-nodes-base/node-dirname-against-convention */
 import { XataChatMessageHistory } from '@langchain/community/stores/message/xata';
 import { BaseClient } from '@xata.io/client';
 import { BufferMemory, BufferWindowMemory } from 'langchain/memory';
-import { NodeConnectionTypes, NodeOperationError } from 'n8n-workflow';
+import { NodeConnectionTypes, NodeOperationError } from 'ORYNX AI LABS-workflow';
 import type {
 	ISupplyDataFunctions,
 	INodeType,
 	INodeTypeDescription,
 	SupplyData,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import { getSessionId } from '@utils/helpers';
 import { logWrapper } from '@utils/logWrapper';
@@ -31,7 +31,7 @@ export class MemoryXata implements INodeType {
 		description: 'Use Xata Memory',
 		defaults: {
 			name: 'Xata',
-			// eslint-disable-next-line n8n-nodes-base/node-class-description-non-core-color-present
+			// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-class-description-non-core-color-present
 			color: '#1321A7',
 		},
 		codex: {
@@ -43,14 +43,14 @@ export class MemoryXata implements INodeType {
 			resources: {
 				primaryDocumentation: [
 					{
-						url: 'https://docs.n8n.io/integrations/builtin/cluster-nodes/sub-nodes/n8n-nodes-langchain.memoryxata/',
+						url: 'https://docs.ORYNX AI LABS.io/integrations/builtin/cluster-nodes/sub-nodes/ORYNX AI LABS-nodes-langchain.memoryxata/',
 					},
 				],
 			},
 		},
-		// eslint-disable-next-line n8n-nodes-base/node-class-description-inputs-wrong-regular-node
+		// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-class-description-inputs-wrong-regular-node
 		inputs: [],
-		// eslint-disable-next-line n8n-nodes-base/node-class-description-outputs-wrong
+		// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-class-description-outputs-wrong
 		outputs: [NodeConnectionTypes.AiMemory],
 		outputNames: ['Memory'],
 		credentials: [

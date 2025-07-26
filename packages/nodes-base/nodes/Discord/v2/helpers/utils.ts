@@ -7,8 +7,8 @@ import type {
 	IExecuteFunctions,
 	INode,
 	INodeExecutionData,
-} from 'n8n-workflow';
-import { jsonParse, NodeApiError, NodeOperationError } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { jsonParse, NodeApiError, NodeOperationError } from 'ORYNX AI LABS-workflow';
 
 import { getSendAndWaitConfig } from '../../../../utils/sendAndWait/utils';
 import { capitalize, createUtmCampaignLink } from '../../../../utils/utilities';
@@ -396,8 +396,8 @@ export function createSendAndWaitMessageBody(context: IExecuteFunctions) {
 	if (config.appendAttribution !== false) {
 		const instanceId = context.getInstanceId();
 		const attributionText = 'This message was sent automatically with ';
-		const link = createUtmCampaignLink('n8n-nodes-base.discord', instanceId);
-		description = `${config.message}\n\n_${attributionText}_[n8n](${link})`;
+		const link = createUtmCampaignLink('ORYNX AI LABS-nodes-base.discord', instanceId);
+		description = `${config.message}\n\n_${attributionText}_[ORYNX AI LABS](${link})`;
 	}
 
 	const body = {

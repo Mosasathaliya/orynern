@@ -1,6 +1,6 @@
-import type { BooleanLicenseFeature } from '@n8n/constants';
-import type { Constructable } from '@n8n/di';
-import type { Scope } from '@n8n/permissions';
+import type { BooleanLicenseFeature } from '@ORYNX AI LABS/constants';
+import type { Constructable } from '@ORYNX AI LABS/di';
+import type { Scope } from '@ORYNX AI LABS/permissions';
 import type { RequestHandler } from 'express';
 
 export type Method = 'get' | 'post' | 'put' | 'patch' | 'delete';

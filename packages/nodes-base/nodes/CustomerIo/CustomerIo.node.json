@@ -1,17 +1,17 @@
 {
-	"node": "n8n-nodes-base.customerIo",
+	"node": "ORYNX AI LABS-nodes-base.customerIo",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Communication", "Development"],
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/credentials/customerIo/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/credentials/customerIo/"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.customerio/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/app-nodes/ORYNX AI LABS-nodes-base.customerio/"
 			}
 		]
 	}

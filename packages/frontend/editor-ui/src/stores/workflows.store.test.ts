@@ -11,18 +11,18 @@ import { useWorkflowsStore } from '@/stores/workflows.store';
 import type { IExecutionResponse, INodeUi, IWorkflowDb, IWorkflowSettings } from '@/Interface';
 import { useNodeTypesStore } from '@/stores/nodeTypes.store';
 
-import { deepCopy, SEND_AND_WAIT_OPERATION } from 'n8n-workflow';
+import { deepCopy, SEND_AND_WAIT_OPERATION } from 'ORYNX AI LABS-workflow';
 import type {
 	IPinData,
 	ExecutionSummary,
 	IConnection,
 	INodeExecutionData,
 	INode,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import { stringSizeInBytes } from '@/utils/typesUtils';
 import { dataPinningEventBus } from '@/event-bus';
 import { useUIStore } from '@/stores/ui.store';
-import type { PushPayload, FrontendSettings } from '@n8n/api-types';
+import type { PushPayload, FrontendSettings } from '@ORYNX AI LABS/api-types';
 import { flushPromises } from '@vue/test-utils';
 import { useNDVStore } from '@/stores/ndv.store';
 import { mock } from 'vitest-mock-extended';
@@ -575,7 +575,7 @@ describe('useWorkflowsStore', () => {
 			workflowsStore.setWorkflowExecutionData(executionResponse);
 
 			workflowsStore.nodesByName[successEvent.nodeName] = mock<INodeUi>({
-				type: 'n8n-nodes-base.manualTrigger',
+				type: 'ORYNX AI LABS-nodes-base.manualTrigger',
 			});
 
 			// ACT
@@ -599,7 +599,7 @@ describe('useWorkflowsStore', () => {
 				parameters: {},
 				id: '554c7ff4-7ee2-407c-8931-e34234c5056a',
 				name: 'Edit Fields',
-				type: 'n8n-nodes-base.set',
+				type: 'ORYNX AI LABS-nodes-base.set',
 				position: [680, 180],
 				typeVersion: 3.4,
 			});
@@ -624,11 +624,11 @@ describe('useWorkflowsStore', () => {
 				'Manual exec errored',
 				{
 					error_title: 'invalid syntax',
-					node_type: 'n8n-nodes-base.set',
+					node_type: 'ORYNX AI LABS-nodes-base.set',
 					node_type_version: 3.4,
 					node_id: '554c7ff4-7ee2-407c-8931-e34234c5056a',
 					node_graph_string:
-						'{"node_types":["n8n-nodes-base.set"],"node_connections":[],"nodes":{"0":{"id":"554c7ff4-7ee2-407c-8931-e34234c5056a","type":"n8n-nodes-base.set","version":3.4,"position":[680,180]}},"notes":{},"is_pinned":false}',
+						'{"node_types":["ORYNX AI LABS-nodes-base.set"],"node_connections":[],"nodes":{"0":{"id":"554c7ff4-7ee2-407c-8931-e34234c5056a","type":"ORYNX AI LABS-nodes-base.set","version":3.4,"position":[680,180]}},"notes":{},"is_pinned":false}',
 				},
 				{
 					withPostHog: true,
@@ -700,7 +700,7 @@ describe('useWorkflowsStore', () => {
 			workflowsStore.setWorkflowExecutionData(runWithExistingRunData);
 
 			workflowsStore.nodesByName[successEvent.nodeName] = mock<INodeUi>({
-				type: 'n8n-nodes-base.manualTrigger',
+				type: 'ORYNX AI LABS-nodes-base.manualTrigger',
 			});
 
 			// ACT
@@ -726,7 +726,7 @@ describe('useWorkflowsStore', () => {
 				parameters: {},
 				id: '554c7ff4-7ee2-407c-8931-e34234c5056a',
 				name: nodeName,
-				type: 'n8n-nodes-base.set',
+				type: 'ORYNX AI LABS-nodes-base.set',
 				position: [680, 180],
 				typeVersion: 3.4,
 			});
@@ -750,7 +750,7 @@ describe('useWorkflowsStore', () => {
 				parameters: {},
 				id: nodeId,
 				name: nodeName,
-				type: 'n8n-nodes-base.set',
+				type: 'ORYNX AI LABS-nodes-base.set',
 				position: [680, 180],
 				typeVersion: 3.4,
 			});
@@ -772,19 +772,19 @@ describe('useWorkflowsStore', () => {
 				mock<INode>({
 					id: setNodeId,
 					name: 'Edit Fields',
-					type: 'n8n-nodes-base.set',
+					type: 'ORYNX AI LABS-nodes-base.set',
 				}),
 				mock<INode>({
 					id: credentialOnlyNodeId,
 					name: 'AlienVault Request',
-					type: 'n8n-nodes-base.httpRequest',
+					type: 'ORYNX AI LABS-nodes-base.httpRequest',
 					extendsCredential: 'alienVaultApi',
 				}),
 			]);
 
 			expect(workflowsStore.workflow.nodes[0].id).toEqual(setNodeId);
 			expect(workflowsStore.workflow.nodes[1].id).toEqual(credentialOnlyNodeId);
-			expect(workflowsStore.workflow.nodes[1].type).toEqual('n8n-creds-base.alienVaultApi');
+			expect(workflowsStore.workflow.nodes[1].type).toEqual('ORYNX AI LABS-creds-base.alienVaultApi');
 			expect(workflowsStore.nodeMetadata).toEqual({
 				'AlienVault Request': { pristine: true },
 				'Edit Fields': { pristine: true },
@@ -1052,7 +1052,7 @@ describe('useWorkflowsStore', () => {
 				parameters: {},
 				id: '554c7ff4-7ee2-407c-8931-e34234c5056a',
 				name: nodeName,
-				type: 'n8n-nodes-base.set',
+				type: 'ORYNX AI LABS-nodes-base.set',
 				position: [680, 180],
 				typeVersion: 3.4,
 			});
@@ -1079,7 +1079,7 @@ describe('useWorkflowsStore', () => {
 function getMockEditFieldsNode() {
 	return {
 		displayName: 'Edit Fields (Set)',
-		name: 'n8n-nodes-base.set',
+		name: 'ORYNX AI LABS-nodes-base.set',
 		icon: 'fa:pen',
 		group: ['input'],
 		description: 'Modify, add, or remove item fields',
@@ -1191,7 +1191,7 @@ function generateMockExecutionEvents() {
 					},
 					id: '9fb34d2d-7191-48de-8f18-91a6a28d0230',
 					name: 'Edit Fields',
-					type: 'n8n-nodes-base.set',
+					type: 'ORYNX AI LABS-nodes-base.set',
 					typeVersion: 3.4,
 					position: [1120, 180],
 				},

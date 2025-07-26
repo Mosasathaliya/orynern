@@ -1,6 +1,6 @@
 import isEmpty from 'lodash/isEmpty';
 import partialRight from 'lodash/partialRight';
-import { NodeConnectionTypes, NodeOperationError } from 'n8n-workflow';
+import { NodeConnectionTypes, NodeOperationError } from 'ORYNX AI LABS-workflow';
 import type {
 	IExecuteFunctions,
 	IDataObject,
@@ -8,7 +8,7 @@ import type {
 	INodeExecutionData,
 	INodeType,
 	INodeTypeDescription,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import type { CollectionUpdateFields } from './descriptions/CollectionDescription';
 import { collectionFields, collectionOperations } from './descriptions/CollectionDescription';
@@ -333,7 +333,7 @@ export class Bitwarden implements INodeType {
 						);
 					}
 
-					// set defaults for `name` and `accessAll`, required by Bitwarden but optional in n8n
+					// set defaults for `name` and `accessAll`, required by Bitwarden but optional in ORYNX AI LABS
 
 					let { name, accessAll } = updateFields;
 

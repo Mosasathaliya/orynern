@@ -764,7 +764,7 @@ export class WorkflowDataProxy {
 
 				if (context.moreInfoLink && (pinData || isScriptingNode(nodeName, that.workflow))) {
 					const moreInfoLink =
-						' <a target="_blank" href="https://docs.n8n.io/data/data-mapping/data-item-linking/item-linking-errors/">More info</a>';
+						' <a target="_blank" href="https://docs.ORYNX AI LABS.io/data/data-mapping/data-item-linking/item-linking-errors/">More info</a>';
 
 					context.description += moreInfoLink;
 					if (context.descriptionTemplate) context.descriptionTemplate += moreInfoLink;

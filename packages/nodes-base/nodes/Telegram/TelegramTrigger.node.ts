@@ -6,8 +6,8 @@ import type {
 	INodeType,
 	INodeTypeDescription,
 	IWebhookResponseData,
-} from 'n8n-workflow';
-import { NodeConnectionTypes } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { NodeConnectionTypes } from 'ORYNX AI LABS-workflow';
 
 import { apiRequest, getSecretToken } from './GenericFunctions';
 import type { IEvent } from './IEvent';
@@ -135,7 +135,7 @@ export class TelegramTrigger implements INodeType {
 						name: 'download',
 						type: 'boolean',
 						default: false,
-						// eslint-disable-next-line n8n-nodes-base/node-param-description-boolean-without-whether
+						// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-description-boolean-without-whether
 						description:
 							"Telegram delivers the image in multiple sizes. By default, just the large image would be downloaded. If you want to change the size, set the field 'Image Size'.",
 					},

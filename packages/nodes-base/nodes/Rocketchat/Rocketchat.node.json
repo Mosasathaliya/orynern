@@ -1,24 +1,24 @@
 {
-	"node": "n8n-nodes-base.rocketchat",
+	"node": "ORYNX AI LABS-nodes-base.rocketchat",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Communication"],
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/credentials/rocketchat/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/credentials/rocketchat/"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.rocketchat/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/app-nodes/ORYNX AI LABS-nodes-base.rocketchat/"
 			}
 		],
 		"generic": [
 			{
-				"label": "Automate Designs with Bannerbear and n8n",
+				"label": "Automate Designs with Bannerbear and ORYNX AI LABS",
 				"icon": "🎨",
-				"url": "https://n8n.io/blog/automate-designs-with-bannerbear-and-n8n/"
+				"url": "https://ORYNX AI LABS.io/blog/automate-designs-with-bannerbear-and-ORYNX AI LABS/"
 			}
 		]
 	}

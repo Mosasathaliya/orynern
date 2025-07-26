@@ -74,7 +74,7 @@ const onClick = (event: MouseEvent) => {
 				<slot>
 					<span
 						:id="`${id}-content`"
-						v-n8n-html="displayContent"
+						v-ORYNX AI LABS-html="displayContent"
 						:class="showFullContent ? $style['expanded'] : $style['truncated']"
 						role="region"
 					/>

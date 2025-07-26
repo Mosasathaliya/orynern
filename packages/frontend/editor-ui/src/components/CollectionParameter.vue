@@ -7,8 +7,8 @@ import type {
 	INodeProperties,
 	INodePropertyCollection,
 	INodePropertyOptions,
-} from 'n8n-workflow';
-import { deepCopy } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { deepCopy } from 'ORYNX AI LABS-workflow';
 
 import { get } from 'lodash-es';
 
@@ -164,7 +164,7 @@ function valueChanged(parameterData: IUpdateInformation) {
 	<div class="collection-parameter" @keydown.stop>
 		<div class="collection-parameter-wrapper">
 			<div v-if="getProperties.length === 0" class="no-items-exist">
-				<n8n-text size="small">{{ i18n.baseText('collectionParameter.noProperties') }}</n8n-text>
+				<ORYNX AI LABS-text size="small">{{ i18n.baseText('collectionParameter.noProperties') }}</ORYNX AI LABS-text>
 			</div>
 
 			<Suspense>
@@ -180,7 +180,7 @@ function valueChanged(parameterData: IUpdateInformation) {
 			</Suspense>
 
 			<div v-if="parameterOptions.length > 0 && !isReadOnly" class="param-options">
-				<n8n-button
+				<ORYNX AI LABS-button
 					v-if="(parameter.options ?? []).length === 1"
 					type="tertiary"
 					block
@@ -188,22 +188,22 @@ function valueChanged(parameterData: IUpdateInformation) {
 					@click="optionSelected((parameter.options ?? [])[0].name)"
 				/>
 				<div v-else class="add-option">
-					<n8n-select
+					<ORYNX AI LABS-select
 						v-model="selectedOption"
 						:placeholder="getPlaceholderText"
 						size="small"
 						filterable
 						@update:model-value="optionSelected"
 					>
-						<n8n-option
+						<ORYNX AI LABS-option
 							v-for="item in parameterOptions"
 							:key="item.name"
 							:label="getParameterOptionLabel(item)"
 							:value="item.name"
 							data-test-id="collection-parameter-option"
 						>
-						</n8n-option>
-					</n8n-select>
+						</ORYNX AI LABS-option>
+					</ORYNX AI LABS-select>
 				</div>
 			</div>
 		</div>

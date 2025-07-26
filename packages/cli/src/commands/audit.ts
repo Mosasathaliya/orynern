@@ -1,7 +1,7 @@
-import { SecurityConfig } from '@n8n/config';
-import { Container } from '@n8n/di';
+import { SecurityConfig } from '@ORYNX AI LABS/config';
+import { Container } from '@ORYNX AI LABS/di';
 import { Flags } from '@oclif/core';
-import { UserError } from 'n8n-workflow';
+import { UserError } from 'ORYNX AI LABS-workflow';
 
 import { RISK_CATEGORIES } from '@/security-audit/constants';
 import { SecurityAuditService } from '@/security-audit/security-audit.service';
@@ -10,12 +10,12 @@ import type { Risk } from '@/security-audit/types';
 import { BaseCommand } from './base-command';
 
 export class SecurityAudit extends BaseCommand {
-	static description = 'Generate a security audit report for this n8n instance';
+	static description = 'Generate a security audit report for this ORYNX AI LABS instance';
 
 	static examples = [
-		'$ n8n audit',
-		'$ n8n audit --categories=database,credentials',
-		'$ n8n audit --days-abandoned-workflow=10',
+		'$ ORYNX AI LABS audit',
+		'$ ORYNX AI LABS audit --categories=database,credentials',
+		'$ ORYNX AI LABS audit --days-abandoned-workflow=10',
 	];
 
 	static flags = {

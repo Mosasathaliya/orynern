@@ -1,11 +1,11 @@
 import { mock } from 'jest-mock-extended';
-import { normalizeItems } from 'n8n-core';
+import { normalizeItems } from 'ORYNX AI LABS-core';
 import {
 	jsonParse,
 	type INode,
 	type ISupplyDataFunctions,
 	type IWorkflowDataProxyData,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import type { N8nStructuredOutputParser } from '@utils/output_parsers/N8nStructuredOutputParser';
 

@@ -1,4 +1,4 @@
-import { Service } from '@n8n/di';
+import { Service } from '@ORYNX AI LABS/di';
 import type { NextFunction, Response } from 'express';
 
 import type { AuthlessRequest } from '@/requests';

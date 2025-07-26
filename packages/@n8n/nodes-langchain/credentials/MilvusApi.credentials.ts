@@ -3,7 +3,7 @@ import type {
 	ICredentialType,
 	INodeProperties,
 	IAuthenticateGeneric,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 export class MilvusApi implements ICredentialType {
 	name = 'milvusApi';

@@ -1,4 +1,4 @@
-import { ApplicationError } from 'n8n-workflow';
+import { ApplicationError } from 'ORYNX AI LABS-workflow';
 import { createServer } from 'node:http';
 
 export class HealthCheckServer {

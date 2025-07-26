@@ -1,5 +1,5 @@
 import { mock } from 'jest-mock-extended';
-import type { Workflow } from 'n8n-workflow';
+import type { Workflow } from 'ORYNX AI LABS-workflow';
 
 import type { InstanceSettings } from '@/instance-settings';
 

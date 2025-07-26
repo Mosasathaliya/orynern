@@ -12,14 +12,14 @@ import { useToast } from '@/composables/useToast';
 import { useNDVStore } from '@/stores/ndv.store';
 import { getMappedResult } from '@/utils/mappingUtils';
 import { hasExpressionMapping, hasOnlyListMode, isValueExpression } from '@/utils/nodeTypesUtils';
-import { createEventBus } from '@n8n/utils/event-bus';
+import { createEventBus } from '@ORYNX AI LABS/utils/event-bus';
 import {
 	isResourceLocatorValue,
 	type INodeProperties,
 	type IParameterLabel,
 	type NodeParameterValueType,
-} from 'n8n-workflow';
-import { N8nInputLabel } from '@n8n/design-system';
+} from 'ORYNX AI LABS-workflow';
+import { N8nInputLabel } from '@ORYNX AI LABS/design-system';
 import {
 	buildValueFromOverride,
 	type FromAIOverride,
@@ -240,7 +240,7 @@ const showOverrideButton = computed(
 watch(
 	() => props.isReadOnly,
 	(isReadOnly) => {
-		// Patch fix, see https://linear.app/n8n/issue/ADO-2974/resource-mapper-values-are-emptied-when-refreshing-the-columns
+		// Patch fix, see https://linear.app/ORYNX AI LABS/issue/ADO-2974/resource-mapper-values-are-emptied-when-refreshing-the-columns
 		if (isReadOnly && props.parameter.disabledOptions !== undefined) {
 			valueChanged({ name: props.path, value: props.parameter.default });
 		}

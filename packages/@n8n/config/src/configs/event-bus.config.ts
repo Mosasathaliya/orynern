@@ -14,7 +14,7 @@ class LogWriterConfig {
 
 	/** Basename of event log file */
 	@Env('N8N_EVENTBUS_LOGWRITER_LOGBASENAME')
-	logBaseName: string = 'n8nEventLog';
+	logBaseName: string = 'ORYNX AI LABSEventLog';
 }
 
 const recoveryModeSchema = z.enum(['simple', 'extensive']);
@@ -26,7 +26,7 @@ export class EventBusConfig {
 	@Env('N8N_EVENTBUS_CHECKUNSENTINTERVAL')
 	checkUnsentInterval: number = 0;
 
-	/** Endpoint to retrieve n8n version information from */
+	/** Endpoint to retrieve ORYNX AI LABS version information from */
 	@Nested
 	logWriter: LogWriterConfig;
 

@@ -1,7 +1,7 @@
 // Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
 exports[`N8nInput > should render correctly 1`] = `
-"<div class="el-input el-input--large n8n-input">
+"<div class="el-input el-input--large ORYNX AI LABS-input">
   <!-- input -->
   <!-- prepend slot -->
   <!--v-if-->

@@ -1,17 +1,17 @@
 {
-	"node": "n8n-nodes-base.erpNext",
+	"node": "ORYNX AI LABS-nodes-base.erpNext",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Finance & Accounting", "Data & Storage"],
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/credentials/erpnext/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/credentials/erpnext/"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.erpnext/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/app-nodes/ORYNX AI LABS-nodes-base.erpnext/"
 			}
 		]
 	}

@@ -1,4 +1,4 @@
-import type { INodeProperties } from 'n8n-workflow';
+import type { INodeProperties } from 'ORYNX AI LABS-workflow';
 
 export const auditOperations: INodeProperties[] = [
 	{
@@ -17,7 +17,7 @@ export const auditOperations: INodeProperties[] = [
 				name: 'Generate',
 				value: 'generate',
 				action: 'Generate a security audit',
-				description: 'Generate a security audit for this n8n instance',
+				description: 'Generate a security audit for this ORYNX AI LABS instance',
 				routing: {
 					request: {
 						method: 'POST',

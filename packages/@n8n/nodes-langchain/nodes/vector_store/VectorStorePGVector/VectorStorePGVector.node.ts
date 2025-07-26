@@ -4,9 +4,9 @@ import {
 	type PGVectorStoreArgs,
 } from '@langchain/community/vectorstores/pgvector';
 import type { EmbeddingsInterface } from '@langchain/core/embeddings';
-import { configurePostgres } from 'n8n-nodes-base/dist/nodes/Postgres/transport/index';
-import type { PostgresNodeCredentials } from 'n8n-nodes-base/dist/nodes/Postgres/v2/helpers/interfaces';
-import type { INodeProperties } from 'n8n-workflow';
+import { configurePostgres } from 'ORYNX AI LABS-nodes-base/dist/nodes/Postgres/transport/index';
+import type { PostgresNodeCredentials } from 'ORYNX AI LABS-nodes-base/dist/nodes/Postgres/v2/helpers/interfaces';
+import type { INodeProperties } from 'ORYNX AI LABS-workflow';
 import type pg from 'pg';
 
 import { metadataFilterField } from '@utils/sharedFields';
@@ -31,7 +31,7 @@ const sharedFields: INodeProperties[] = [
 		displayName: 'Table Name',
 		name: 'tableName',
 		type: 'string',
-		default: 'n8n_vectors',
+		default: 'ORYNX AI LABS_vectors',
 		description:
 			'The table name to store the vectors in. If table does not exist, it will be created.',
 	},
@@ -45,8 +45,8 @@ const collectionField: INodeProperties = {
 	default: {
 		values: {
 			useCollection: false,
-			collectionName: 'n8n',
-			collectionTable: 'n8n_vector_collections',
+			collectionName: 'ORYNX AI LABS',
+			collectionTable: 'ORYNX AI LABS_vector_collections',
 		},
 	},
 	typeOptions: {},
@@ -66,7 +66,7 @@ const collectionField: INodeProperties = {
 					displayName: 'Collection Name',
 					name: 'collectionName',
 					type: 'string',
-					default: 'n8n',
+					default: 'ORYNX AI LABS',
 					required: true,
 					displayOptions: { show: { useCollection: [true] } },
 				},
@@ -74,7 +74,7 @@ const collectionField: INodeProperties = {
 					displayName: 'Collection Table Name',
 					name: 'collectionTableName',
 					type: 'string',
-					default: 'n8n_vector_collections',
+					default: 'ORYNX AI LABS_vector_collections',
 					required: true,
 					displayOptions: { show: { useCollection: [true] } },
 				},
@@ -219,7 +219,7 @@ export class VectorStorePGVector extends createVectorStoreNode<ExtendedPGVectorS
 		icon: 'file:postgres.svg',
 		displayName: 'Postgres PGVector Store',
 		docsUrl:
-			'https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.vectorstorepgvector/',
+			'https://docs.ORYNX AI LABS.io/integrations/builtin/cluster-nodes/root-nodes/ORYNX AI LABS-nodes-langchain.vectorstorepgvector/',
 		name: 'vectorStorePGVector',
 		credentials: [
 			{

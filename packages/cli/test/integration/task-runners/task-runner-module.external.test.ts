@@ -1,5 +1,5 @@
-import { TaskRunnersConfig } from '@n8n/config';
-import { Container } from '@n8n/di';
+import { TaskRunnersConfig } from '@ORYNX AI LABS/config';
+import { Container } from '@ORYNX AI LABS/di';
 import { mock } from 'jest-mock-extended';
 
 import { MissingAuthTokenError } from '@/task-runners/errors/missing-auth-token.error';

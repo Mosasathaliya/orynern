@@ -1,14 +1,14 @@
-import { GlobalConfig } from '@n8n/config';
-import { EventDestinationsRepository, ExecutionRepository, WorkflowRepository } from '@n8n/db';
-import { Service } from '@n8n/di';
-// eslint-disable-next-line n8n-local-rules/misplaced-n8n-typeorm-import
-import type { DeleteResult } from '@n8n/typeorm';
-// eslint-disable-next-line n8n-local-rules/misplaced-n8n-typeorm-import
-import { In } from '@n8n/typeorm';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
+import { EventDestinationsRepository, ExecutionRepository, WorkflowRepository } from '@ORYNX AI LABS/db';
+import { Service } from '@ORYNX AI LABS/di';
+// eslint-disable-next-line ORYNX AI LABS-local-rules/misplaced-ORYNX AI LABS-typeorm-import
+import type { DeleteResult } from '@ORYNX AI LABS/typeorm';
+// eslint-disable-next-line ORYNX AI LABS-local-rules/misplaced-ORYNX AI LABS-typeorm-import
+import { In } from '@ORYNX AI LABS/typeorm';
 import EventEmitter from 'events';
 import uniqby from 'lodash/uniqBy';
-import { Logger } from 'n8n-core';
-import type { MessageEventBusDestinationOptions } from 'n8n-workflow';
+import { Logger } from 'ORYNX AI LABS-core';
+import type { MessageEventBusDestinationOptions } from 'ORYNX AI LABS-workflow';
 
 import config from '@/config';
 import { License } from '@/license';
@@ -51,7 +51,7 @@ export interface MessageEventBusInitializeOptions {
 
 @Service()
 // TODO: Convert to TypedEventEmitter
-// eslint-disable-next-line n8n-local-rules/no-type-unsafe-event-emitter
+// eslint-disable-next-line ORYNX AI LABS-local-rules/no-type-unsafe-event-emitter
 export class MessageEventBus extends EventEmitter {
 	private isInitialized = false;
 
@@ -158,7 +158,7 @@ export class MessageEventBus extends EventEmitter {
 
 			if (unfinishedExecutionIds.length > 0) {
 				this.logger.warn(`Found unfinished executions: ${unfinishedExecutionIds.join(', ')}`);
-				this.logger.info('This could be due to a crash of an active workflow or a restart of n8n.');
+				this.logger.info('This could be due to a crash of an active workflow or a restart of ORYNX AI LABS.');
 				const activeWorkflows = await this.workflowRepository.find({
 					where: { active: true },
 					select: ['id', 'name'],

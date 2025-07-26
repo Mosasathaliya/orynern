@@ -2,7 +2,7 @@ import type {
 	PullWorkFolderRequestDto,
 	PushWorkFolderRequestDto,
 	SourceControlledFile,
-} from '@n8n/api-types';
+} from '@ORYNX AI LABS/api-types';
 import type { IRestApiContext } from '@/Interface';
 import type {
 	SourceControlPreferences,

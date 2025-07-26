@@ -1,5 +1,5 @@
-import type { ApiKeyScope } from '@n8n/permissions';
-import { Column, Entity, Index, ManyToOne, Unique } from '@n8n/typeorm';
+import type { ApiKeyScope } from '@ORYNX AI LABS/permissions';
+import { Column, Entity, Index, ManyToOne, Unique } from '@ORYNX AI LABS/typeorm';
 
 import { JsonColumn, WithTimestampsAndStringId } from './abstract-entity';
 import { User } from './user';

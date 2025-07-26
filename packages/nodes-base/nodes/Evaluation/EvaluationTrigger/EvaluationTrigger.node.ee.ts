@@ -1,11 +1,11 @@
-/* eslint-disable n8n-nodes-base/node-filename-against-convention */
+/* eslint-disable ORYNX AI LABS-nodes-base/node-filename-against-convention */
 import type {
 	INodeType,
 	INodeTypeDescription,
 	IExecuteFunctions,
 	INodeExecutionData,
-} from 'n8n-workflow';
-import { NodeConnectionTypes, NodeOperationError } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { NodeConnectionTypes, NodeOperationError } from 'ORYNX AI LABS-workflow';
 
 import { document, sheet } from '../../Google/Sheet/GoogleSheetsTrigger.node';
 import { readFilter } from '../../Google/Sheet/v2/actions/sheet/read.operation';
@@ -40,7 +40,7 @@ export class EvaluationTrigger implements INodeType {
 		properties: [
 			{
 				displayName:
-					'Pulls a test dataset from a Google Sheet. The workflow will run once for each row, in sequence. Tips for wiring this node up <a href="https://docs.n8n.io/advanced-ai/evaluations/tips-and-common-issues/#combining-multiple-triggers">here</a>.',
+					'Pulls a test dataset from a Google Sheet. The workflow will run once for each row, in sequence. Tips for wiring this node up <a href="https://docs.ORYNX AI LABS.io/advanced-ai/evaluations/tips-and-common-issues/#combining-multiple-triggers">here</a>.',
 				name: 'notice',
 				type: 'notice',
 				default: '',

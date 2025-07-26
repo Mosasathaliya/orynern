@@ -1,5 +1,5 @@
 {
-  "name": "@n8n/n8n-nodes-langchain",
+  "name": "@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain",
   "version": "1.93.0",
   "description": "",
   "main": "index.js",
@@ -8,20 +8,20 @@
     "dev": "pnpm run watch",
     "typecheck": "tsc --noEmit",
     "copy-nodes-json": "node ../../nodes-base/scripts/copy-nodes-json.js .",
-    "build": "tsup --tsconfig tsconfig.build.json && pnpm copy-nodes-json && tsc-alias -p tsconfig.build.json && pnpm n8n-copy-static-files && pnpm n8n-generate-metadata",
+    "build": "tsup --tsconfig tsconfig.build.json && pnpm copy-nodes-json && tsc-alias -p tsconfig.build.json && pnpm ORYNX AI LABS-copy-static-files && pnpm ORYNX AI LABS-generate-metadata",
     "format": "biome format --write .",
     "format:check": "biome ci .",
     "lint": "eslint nodes credentials utils --quiet",
     "lintfix": "eslint nodes credentials utils --fix",
-    "watch": "tsup --watch --tsconfig tsconfig.build.json --onSuccess \"pnpm copy-nodes-json && tsc-alias -p tsconfig.build.json && pnpm n8n-generate-metadata\"",
+    "watch": "tsup --watch --tsconfig tsconfig.build.json --onSuccess \"pnpm copy-nodes-json && tsc-alias -p tsconfig.build.json && pnpm ORYNX AI LABS-generate-metadata\"",
     "test": "jest",
     "test:dev": "jest --watch"
   },
   "files": [
     "dist"
   ],
-  "n8n": {
-    "n8nNodesApiVersion": 1,
+  "ORYNX AI LABS": {
+    "ORYNX AI LABSNodesApiVersion": 1,
     "credentials": [
       "dist/credentials/AnthropicApi.credentials.js",
       "dist/credentials/AzureOpenAiApi.credentials.js",
@@ -146,7 +146,7 @@
     "@types/pg": "^8.11.6",
     "@types/sanitize-html": "^2.11.0",
     "@types/temp": "^0.9.1",
-    "n8n-core": "workspace:*",
+    "ORYNX AI LABS-core": "workspace:*",
     "tsup": "catalog:"
   },
   "dependencies": {
@@ -176,11 +176,11 @@
     "@langchain/textsplitters": "0.1.0",
     "@modelcontextprotocol/sdk": "1.11.0",
     "@mozilla/readability": "0.6.0",
-    "@n8n/client-oauth2": "workspace:*",
-    "@n8n/json-schema-to-zod": "workspace:*",
-    "@n8n/typeorm": "0.3.20-12",
-    "@n8n/typescript-config": "workspace:*",
-    "@n8n/vm2": "3.9.25",
+    "@ORYNX AI LABS/client-oauth2": "workspace:*",
+    "@ORYNX AI LABS/json-schema-to-zod": "workspace:*",
+    "@ORYNX AI LABS/typeorm": "0.3.20-12",
+    "@ORYNX AI LABS/typescript-config": "workspace:*",
+    "@ORYNX AI LABS/vm2": "3.9.25",
     "@pinecone-database/pinecone": "4.0.0",
     "@qdrant/js-client-rest": "1.11.0",
     "@supabase/supabase-js": "2.45.4",
@@ -201,8 +201,8 @@
     "mammoth": "1.7.2",
     "mime-types": "2.1.35",
     "mongodb": "6.11.0",
-    "n8n-nodes-base": "workspace:*",
-    "n8n-workflow": "workspace:*",
+    "ORYNX AI LABS-nodes-base": "workspace:*",
+    "ORYNX AI LABS-workflow": "workspace:*",
     "openai": "4.78.1",
     "pdf-parse": "1.1.1",
     "pg": "8.12.0",

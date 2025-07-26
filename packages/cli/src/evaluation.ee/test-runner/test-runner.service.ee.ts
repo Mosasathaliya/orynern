@@ -1,16 +1,16 @@
-import type { User, ExecutionEntity, MockedNodeItem, TestDefinition, TestRun } from '@n8n/db';
+import type { User, ExecutionEntity, MockedNodeItem, TestDefinition, TestRun } from '@ORYNX AI LABS/db';
 import {
 	ExecutionRepository,
 	TestCaseExecutionRepository,
 	TestMetricRepository,
 	TestRunRepository,
 	WorkflowRepository,
-} from '@n8n/db';
-import { Service } from '@n8n/di';
+} from '@ORYNX AI LABS/db';
+import { Service } from '@ORYNX AI LABS/di';
 import { parse } from 'flatted';
 import difference from 'lodash/difference';
-import { ErrorReporter, Logger } from 'n8n-core';
-import { ExecutionCancelledError, NodeConnectionTypes, Workflow } from 'n8n-workflow';
+import { ErrorReporter, Logger } from 'ORYNX AI LABS-core';
+import { ExecutionCancelledError, NodeConnectionTypes, Workflow } from 'ORYNX AI LABS-workflow';
 import type {
 	AssignmentCollectionValue,
 	IDataObject,
@@ -18,7 +18,7 @@ import type {
 	IRunExecutionData,
 	IWorkflowBase,
 	IWorkflowExecutionDataProcess,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import assert from 'node:assert';
 
 import { ActiveExecutions } from '@/active-executions';

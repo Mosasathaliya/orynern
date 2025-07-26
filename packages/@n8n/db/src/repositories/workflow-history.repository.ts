@@ -1,5 +1,5 @@
-import { Service } from '@n8n/di';
-import { DataSource, LessThan, Repository } from '@n8n/typeorm';
+import { Service } from '@ORYNX AI LABS/di';
+import { DataSource, LessThan, Repository } from '@ORYNX AI LABS/typeorm';
 
 import { WorkflowHistory } from '../entities';
 

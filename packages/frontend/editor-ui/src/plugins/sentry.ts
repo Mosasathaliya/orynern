@@ -6,7 +6,7 @@ import * as Sentry from '@sentry/vue';
 const ignoredErrors = [
 	{ instanceof: AxiosError },
 	{ instanceof: ResponseError, message: /ECONNREFUSED/ },
-	{ instanceof: ResponseError, message: "Can't connect to n8n." },
+	{ instanceof: ResponseError, message: "Can't connect to ORYNX AI LABS." },
 	{ instanceof: ResponseError, message: 'Unauthorized' },
 	{ instanceof: RangeError, message: /Position \d+ is out of range for changeset of length \d+/ },
 	{ instanceof: RangeError, message: /Invalid change range \d+ to \d+/ },

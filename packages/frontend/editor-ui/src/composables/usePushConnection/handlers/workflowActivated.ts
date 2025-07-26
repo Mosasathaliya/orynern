@@ -1,4 +1,4 @@
-import type { WorkflowActivated } from '@n8n/api-types/push/workflow';
+import type { WorkflowActivated } from '@ORYNX AI LABS/api-types/push/workflow';
 import { useWorkflowsStore } from '@/stores/workflows.store';
 
 export async function workflowActivated({ data }: WorkflowActivated) {

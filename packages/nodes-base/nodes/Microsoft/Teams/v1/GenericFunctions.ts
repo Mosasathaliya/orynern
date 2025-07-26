@@ -5,8 +5,8 @@ import type {
 	JsonObject,
 	IHttpRequestMethods,
 	IRequestOptions,
-} from 'n8n-workflow';
-import { NodeApiError } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { NodeApiError } from 'ORYNX AI LABS-workflow';
 
 export async function microsoftApiRequest(
 	this: IExecuteFunctions | ILoadOptionsFunctions,
@@ -98,11 +98,11 @@ export function prepareMessage(
 ) {
 	if (includeLinkToWorkflow) {
 		const { id } = this.getWorkflow();
-		const link = `${this.getInstanceBaseUrl()}workflow/${id}?utm_source=n8n-internal&utm_medium=powered_by&utm_campaign=${encodeURIComponent(
-			'n8n-nodes-base.microsoftTeams',
+		const link = `${this.getInstanceBaseUrl()}workflow/${id}?utm_source=ORYNX AI LABS-internal&utm_medium=powered_by&utm_campaign=${encodeURIComponent(
+			'ORYNX AI LABS-nodes-base.microsoftTeams',
 		)}${instanceId ? '_' + instanceId : ''}`;
 		messageType = 'html';
-		message = `${message}<br><br><em> Powered by <a href="${link}">this n8n workflow</a> </em>`;
+		message = `${message}<br><br><em> Powered by <a href="${link}">this ORYNX AI LABS workflow</a> </em>`;
 	}
 
 	return {

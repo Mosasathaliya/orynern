@@ -7,8 +7,8 @@ import type {
 	INodeTypeDescription,
 	IDataObject,
 	INodeProperties,
-} from 'n8n-workflow';
-import { NodeConnectionTypes, NodeOperationError } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { NodeConnectionTypes, NodeOperationError } from 'ORYNX AI LABS-workflow';
 
 import { getResolvables, sanitizeDataPathKey } from '@utils/utilities';
 
@@ -181,7 +181,7 @@ export class Html implements INodeType {
 			},
 			{
 				displayName:
-					'<b>Tips</b>: Type ctrl+space for completions. Use <code>{{ }}</code> for expressions and <code>&lt;style&gt;</code> tags for CSS. JS in <code>&lt;script&gt;</code> tags is included but not executed in n8n.',
+					'<b>Tips</b>: Type ctrl+space for completions. Use <code>{{ }}</code> for expressions and <code>&lt;style&gt;</code> tags for CSS. JS in <code>&lt;script&gt;</code> tags is included but not executed in ORYNX AI LABS.',
 				name: 'notice',
 				type: 'notice',
 				default: '',

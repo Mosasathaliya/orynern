@@ -1,4 +1,4 @@
-import type { WorkflowFailedToActivate } from '@n8n/api-types/push/workflow';
+import type { WorkflowFailedToActivate } from '@ORYNX AI LABS/api-types/push/workflow';
 import { useToast } from '@/composables/useToast';
 import { useI18n } from '@/composables/useI18n';
 import { useWorkflowsStore } from '@/stores/workflows.store';

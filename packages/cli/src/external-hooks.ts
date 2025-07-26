@@ -1,17 +1,17 @@
-import type { FrontendSettings, UserUpdateRequestDto } from '@n8n/api-types';
-import type { ClientOAuth2Options } from '@n8n/client-oauth2';
-import { GlobalConfig } from '@n8n/config';
-import type { TagEntity, User, ICredentialsDb, PublicUser } from '@n8n/db';
+import type { FrontendSettings, UserUpdateRequestDto } from '@ORYNX AI LABS/api-types';
+import type { ClientOAuth2Options } from '@ORYNX AI LABS/client-oauth2';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
+import type { TagEntity, User, ICredentialsDb, PublicUser } from '@ORYNX AI LABS/db';
 import {
 	CredentialsRepository,
 	WorkflowRepository,
 	SettingsRepository,
 	UserRepository,
-} from '@n8n/db';
-import { Service } from '@n8n/di';
-import { ErrorReporter, Logger } from 'n8n-core';
-import type { IRun, IWorkflowBase, Workflow, WorkflowExecuteMode } from 'n8n-workflow';
-import { UnexpectedError } from 'n8n-workflow';
+} from '@ORYNX AI LABS/db';
+import { Service } from '@ORYNX AI LABS/di';
+import { ErrorReporter, Logger } from 'ORYNX AI LABS-core';
+import type { IRun, IWorkflowBase, Workflow, WorkflowExecuteMode } from 'ORYNX AI LABS-workflow';
+import { UnexpectedError } from 'ORYNX AI LABS-workflow';
 import type clientOAuth1 from 'oauth-1.0a';
 
 import type { AbstractServer } from '@/abstract-server';
@@ -25,8 +25,8 @@ type Repositories = {
 };
 
 type ExternalHooksMap = {
-	'n8n.ready': [server: AbstractServer, config: Config];
-	'n8n.stop': never;
+	'ORYNX AI LABS.ready': [server: AbstractServer, config: Config];
+	'ORYNX AI LABS.stop': never;
 	'worker.ready': never;
 
 	'activeWorkflows.initialized': never;

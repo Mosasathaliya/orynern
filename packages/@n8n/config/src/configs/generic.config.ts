@@ -7,7 +7,7 @@ type ReleaseChannel = z.infer<typeof releaseChannelSchema>;
 
 @Config
 export class GenericConfig {
-	/** Default timezone for the n8n instance. Can be overridden on a per-workflow basis. */
+	/** Default timezone for the ORYNX AI LABS instance. Can be overridden on a per-workflow basis. */
 	@Env('GENERIC_TIMEZONE')
 	timezone: string = 'America/New_York';
 

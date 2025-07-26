@@ -2,8 +2,8 @@
 import { useI18n } from '@/composables/useI18n';
 import { useProjectsStore } from '@/stores/projects.store';
 import { ProjectTypes } from '@/types/projects.types';
-import type { UserAction } from '@n8n/design-system/types';
-import { type PathItem } from '@n8n/design-system/components/N8nBreadcrumbs/Breadcrumbs.vue';
+import type { UserAction } from '@ORYNX AI LABS/design-system/types';
+import { type PathItem } from '@ORYNX AI LABS/design-system/components/N8nBreadcrumbs/Breadcrumbs.vue';
 import { computed, onBeforeUnmount, ref, watch } from 'vue';
 import { useFoldersStore } from '@/stores/folders.store';
 import type { FolderPathItem, FolderShortInfo } from '@/Interface';
@@ -171,7 +171,7 @@ onBeforeUnmount(() => {
 		:class="{ [$style.container]: true, [$style['dragging']]: isDragging }"
 		data-test-id="folder-breadcrumbs"
 	>
-		<n8n-breadcrumbs
+		<ORYNX AI LABS-breadcrumbs
 			v-if="visibleBreadcrumbsItems.length"
 			v-model:drag-active="isDragging"
 			:items="visibleBreadcrumbsItems"
@@ -195,7 +195,7 @@ onBeforeUnmount(() => {
 			<template #append>
 				<slot name="append"></slot>
 			</template>
-		</n8n-breadcrumbs>
+		</ORYNX AI LABS-breadcrumbs>
 		<!-- If there is no current folder, just show project badge -->
 		<div v-else-if="currentProject" :class="$style['home-project']">
 			<ProjectBreadcrumb
@@ -209,7 +209,7 @@ onBeforeUnmount(() => {
 		<div v-else>
 			<slot name="append"></slot>
 		</div>
-		<n8n-action-toggle
+		<ORYNX AI LABS-action-toggle
 			v-if="visibleBreadcrumbsItems && actions?.length"
 			:actions="actions"
 			:class="$style['action-toggle']"

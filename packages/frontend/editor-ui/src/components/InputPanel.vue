@@ -12,7 +12,7 @@ import { useWorkflowsStore } from '@/stores/workflows.store';
 import { useNDVStore } from '@/stores/ndv.store';
 import { waitingNodeTooltip } from '@/utils/executionUtils';
 import { uniqBy } from 'lodash-es';
-import { N8nIcon, N8nRadioButtons, N8nText, N8nTooltip } from '@n8n/design-system';
+import { N8nIcon, N8nRadioButtons, N8nText, N8nTooltip } from '@ORYNX AI LABS/design-system';
 import {
 	type INodeInputConfiguration,
 	type INodeOutputConfiguration,
@@ -20,7 +20,7 @@ import {
 	type NodeConnectionType,
 	NodeConnectionTypes,
 	NodeHelpers,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import { storeToRefs } from 'pinia';
 import { computed, ref, watch } from 'vue';
 import InputNodeSelect from './InputNodeSelect.vue';
@@ -454,7 +454,7 @@ function activatePane() {
 				<N8nTooltip v-if="!readOnly" :visible="showDraggableHint && showDraggableHintWithDelay">
 					<template #content>
 						<div
-							v-n8n-html="
+							v-ORYNX AI LABS-html="
 								i18n.baseText('dataMapping.dragFromPreviousHint', {
 									interpolate: { name: focusedMappableInput },
 								})
@@ -496,7 +496,7 @@ function activatePane() {
 				<N8nText tag="div">
 					{{ i18n.baseText('ndv.input.notConnected.message') }}
 					<a
-						href="https://docs.n8n.io/workflows/connections/"
+						href="https://docs.ORYNX AI LABS.io/workflows/connections/"
 						target="_blank"
 						@click="onConnectionHelpClick"
 					>
@@ -508,7 +508,7 @@ function activatePane() {
 
 		<template #node-waiting>
 			<N8nText :bold="true" color="text-dark" size="large">Waiting for input</N8nText>
-			<N8nText v-n8n-html="waitingMessage"></N8nText>
+			<N8nText v-ORYNX AI LABS-html="waitingMessage"></N8nText>
 		</template>
 
 		<template #no-output-data>

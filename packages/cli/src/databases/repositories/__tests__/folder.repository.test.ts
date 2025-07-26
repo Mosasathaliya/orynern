@@ -1,8 +1,8 @@
-import type { Project } from '@n8n/db';
-import type { User } from '@n8n/db';
-import type { Folder } from '@n8n/db';
-import { FolderRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
+import type { Project } from '@ORYNX AI LABS/db';
+import type { User } from '@ORYNX AI LABS/db';
+import type { Folder } from '@ORYNX AI LABS/db';
+import { FolderRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
 import { DateTime } from 'luxon';
 
 import { createFolder } from '@test-integration/db/folders';

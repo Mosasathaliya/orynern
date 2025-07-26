@@ -8,7 +8,7 @@ import { useUIStore } from '@/stores/ui.store';
 import { useI18n } from './useI18n';
 import { useExternalHooks } from './useExternalHooks';
 import { VIEWS } from '@/constants';
-import type { ApplicationError } from 'n8n-workflow';
+import type { ApplicationError } from 'ORYNX AI LABS-workflow';
 import { useStyles } from './useStyles';
 import { useSettingsStore } from '@/stores/settings.store';
 import { useNDVStore } from '@/stores/ndv.store';

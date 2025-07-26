@@ -1,5 +1,5 @@
-/* eslint-disable n8n-nodes-base/node-filename-against-convention */
-import { NodeConnectionTypes, type INodeTypeDescription } from 'n8n-workflow';
+/* eslint-disable ORYNX AI LABS-nodes-base/node-filename-against-convention */
+import { NodeConnectionTypes, type INodeTypeDescription } from 'ORYNX AI LABS-workflow';
 
 import * as contact from './contact';
 import * as customer from './customer';
@@ -9,7 +9,7 @@ import * as ticket from './ticket';
 export const versionDescription: INodeTypeDescription = {
 	displayName: 'SyncroMSP',
 	name: 'syncroMsp',
-	// eslint-disable-next-line n8n-nodes-base/node-class-description-icon-not-svg
+	// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-class-description-icon-not-svg
 	icon: 'file:syncromsp.png',
 	group: ['output'],
 	version: 1,

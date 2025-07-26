@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, useAttrs, useCssModule, watchEffect } from 'vue';
 
-import type { ButtonProps } from '@n8n/design-system/types/button';
+import type { ButtonProps } from '@ORYNX AI LABS/design-system/types/button';
 
 import N8nIcon from '../N8nIcon';
 import N8nSpinner from '../N8nSpinner';
@@ -26,7 +26,7 @@ const props = withDefaults(defineProps<ButtonProps>(), {
 
 watchEffect(() => {
 	if (props.element === 'a' && !props.href) {
-		console.error('n8n-button:href is required for link buttons');
+		console.error('ORYNX AI LABS-button:href is required for link buttons');
 	}
 });
 
@@ -80,7 +80,7 @@ const classes = computed(() => {
 @import './Button';
 
 .el-button {
-	@include n8n-button(true);
+	@include ORYNX AI LABS-button(true);
 
 	--button-padding-vertical: var(--spacing-2xs);
 	--button-padding-horizontal: var(--spacing-xs);
@@ -92,7 +92,7 @@ const classes = computed(() => {
 
 	&.btn--cancel,
 	&.el-color-dropdown__link-btn {
-		@include n8n-button-secondary;
+		@include ORYNX AI LABS-button-secondary;
 	}
 }
 </style>
@@ -103,7 +103,7 @@ const classes = computed(() => {
 @import '../../css/common/var';
 
 .button {
-	@include n8n-button;
+	@include ORYNX AI LABS-button;
 }
 
 $loading-overlay-background-color: rgba(255, 255, 255, 0);
@@ -113,23 +113,23 @@ $loading-overlay-background-color: rgba(255, 255, 255, 0);
  */
 
 .secondary {
-	@include n8n-button-secondary;
+	@include ORYNX AI LABS-button-secondary;
 }
 
 .tertiary {
-	@include n8n-button-secondary;
+	@include ORYNX AI LABS-button-secondary;
 }
 
 .success {
-	@include n8n-button-success;
+	@include ORYNX AI LABS-button-success;
 }
 
 .warning {
-	@include n8n-button-warning;
+	@include ORYNX AI LABS-button-warning;
 }
 
 .danger {
-	@include n8n-button-danger;
+	@include ORYNX AI LABS-button-danger;
 }
 
 /**

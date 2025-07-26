@@ -1,4 +1,4 @@
-import { BinaryDataService, FileNotFoundError } from 'n8n-core';
+import { BinaryDataService, FileNotFoundError } from 'ORYNX AI LABS-core';
 import fsp from 'node:fs/promises';
 import { Readable } from 'node:stream';
 
@@ -30,7 +30,7 @@ describe('GET /binary-data', () => {
 	const fileId = '599c5f84007-7d14-4b63-8f1e-d726098d0cc0';
 	const fsBinaryDataId = `filesystem:${fileId}`;
 	const s3BinaryDataId = `s3:${fileId}`;
-	const binaryFilePath = `/Users/john/.n8n/binaryData/${fileId}`;
+	const binaryFilePath = `/Users/john/.ORYNX AI LABS/binaryData/${fileId}`;
 	const mimeType = 'text/plain';
 	const fileName = 'test.txt';
 	const buffer = Buffer.from('content');

@@ -1,9 +1,9 @@
 <script setup lang="ts">
 import { ref, computed } from 'vue';
-import type { AnnotationVote, ExecutionSummary } from 'n8n-workflow';
+import type { AnnotationVote, ExecutionSummary } from 'ORYNX AI LABS-workflow';
 import { useExecutionsStore } from '@/stores/executions.store';
 import AnnotationTagsDropdown from '@/components/AnnotationTagsDropdown.ee.vue';
-import { createEventBus } from '@n8n/utils/event-bus';
+import { createEventBus } from '@ORYNX AI LABS/utils/event-bus';
 import VoteButtons from '@/components/executions/workflow/VoteButtons.vue';
 import { useToast } from '@/composables/useToast';
 import { useI18n } from '@/composables/useI18n';
@@ -152,7 +152,7 @@ const onTagsEditEsc = () => {
 						</el-tag>
 					</span>
 					<span :class="$style.addTagWrapper">
-						<n8n-button
+						<ORYNX AI LABS-button
 							:class="$style.addTag"
 							:label="`+ ` + i18n.baseText('executionAnnotationView.addTag')"
 							type="secondary"
@@ -167,9 +167,9 @@ const onTagsEditEsc = () => {
 		</div>
 		<div :class="$style.section">
 			<div :class="$style.heading">
-				<n8n-heading tag="h3" size="small" color="text-dark">
+				<ORYNX AI LABS-heading tag="h3" size="small" color="text-dark">
 					{{ i18n.baseText('generic.annotationData') }}
-				</n8n-heading>
+				</ORYNX AI LABS-heading>
 			</div>
 			<div
 				v-if="activeExecution?.customData && Object.keys(activeExecution?.customData).length > 0"
@@ -180,18 +180,18 @@ const onTagsEditEsc = () => {
 					:key="attr"
 					:class="$style.customDataEntry"
 				>
-					<n8n-text :class="$style.key" size="small" color="text-base">
+					<ORYNX AI LABS-text :class="$style.key" size="small" color="text-base">
 						{{ attr }}
-					</n8n-text>
-					<n8n-text :class="$style.value" size="small" color="text-base">
+					</ORYNX AI LABS-text>
+					<ORYNX AI LABS-text :class="$style.value" size="small" color="text-base">
 						{{ activeExecution?.customData[attr] }}
-					</n8n-text>
+					</ORYNX AI LABS-text>
 				</div>
 			</div>
 			<div v-else :class="$style.noResultsContainer" data-test-id="execution-annotation-data-empty">
-				<n8n-text color="text-base" size="small" align="center">
-					<span v-n8n-html="i18n.baseText('executionAnnotationView.data.notFound')" />
-				</n8n-text>
+				<ORYNX AI LABS-text color="text-base" size="small" align="center">
+					<span v-ORYNX AI LABS-html="i18n.baseText('executionAnnotationView.data.notFound')" />
+				</ORYNX AI LABS-text>
 			</div>
 		</div>
 	</div>

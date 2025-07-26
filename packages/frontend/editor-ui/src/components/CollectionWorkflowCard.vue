@@ -6,15 +6,15 @@ defineProps<{
 </script>
 
 <template>
-	<n8n-card :class="$style.card" v-bind="$attrs">
+	<ORYNX AI LABS-card :class="$style.card" v-bind="$attrs">
 		<template v-if="!loading && title" #header>
 			<span :class="$style.title" v-text="title" />
 		</template>
-		<n8n-loading :loading="loading" :rows="3" variant="p" />
+		<ORYNX AI LABS-loading :loading="loading" :rows="3" variant="p" />
 		<template v-if="!loading" #footer>
 			<slot name="footer" />
 		</template>
-	</n8n-card>
+	</ORYNX AI LABS-card>
 </template>
 
 <style lang="scss" module>

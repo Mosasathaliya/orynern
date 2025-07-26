@@ -1,11 +1,11 @@
-import { getRoleScopes } from '@n8n/permissions';
+import { getRoleScopes } from '@ORYNX AI LABS/permissions';
 import type {
 	GlobalRole,
 	ProjectRole,
 	CredentialSharingRole,
 	WorkflowSharingRole,
 	Scope,
-} from '@n8n/permissions';
+} from '@ORYNX AI LABS/permissions';
 
 import { createMember } from './shared/db/users';
 import type { SuperAgentTest } from './shared/types';

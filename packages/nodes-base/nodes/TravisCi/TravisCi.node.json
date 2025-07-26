@@ -1,24 +1,24 @@
 {
-	"node": "n8n-nodes-base.travisCi",
+	"node": "ORYNX AI LABS-nodes-base.travisCi",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Development"],
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/credentials/travisCi/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/credentials/travisCi/"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.travisci/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/app-nodes/ORYNX AI LABS-nodes-base.travisci/"
 			}
 		],
 		"generic": [
 			{
 				"label": "How to set up a no-code CI/CD pipeline with GitHub and TravisCI",
 				"icon": "🎡",
-				"url": "https://n8n.io/blog/how-to-set-up-a-ci-cd-pipeline-with-no-code/"
+				"url": "https://ORYNX AI LABS.io/blog/how-to-set-up-a-ci-cd-pipeline-with-no-code/"
 			}
 		]
 	}

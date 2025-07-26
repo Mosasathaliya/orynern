@@ -270,7 +270,7 @@ exports[`CodeDiff > renders code diff correctly 1`] = `
     <div
       class="actions"
     >
-      <n8n-button-stub
+      <ORYNX AI LABS-button-stub
         data-test-id="replace-code-button"
         disabled="false"
         icon="refresh"
@@ -533,7 +533,7 @@ exports[`CodeDiff > renders error state correctly 1`] = `
       class="actions"
     >
       <div>
-        <n8n-icon-stub
+        <ORYNX AI LABS-icon-stub
           class="mr-5xs"
           color="danger"
           icon="exclamation-triangle"
@@ -799,13 +799,13 @@ exports[`CodeDiff > renders replaced code diff correctly 1`] = `
       class="actions"
     >
       <div>
-        <n8n-button-stub
+        <ORYNX AI LABS-button-stub
           data-test-id="undo-replace-button"
           icon="undo"
           size="mini"
           type="secondary"
         />
-        <n8n-icon-stub
+        <ORYNX AI LABS-icon-stub
           class="ml-xs"
           color="success"
           icon="check"
@@ -1071,7 +1071,7 @@ exports[`CodeDiff > renders replacing code diff correctly 1`] = `
     <div
       class="actions"
     >
-      <n8n-button-stub
+      <ORYNX AI LABS-button-stub
         data-test-id="replace-code-button"
         disabled="false"
         icon="refresh"

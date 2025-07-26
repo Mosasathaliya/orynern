@@ -1,6 +1,6 @@
 <script lang="ts" setup>
 import { computed, ref } from 'vue';
-import { createEventBus } from '@n8n/utils/event-bus';
+import { createEventBus } from '@ORYNX AI LABS/utils/event-bus';
 import { useI18n } from '@/composables/useI18n';
 import { hasPermission } from '@/utils/rbac/permissions';
 import { useToast } from '@/composables/useToast';
@@ -109,17 +109,17 @@ async function pullWorkfolder() {
 			data-test-id="main-sidebar-source-control-connected"
 		>
 			<span :class="$style.branchName">
-				<n8n-icon icon="code-branch" />
+				<ORYNX AI LABS-icon icon="code-branch" />
 				{{ currentBranch }}
 			</span>
 			<div :class="{ 'pt-xs': !isCollapsed }">
-				<n8n-tooltip :disabled="!isCollapsed" :show-after="tooltipOpenDelay" placement="right">
+				<ORYNX AI LABS-tooltip :disabled="!isCollapsed" :show-after="tooltipOpenDelay" placement="right">
 					<template #content>
 						<div>
 							{{ i18n.baseText('settings.sourceControl.button.pull') }}
 						</div>
 					</template>
-					<n8n-button
+					<ORYNX AI LABS-button
 						:class="{
 							'mr-2xs': !isCollapsed,
 							'mb-2xs': isCollapsed && !sourceControlStore.preferences.branchReadOnly,
@@ -131,8 +131,8 @@ async function pullWorkfolder() {
 						:label="isCollapsed ? '' : i18n.baseText('settings.sourceControl.button.pull')"
 						@click="pullWorkfolder"
 					/>
-				</n8n-tooltip>
-				<n8n-tooltip
+				</ORYNX AI LABS-tooltip>
+				<ORYNX AI LABS-tooltip
 					v-if="!sourceControlStore.preferences.branchReadOnly"
 					:disabled="!isCollapsed"
 					:show-after="tooltipOpenDelay"
@@ -143,7 +143,7 @@ async function pullWorkfolder() {
 							{{ i18n.baseText('settings.sourceControl.button.push') }}
 						</div>
 					</template>
-					<n8n-button
+					<ORYNX AI LABS-button
 						:square="isCollapsed"
 						:label="isCollapsed ? '' : i18n.baseText('settings.sourceControl.button.push')"
 						icon="arrow-up"
@@ -151,7 +151,7 @@ async function pullWorkfolder() {
 						size="mini"
 						@click="pushWorkfolder"
 					/>
-				</n8n-tooltip>
+				</ORYNX AI LABS-tooltip>
 			</div>
 		</div>
 	</div>

@@ -16,15 +16,15 @@
 			}
 		},
 		{
-			"name": "Attach to running n8n",
+			"name": "Attach to running ORYNX AI LABS",
 			"processId": "${command:PickProcess}",
 			"request": "attach",
 			"skipFiles": ["<node_internals>/**"],
 			"type": "node"
 		},
 		{
-			"name": "Launch n8n with debug",
-			"program": "${workspaceFolder}/packages/cli/bin/n8n",
+			"name": "Launch ORYNX AI LABS with debug",
+			"program": "${workspaceFolder}/packages/cli/bin/ORYNX AI LABS",
 			"cwd": "${workspaceFolder}/packages/cli/bin",
 			// "args": ["start", "--tunnel"],
 			"request": "launch",
@@ -37,7 +37,7 @@
 			"killBehavior": "polite"
 		},
 		{
-			"name": "Launch n8n CLI dev with debug",
+			"name": "Launch ORYNX AI LABS CLI dev with debug",
 			"runtimeExecutable": "pnpm",
 			"cwd": "${workspaceFolder}/packages/cli",
 			"runtimeArgs": ["run", "buildAndDev", "--", "--inspect-brk"],
@@ -69,15 +69,15 @@
 	/**
 		How this works:
 
-		This file gives VS Code the ability to start and debug n8n.
+		This file gives VS Code the ability to start and debug ORYNX AI LABS.
 		The editor is not debuggable from here.
 
-		The "Run and Debug" tab of your editor should display the "Launch n8n with debug" option.
-		This should start n8n and open a debug console. You can add breakpoints to
+		The "Run and Debug" tab of your editor should display the "Launch ORYNX AI LABS with debug" option.
+		This should start ORYNX AI LABS and open a debug console. You can add breakpoints to
 		Parts of the code residing inside `cli`, `core`, `workflow` and `nodes-base` packages
 
-		You can also choose to "Attach to running n8n". This is useful if you
-		have n8n running in another terminal window and want to debug it.
+		You can also choose to "Attach to running ORYNX AI LABS". This is useful if you
+		have ORYNX AI LABS running in another terminal window and want to debug it.
 		Once you click to Debug, VS Code will prompt you to select a process to attach to.
 	*/
 }

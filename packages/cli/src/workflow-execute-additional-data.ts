@@ -2,12 +2,12 @@
 /* eslint-disable @typescript-eslint/no-use-before-define */
 /* eslint-disable @typescript-eslint/no-unsafe-member-access */
 /* eslint-disable @typescript-eslint/no-unsafe-assignment */
-import type { PushMessage, PushType } from '@n8n/api-types';
-import { GlobalConfig } from '@n8n/config';
-import { ExecutionRepository, WorkflowRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
-import { Logger, WorkflowExecute } from 'n8n-core';
-import { UnexpectedError, Workflow } from 'n8n-workflow';
+import type { PushMessage, PushType } from '@ORYNX AI LABS/api-types';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
+import { ExecutionRepository, WorkflowRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
+import { Logger, WorkflowExecute } from 'ORYNX AI LABS-core';
+import { UnexpectedError, Workflow } from 'ORYNX AI LABS-workflow';
 import type {
 	IDataObject,
 	IExecuteData,
@@ -29,7 +29,7 @@ import type {
 	EnvProviderState,
 	ExecuteWorkflowData,
 	RelatedExecution,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import { ActiveExecutions } from '@/active-executions';
 import { CredentialsHelper } from '@/credentials-helper';

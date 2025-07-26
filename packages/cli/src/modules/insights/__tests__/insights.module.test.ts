@@ -1,5 +1,5 @@
-import { InstanceSettings } from 'n8n-core';
-import type { Logger } from 'n8n-core';
+import { InstanceSettings } from 'ORYNX AI LABS-core';
+import type { Logger } from 'ORYNX AI LABS-core';
 
 import { mockInstance, mockLogger } from '@test/mocking';
 

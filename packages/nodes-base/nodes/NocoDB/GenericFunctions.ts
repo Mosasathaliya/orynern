@@ -9,8 +9,8 @@ import type {
 	IPairedItemData,
 	IPollFunctions,
 	IRequestOptions,
-} from 'n8n-workflow';
-import { jsonParse, NodeOperationError } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { jsonParse, NodeOperationError } from 'ORYNX AI LABS-workflow';
 
 interface IAttachment {
 	url: string;

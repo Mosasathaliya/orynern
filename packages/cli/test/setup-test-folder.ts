@@ -4,16 +4,16 @@ import { join } from 'path';
 
 process.env.N8N_ENCRYPTION_KEY = 'test_key';
 
-const baseDir = join(tmpdir(), 'n8n-tests/');
+const baseDir = join(tmpdir(), 'ORYNX AI LABS-tests/');
 mkdirSync(baseDir, { recursive: true });
 
 const testDir = mkdtempSync(baseDir);
-mkdirSync(join(testDir, '.n8n'));
+mkdirSync(join(testDir, '.ORYNX AI LABS'));
 process.env.N8N_USER_FOLDER = testDir;
 process.env.N8N_ENFORCE_SETTINGS_FILE_PERMISSIONS = 'false';
 
 writeFileSync(
-	join(testDir, '.n8n/config'),
+	join(testDir, '.ORYNX AI LABS/config'),
 	JSON.stringify({ encryptionKey: 'test_key', instanceId: '123' }),
 	{
 		encoding: 'utf-8',

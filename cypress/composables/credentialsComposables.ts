@@ -55,7 +55,7 @@ export function getCredentialConnectionParameterInputs() {
 
 export function getConnectionParameter(fieldName: string) {
 	return getCredentialConnectionParameterInputs().find(
-		`:contains('${fieldName}') .n8n-input input`,
+		`:contains('${fieldName}') .ORYNX AI LABS-input input`,
 	);
 }
 

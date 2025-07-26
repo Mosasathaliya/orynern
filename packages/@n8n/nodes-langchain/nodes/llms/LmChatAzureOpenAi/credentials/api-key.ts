@@ -1,4 +1,4 @@
-import { NodeOperationError, OperationalError, type ISupplyDataFunctions } from 'n8n-workflow';
+import { NodeOperationError, OperationalError, type ISupplyDataFunctions } from 'ORYNX AI LABS-workflow';
 
 import type { AzureOpenAIApiKeyModelConfig } from '../types';
 

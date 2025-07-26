@@ -9,7 +9,7 @@ const i18 = useI18n();
 		{{ i18.baseText('nodeView.toSeeTheLatestStatus') }}.
 		<br />
 		<a
-			href="https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.wait/"
+			href="https://docs.ORYNX AI LABS.io/integrations/builtin/core-nodes/ORYNX AI LABS-nodes-base.wait/"
 			target="_blank"
 		>
 			{{ i18.baseText('nodeView.moreInfo') }}

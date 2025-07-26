@@ -1,4 +1,4 @@
-import type { GlobalConfig } from '@n8n/config';
+import type { GlobalConfig } from '@ORYNX AI LABS/config';
 import { mock } from 'jest-mock-extended';
 
 import type { UrlService } from '@/services/url.service';
@@ -67,7 +67,7 @@ describe('UserManagementMailer', () => {
 		);
 
 		beforeEach(() => {
-			urlService.getInstanceBaseUrl.mockReturnValue('https://n8n.url');
+			urlService.getInstanceBaseUrl.mockReturnValue('https://ORYNX AI LABS.url');
 		});
 
 		it('should setup email transport', async () => {
@@ -81,7 +81,7 @@ describe('UserManagementMailer', () => {
 			expect(nodeMailer.sendMail).toHaveBeenCalledWith({
 				body: expect.stringContaining(`href="${inviteEmailData.inviteAcceptUrl}"`),
 				emailRecipients: email,
-				subject: 'You have been invited to n8n',
+				subject: 'You have been invited to ORYNX AI LABS',
 			});
 		});
 
@@ -91,7 +91,7 @@ describe('UserManagementMailer', () => {
 			expect(nodeMailer.sendMail).toHaveBeenCalledWith({
 				body: expect.stringContaining(`href="${passwordResetData.passwordResetUrl}"`),
 				emailRecipients: email,
-				subject: 'n8n password reset',
+				subject: 'ORYNX AI LABS password reset',
 			});
 		});
 	});

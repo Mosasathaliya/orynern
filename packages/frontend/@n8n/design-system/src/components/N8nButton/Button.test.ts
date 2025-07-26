@@ -5,7 +5,7 @@ import N8nButton from './Button.vue';
 const slots = {
 	default: 'Button',
 };
-const stubs = ['n8n-spinner', 'n8n-icon'];
+const stubs = ['ORYNX AI LABS-spinner', 'ORYNX AI LABS-icon'];
 
 describe('components', () => {
 	describe('N8nButton', () => {

@@ -1,5 +1,5 @@
-import type { SourceControlledFile } from '@n8n/api-types';
-import type { Variables, Project, TagEntity, User, WorkflowTagMapping } from '@n8n/db';
+import type { SourceControlledFile } from '@ORYNX AI LABS/api-types';
+import type { Variables, Project, TagEntity, User, WorkflowTagMapping } from '@ORYNX AI LABS/db';
 import {
 	SharedCredentials,
 	CredentialsRepository,
@@ -12,13 +12,13 @@ import {
 	SharedWorkflowRepository,
 	WorkflowRepository,
 	UserRepository,
-} from '@n8n/db';
-import { Service } from '@n8n/di';
-// eslint-disable-next-line n8n-local-rules/misplaced-n8n-typeorm-import
-import { In } from '@n8n/typeorm';
+} from '@ORYNX AI LABS/db';
+import { Service } from '@ORYNX AI LABS/di';
+// eslint-disable-next-line ORYNX AI LABS-local-rules/misplaced-ORYNX AI LABS-typeorm-import
+import { In } from '@ORYNX AI LABS/typeorm';
 import glob from 'fast-glob';
-import { Credentials, ErrorReporter, InstanceSettings, Logger } from 'n8n-core';
-import { jsonParse, ensureError, UserError, UnexpectedError } from 'n8n-workflow';
+import { Credentials, ErrorReporter, InstanceSettings, Logger } from 'ORYNX AI LABS-core';
+import { jsonParse, ensureError, UserError, UnexpectedError } from 'ORYNX AI LABS-workflow';
 import { readFile as fsReadFile } from 'node:fs/promises';
 import path from 'path';
 
@@ -73,7 +73,7 @@ export class SourceControlImportService {
 		private readonly folderRepository: FolderRepository,
 		instanceSettings: InstanceSettings,
 	) {
-		this.gitFolder = path.join(instanceSettings.n8nFolder, SOURCE_CONTROL_GIT_FOLDER);
+		this.gitFolder = path.join(instanceSettings.ORYNX AI LABSFolder, SOURCE_CONTROL_GIT_FOLDER);
 		this.workflowExportFolder = path.join(this.gitFolder, SOURCE_CONTROL_WORKFLOW_EXPORT_FOLDER);
 		this.credentialExportFolder = path.join(
 			this.gitFolder,

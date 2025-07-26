@@ -1,8 +1,8 @@
 <script lang="ts" setup>
 import type { IUpdateInformation } from '@/Interface';
 
-import type { INodeParameters, INodeProperties, NodeParameterValueType } from 'n8n-workflow';
-import { deepCopy, isINodePropertyCollectionList } from 'n8n-workflow';
+import type { INodeParameters, INodeProperties, NodeParameterValueType } from 'ORYNX AI LABS-workflow';
+import { deepCopy, isINodePropertyCollectionList } from 'ORYNX AI LABS-workflow';
 
 import { get } from 'lodash-es';
 
@@ -15,7 +15,7 @@ import {
 	N8nInputLabel,
 	N8nText,
 	N8nButton,
-} from '@n8n/design-system';
+} from '@ORYNX AI LABS/design-system';
 import ParameterInputList from './ParameterInputList.vue';
 import Draggable from 'vuedraggable';
 import { useWorkflowsStore } from '@/stores/workflows.store';

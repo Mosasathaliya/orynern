@@ -1,5 +1,5 @@
-import type { LdapConfig } from '@n8n/constants';
-import type { RunningMode } from '@n8n/db';
+import type { LdapConfig } from '@ORYNX AI LABS/constants';
+import type { RunningMode } from '@ORYNX AI LABS/db';
 
 import type { AuthenticatedRequest } from '@/requests';
 

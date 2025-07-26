@@ -1,6 +1,6 @@
 import { DateTime } from 'luxon';
-import type { JsonObject, JsonValue } from 'n8n-workflow';
-import { EventMessageTypeNames } from 'n8n-workflow';
+import type { JsonObject, JsonValue } from 'ORYNX AI LABS-workflow';
+import { EventMessageTypeNames } from 'ORYNX AI LABS-workflow';
 
 export interface EventMessageConfirmSource extends JsonObject {
 	id: string;

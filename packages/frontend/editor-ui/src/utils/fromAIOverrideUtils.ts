@@ -3,7 +3,7 @@ import {
 	FROM_AI_AUTO_GENERATED_MARKER,
 	type NodeParameterValueType,
 	type NodePropertyTypes,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import { i18n } from '@/plugins/i18n';
 import type { INodeUi } from '@/Interface';
 import { useNodeTypesStore } from '@/stores/nodeTypes.store';
@@ -47,10 +47,10 @@ function sanitizeFromAiParameterName(s: string) {
 
 // nodeName | [nodeName, highestUnsupportedVersion]
 const NODE_DENYLIST = [
-	'@n8n/n8n-nodes-langchain.toolCode',
-	'@n8n/n8n-nodes-langchain.toolHttpRequest',
-	'@n8n/n8n-nodes-langchain.mcpClientTool',
-	['@n8n/n8n-nodes-langchain.toolWorkflow', 1.2],
+	'@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.toolCode',
+	'@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.toolHttpRequest',
+	'@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.mcpClientTool',
+	['@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.toolWorkflow', 1.2],
 ] as const;
 
 const PATH_DENYLIST = [

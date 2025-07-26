@@ -1,5 +1,5 @@
-import type { ImapSimple, ImapSimpleOptions, Message, MessagePart } from '@n8n/imap';
-import { connect as imapConnect } from '@n8n/imap';
+import type { ImapSimple, ImapSimpleOptions, Message, MessagePart } from '@ORYNX AI LABS/imap';
+import { connect as imapConnect } from '@ORYNX AI LABS/imap';
 import isEmpty from 'lodash/isEmpty';
 import type {
 	ITriggerFunctions,
@@ -13,8 +13,8 @@ import type {
 	INodeTypeDescription,
 	ITriggerResponse,
 	JsonObject,
-} from 'n8n-workflow';
-import { NodeConnectionTypes, NodeOperationError, TriggerCloseError } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { NodeConnectionTypes, NodeOperationError, TriggerCloseError } from 'ORYNX AI LABS-workflow';
 import rfc2047 from 'rfc2047';
 
 import type { ICredentialsDataImap } from '@credentials/Imap.credentials';
@@ -320,7 +320,7 @@ export class EmailReadImapV2 implements INodeType {
 							((attachmentPart.disposition as IDataObject)?.params as IDataObject)
 								?.filename as string,
 						);
-						// Return it in the format n8n expects
+						// Return it in the format ORYNX AI LABS expects
 						return await this.helpers.prepareBinaryData(partData.buffer, fileName);
 					});
 
@@ -391,7 +391,7 @@ export class EmailReadImapV2 implements INodeType {
 							this.logger.error('Email Read Imap node encountered an error fetching new emails', {
 								error: error as Error,
 							});
-							// Wait with resolving till the returnedPromise got resolved, else n8n will be unhappy
+							// Wait with resolving till the returnedPromise got resolved, else ORYNX AI LABS will be unhappy
 							// if it receives an error before the workflow got activated
 							await returnedPromise.promise.then(() => {
 								this.emitError(error as Error);

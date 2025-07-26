@@ -4,7 +4,7 @@ import type { ICredentialsResponse, IRestApiContext } from '@/Interface';
 import type { AskAiRequest, ChatRequest, ReplaceCodeRequest } from '@/types/assistant.types';
 import { makeRestApiRequest, streamRequest } from '@/utils/apiUtils';
 import { getObjectSizeInKB } from '@/utils/objectUtils';
-import type { IDataObject } from 'n8n-workflow';
+import type { IDataObject } from 'ORYNX AI LABS-workflow';
 
 export function chatWithBuilder(
 	ctx: IRestApiContext,

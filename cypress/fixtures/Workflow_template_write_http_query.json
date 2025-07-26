@@ -11,7 +11,7 @@
             "nodes": [
                 {
                     "name": "Webhook",
-                    "type": "n8n-nodes-base.webhook",
+                    "type": "ORYNX AI LABS-nodes-base.webhook",
                     "position": [
                         700,
                         350
@@ -25,7 +25,7 @@
                 },
                 {
                     "name": "Edit Image",
-                    "type": "n8n-nodes-base.editImage",
+                    "type": "ORYNX AI LABS-nodes-base.editImage",
                     "position": [
                         1100,
                         350
@@ -42,7 +42,7 @@
                 },
                 {
                     "name": "Read File URL",
-                    "type": "n8n-nodes-base.httpRequest",
+                    "type": "ORYNX AI LABS-nodes-base.httpRequest",
                     "position": [
                         900,
                         350
@@ -83,13 +83,13 @@
         "workflowInfo": {
             "nodeCount": 3,
             "nodeTypes": {
-                "n8n-nodes-base.webhook": {
+                "ORYNX AI LABS-nodes-base.webhook": {
                     "count": 1
                 },
-                "n8n-nodes-base.editImage": {
+                "ORYNX AI LABS-nodes-base.editImage": {
                     "count": 1
                 },
-                "n8n-nodes-base.httpRequest": {
+                "ORYNX AI LABS-nodes-base.httpRequest": {
                     "count": 1
                 }
             }
@@ -101,7 +101,7 @@
             {
                 "id": 9,
                 "icon": "fa:image",
-                "name": "n8n-nodes-base.editImage",
+                "name": "ORYNX AI LABS-nodes-base.editImage",
                 "defaults": {
                     "name": "Edit Image",
                     "color": "#553399"
@@ -126,7 +126,7 @@
             {
                 "id": 19,
                 "icon": "file:httprequest.svg",
-                "name": "n8n-nodes-base.httpRequest",
+                "name": "ORYNX AI LABS-nodes-base.httpRequest",
                 "defaults": {
                     "name": "HTTP Request",
                     "color": "#0004F5"
@@ -151,7 +151,7 @@
             {
                 "id": 47,
                 "icon": "file:webhook.svg",
-                "name": "n8n-nodes-base.webhook",
+                "name": "ORYNX AI LABS-nodes-base.webhook",
                 "defaults": {
                     "name": "Webhook"
                 },

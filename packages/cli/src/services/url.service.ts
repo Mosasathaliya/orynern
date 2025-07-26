@@ -1,11 +1,11 @@
-import { GlobalConfig } from '@n8n/config';
-import { Service } from '@n8n/di';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
+import { Service } from '@ORYNX AI LABS/di';
 
 import config from '@/config';
 
 @Service()
 export class UrlService {
-	/** Returns the base URL n8n is reachable from */
+	/** Returns the base URL ORYNX AI LABS is reachable from */
 	readonly baseUrl: string;
 
 	constructor(private readonly globalConfig: GlobalConfig) {
@@ -21,11 +21,11 @@ export class UrlService {
 		return urlBaseWebhook;
 	}
 
-	/** Return the n8n instance base URL without trailing slash */
+	/** Return the ORYNX AI LABS instance base URL without trailing slash */
 	getInstanceBaseUrl(): string {
-		const n8nBaseUrl = this.trimQuotes(config.getEnv('editorBaseUrl')) || this.getWebhookBaseUrl();
+		const ORYNX AI LABSBaseUrl = this.trimQuotes(config.getEnv('editorBaseUrl')) || this.getWebhookBaseUrl();
 
-		return n8nBaseUrl.endsWith('/') ? n8nBaseUrl.slice(0, n8nBaseUrl.length - 1) : n8nBaseUrl;
+		return ORYNX AI LABSBaseUrl.endsWith('/') ? ORYNX AI LABSBaseUrl.slice(0, ORYNX AI LABSBaseUrl.length - 1) : ORYNX AI LABSBaseUrl;
 	}
 
 	private generateBaseUrl(): string {

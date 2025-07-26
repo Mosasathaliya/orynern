@@ -1,4 +1,4 @@
-import type { ILoadOptionsFunctions, INodeListSearchResult } from 'n8n-workflow';
+import type { ILoadOptionsFunctions, INodeListSearchResult } from 'ORYNX AI LABS-workflow';
 
 import { googleApiRequest } from './GenericFunctions';
 

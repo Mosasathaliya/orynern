@@ -11,7 +11,7 @@ defineProps<{
 
 <template>
 	<div>
-		<span v-n8n-html="errorMessage" data-test-id="sanitized-error-message"></span>
+		<span v-ORYNX AI LABS-html="errorMessage" data-test-id="sanitized-error-message"></span>
 		<br />
 		<a data-action="openNodeDetail" :data-action-parameter-node="nodeName">{{
 			i18n.baseText('node.executionError.openNode')

@@ -19,7 +19,7 @@ const Template: StoryFn = (args, { argTypes }) => ({
 
 export const Default = Template.bind({});
 Default.args = {
-	message: 'Searching n8n documentation for the best possible answer...',
+	message: 'Searching ORYNX AI LABS documentation for the best possible answer...',
 };
 
 export const NarrowContainer = Template.bind({});

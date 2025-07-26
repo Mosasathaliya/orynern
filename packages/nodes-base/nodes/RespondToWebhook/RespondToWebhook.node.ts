@@ -9,7 +9,7 @@ import type {
 	INodeProperties,
 	INodeType,
 	INodeTypeDescription,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import {
 	jsonParse,
 	BINARY_ENCODING,
@@ -19,7 +19,7 @@ import {
 	FORM_TRIGGER_NODE_TYPE,
 	CHAT_TRIGGER_NODE_TYPE,
 	WAIT_NODE_TYPE,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import type { Readable } from 'stream';
 
 import { configuredOutputs } from './utils';
@@ -102,7 +102,7 @@ export class RespondToWebhook implements INodeType {
 		properties: [
 			{
 				displayName:
-					'Verify that the "Webhook" node\'s "Respond" parameter is set to "Using Respond to Webhook Node". <a href="https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.respondtowebhook/" target="_blank">More details',
+					'Verify that the "Webhook" node\'s "Respond" parameter is set to "Using Respond to Webhook Node". <a href="https://docs.ORYNX AI LABS.io/integrations/builtin/core-nodes/ORYNX AI LABS-nodes-base.respondtowebhook/" target="_blank">More details',
 				name: 'generalNotice',
 				type: 'notice',
 				default: '',
@@ -150,7 +150,7 @@ export class RespondToWebhook implements INodeType {
 					},
 				},
 				default: '',
-				placeholder: 'e.g. http://www.n8n.io',
+				placeholder: 'e.g. http://www.ORYNX AI LABS.io',
 				description: 'The URL to redirect to',
 				validateType: 'url',
 			},

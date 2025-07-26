@@ -11,7 +11,7 @@ import {
 	type IWebhookResponseData,
 	type IBinaryKeyData,
 	NodeConnectionTypes,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import { downloadFile, getChannelInfo, getUserInfo } from './SlackTriggerHelpers';
 import { slackApiRequestAllItems } from './V2/GenericFunctions';
@@ -53,7 +53,7 @@ export class SlackTrigger implements INodeType {
 			},
 			{
 				displayName:
-					'Set up a webhook in your Slack app to enable this node. <a href="https://docs.n8n.io/integrations/builtin/trigger-nodes/n8n-nodes-base.slacktrigger/#configure-a-webhook-in-slack" target="_blank">More info</a>',
+					'Set up a webhook in your Slack app to enable this node. <a href="https://docs.ORYNX AI LABS.io/integrations/builtin/trigger-nodes/ORYNX AI LABS-nodes-base.slacktrigger/#configure-a-webhook-in-slack" target="_blank">More info</a>',
 				name: 'notice',
 				type: 'notice',
 				default: '',
@@ -228,7 +228,7 @@ export class SlackTrigger implements INodeType {
 						},
 						default: [],
 						description:
-							'A comma-separated string of encoded user IDs. Choose from the list, or specify IDs using an <a href="https://docs.n8n.io/code/expressions/">expression</a>.',
+							'A comma-separated string of encoded user IDs. Choose from the list, or specify IDs using an <a href="https://docs.ORYNX AI LABS.io/code/expressions/">expression</a>.',
 					},
 				],
 			},

@@ -7,7 +7,7 @@ import type {
 	INodeExecutionData,
 	IWebhookFunctions,
 	NodeTypeAndVersion,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import { Form } from '../Form.node';
 
@@ -42,7 +42,7 @@ describe('Form Node', () => {
 		it('should put execution to wait if operation is not completion', async () => {
 			mockExecuteFunctions.getNodeParameter.mockReturnValue('page');
 			mockExecuteFunctions.getParentNodes.mockReturnValue([
-				mock<NodeTypeAndVersion>({ type: 'n8n-nodes-base.formTrigger' }),
+				mock<NodeTypeAndVersion>({ type: 'ORYNX AI LABS-nodes-base.formTrigger' }),
 			]);
 			mockExecuteFunctions.getChildNodes.mockReturnValue([]);
 			mockExecuteFunctions.getNode.mockReturnValue(mock<INode>());
@@ -55,10 +55,10 @@ describe('Form Node', () => {
 		it('should throw an error if completion is not the last Form node', async () => {
 			mockExecuteFunctions.getNodeParameter.mockReturnValue('completion');
 			mockExecuteFunctions.getParentNodes.mockReturnValue([
-				mock<NodeTypeAndVersion>({ type: 'n8n-nodes-base.formTrigger' }),
+				mock<NodeTypeAndVersion>({ type: 'ORYNX AI LABS-nodes-base.formTrigger' }),
 			]);
 			mockExecuteFunctions.getChildNodes.mockReturnValue([
-				mock<NodeTypeAndVersion>({ type: 'n8n-nodes-base.form' }),
+				mock<NodeTypeAndVersion>({ type: 'ORYNX AI LABS-nodes-base.form' }),
 			]);
 			mockExecuteFunctions.getNode.mockReturnValue(mock<INode>());
 
@@ -71,7 +71,7 @@ describe('Form Node', () => {
 			const inputData: INodeExecutionData[] = [{ json: { test: 'data' } }];
 			mockExecuteFunctions.getNodeParameter.mockReturnValue('completion');
 			mockExecuteFunctions.getParentNodes.mockReturnValue([
-				mock<NodeTypeAndVersion>({ type: 'n8n-nodes-base.formTrigger' }),
+				mock<NodeTypeAndVersion>({ type: 'ORYNX AI LABS-nodes-base.formTrigger' }),
 			]);
 			mockExecuteFunctions.getChildNodes.mockReturnValue([]);
 			mockExecuteFunctions.getInputData.mockReturnValue(inputData);
@@ -99,7 +99,7 @@ describe('Form Node', () => {
 			mockWebhookFunctions.getRequestObject.mockReturnValue({ method: 'GET' } as Request);
 			mockWebhookFunctions.getParentNodes.mockReturnValue([
 				{
-					type: 'n8n-nodes-base.formTrigger',
+					type: 'ORYNX AI LABS-nodes-base.formTrigger',
 					name: 'Form Trigger',
 					typeVersion: 2.1,
 					disabled: false,
@@ -164,7 +164,7 @@ describe('Form Node', () => {
 				],
 				formSubmittedText: 'Your response has been recorded',
 				formTitle: 'Form Title',
-				n8nWebsiteLink: 'https://n8n.io/?utm_source=n8n-internal&utm_medium=form-trigger',
+				ORYNX AI LABSWebsiteLink: 'https://ORYNX AI LABS.io/?utm_source=ORYNX AI LABS-internal&utm_medium=form-trigger',
 				testRun: true,
 				useResponseData: true,
 				formSubmittedHeader: undefined,
@@ -175,7 +175,7 @@ describe('Form Node', () => {
 			mockWebhookFunctions.getRequestObject.mockReturnValue({ method: 'POST' } as Request);
 			mockWebhookFunctions.getParentNodes.mockReturnValue([
 				{
-					type: 'n8n-nodes-base.formTrigger',
+					type: 'ORYNX AI LABS-nodes-base.formTrigger',
 					name: 'Form Trigger',
 					typeVersion: 2.1,
 					disabled: false,
@@ -281,7 +281,7 @@ describe('Form Node', () => {
 				});
 				mockWebhookFunctions.getParentNodes.mockReturnValue([
 					{
-						type: 'n8n-nodes-base.formTrigger',
+						type: 'ORYNX AI LABS-nodes-base.formTrigger',
 						name: 'Form Trigger',
 						typeVersion: 2.1,
 						disabled: false,
@@ -318,7 +318,7 @@ describe('Form Node', () => {
 			mockWebhookFunctions.getRequestObject.mockReturnValue({ method: 'GET' } as Request);
 			mockWebhookFunctions.getParentNodes.mockReturnValue([
 				{
-					type: 'n8n-nodes-base.formTrigger',
+					type: 'ORYNX AI LABS-nodes-base.formTrigger',
 					name: 'Form Trigger',
 					typeVersion: 2.1,
 					disabled: false,
@@ -365,7 +365,7 @@ describe('Form Node', () => {
 			});
 			mockWebhookFunctions.getParentNodes.mockReturnValue([
 				{
-					type: 'n8n-nodes-base.formTrigger',
+					type: 'ORYNX AI LABS-nodes-base.formTrigger',
 					name: 'Form Trigger',
 					typeVersion: 2.1,
 					disabled: false,
@@ -401,14 +401,14 @@ describe('Form Node', () => {
 				if (paramName === 'respondWith') return 'text';
 				if (paramName === 'completionTitle') return 'Test Title';
 				if (paramName === 'completionMessage') return 'Test Message';
-				if (paramName === 'redirectUrl') return 'https://n8n.io';
+				if (paramName === 'redirectUrl') return 'https://ORYNX AI LABS.io';
 				if (paramName === 'formFields.values') return [];
 
 				return {};
 			});
 			mockWebhookFunctions.getParentNodes.mockReturnValue([
 				{
-					type: 'n8n-nodes-base.formTrigger',
+					type: 'ORYNX AI LABS-nodes-base.formTrigger',
 					name: 'Form Trigger',
 					typeVersion: 2.1,
 					disabled: false,
@@ -433,7 +433,7 @@ describe('Form Node', () => {
 				appendAttribution: 'test',
 				formTitle: 'test',
 				message: 'Test Message',
-				redirectUrl: 'https://n8n.io',
+				redirectUrl: 'https://ORYNX AI LABS.io',
 				responseText: '',
 				title: 'Test Title',
 				responseBinary: encodeURIComponent(JSON.stringify('')),

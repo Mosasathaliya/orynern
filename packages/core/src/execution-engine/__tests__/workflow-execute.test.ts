@@ -33,14 +33,14 @@ import type {
 	WorkflowTestData,
 	RelatedExecution,
 	IExecuteFunctions,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import {
 	ApplicationError,
 	createDeferredPromise,
 	NodeConnectionTypes,
 	NodeHelpers,
 	Workflow,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import * as Helpers from '@test/helpers';
 import { legacyWorkflowExecuteTests, v1WorkflowExecuteTests } from '@test/helpers/constants';
@@ -198,7 +198,7 @@ describe('WorkflowExecute', () => {
 
 		test("don't run hooks for siblings of the destination node", async () => {
 			// ARRANGE
-			const trigger = createNodeData({ name: 'trigger', type: 'n8n-nodes-base.manualTrigger' });
+			const trigger = createNodeData({ name: 'trigger', type: 'ORYNX AI LABS-nodes-base.manualTrigger' });
 			const node1 = createNodeData({ name: 'node1' });
 			const node2 = createNodeData({ name: 'node2' });
 			const workflowInstance = new DirectedGraph()
@@ -237,7 +237,7 @@ describe('WorkflowExecute', () => {
 
 		test("don't run hooks if a node does not have input data", async () => {
 			// ARRANGE
-			const trigger = createNodeData({ name: 'trigger', type: 'n8n-nodes-base.manualTrigger' });
+			const trigger = createNodeData({ name: 'trigger', type: 'ORYNX AI LABS-nodes-base.manualTrigger' });
 			const workflowInstance = new DirectedGraph()
 				.addNodes(trigger)
 				.toWorkflow({ name: '', active: false, nodeTypes, settings: { executionOrder } });
@@ -275,7 +275,7 @@ describe('WorkflowExecute', () => {
 
 		test("don't run hooks for siblings of the destination node", async () => {
 			// ARRANGE
-			const trigger = createNodeData({ name: 'trigger', type: 'n8n-nodes-base.manualTrigger' });
+			const trigger = createNodeData({ name: 'trigger', type: 'ORYNX AI LABS-nodes-base.manualTrigger' });
 			const node1 = createNodeData({ name: 'node1' });
 			const node2 = createNodeData({ name: 'node2' });
 			const workflowInstance = new DirectedGraph()
@@ -314,7 +314,7 @@ describe('WorkflowExecute', () => {
 
 		test("don't run hooks if a node does not have input data", async () => {
 			// ARRANGE
-			const trigger = createNodeData({ name: 'trigger', type: 'n8n-nodes-base.manualTrigger' });
+			const trigger = createNodeData({ name: 'trigger', type: 'ORYNX AI LABS-nodes-base.manualTrigger' });
 			const workflowInstance = new DirectedGraph()
 				.addNodes(trigger)
 				.toWorkflow({ name: '', active: false, nodeTypes, settings: { executionOrder } });
@@ -416,7 +416,7 @@ describe('WorkflowExecute', () => {
 			const additionalData = Helpers.WorkflowExecuteAdditionalData(waitPromise);
 			const workflowExecute = new WorkflowExecute(additionalData, 'manual');
 
-			const trigger = createNodeData({ name: 'trigger', type: 'n8n-nodes-base.manualTrigger' });
+			const trigger = createNodeData({ name: 'trigger', type: 'ORYNX AI LABS-nodes-base.manualTrigger' });
 			const node1 = createNodeData({ name: 'node1' });
 			const node2 = createNodeData({ name: 'node2' });
 			const workflow = new DirectedGraph()
@@ -469,7 +469,7 @@ describe('WorkflowExecute', () => {
 				'recreateNodeExecutionStack',
 			);
 
-			const trigger = createNodeData({ name: 'trigger', type: 'n8n-nodes-base.manualTrigger' });
+			const trigger = createNodeData({ name: 'trigger', type: 'ORYNX AI LABS-nodes-base.manualTrigger' });
 			const set1 = createNodeData({ name: 'set1' });
 			const set2 = createNodeData({ name: 'set2' });
 			const merge = createNodeData({ name: 'merge' });
@@ -524,7 +524,7 @@ describe('WorkflowExecute', () => {
 			const additionalData = Helpers.WorkflowExecuteAdditionalData(waitPromise);
 			const workflowExecute = new WorkflowExecute(additionalData, 'manual');
 
-			const trigger = createNodeData({ name: 'trigger', type: 'n8n-nodes-base.manualTrigger' });
+			const trigger = createNodeData({ name: 'trigger', type: 'ORYNX AI LABS-nodes-base.manualTrigger' });
 			const node1 = createNodeData({ name: 'node1', disabled: true });
 			const node2 = createNodeData({ name: 'node2' });
 			const workflow = new DirectedGraph()
@@ -577,8 +577,8 @@ describe('WorkflowExecute', () => {
 			const additionalData = Helpers.WorkflowExecuteAdditionalData(waitPromise);
 			const workflowExecute = new WorkflowExecute(additionalData, 'manual');
 
-			const trigger = createNodeData({ name: 'trigger', type: 'n8n-nodes-base.manualTrigger' });
-			const loop = createNodeData({ name: 'loop', type: 'n8n-nodes-base.splitInBatches' });
+			const trigger = createNodeData({ name: 'trigger', type: 'ORYNX AI LABS-nodes-base.manualTrigger' });
+			const loop = createNodeData({ name: 'loop', type: 'ORYNX AI LABS-nodes-base.splitInBatches' });
 			const inLoop = createNodeData({ name: 'inLoop' });
 			const afterLoop = createNodeData({ name: 'afterLoop' });
 			const workflow = new DirectedGraph()
@@ -639,7 +639,7 @@ describe('WorkflowExecute', () => {
 			const additionalData = Helpers.WorkflowExecuteAdditionalData(waitPromise);
 			const workflowExecute = new WorkflowExecute(additionalData, 'manual');
 
-			const trigger = createNodeData({ name: 'trigger', type: 'n8n-nodes-base.manualTrigger' });
+			const trigger = createNodeData({ name: 'trigger', type: 'ORYNX AI LABS-nodes-base.manualTrigger' });
 			const node1 = createNodeData({ name: 'node1' });
 			const node2 = createNodeData({ name: 'node2' });
 			const workflow = new DirectedGraph()
@@ -699,7 +699,7 @@ describe('WorkflowExecute', () => {
 			const additionalData = Helpers.WorkflowExecuteAdditionalData(waitPromise);
 			const workflowExecute = new WorkflowExecute(additionalData, 'manual');
 
-			const trigger = createNodeData({ name: 'trigger', type: 'n8n-nodes-base.manualTrigger' });
+			const trigger = createNodeData({ name: 'trigger', type: 'ORYNX AI LABS-nodes-base.manualTrigger' });
 			const destination = createNodeData({ name: 'destination' });
 			const dirtyNode = createNodeData({ name: 'dirtyNode' });
 			const workflow = new DirectedGraph()
@@ -799,8 +799,8 @@ describe('WorkflowExecute', () => {
 			const workflowExecute = new WorkflowExecute(additionalData, 'manual');
 			const nodeTypes = Helpers.NodeTypes();
 
-			const trigger = createNodeData({ name: 'trigger', type: 'n8n-nodes-base.manualTrigger' });
-			const tool = createNodeData({ name: 'tool', type: 'n8n-nodes-base.toolTest' });
+			const trigger = createNodeData({ name: 'trigger', type: 'ORYNX AI LABS-nodes-base.manualTrigger' });
+			const tool = createNodeData({ name: 'tool', type: 'ORYNX AI LABS-nodes-base.toolTest' });
 			const agentNode = createNodeData({ name: 'agent' });
 
 			const workflow = new DirectedGraph()
@@ -823,7 +823,7 @@ describe('WorkflowExecute', () => {
 			const expectedToolExecutor: INode = {
 				name: 'PartialExecutionToolExecutor',
 				disabled: false,
-				type: '@n8n/n8n-nodes-langchain.toolExecutor',
+				type: '@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.toolExecutor',
 				parameters: {
 					query: {},
 					toolName: '',
@@ -875,7 +875,7 @@ describe('WorkflowExecute', () => {
 
 			const workflowExecute = new WorkflowExecute(additionalData, 'manual');
 
-			const trigger = createNodeData({ name: 'trigger', type: 'n8n-nodes-base.manualTrigger' });
+			const trigger = createNodeData({ name: 'trigger', type: 'ORYNX AI LABS-nodes-base.manualTrigger' });
 			const node1 = createNodeData({ name: 'node1' });
 			const node2 = createNodeData({ name: 'node2' });
 			const workflow = new DirectedGraph()
@@ -926,7 +926,7 @@ describe('WorkflowExecute', () => {
 
 			const workflowExecute = new WorkflowExecute(additionalData, 'manual');
 
-			const trigger = createNodeData({ name: 'trigger', type: 'n8n-nodes-base.manualTrigger' });
+			const trigger = createNodeData({ name: 'trigger', type: 'ORYNX AI LABS-nodes-base.manualTrigger' });
 			const node1 = createNodeData({ name: 'node1' });
 			const workflow = new DirectedGraph()
 				.addNodes(trigger, node1)

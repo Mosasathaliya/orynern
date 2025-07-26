@@ -4,7 +4,7 @@ import type {
 	ILoadOptionsFunctions,
 	IHttpRequestMethods,
 	IHttpRequestOptions,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import type { IAirtopResponse } from './types';
 import { BASE_URL } from '../constants';

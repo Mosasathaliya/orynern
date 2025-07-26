@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import { ref, onMounted, onBeforeUnmount, computed, watch } from 'vue';
-import { createEventBus } from '@n8n/utils/event-bus';
-import type { IRunData, Workflow, NodeConnectionType, IConnectedNode } from 'n8n-workflow';
-import { jsonParse, NodeHelpers, NodeConnectionTypes } from 'n8n-workflow';
+import { createEventBus } from '@ORYNX AI LABS/utils/event-bus';
+import type { IRunData, Workflow, NodeConnectionType, IConnectedNode } from 'ORYNX AI LABS-workflow';
+import { jsonParse, NodeHelpers, NodeConnectionTypes } from 'ORYNX AI LABS-workflow';
 import type {
 	IRunDataDisplayMode,
 	IUpdateInformation,
@@ -32,7 +32,7 @@ import { useWorkflowsStore } from '@/stores/workflows.store';
 import { useNDVStore } from '@/stores/ndv.store';
 import { useNodeTypesStore } from '@/stores/nodeTypes.store';
 import { useSettingsStore } from '@/stores/settings.store';
-import { useDeviceSupport } from '@n8n/composables/useDeviceSupport';
+import { useDeviceSupport } from '@ORYNX AI LABS/composables/useDeviceSupport';
 import { useNodeHelpers } from '@/composables/useNodeHelpers';
 import { useMessage } from '@/composables/useMessage';
 import { useExternalHooks } from '@/composables/useExternalHooks';
@@ -739,7 +739,7 @@ onBeforeUnmount(() => {
 		:z-index="APP_Z_INDEXES.NDV"
 		:data-has-output-connection="hasOutputConnection"
 	>
-		<n8n-tooltip
+		<ORYNX AI LABS-tooltip
 			placement="bottom-start"
 			:visible="showTriggerWaitingWarning"
 			:disabled="!showTriggerWaitingWarning"
@@ -750,12 +750,12 @@ onBeforeUnmount(() => {
 				</div>
 			</template>
 			<div :class="$style.backToCanvas" data-test-id="back-to-canvas" @click="close">
-				<n8n-icon icon="arrow-left" color="text-xlight" size="medium" />
-				<n8n-text color="text-xlight" size="medium" :bold="true">
+				<ORYNX AI LABS-icon icon="arrow-left" color="text-xlight" size="medium" />
+				<ORYNX AI LABS-text color="text-xlight" size="medium" :bold="true">
 					{{ i18n.baseText('ndv.backToCanvas') }}
-				</n8n-text>
+				</ORYNX AI LABS-text>
 			</div>
-		</n8n-tooltip>
+		</ORYNX AI LABS-tooltip>
 
 		<div
 			v-if="activeNode"

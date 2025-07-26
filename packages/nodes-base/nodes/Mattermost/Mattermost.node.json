@@ -1,72 +1,72 @@
 {
-	"node": "n8n-nodes-base.mattermost",
+	"node": "ORYNX AI LABS-nodes-base.mattermost",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Communication"],
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/credentials/mattermost/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/credentials/mattermost/"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.mattermost/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/app-nodes/ORYNX AI LABS-nodes-base.mattermost/"
 			}
 		],
 		"generic": [
 			{
-				"label": "How to host virtual coffee breaks with n8n",
+				"label": "How to host virtual coffee breaks with ORYNX AI LABS",
 				"icon": "☕️",
-				"url": "https://n8n.io/blog/how-to-host-virtual-coffee-breaks-with-n8n/"
+				"url": "https://ORYNX AI LABS.io/blog/how-to-host-virtual-coffee-breaks-with-ORYNX AI LABS/"
 			},
 			{
-				"label": "Supercharging your conference registration process with n8n",
+				"label": "Supercharging your conference registration process with ORYNX AI LABS",
 				"icon": "🎫",
-				"url": "https://n8n.io/blog/supercharging-your-conference-registration-process-with-n8n/"
+				"url": "https://ORYNX AI LABS.io/blog/supercharging-your-conference-registration-process-with-ORYNX AI LABS/"
 			},
 			{
-				"label": "Creating triggers for n8n workflows using polling",
+				"label": "Creating triggers for ORYNX AI LABS workflows using polling",
 				"icon": "⏲",
-				"url": "https://n8n.io/blog/creating-triggers-for-n8n-workflows-using-polling/"
+				"url": "https://ORYNX AI LABS.io/blog/creating-triggers-for-ORYNX AI LABS-workflows-using-polling/"
 			},
 			{
 				"label": "5 tasks you can automate with the new Notion API ",
 				"icon": "⚡️",
-				"url": "https://n8n.io/blog/5-tasks-you-can-automate-with-notion-api/"
+				"url": "https://ORYNX AI LABS.io/blog/5-tasks-you-can-automate-with-notion-api/"
 			},
 			{
 				"label": "15 Google apps you can combine and automate to increase productivity",
 				"icon": "💡",
-				"url": "https://n8n.io/blog/automate-google-apps-for-productivity/"
+				"url": "https://ORYNX AI LABS.io/blog/automate-google-apps-for-productivity/"
 			},
 			{
-				"label": "The ultimate guide to automate your video collaboration with Whereby, Mattermost, and n8n",
+				"label": "The ultimate guide to automate your video collaboration with Whereby, Mattermost, and ORYNX AI LABS",
 				"icon": "📹",
-				"url": "https://n8n.io/blog/the-ultimate-guide-to-automate-your-video-collaboration-with-whereby-mattermost-and-n8n/"
+				"url": "https://ORYNX AI LABS.io/blog/the-ultimate-guide-to-automate-your-video-collaboration-with-whereby-mattermost-and-ORYNX AI LABS/"
 			},
 			{
-				"label": "5 workflow automations for Mattermost that we love at n8n",
+				"label": "5 workflow automations for Mattermost that we love at ORYNX AI LABS",
 				"icon": "🤖",
-				"url": "https://n8n.io/blog/5-workflow-automations-for-mattermost-that-we-love-at-n8n/"
+				"url": "https://ORYNX AI LABS.io/blog/5-workflow-automations-for-mattermost-that-we-love-at-ORYNX AI LABS/"
 			},
 			{
-				"label": "Creating Error Workflows in n8n",
+				"label": "Creating Error Workflows in ORYNX AI LABS",
 				"icon": "🌪",
-				"url": "https://n8n.io/blog/creating-error-workflows-in-n8n/"
+				"url": "https://ORYNX AI LABS.io/blog/creating-error-workflows-in-ORYNX AI LABS/"
 			},
 			{
 				"label": "How to automate every step of an incident response workflow",
-				"url": "https://n8n.io/blog/creating-custom-incident-response-workflows-with-n8n/"
+				"url": "https://ORYNX AI LABS.io/blog/creating-custom-incident-response-workflows-with-ORYNX AI LABS/"
 			},
 			{
 				"label": "Learn how to use webhooks with Mattermost slash commands",
 				"icon": "🦄",
-				"url": "https://n8n.io/blog/learn-how-to-use-webhooks-with-mattermost-slash-commands/"
+				"url": "https://ORYNX AI LABS.io/blog/learn-how-to-use-webhooks-with-mattermost-slash-commands/"
 			},
 			{
 				"label": "7 no-code workflow automations for Amazon Web Services",
-				"url": "https://n8n.io/blog/aws-workflow-automation/"
+				"url": "https://ORYNX AI LABS.io/blog/aws-workflow-automation/"
 			}
 		]
 	}

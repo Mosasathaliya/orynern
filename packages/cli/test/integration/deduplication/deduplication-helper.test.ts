@@ -1,7 +1,7 @@
-import { DataDeduplicationService } from 'n8n-core';
-import type { ICheckProcessedContextData } from 'n8n-workflow';
-import type { IDeduplicationOutput, INode, DeduplicationItemTypes } from 'n8n-workflow';
-import { Workflow } from 'n8n-workflow';
+import { DataDeduplicationService } from 'ORYNX AI LABS-core';
+import type { ICheckProcessedContextData } from 'ORYNX AI LABS-workflow';
+import type { IDeduplicationOutput, INode, DeduplicationItemTypes } from 'ORYNX AI LABS-workflow';
+import { Workflow } from 'ORYNX AI LABS-workflow';
 
 import { getDataDeduplicationService } from '@/deduplication';
 import { LoadNodesAndCredentials } from '@/load-nodes-and-credentials';

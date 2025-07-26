@@ -1,7 +1,7 @@
 <script lang="ts" setup>
 import { ref } from 'vue';
 import { useI18n } from '@/composables/useI18n';
-import type { ApiKey } from '@n8n/api-types';
+import type { ApiKey } from '@ORYNX AI LABS/api-types';
 import { DateTime } from 'luxon';
 
 const API_KEY_ITEM_ACTIONS = {
@@ -57,29 +57,29 @@ const getExpirationTime = (apiKey: ApiKey): string => {
 </script>
 
 <template>
-	<n8n-card :class="$style.cardLink" data-test-id="api-key-card" @click="onAction('edit')">
+	<ORYNX AI LABS-card :class="$style.cardLink" data-test-id="api-key-card" @click="onAction('edit')">
 		<template #header>
 			<div>
-				<n8n-text tag="h2" bold :class="$style.cardHeading">
+				<ORYNX AI LABS-text tag="h2" bold :class="$style.cardHeading">
 					{{ apiKey.label }}
-				</n8n-text>
+				</ORYNX AI LABS-text>
 				<div :class="[$style.cardDescription]">
-					<n8n-text :color="!hasApiKeyExpired(apiKey) ? 'text-light' : 'warning'" size="small">
+					<ORYNX AI LABS-text :color="!hasApiKeyExpired(apiKey) ? 'text-light' : 'warning'" size="small">
 						<span>{{ getExpirationTime(apiKey) }}</span>
-					</n8n-text>
+					</ORYNX AI LABS-text>
 				</div>
 			</div>
 			<div v-if="apiKey.apiKey.includes('*')" :class="$style.cardApiKey">
-				<n8n-text color="text-light" size="small"> {{ apiKey.apiKey }}</n8n-text>
+				<ORYNX AI LABS-text color="text-light" size="small"> {{ apiKey.apiKey }}</ORYNX AI LABS-text>
 			</div>
 		</template>
 
 		<template #append>
 			<div ref="cardActions" :class="$style.cardActions">
-				<n8n-action-toggle :actions="ACTION_LIST" theme="dark" @action="onAction" />
+				<ORYNX AI LABS-action-toggle :actions="ACTION_LIST" theme="dark" @action="onAction" />
 			</div>
 		</template>
-	</n8n-card>
+	</ORYNX AI LABS-card>
 </template>
 
 <style lang="scss" module>

@@ -7,8 +7,8 @@ import {
 } from '@/constants';
 import { useNDVStore } from '@/stores/ndv.store';
 import { useWorkflowsStore } from '@/stores/workflows.store';
-import type { INodeTypeDescription } from 'n8n-workflow';
-import { NodeConnectionTypes } from 'n8n-workflow';
+import type { INodeTypeDescription } from 'ORYNX AI LABS-workflow';
+import { NodeConnectionTypes } from 'ORYNX AI LABS-workflow';
 import { computed } from 'vue';
 
 import { useExternalHooks } from '@/composables/useExternalHooks';
@@ -62,7 +62,7 @@ const documentationUrl = computed(() => {
 	}
 
 	const utmParams = new URLSearchParams({
-		utm_source: 'n8n_app',
+		utm_source: 'ORYNX AI LABS_app',
 		utm_medium: 'node_settings_modal-credential_link',
 		utm_campaign: nodeType.name,
 	});

@@ -23,7 +23,7 @@ const template: StoryFn = (args, { argTypes }) => ({
 	},
 	template: `
 		<div style="height: 90vh; width: 200px">
-			<n8n-menu v-bind="args" @select="onSelect"></n8n-menu>
+			<ORYNX AI LABS-menu v-bind="args" @select="onSelect"></ORYNX AI LABS-menu>
 		</div>
 	`,
 	methods,
@@ -39,19 +39,19 @@ const templateWithHeaderAndFooter: StoryFn = (args, { argTypes }) => ({
 	},
 	template: `
 		<div style="height: 90vh; width: 200px">
-			<n8n-menu v-bind="args" @select="onSelect">
+			<ORYNX AI LABS-menu v-bind="args" @select="onSelect">
 				<template #header>
 					<a href="#" class="p-m hideme" style="display: block;">
-						<n8n-icon icon="long-arrow-alt-left"/>&nbsp;&nbsp;Back to home
+						<ORYNX AI LABS-icon icon="long-arrow-alt-left"/>&nbsp;&nbsp;Back to home
 					</a>
 				</template>
 				<template #footer>
 					<div class="p-m hideme">
-						<n8n-icon icon="user-circle" size="xlarge"/>&nbsp;&nbsp;
-						<n8n-text>John Smithson</n8n-text>
+						<ORYNX AI LABS-icon icon="user-circle" size="xlarge"/>&nbsp;&nbsp;
+						<ORYNX AI LABS-text>John Smithson</ORYNX AI LABS-text>
 					</div>
 				</template>
-			</n8n-menu>
+			</ORYNX AI LABS-menu>
 		</div>
 	`,
 	methods,
@@ -67,25 +67,25 @@ const templateWithAllSlots: StoryFn = (args, { argTypes }) => ({
 	},
 	template: `
 		<div style="height: 90vh; width: 200px">
-			<n8n-menu v-bind="args" @select="onSelect">
+			<ORYNX AI LABS-menu v-bind="args" @select="onSelect">
 				<template #header>
 					<a href="#" class="p-m hideme" style="display: block;">
-						<n8n-icon icon="long-arrow-alt-left"/>&nbsp;&nbsp;Back to home
+						<ORYNX AI LABS-icon icon="long-arrow-alt-left"/>&nbsp;&nbsp;Back to home
 					</a>
 				</template>
 				<template #menuPrefix>
-					<n8n-text class="hideme" size="small"  color="text-light">Something can be added here...</n8n-text>
+					<ORYNX AI LABS-text class="hideme" size="small"  color="text-light">Something can be added here...</ORYNX AI LABS-text>
 				</template>
 				<template #menuSuffix>
-					<n8n-text class="hideme" size="small" color="text-light">...and here if needed</n8n-text>
+					<ORYNX AI LABS-text class="hideme" size="small" color="text-light">...and here if needed</ORYNX AI LABS-text>
 				</template>
 				<template #footer>
 					<div class="p-m hideme">
-						<n8n-icon icon="user-circle" size="xlarge"/>&nbsp;&nbsp;
-						<n8n-text>John Smithson</n8n-text>
+						<ORYNX AI LABS-icon icon="user-circle" size="xlarge"/>&nbsp;&nbsp;
+						<ORYNX AI LABS-text>John Smithson</ORYNX AI LABS-text>
 					</div>
 				</template>
-			</n8n-menu>
+			</ORYNX AI LABS-menu>
 		</div>
 	`,
 	methods,
@@ -116,7 +116,7 @@ const menuItems = [
 		icon: 'globe',
 		label: 'Website',
 		link: {
-			href: 'https://www.n8n.io',
+			href: 'https://www.ORYNX AI LABS.io',
 			target: '_blank',
 		},
 		position: 'bottom',
@@ -127,7 +127,7 @@ const menuItems = [
 		label: 'Help',
 		position: 'bottom',
 		children: [
-			{ icon: 'info', label: 'About n8n', id: 'about' },
+			{ icon: 'info', label: 'About ORYNX AI LABS', id: 'about' },
 			{ icon: 'book', label: 'Documentation', id: 'docs' },
 			{
 				id: 'disabled-submenu-item',

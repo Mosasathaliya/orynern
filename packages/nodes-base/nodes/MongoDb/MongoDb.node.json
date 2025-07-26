@@ -1,39 +1,39 @@
 {
-	"node": "n8n-nodes-base.mongoDb",
+	"node": "ORYNX AI LABS-nodes-base.mongoDb",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Development", "Data & Storage"],
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/credentials/mongoDb/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/credentials/mongoDb/"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.mongodb/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/app-nodes/ORYNX AI LABS-nodes-base.mongodb/"
 			}
 		],
 		"generic": [
 			{
-				"label": "Why business process automation with n8n can change your daily life",
+				"label": "Why business process automation with ORYNX AI LABS can change your daily life",
 				"icon": "🧬",
-				"url": "https://n8n.io/blog/why-business-process-automation-with-n8n-can-change-your-daily-life/"
+				"url": "https://ORYNX AI LABS.io/blog/why-business-process-automation-with-ORYNX AI LABS-can-change-your-daily-life/"
 			},
 			{
-				"label": "Running n8n on ships: An interview with Maranics",
+				"label": "Running ORYNX AI LABS on ships: An interview with Maranics",
 				"icon": "🛳",
-				"url": "https://n8n.io/blog/running-n8n-on-ships-an-interview-with-maranics/"
+				"url": "https://ORYNX AI LABS.io/blog/running-ORYNX AI LABS-on-ships-an-interview-with-maranics/"
 			},
 			{
 				"label": "Automate your data processing pipeline in 9 steps",
 				"icon": "⚙️",
-				"url": "https://n8n.io/blog/automate-your-data-processing-pipeline-in-9-steps-with-n8n/"
+				"url": "https://ORYNX AI LABS.io/blog/automate-your-data-processing-pipeline-in-9-steps-with-ORYNX AI LABS/"
 			},
 			{
 				"label": "How uProc scraped a multi-page website with a low-code workflow",
 				"icon": " 🕸️",
-				"url": "https://n8n.io/blog/how-uproc-scraped-a-multi-page-website-with-a-low-code-workflow/"
+				"url": "https://ORYNX AI LABS.io/blog/how-uproc-scraped-a-multi-page-website-with-a-low-code-workflow/"
 			}
 		]
 	}

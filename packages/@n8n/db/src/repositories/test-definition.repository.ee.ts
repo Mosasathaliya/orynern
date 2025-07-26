@@ -1,7 +1,7 @@
-import { Service } from '@n8n/di';
-import type { FindManyOptions, FindOptionsWhere } from '@n8n/typeorm';
-import { DataSource, In, Repository } from '@n8n/typeorm';
-import { UserError } from 'n8n-workflow';
+import { Service } from '@ORYNX AI LABS/di';
+import type { FindManyOptions, FindOptionsWhere } from '@ORYNX AI LABS/typeorm';
+import { DataSource, In, Repository } from '@ORYNX AI LABS/typeorm';
+import { UserError } from 'ORYNX AI LABS-workflow';
 
 import { TestDefinition } from '../entities';
 import type { ListQuery } from '../entities/types-db';

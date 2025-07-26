@@ -1,29 +1,29 @@
 {
-	"node": "n8n-nodes-base.openWeatherMap",
+	"node": "ORYNX AI LABS-nodes-base.openWeatherMap",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Miscellaneous", "Utility"],
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/credentials/openWeatherMap/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/credentials/openWeatherMap/"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.openweathermap/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/app-nodes/ORYNX AI LABS-nodes-base.openweathermap/"
 			}
 		],
 		"generic": [
 			{
 				"label": "Learn to Build Powerful API Endpoints Using Webhooks",
 				"icon": "🧰",
-				"url": "https://n8n.io/blog/learn-to-build-powerful-api-endpoints-using-webhooks/"
+				"url": "https://ORYNX AI LABS.io/blog/learn-to-build-powerful-api-endpoints-using-webhooks/"
 			},
 			{
-				"label": "Creating Telegram Bots with n8n, a No-Code Platform",
+				"label": "Creating Telegram Bots with ORYNX AI LABS, a No-Code Platform",
 				"icon": "💬",
-				"url": "https://n8n.io/blog/creating-telegram-bots-with-n8n-a-no-code-platform/"
+				"url": "https://ORYNX AI LABS.io/blog/creating-telegram-bots-with-ORYNX AI LABS-a-no-code-platform/"
 			}
 		]
 	}

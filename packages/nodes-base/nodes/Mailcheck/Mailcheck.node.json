@@ -1,17 +1,17 @@
 {
-	"node": "n8n-nodes-base.mailcheck",
+	"node": "ORYNX AI LABS-nodes-base.mailcheck",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Utility", "Marketing"],
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/credentials/mailcheck/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/credentials/mailcheck/"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.mailcheck/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/app-nodes/ORYNX AI LABS-nodes-base.mailcheck/"
 			}
 		]
 	}

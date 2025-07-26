@@ -1,8 +1,8 @@
 process.argv[2] = 'worker';
 
-import { TaskRunnersConfig } from '@n8n/config';
-import { Container } from '@n8n/di';
-import { BinaryDataService } from 'n8n-core';
+import { TaskRunnersConfig } from '@ORYNX AI LABS/config';
+import { Container } from '@ORYNX AI LABS/di';
+import { BinaryDataService } from 'ORYNX AI LABS-core';
 
 import { Worker } from '@/commands/worker';
 import config from '@/config';

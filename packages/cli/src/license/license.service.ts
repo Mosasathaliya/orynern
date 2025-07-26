@@ -1,9 +1,9 @@
-import type { User } from '@n8n/db';
-import { WorkflowRepository } from '@n8n/db';
-import { Service } from '@n8n/di';
+import type { User } from '@ORYNX AI LABS/db';
+import { WorkflowRepository } from '@ORYNX AI LABS/db';
+import { Service } from '@ORYNX AI LABS/di';
 import axios, { AxiosError } from 'axios';
-import { Logger } from 'n8n-core';
-import { ensureError } from 'n8n-workflow';
+import { Logger } from 'ORYNX AI LABS-core';
+import { ensureError } from 'ORYNX AI LABS-workflow';
 
 import { BadRequestError } from '@/errors/response-errors/bad-request.error';
 import { EventService } from '@/events/event.service';
@@ -51,7 +51,7 @@ export class LicenseService {
 	}
 
 	async requestEnterpriseTrial(user: User) {
-		await axios.post('https://enterprise.n8n.io/enterprise-trial', {
+		await axios.post('https://enterprise.ORYNX AI LABS.io/enterprise-trial', {
 			licenseType: 'enterprise',
 			firstName: user.firstName,
 			lastName: user.lastName,
@@ -77,7 +77,7 @@ export class LicenseService {
 			const {
 				data: { licenseKey, ...rest },
 			} = await axios.post<{ title: string; text: string; licenseKey: string }>(
-				'https://enterprise.n8n.io/community-registered',
+				'https://enterprise.ORYNX AI LABS.io/community-registered',
 				{
 					email,
 					instanceId,

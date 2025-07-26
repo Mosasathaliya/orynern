@@ -1,9 +1,9 @@
-import { inTest } from '@n8n/backend-common';
-import { GlobalConfig } from '@n8n/config';
-import { Container, Service } from '@n8n/di';
+import { inTest } from '@ORYNX AI LABS/backend-common';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
+import { Container, Service } from '@ORYNX AI LABS/di';
 import glob from 'fast-glob';
 import fsPromises from 'fs/promises';
-import type { Class, DirectoryLoader, Types } from 'n8n-core';
+import type { Class, DirectoryLoader, Types } from 'ORYNX AI LABS-core';
 import {
 	CUSTOM_EXTENSION_ENV,
 	ErrorReporter,
@@ -14,7 +14,7 @@ import {
 	UnrecognizedCredentialTypeError,
 	UnrecognizedNodeTypeError,
 	Logger,
-} from 'n8n-core';
+} from 'ORYNX AI LABS-core';
 import type {
 	KnownNodesAndCredentials,
 	INodeTypeBaseDescription,
@@ -25,8 +25,8 @@ import type {
 	IVersionedNodeType,
 	INodeProperties,
 	LoadedNodesAndCredentials,
-} from 'n8n-workflow';
-import { deepCopy, NodeConnectionTypes, UnexpectedError, UserError } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { deepCopy, NodeConnectionTypes, UnexpectedError, UserError } from 'ORYNX AI LABS-workflow';
 import path from 'path';
 import picocolors from 'picocolors';
 
@@ -72,25 +72,25 @@ export class LoadNodesAndCredentials {
 
 		if (!inE2ETests) {
 			this.excludeNodes = this.excludeNodes ?? [];
-			this.excludeNodes.push('n8n-nodes-base.e2eTest');
+			this.excludeNodes.push('ORYNX AI LABS-nodes-base.e2eTest');
 		}
 
-		// Load nodes from `n8n-nodes-base`
+		// Load nodes from `ORYNX AI LABS-nodes-base`
 		const basePathsToScan = [
-			// In case "n8n" package is in same node_modules folder.
+			// In case "ORYNX AI LABS" package is in same node_modules folder.
 			path.join(CLI_DIR, '..'),
-			// In case "n8n" package is the root and the packages are
+			// In case "ORYNX AI LABS" package is the root and the packages are
 			// in the "node_modules" folder underneath it.
 			path.join(CLI_DIR, 'node_modules'),
 		];
 
 		for (const nodeModulesDir of basePathsToScan) {
-			await this.loadNodesFromNodeModules(nodeModulesDir, 'n8n-nodes-base');
-			await this.loadNodesFromNodeModules(nodeModulesDir, '@n8n/n8n-nodes-langchain');
+			await this.loadNodesFromNodeModules(nodeModulesDir, 'ORYNX AI LABS-nodes-base');
+			await this.loadNodesFromNodeModules(nodeModulesDir, '@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain');
 		}
 
 		if (!this.globalConfig.nodes.communityPackages.preventLoading) {
-			// Load nodes from any other `n8n-nodes-*` packages in the download directory
+			// Load nodes from any other `ORYNX AI LABS-nodes-*` packages in the download directory
 			// This includes the community nodes
 			await this.loadNodesFromNodeModules(
 				path.join(this.instanceSettings.nodesDownloadDir, 'node_modules'),
@@ -137,8 +137,8 @@ export class LoadNodesAndCredentials {
 		const installedPackagePaths = packageName
 			? await glob(packageName, globOptions)
 			: [
-					...(await glob('n8n-nodes-*', globOptions)),
-					...(await glob('@*/n8n-nodes-*', { ...globOptions, deep: 2 })),
+					...(await glob('ORYNX AI LABS-nodes-*', globOptions)),
+					...(await glob('@*/ORYNX AI LABS-nodes-*', { ...globOptions, deep: 2 })),
 				];
 
 		for (const packagePath of installedPackagePaths) {

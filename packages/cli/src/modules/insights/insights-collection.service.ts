@@ -1,10 +1,10 @@
-import { SharedWorkflowRepository } from '@n8n/db';
-import { OnLifecycleEvent, type WorkflowExecuteAfterContext } from '@n8n/decorators';
-import { Service } from '@n8n/di';
-import { In } from '@n8n/typeorm';
+import { SharedWorkflowRepository } from '@ORYNX AI LABS/db';
+import { OnLifecycleEvent, type WorkflowExecuteAfterContext } from '@ORYNX AI LABS/decorators';
+import { Service } from '@ORYNX AI LABS/di';
+import { In } from '@ORYNX AI LABS/typeorm';
 import { DateTime } from 'luxon';
-import { Logger } from 'n8n-core';
-import { UnexpectedError, type ExecutionStatus, type WorkflowExecuteMode } from 'n8n-workflow';
+import { Logger } from 'ORYNX AI LABS-core';
+import { UnexpectedError, type ExecutionStatus, type WorkflowExecuteMode } from 'ORYNX AI LABS-workflow';
 
 import { InsightsMetadata } from '@/modules/insights/database/entities/insights-metadata';
 import { InsightsRaw } from '@/modules/insights/database/entities/insights-raw';

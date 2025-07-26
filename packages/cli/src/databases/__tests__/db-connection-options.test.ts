@@ -1,7 +1,7 @@
-import type { GlobalConfig, InstanceSettingsConfig } from '@n8n/config';
-import { mysqlMigrations } from '@n8n/db';
-import { postgresMigrations } from '@n8n/db';
-import { sqliteMigrations } from '@n8n/db';
+import type { GlobalConfig, InstanceSettingsConfig } from '@ORYNX AI LABS/config';
+import { mysqlMigrations } from '@ORYNX AI LABS/db';
+import { postgresMigrations } from '@ORYNX AI LABS/db';
+import { sqliteMigrations } from '@ORYNX AI LABS/db';
 import { mock } from 'jest-mock-extended';
 import path from 'path';
 
@@ -15,8 +15,8 @@ describe('DbConnectionOptions', () => {
 			maxQueryExecutionTime: 0,
 		},
 	});
-	const n8nFolder = '/test/n8n';
-	const instanceSettingsConfig = mock<InstanceSettingsConfig>({ n8nFolder });
+	const ORYNX AI LABSFolder = '/test/ORYNX AI LABS';
+	const instanceSettingsConfig = mock<InstanceSettingsConfig>({ ORYNX AI LABSFolder });
 	const dbConnectionOptions = new DbConnectionOptions(dbConfig, instanceSettingsConfig);
 
 	beforeEach(() => jest.resetAllMocks());
@@ -60,7 +60,7 @@ describe('DbConnectionOptions', () => {
 					type: 'sqlite',
 					enableWAL: false,
 					...commonOptions,
-					database: path.resolve(n8nFolder, 'test.sqlite'),
+					database: path.resolve(ORYNX AI LABSFolder, 'test.sqlite'),
 					migrations: sqliteMigrations,
 				});
 			});
@@ -77,7 +77,7 @@ describe('DbConnectionOptions', () => {
 					acquireTimeout: 60_000,
 					destroyTimeout: 5_000,
 					...commonOptions,
-					database: path.resolve(n8nFolder, 'test.sqlite'),
+					database: path.resolve(ORYNX AI LABSFolder, 'test.sqlite'),
 					migrations: sqliteMigrations,
 				});
 			});

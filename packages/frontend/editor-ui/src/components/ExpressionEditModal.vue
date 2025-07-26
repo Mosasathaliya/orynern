@@ -10,8 +10,8 @@ import { createExpressionTelemetryPayload } from '@/utils/telemetryUtils';
 
 import { useTelemetry } from '@/composables/useTelemetry';
 import type { Segment } from '@/types/expressions';
-import type { INodeProperties } from 'n8n-workflow';
-import { NodeConnectionTypes } from 'n8n-workflow';
+import type { INodeProperties } from 'ORYNX AI LABS-workflow';
+import { NodeConnectionTypes } from 'ORYNX AI LABS-workflow';
 import { outputTheme } from './ExpressionEditorModal/theme';
 import ExpressionOutput from './InlineExpressionEditor/ExpressionOutput.vue';
 import VirtualSchema from '@/components/VirtualSchema.vue';
@@ -22,8 +22,8 @@ import DraggableTarget from './DraggableTarget.vue';
 import { dropInExpressionEditor } from '@/plugins/codemirror/dragAndDrop';
 
 import { APP_MODALS_ELEMENT_ID } from '@/constants';
-import { N8nInput, N8nText } from '@n8n/design-system';
-import { N8nResizeWrapper, type ResizeData } from '@n8n/design-system';
+import { N8nInput, N8nText } from '@ORYNX AI LABS/design-system';
+import { N8nResizeWrapper, type ResizeData } from '@ORYNX AI LABS/design-system';
 import { useThrottleFn } from '@vueuse/core';
 
 const DEFAULT_LEFT_SIDEBAR_WIDTH = 360;
@@ -185,7 +185,7 @@ const onResizeThrottle = useThrottleFn(onResize, 10);
 							{{ i18n.baseText('expressionEdit.expression') }}
 						</N8nText>
 						<N8nText
-							v-n8n-html="i18n.baseText('expressionTip.javascript')"
+							v-ORYNX AI LABS-html="i18n.baseText('expressionTip.javascript')"
 							:class="$style.tip"
 							size="small"
 						/>

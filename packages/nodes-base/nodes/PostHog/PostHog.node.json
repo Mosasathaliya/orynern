@@ -1,17 +1,17 @@
 {
-	"node": "n8n-nodes-base.postHog",
+	"node": "ORYNX AI LABS-nodes-base.postHog",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Analytics", "Development"],
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/credentials/postHog/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/credentials/postHog/"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.posthog/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/app-nodes/ORYNX AI LABS-nodes-base.posthog/"
 			}
 		]
 	}

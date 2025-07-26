@@ -56,7 +56,7 @@ export const ROOT_DOLLAR_COMPLETIONS: Completion[] = [
 			name: '$json',
 			returnType: 'Object',
 			description: i18n.baseText('codeNodeEditor.completer.json'),
-			docURL: 'https://docs.n8n.io/data/data-structure/',
+			docURL: 'https://docs.ORYNX AI LABS.io/data/data-structure/',
 		}),
 	},
 	{
@@ -284,7 +284,7 @@ export const ROOT_DOLLAR_COMPLETIONS: Completion[] = [
 				name: '$fromAI',
 				returnType: 'any',
 				description: 'Populate this with the parameter passed from the large language model',
-				docURL: 'https://docs.n8n.io/advanced-ai/examples/using-the-fromai-function/',
+				docURL: 'https://docs.ORYNX AI LABS.io/advanced-ai/examples/using-the-fromai-function/',
 				args: [
 					{
 						name: 'key',

@@ -1,28 +1,28 @@
 {
-	"node": "n8n-nodes-base.awsSes",
+	"node": "ORYNX AI LABS-nodes-base.awsSes",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Communication", "Development"],
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/credentials/aws/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/credentials/aws/"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.awsses/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/app-nodes/ORYNX AI LABS-nodes-base.awsses/"
 			}
 		],
 		"generic": [
 			{
-				"label": "Why business process automation with n8n can change your daily life",
+				"label": "Why business process automation with ORYNX AI LABS can change your daily life",
 				"icon": "🧬",
-				"url": "https://n8n.io/blog/why-business-process-automation-with-n8n-can-change-your-daily-life/"
+				"url": "https://ORYNX AI LABS.io/blog/why-business-process-automation-with-ORYNX AI LABS-can-change-your-daily-life/"
 			},
 			{
 				"label": "7 no-code workflow automations for Amazon Web Services",
-				"url": "https://n8n.io/blog/aws-workflow-automation/"
+				"url": "https://ORYNX AI LABS.io/blog/aws-workflow-automation/"
 			}
 		]
 	}

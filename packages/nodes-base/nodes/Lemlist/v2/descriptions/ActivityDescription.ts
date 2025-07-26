@@ -1,4 +1,4 @@
-import type { INodeProperties } from 'n8n-workflow';
+import type { INodeProperties } from 'ORYNX AI LABS-workflow';
 
 export const activityOperations: INodeProperties[] = [
 	{
@@ -79,7 +79,7 @@ export const activityFields: INodeProperties[] = [
 					loadOptionsMethod: 'getCampaigns',
 				},
 				description:
-					'ID of the campaign to retrieve activity for. Choose from the list, or specify an ID using an <a href="https://docs.n8n.io/code/expressions/">expression</a>.',
+					'ID of the campaign to retrieve activity for. Choose from the list, or specify an ID using an <a href="https://docs.ORYNX AI LABS.io/code/expressions/">expression</a>.',
 			},
 			{
 				displayName: 'Is First',

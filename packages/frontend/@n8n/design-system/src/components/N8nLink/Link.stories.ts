@@ -26,11 +26,11 @@ const Template: StoryFn = (args, { argTypes }) => ({
 	components: {
 		N8nLink,
 	},
-	template: '<n8n-link v-bind="args" @click="onClick">hello world</n8n-link>',
+	template: '<ORYNX AI LABS-link v-bind="args" @click="onClick">hello world</ORYNX AI LABS-link>',
 	methods,
 });
 
 export const Link = Template.bind({});
 Link.args = {
-	href: 'https://n8n.io/',
+	href: 'https://ORYNX AI LABS.io/',
 };

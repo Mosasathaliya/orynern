@@ -1,7 +1,7 @@
-import type { CommunityNodeAttributes } from '@n8n/api-types';
-import type { InstalledPackages } from '@n8n/db';
+import type { CommunityNodeAttributes } from '@ORYNX AI LABS/api-types';
+import type { InstalledPackages } from '@ORYNX AI LABS/db';
 import { mock } from 'jest-mock-extended';
-import type { INodeTypeDescription } from 'n8n-workflow';
+import type { INodeTypeDescription } from 'ORYNX AI LABS-workflow';
 
 import { CommunityPackagesController } from '@/controllers/community-packages.controller';
 import type { NodeRequest } from '@/requests';
@@ -32,18 +32,18 @@ describe('CommunityPackagesController', () => {
 		it('should throw error if verify in options but no checksum', async () => {
 			const request = mock<NodeRequest.Post>({
 				user: { id: 'user123' },
-				body: { name: 'n8n-nodes-test', verify: true },
+				body: { name: 'ORYNX AI LABS-nodes-test', verify: true },
 			});
 			communityNodeTypesService.findVetted.mockReturnValue(undefined);
 			await expect(controller.installPackage(request)).rejects.toThrow(
-				'Package n8n-nodes-test is not vetted for installation',
+				'Package ORYNX AI LABS-nodes-test is not vetted for installation',
 			);
 		});
 
 		it('should have correct version', async () => {
 			const request = mock<NodeRequest.Post>({
 				user: { id: 'user123' },
-				body: { name: 'n8n-nodes-test', verify: true, version: '1.0.0' },
+				body: { name: 'ORYNX AI LABS-nodes-test', verify: true, version: '1.0.0' },
 			});
 			communityNodeTypesService.findVetted.mockReturnValue(
 				mock<CommunityNodeAttributes & { nodeDescription: INodeTypeDescription }>({
@@ -51,8 +51,8 @@ describe('CommunityPackagesController', () => {
 				}),
 			);
 			communityPackagesService.parseNpmPackageName.mockReturnValue({
-				rawString: 'n8n-nodes-test',
-				packageName: 'n8n-nodes-test',
+				rawString: 'ORYNX AI LABS-nodes-test',
+				packageName: 'ORYNX AI LABS-nodes-test',
 				version: '1.1.1',
 			});
 			communityPackagesService.isPackageInstalled.mockResolvedValue(false);
@@ -69,7 +69,7 @@ describe('CommunityPackagesController', () => {
 			await controller.installPackage(request);
 
 			expect(communityPackagesService.installPackage).toHaveBeenCalledWith(
-				'n8n-nodes-test',
+				'ORYNX AI LABS-nodes-test',
 				'1.0.0',
 				'checksum',
 			);

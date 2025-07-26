@@ -3,10 +3,10 @@ import type {
 	OptionsRequestDto,
 	ResourceLocatorRequestDto,
 	ResourceMapperFieldsRequestDto,
-} from '@n8n/api-types';
+} from '@ORYNX AI LABS/api-types';
 import * as nodeTypesApi from '@/api/nodeTypes';
 import { HTTP_REQUEST_NODE_TYPE, CREDENTIAL_ONLY_HTTP_NODE_VERSION } from '@/constants';
-import { STORES } from '@n8n/stores';
+import { STORES } from '@ORYNX AI LABS/stores';
 import type { NodeTypesByTypeNameAndVersion } from '@/Interface';
 import { addHeaders, addNodeTranslation } from '@/plugins/i18n';
 import { omit } from '@/utils/typesUtils';
@@ -18,11 +18,11 @@ import type {
 	INodeTypeNameVersion,
 	Workflow,
 	NodeConnectionType,
-} from 'n8n-workflow';
-import { NodeConnectionTypes, NodeHelpers } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { NodeConnectionTypes, NodeHelpers } from 'ORYNX AI LABS-workflow';
 import { defineStore } from 'pinia';
 import { useCredentialsStore } from './credentials.store';
-import { useRootStore } from '@n8n/stores/useRootStore';
+import { useRootStore } from '@ORYNX AI LABS/stores/useRootStore';
 import * as utils from '@/utils/credentialOnlyNodes';
 import { groupNodeTypesByNameAndType } from '@/utils/nodeTypes/nodeTypeTransforms';
 import { computed, ref } from 'vue';
@@ -282,7 +282,7 @@ export const useNodeTypesStore = defineStore(STORES.NODE_TYPES, () => {
 
 		nodesInformation.forEach((nodeInformation) => {
 			if (nodeInformation.translation) {
-				const nodeType = nodeInformation.name.replace('n8n-nodes-base.', '');
+				const nodeType = nodeInformation.name.replace('ORYNX AI LABS-nodes-base.', '');
 
 				addNodeTranslation({ [nodeType]: nodeInformation.translation }, rootStore.defaultLocale);
 			}

@@ -1,5 +1,5 @@
-import { GlobalConfig } from '@n8n/config';
-import { Container } from '@n8n/di';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
+import { Container } from '@ORYNX AI LABS/di';
 
 import { License } from '@/license';
 import { getWorkflowHistoryPruneTime } from '@/workflows/workflow-history.ee/workflow-history-helper.ee';

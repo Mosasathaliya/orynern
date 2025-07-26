@@ -1,6 +1,6 @@
 import type { RouteLocationNormalizedLoaded, RouteLocationRaw } from 'vue-router';
 
-import type { IMenuItem } from '@n8n/design-system/types';
+import type { IMenuItem } from '@ORYNX AI LABS/design-system/types';
 
 /**
  * Checks if the given menu item matches the current route.

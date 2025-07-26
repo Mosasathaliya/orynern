@@ -4,8 +4,8 @@ import hljsJavascript from 'highlight.js/lib/languages/javascript';
 import hljsXML from 'highlight.js/lib/languages/xml';
 import { computed, onMounted } from 'vue';
 
-import { Chat, ChatWindow } from '@n8n/chat/components';
-import { useOptions } from '@n8n/chat/composables';
+import { Chat, ChatWindow } from '@ORYNX AI LABS/chat/components';
+import { useOptions } from '@ORYNX AI LABS/chat/composables';
 
 defineProps({});
 
@@ -19,6 +19,6 @@ onMounted(() => {
 });
 </script>
 <template>
-	<Chat v-if="isFullscreen" class="n8n-chat" />
-	<ChatWindow v-else class="n8n-chat" />
+	<Chat v-if="isFullscreen" class="ORYNX AI LABS-chat" />
+	<ChatWindow v-else class="ORYNX AI LABS-chat" />
 </template>

@@ -5,7 +5,7 @@ import {
 	type INodeTypeBaseDescription,
 	type INodeTypeDescription,
 	type IWebhookFunctions,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import {
 	formDescription,
@@ -18,14 +18,14 @@ import {
 import { formWebhook } from '../utils';
 
 const descriptionV1: INodeTypeDescription = {
-	displayName: 'n8n Form Trigger',
+	displayName: 'ORYNX AI LABS Form Trigger',
 	name: 'formTrigger',
 	icon: 'file:form.svg',
 	group: ['trigger'],
 	version: 1,
-	description: 'Generate webforms in n8n and pass their responses to the workflow',
+	description: 'Generate webforms in ORYNX AI LABS and pass their responses to the workflow',
 	defaults: {
-		name: 'n8n Form Trigger',
+		name: 'ORYNX AI LABS Form Trigger',
 	},
 
 	inputs: [],

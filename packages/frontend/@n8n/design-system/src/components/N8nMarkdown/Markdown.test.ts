@@ -1,6 +1,6 @@
 import { render, fireEvent } from '@testing-library/vue';
 
-import { n8nHtml } from '@n8n/design-system/directives';
+import { ORYNX AI LABSHtml } from '@ORYNX AI LABS/design-system/directives';
 
 import N8nMarkdown from './Markdown.vue';
 
@@ -10,7 +10,7 @@ describe('components', () => {
 			const wrapper = render(N8nMarkdown, {
 				global: {
 					directives: {
-						n8nHtml,
+						ORYNX AI LABSHtml,
 					},
 				},
 				props: {
@@ -28,7 +28,7 @@ describe('components', () => {
 			const wrapper = render(N8nMarkdown, {
 				global: {
 					directives: {
-						n8nHtml,
+						ORYNX AI LABSHtml,
 					},
 				},
 				props: {
@@ -46,7 +46,7 @@ describe('components', () => {
 			const wrapper = render(N8nMarkdown, {
 				global: {
 					directives: {
-						n8nHtml,
+						ORYNX AI LABSHtml,
 					},
 				},
 				props: {
@@ -70,7 +70,7 @@ describe('components', () => {
 			const wrapper = render(N8nMarkdown, {
 				global: {
 					directives: {
-						n8nHtml,
+						ORYNX AI LABSHtml,
 					},
 				},
 				props: {

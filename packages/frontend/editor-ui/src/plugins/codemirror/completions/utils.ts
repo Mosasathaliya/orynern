@@ -18,7 +18,7 @@ import type { EditorView } from '@codemirror/view';
 import { EditorSelection, type TransactionSpec } from '@codemirror/state';
 import type { SyntaxNode, Tree } from '@lezer/common';
 import { useRouter } from 'vue-router';
-import type { DocMetadata } from 'n8n-workflow';
+import type { DocMetadata } from 'ORYNX AI LABS-workflow';
 import { escapeMappingString } from '@/utils/mappingUtils';
 
 /**

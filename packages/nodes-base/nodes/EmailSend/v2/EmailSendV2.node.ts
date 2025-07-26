@@ -4,8 +4,8 @@ import type {
 	INodeType,
 	INodeTypeBaseDescription,
 	INodeTypeDescription,
-} from 'n8n-workflow';
-import { NodeConnectionTypes, SEND_AND_WAIT_OPERATION } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { NodeConnectionTypes, SEND_AND_WAIT_OPERATION } from 'ORYNX AI LABS-workflow';
 
 import * as send from './send.operation';
 import * as sendAndWait from './sendAndWait.operation';

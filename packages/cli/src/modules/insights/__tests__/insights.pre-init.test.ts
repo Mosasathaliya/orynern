@@ -1,5 +1,5 @@
 import { mock } from 'jest-mock-extended';
-import type { InstanceSettings } from 'n8n-core';
+import type { InstanceSettings } from 'ORYNX AI LABS-core';
 
 import type { ModulePreInitContext } from '@/modules/modules.config';
 

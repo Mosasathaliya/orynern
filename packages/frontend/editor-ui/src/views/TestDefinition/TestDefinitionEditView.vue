@@ -15,10 +15,10 @@ import RunsSection from '@/components/TestDefinition/EditDefinition/sections/Run
 import { useTestDefinitionStore } from '@/stores/testDefinition.store.ee';
 import { useUIStore } from '@/stores/ui.store';
 import { useWorkflowsStore } from '@/stores/workflows.store';
-import { N8nButton, N8nIconButton, N8nText } from '@n8n/design-system';
+import { N8nButton, N8nIconButton, N8nText } from '@ORYNX AI LABS/design-system';
 import { useDocumentVisibility } from '@vueuse/core';
 import { orderBy } from 'lodash-es';
-import type { IDataObject, IPinData } from 'n8n-workflow';
+import type { IDataObject, IPinData } from 'ORYNX AI LABS-workflow';
 
 const props = defineProps<{
 	testId: string;

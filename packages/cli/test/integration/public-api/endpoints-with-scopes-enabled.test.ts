@@ -1,13 +1,13 @@
-import type { TagEntity, Variables } from '@n8n/db';
-import { ApiKeyRepository } from '@n8n/db';
-import { CredentialsRepository } from '@n8n/db';
-import { ProjectRepository } from '@n8n/db';
-import { TagRepository } from '@n8n/db';
-import { SharedCredentialsRepository } from '@n8n/db';
-import { SharedWorkflowRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
-import { getOwnerOnlyApiKeyScopes } from '@n8n/permissions';
-import { randomString } from 'n8n-workflow';
+import type { TagEntity, Variables } from '@ORYNX AI LABS/db';
+import { ApiKeyRepository } from '@ORYNX AI LABS/db';
+import { CredentialsRepository } from '@ORYNX AI LABS/db';
+import { ProjectRepository } from '@ORYNX AI LABS/db';
+import { TagRepository } from '@ORYNX AI LABS/db';
+import { SharedCredentialsRepository } from '@ORYNX AI LABS/db';
+import { SharedWorkflowRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
+import { getOwnerOnlyApiKeyScopes } from '@ORYNX AI LABS/permissions';
+import { randomString } from 'ORYNX AI LABS-workflow';
 import validator from 'validator';
 
 import { affixRoleToSaveCredential, createCredentials } from '@test-integration/db/credentials';
@@ -1248,7 +1248,7 @@ describe('Public API endpoints with feat:apiKeyScopes enabled', () => {
 								id: 'uuid-1234',
 								parameters: {},
 								name: 'Start',
-								type: 'n8n-nodes-base.start',
+								type: 'ORYNX AI LABS-nodes-base.start',
 								typeVersion: 1,
 								position: [240, 300],
 							},
@@ -1317,7 +1317,7 @@ describe('Public API endpoints with feat:apiKeyScopes enabled', () => {
 								id: 'uuid-1234',
 								parameters: {},
 								name: 'Start',
-								type: 'n8n-nodes-base.start',
+								type: 'ORYNX AI LABS-nodes-base.start',
 								typeVersion: 1,
 								position: [240, 300],
 							},
@@ -1522,7 +1522,7 @@ describe('Public API endpoints with feat:apiKeyScopes enabled', () => {
 								id: 'uuid-1234',
 								parameters: {},
 								name: 'Start',
-								type: 'n8n-nodes-base.start',
+								type: 'ORYNX AI LABS-nodes-base.start',
 								typeVersion: 1,
 								position: [240, 300],
 							},
@@ -1530,7 +1530,7 @@ describe('Public API endpoints with feat:apiKeyScopes enabled', () => {
 								id: 'uuid-1234',
 								parameters: {},
 								name: 'Cron',
-								type: 'n8n-nodes-base.cron',
+								type: 'ORYNX AI LABS-nodes-base.cron',
 								typeVersion: 1,
 								position: [400, 300],
 							},
@@ -1601,7 +1601,7 @@ describe('Public API endpoints with feat:apiKeyScopes enabled', () => {
 								id: 'uuid-1234',
 								parameters: {},
 								name: 'Start',
-								type: 'n8n-nodes-base.start',
+								type: 'ORYNX AI LABS-nodes-base.start',
 								typeVersion: 1,
 								position: [240, 300],
 							},
@@ -1609,7 +1609,7 @@ describe('Public API endpoints with feat:apiKeyScopes enabled', () => {
 								id: 'uuid-1234',
 								parameters: {},
 								name: 'Cron',
-								type: 'n8n-nodes-base.cron',
+								type: 'ORYNX AI LABS-nodes-base.cron',
 								typeVersion: 1,
 								position: [400, 300],
 							},

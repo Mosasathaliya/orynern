@@ -29,7 +29,7 @@ WORKDIR /app
 COPY --chown=node:node ./pnpm-lock.yaml /app/pnpm-lock.yaml
 COPY --chown=node:node ./pnpm-workspace.yaml /app/pnpm-workspace.yaml
 COPY --chown=node:node ./package.json /app/package.json
-COPY --chown=node:node ./packages/@n8n/benchmark/package.json /app/packages/@n8n/benchmark/package.json
+COPY --chown=node:node ./packages/@ORYNX AI LABS/benchmark/package.json /app/packages/@ORYNX AI LABS/benchmark/package.json
 COPY --chown=node:node ./patches /app/patches
 COPY --chown=node:node ./scripts /app/scripts
 
@@ -37,18 +37,18 @@ ENV DOCKER_BUILD=true
 RUN pnpm install --frozen-lockfile
 
 # TS config files
-COPY --chown=node:node ./packages/@n8n/typescript-config/tsconfig.common.json /app/packages/@n8n/typescript-config/tsconfig.common.json
-COPY --chown=node:node ./packages/@n8n/typescript-config/tsconfig.build.json /app/packages/@n8n/typescript-config/tsconfig.build.json
-COPY --chown=node:node ./packages/@n8n/typescript-config/tsconfig.backend.json /app/packages/@n8n/typescript-config/tsconfig.backend.json
-COPY --chown=node:node ./packages/@n8n/benchmark/tsconfig.json /app/packages/@n8n/benchmark/tsconfig.json
-COPY --chown=node:node ./packages/@n8n/benchmark/tsconfig.build.json /app/packages/@n8n/benchmark/tsconfig.build.json
+COPY --chown=node:node ./packages/@ORYNX AI LABS/typescript-config/tsconfig.common.json /app/packages/@ORYNX AI LABS/typescript-config/tsconfig.common.json
+COPY --chown=node:node ./packages/@ORYNX AI LABS/typescript-config/tsconfig.build.json /app/packages/@ORYNX AI LABS/typescript-config/tsconfig.build.json
+COPY --chown=node:node ./packages/@ORYNX AI LABS/typescript-config/tsconfig.backend.json /app/packages/@ORYNX AI LABS/typescript-config/tsconfig.backend.json
+COPY --chown=node:node ./packages/@ORYNX AI LABS/benchmark/tsconfig.json /app/packages/@ORYNX AI LABS/benchmark/tsconfig.json
+COPY --chown=node:node ./packages/@ORYNX AI LABS/benchmark/tsconfig.build.json /app/packages/@ORYNX AI LABS/benchmark/tsconfig.build.json
 
 # Source files
-COPY --chown=node:node ./packages/@n8n/benchmark/src /app/packages/@n8n/benchmark/src
-COPY --chown=node:node ./packages/@n8n/benchmark/bin /app/packages/@n8n/benchmark/bin
-COPY --chown=node:node ./packages/@n8n/benchmark/scenarios /app/packages/@n8n/benchmark/scenarios
+COPY --chown=node:node ./packages/@ORYNX AI LABS/benchmark/src /app/packages/@ORYNX AI LABS/benchmark/src
+COPY --chown=node:node ./packages/@ORYNX AI LABS/benchmark/bin /app/packages/@ORYNX AI LABS/benchmark/bin
+COPY --chown=node:node ./packages/@ORYNX AI LABS/benchmark/scenarios /app/packages/@ORYNX AI LABS/benchmark/scenarios
 
-WORKDIR /app/packages/@n8n/benchmark
+WORKDIR /app/packages/@ORYNX AI LABS/benchmark
 RUN pnpm build
 
 #
@@ -57,7 +57,7 @@ FROM base AS runner
 
 COPY --from=builder /app /app
 
-WORKDIR /app/packages/@n8n/benchmark
+WORKDIR /app/packages/@ORYNX AI LABS/benchmark
 USER node
 
-ENTRYPOINT [ "/app/packages/@n8n/benchmark/bin/n8n-benchmark" ]
+ENTRYPOINT [ "/app/packages/@ORYNX AI LABS/benchmark/bin/ORYNX AI LABS-benchmark" ]

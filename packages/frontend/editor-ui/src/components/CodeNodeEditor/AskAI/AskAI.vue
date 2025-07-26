@@ -3,9 +3,9 @@ import { ref, computed, onMounted } from 'vue';
 import { snakeCase } from 'lodash-es';
 import { useSessionStorage } from '@vueuse/core';
 
-import { N8nButton, N8nInput, N8nTooltip } from '@n8n/design-system/components';
-import { randomInt } from 'n8n-workflow';
-import type { CodeExecutionMode, INodeExecutionData } from 'n8n-workflow';
+import { N8nButton, N8nInput, N8nTooltip } from '@ORYNX AI LABS/design-system/components';
+import { randomInt } from 'ORYNX AI LABS-workflow';
+import type { CodeExecutionMode, INodeExecutionData } from 'ORYNX AI LABS-workflow';
 
 import type { BaseTextKey } from '@/plugins/i18n';
 import type { INodeUi, Schema } from '@/Interface';
@@ -16,7 +16,7 @@ import { useI18n } from '@/composables/useI18n';
 import { useMessage } from '@/composables/useMessage';
 import { useToast } from '@/composables/useToast';
 import { useNDVStore } from '@/stores/ndv.store';
-import { useRootStore } from '@n8n/stores/useRootStore';
+import { useRootStore } from '@ORYNX AI LABS/stores/useRootStore';
 import { useWorkflowsStore } from '@/stores/workflows.store';
 import { executionDataToJson } from '@/utils/nodeTypesUtils';
 import {
@@ -255,8 +255,8 @@ onMounted(() => {
 					data-test-id="ask-ai-prompt-counter"
 					v-text="`${prompt.length} / ${ASK_AI_MAX_PROMPT_LENGTH}`"
 				/>
-				<a href="https://docs.n8n.io/code-examples/ai-code" target="_blank" :class="$style.help">
-					<n8n-icon icon="question-circle" color="text-light" size="large" />{{
+				<a href="https://docs.ORYNX AI LABS.io/code-examples/ai-code" target="_blank" :class="$style.help">
+					<ORYNX AI LABS-icon icon="question-circle" color="text-light" size="large" />{{
 						i18n.baseText('codeNodeEditor.askAi.help')
 					}}
 				</a>
@@ -277,7 +277,7 @@ onMounted(() => {
 				<transition name="text-fade-in-out" mode="out-in">
 					<div :key="loadingPhraseIndex" v-text="loadingString" />
 				</transition>
-				<n8n-circle-loader :radius="8" :progress="loaderProgress" :stroke-width="3" />
+				<ORYNX AI LABS-circle-loader :radius="8" :progress="loaderProgress" :stroke-width="3" />
 			</div>
 			<N8nTooltip v-else :disabled="isSubmitEnabled">
 				<div>

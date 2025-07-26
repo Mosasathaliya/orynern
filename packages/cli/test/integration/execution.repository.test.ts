@@ -1,5 +1,5 @@
-import { ExecutionRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
+import { ExecutionRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
 
 import { createExecution } from '@test-integration/db/executions';
 import { createWorkflow } from '@test-integration/db/workflows';
@@ -23,7 +23,7 @@ describe('UserRepository', () => {
 	});
 
 	describe('findManyByRangeQuery', () => {
-		// eslint-disable-next-line n8n-local-rules/no-skipped-tests
+		// eslint-disable-next-line ORYNX AI LABS-local-rules/no-skipped-tests
 		test.skip('sort by `createdAt` if `startedAt` is null', async () => {
 			const workflow = await createWorkflow();
 			const execution1 = await createExecution({}, workflow);

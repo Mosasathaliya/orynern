@@ -1,4 +1,4 @@
-import type { IDataObject, INodeProperties } from 'n8n-workflow';
+import type { IDataObject, INodeProperties } from 'ORYNX AI LABS-workflow';
 
 import { SecretsProvider } from '@/external-secrets.ee/types';
 import type { SecretsProviderSettings, SecretsProviderState } from '@/external-secrets.ee/types';

@@ -14,13 +14,13 @@ import {
 	PLACEHOLDER_EMPTY_WORKFLOW_ID,
 	WORKFLOW_SETTINGS_MODAL_KEY,
 } from '@/constants';
-import type { WorkflowSettings } from 'n8n-workflow';
-import { deepCopy } from 'n8n-workflow';
+import type { WorkflowSettings } from 'ORYNX AI LABS-workflow';
+import { deepCopy } from 'ORYNX AI LABS-workflow';
 import { useSettingsStore } from '@/stores/settings.store';
-import { useRootStore } from '@n8n/stores/useRootStore';
+import { useRootStore } from '@ORYNX AI LABS/stores/useRootStore';
 import { useWorkflowsEEStore } from '@/stores/workflows.ee.store';
 import { useWorkflowsStore } from '@/stores/workflows.store';
-import { createEventBus } from '@n8n/utils/event-bus';
+import { createEventBus } from '@ORYNX AI LABS/utils/event-bus';
 import { useExternalHooks } from '@/composables/useExternalHooks';
 import { useSourceControlStore } from '@/stores/sourceControl.store';
 import { ProjectTypes } from '@/types/projects.types';
@@ -521,7 +521,7 @@ onMounted(async () => {
 						{{ i18n.baseText('workflowSettings.errorWorkflow') + ':' }}
 						<N8nTooltip placement="top">
 							<template #content>
-								<div v-n8n-html="helpTexts.errorWorkflow"></div>
+								<div v-ORYNX AI LABS-html="helpTexts.errorWorkflow"></div>
 							</template>
 							<font-awesome-icon icon="question-circle" />
 						</N8nTooltip>

@@ -1,6 +1,6 @@
-import type { WorkflowWithSharingsAndCredentials, IExecutionResponse } from '@n8n/db';
-import { WorkflowRepository } from '@n8n/db';
-import { Service } from '@n8n/di';
+import type { WorkflowWithSharingsAndCredentials, IExecutionResponse } from '@ORYNX AI LABS/db';
+import { WorkflowRepository } from '@ORYNX AI LABS/db';
+import { Service } from '@ORYNX AI LABS/di';
 
 import type { IExecutionFlattedResponse } from '@/interfaces';
 

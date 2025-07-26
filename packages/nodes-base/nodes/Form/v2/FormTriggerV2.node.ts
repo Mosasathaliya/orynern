@@ -7,7 +7,7 @@ import {
 	type INodeTypeBaseDescription,
 	type INodeTypeDescription,
 	type IWebhookFunctions,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import {
 	appendAttributionToForm,
@@ -32,12 +32,12 @@ const useWorkflowTimezone: INodeProperties = {
 };
 
 const descriptionV2: INodeTypeDescription = {
-	displayName: 'n8n Form Trigger',
+	displayName: 'ORYNX AI LABS Form Trigger',
 	name: 'formTrigger',
 	icon: 'file:form.svg',
 	group: ['trigger'],
 	version: [2, 2.1, 2.2],
-	description: 'Generate webforms in n8n and pass their responses to the workflow',
+	description: 'Generate webforms in ORYNX AI LABS and pass their responses to the workflow',
 	defaults: {
 		name: 'On form submission',
 	},
@@ -70,7 +70,7 @@ const descriptionV2: INodeTypeDescription = {
 	triggerPanel: formTriggerPanel,
 	credentials: [
 		{
-			// eslint-disable-next-line n8n-nodes-base/node-class-description-credentials-name-unsuffixed
+			// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-class-description-credentials-name-unsuffixed
 			name: 'httpBasicAuth',
 			required: true,
 			displayOptions: {

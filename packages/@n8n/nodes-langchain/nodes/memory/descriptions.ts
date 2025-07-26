@@ -1,4 +1,4 @@
-import type { INodeProperties } from 'n8n-workflow';
+import type { INodeProperties } from 'ORYNX AI LABS-workflow';
 
 export const sessionIdOption: INodeProperties = {
 	displayName: 'Session ID',
@@ -12,7 +12,7 @@ export const sessionIdOption: INodeProperties = {
 				"Looks for an input field called 'sessionId' that is coming from a directly connected Chat Trigger",
 		},
 		{
-			// eslint-disable-next-line n8n-nodes-base/node-param-display-name-miscased
+			// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-display-name-miscased
 			name: 'Define below',
 			value: 'customKey',
 			description: 'Use an expression to reference data in previous nodes or enter static text',

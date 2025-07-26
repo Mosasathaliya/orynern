@@ -6,7 +6,7 @@ import TemplateList from '@/components/TemplateList.vue';
 import TemplatesView from '@/views/TemplatesView.vue';
 
 import type { ITemplatesCategory } from '@/Interface';
-import type { IDataObject } from 'n8n-workflow';
+import type { IDataObject } from 'ORYNX AI LABS-workflow';
 import { CREATOR_HUB_URL, VIEWS } from '@/constants';
 import { useSettingsStore } from '@/stores/settings.store';
 import { useUsersStore } from '@/stores/users.store';
@@ -333,12 +333,12 @@ watch(workflows, (newWorkflows) => {
 		<template #header>
 			<div :class="$style.wrapper">
 				<div :class="$style.title">
-					<n8n-heading tag="h1" size="2xlarge">
+					<ORYNX AI LABS-heading tag="h1" size="2xlarge">
 						{{ i18n.baseText('templates.heading') }}
-					</n8n-heading>
+					</ORYNX AI LABS-heading>
 				</div>
 				<div :class="$style.button">
-					<n8n-button
+					<ORYNX AI LABS-button
 						size="large"
 						type="secondary"
 						element="a"
@@ -363,7 +363,7 @@ watch(workflows, (newWorkflows) => {
 					/>
 				</div>
 				<div :class="$style.search">
-					<n8n-input
+					<ORYNX AI LABS-input
 						:model-value="search"
 						:placeholder="i18n.baseText('templates.searchPlaceholder')"
 						clearable
@@ -374,17 +374,17 @@ watch(workflows, (newWorkflows) => {
 						<template #prefix>
 							<font-awesome-icon icon="search" />
 						</template>
-					</n8n-input>
+					</ORYNX AI LABS-input>
 					<div v-show="collections.length || loadingCollections" :class="$style.carouselContainer">
 						<div :class="$style.header">
-							<n8n-heading :bold="true" size="medium" color="text-light">
+							<ORYNX AI LABS-heading :bold="true" size="medium" color="text-light">
 								{{ i18n.baseText('templates.collections') }}
 								<span
 									v-if="!loadingCollections"
 									data-test-id="collection-count-label"
 									v-text="`(${collections.length})`"
 								/>
-							</n8n-heading>
+							</ORYNX AI LABS-heading>
 						</div>
 						<TemplatesInfoCarousel
 							:collections="collections"
@@ -401,9 +401,9 @@ watch(workflows, (newWorkflows) => {
 						@open-template="onOpenTemplate"
 					/>
 					<div v-if="endOfSearchMessage" :class="$style.endText">
-						<n8n-text size="medium" color="text-base">
-							<span v-n8n-html="endOfSearchMessage" />
-						</n8n-text>
+						<ORYNX AI LABS-text size="medium" color="text-base">
+							<span v-ORYNX AI LABS-html="endOfSearchMessage" />
+						</ORYNX AI LABS-text>
 					</div>
 				</div>
 			</div>

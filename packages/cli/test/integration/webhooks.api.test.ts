@@ -1,13 +1,13 @@
-import type { User } from '@n8n/db';
+import type { User } from '@ORYNX AI LABS/db';
 import { readFileSync } from 'fs';
 import { mock } from 'jest-mock-extended';
-import type { INode, IWorkflowBase } from 'n8n-workflow';
+import type { INode, IWorkflowBase } from 'ORYNX AI LABS-workflow';
 import {
 	NodeConnectionTypes,
 	type INodeType,
 	type INodeTypeDescription,
 	type IWebhookFunctions,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import { agent as testAgent } from 'supertest';
 
 import { NodeTypes } from '@/node-types';

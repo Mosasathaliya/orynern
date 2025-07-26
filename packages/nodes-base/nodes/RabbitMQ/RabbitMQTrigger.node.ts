@@ -1,4 +1,4 @@
-/* eslint-disable n8n-nodes-base/node-filename-against-convention */
+/* eslint-disable ORYNX AI LABS-nodes-base/node-filename-against-convention */
 import type { Message } from 'amqplib';
 import type {
 	IDeferredPromise,
@@ -9,8 +9,8 @@ import type {
 	IRun,
 	ITriggerFunctions,
 	ITriggerResponse,
-} from 'n8n-workflow';
-import { NodeConnectionTypes, NodeOperationError } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { NodeConnectionTypes, NodeOperationError } from 'ORYNX AI LABS-workflow';
 
 import { rabbitDefaultOptions } from './DefaultOptions';
 import { MessageTracker, rabbitmqConnectQueue, parseMessage } from './GenericFunctions';
@@ -333,7 +333,7 @@ export class RabbitMQTrigger implements INodeType {
 		});
 		const consumerTag = consumerInfo.consumerTag;
 
-		// The "closeFunction" function gets called by n8n whenever
+		// The "closeFunction" function gets called by ORYNX AI LABS whenever
 		// the workflow gets deactivated and can so clean up.
 		const closeFunction = async () => {
 			closeGotCalled = true;

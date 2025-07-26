@@ -1,17 +1,17 @@
 {
-	"node": "n8n-nodes-base.azureCosmosDb",
+	"node": "ORYNX AI LABS-nodes-base.azureCosmosDb",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Data & Storage"],
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/credentials/azurecosmosdb/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/credentials/azurecosmosdb/"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.azurecosmosdb/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/app-nodes/ORYNX AI LABS-nodes-base.azurecosmosdb/"
 			}
 		]
 	}

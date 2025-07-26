@@ -9,13 +9,13 @@ import type {
 	IExecuteFunctions,
 	INodeExecutionData,
 	INodeProperties,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import {
 	ApplicationError,
 	NodeConnectionTypes,
 	NodeOperationError,
 	updateDisplayOptions,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import { OpenAI as OpenAIClient } from 'openai';
 
 import { promptTypeOptions } from '@utils/descriptions';
@@ -52,13 +52,13 @@ const properties: INodeProperties[] = [
 		type: 'options',
 		options: [
 			{
-				// eslint-disable-next-line n8n-nodes-base/node-param-display-name-miscased
+				// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-display-name-miscased
 				name: 'Use memory connector',
 				value: 'connector',
 				description: 'Connect one of the supported memory nodes',
 			},
 			{
-				// eslint-disable-next-line n8n-nodes-base/node-param-display-name-miscased
+				// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-display-name-miscased
 				name: 'Use thread ID',
 				value: 'threadId',
 				description: 'Specify the ID of the thread to continue',
@@ -87,7 +87,7 @@ const properties: INodeProperties[] = [
 		},
 	},
 	{
-		displayName: 'Connect your own custom n8n tools to this node on the canvas',
+		displayName: 'Connect your own custom ORYNX AI LABS tools to this node on the canvas',
 		name: 'noticeTools',
 		type: 'notice',
 		default: '',

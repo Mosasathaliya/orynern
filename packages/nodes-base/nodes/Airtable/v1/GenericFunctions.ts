@@ -8,7 +8,7 @@ import type {
 	IPairedItemData,
 	IRequestOptions,
 	IHttpRequestMethods,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 interface IAttachment {
 	url: string;

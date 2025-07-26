@@ -4,8 +4,8 @@ import type {
 	INodeProperties,
 	NodeParameterValue,
 	NodeParameterValueType,
-} from 'n8n-workflow';
-import { ADD_FORM_NOTICE, deepCopy, NodeHelpers } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { ADD_FORM_NOTICE, deepCopy, NodeHelpers } from 'ORYNX AI LABS-workflow';
 import { computed, defineAsyncComponent, onErrorCaptured, ref, watch, type WatchSource } from 'vue';
 
 import type { IUpdateInformation } from '@/Interface';
@@ -37,7 +37,7 @@ import {
 import { captureException } from '@sentry/vue';
 import { computedWithControl } from '@vueuse/core';
 import { get, set } from 'lodash-es';
-import { N8nIcon, N8nIconButton, N8nInputLabel, N8nNotice, N8nText } from '@n8n/design-system';
+import { N8nIcon, N8nIconButton, N8nInputLabel, N8nNotice, N8nText } from '@ORYNX AI LABS/design-system';
 import { useRouter } from 'vue-router';
 
 const LazyFixedCollectionParameter = defineAsyncComponent(

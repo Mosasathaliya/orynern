@@ -1,6 +1,6 @@
 import type { Redis as SingleNodeClient } from 'ioredis';
 import { mock } from 'jest-mock-extended';
-import type { InstanceSettings } from 'n8n-core';
+import type { InstanceSettings } from 'ORYNX AI LABS-core';
 
 import config from '@/config';
 import type { RedisClientService } from '@/services/redis-client.service';
@@ -54,14 +54,14 @@ describe('Publisher', () => {
 			expect(client.publish).not.toHaveBeenCalled();
 		});
 
-		it('should publish command into `n8n.commands` pubsub channel', async () => {
+		it('should publish command into `ORYNX AI LABS.commands` pubsub channel', async () => {
 			const publisher = new Publisher(logger, redisClientService, instanceSettings);
 			const msg = mock<PubSub.Command>({ command: 'reload-license' });
 
 			await publisher.publishCommand(msg);
 
 			expect(client.publish).toHaveBeenCalledWith(
-				'n8n.commands',
+				'ORYNX AI LABS.commands',
 				JSON.stringify({ ...msg, senderId: hostId, selfSend: false, debounce: true }),
 			);
 		});
@@ -73,7 +73,7 @@ describe('Publisher', () => {
 			await publisher.publishCommand(msg);
 
 			expect(client.publish).toHaveBeenCalledWith(
-				'n8n.commands',
+				'ORYNX AI LABS.commands',
 				JSON.stringify({
 					...msg,
 					_isMockObject: true,
@@ -91,7 +91,7 @@ describe('Publisher', () => {
 			await publisher.publishCommand(msg);
 
 			expect(client.publish).toHaveBeenCalledWith(
-				'n8n.commands',
+				'ORYNX AI LABS.commands',
 				JSON.stringify({
 					...msg,
 					_isMockObject: true,
@@ -104,7 +104,7 @@ describe('Publisher', () => {
 	});
 
 	describe('publishWorkerResponse', () => {
-		it('should publish worker response into `n8n.worker-response` pubsub channel', async () => {
+		it('should publish worker response into `ORYNX AI LABS.worker-response` pubsub channel', async () => {
 			const publisher = new Publisher(logger, redisClientService, instanceSettings);
 			const msg = mock<PubSub.WorkerResponse>({
 				response: 'response-to-get-worker-status',
@@ -112,7 +112,7 @@ describe('Publisher', () => {
 
 			await publisher.publishWorkerResponse(msg);
 
-			expect(client.publish).toHaveBeenCalledWith('n8n.worker-response', JSON.stringify(msg));
+			expect(client.publish).toHaveBeenCalledWith('ORYNX AI LABS.worker-response', JSON.stringify(msg));
 		});
 	});
 });

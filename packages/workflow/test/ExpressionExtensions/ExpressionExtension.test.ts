@@ -2,7 +2,7 @@
  * @jest-environment jsdom
  */
 
-/* eslint-disable n8n-local-rules/no-interpolation-in-regular-string */
+/* eslint-disable ORYNX AI LABS-local-rules/no-interpolation-in-regular-string */
 
 import { ExpressionExtensionError } from '@/errors/expression-extension.error';
 import { extendTransform, extend } from '@/Extensions';

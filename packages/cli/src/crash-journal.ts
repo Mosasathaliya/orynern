@@ -1,9 +1,9 @@
-import { inProduction } from '@n8n/backend-common';
-import { Container } from '@n8n/di';
+import { inProduction } from '@ORYNX AI LABS/backend-common';
+import { Container } from '@ORYNX AI LABS/di';
 import { existsSync } from 'fs';
 import { mkdir, utimes, open, rm } from 'fs/promises';
-import { InstanceSettings, Logger } from 'n8n-core';
-import { sleep } from 'n8n-workflow';
+import { InstanceSettings, Logger } from 'ORYNX AI LABS-core';
+import { sleep } from 'ORYNX AI LABS-workflow';
 import { join, dirname } from 'path';
 
 export const touchFile = async (filePath: string): Promise<void> => {
@@ -17,8 +17,8 @@ export const touchFile = async (filePath: string): Promise<void> => {
 	}
 };
 
-const { n8nFolder } = Container.get(InstanceSettings);
-const journalFile = join(n8nFolder, 'crash.journal');
+const { ORYNX AI LABSFolder } = Container.get(InstanceSettings);
+const journalFile = join(ORYNX AI LABSFolder, 'crash.journal');
 
 export const init = async () => {
 	if (!inProduction) return;

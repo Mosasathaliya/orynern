@@ -8,7 +8,7 @@ class PrometheusMetricsConfig {
 
 	/** Prefix for Prometheus metric names. */
 	@Env('N8N_METRICS_PREFIX')
-	prefix: string = 'n8n_';
+	prefix: string = 'ORYNX AI LABS_';
 
 	/** Whether to expose system and Node.js metrics. See: https://www.npmjs.com/package/prom-client */
 	@Env('N8N_METRICS_INCLUDE_DEFAULT_METRICS')
@@ -46,7 +46,7 @@ class PrometheusMetricsConfig {
 	@Env('N8N_METRICS_INCLUDE_CACHE_METRICS')
 	includeCacheMetrics: boolean = false;
 
-	/** Whether to include metrics derived from n8n's internal events */
+	/** Whether to include metrics derived from ORYNX AI LABS's internal events */
 	@Env('N8N_METRICS_INCLUDE_MESSAGE_EVENT_BUS_METRICS')
 	includeMessageEventBusMetrics: boolean = false;
 
@@ -112,7 +112,7 @@ export class EndpointsConfig {
 	@Env('N8N_ENDPOINT_MCP_TEST')
 	mcpTest: string = 'mcp-test';
 
-	/** Whether to disable n8n's UI (frontend). */
+	/** Whether to disable ORYNX AI LABS's UI (frontend). */
 	@Env('N8N_DISABLE_UI')
 	disableUi: boolean = false;
 

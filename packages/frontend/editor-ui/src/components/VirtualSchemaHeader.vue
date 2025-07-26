@@ -1,7 +1,7 @@
 <script lang="ts" setup>
 import { computed } from 'vue';
 import NodeIcon from '@/components/NodeIcon.vue';
-import { type INodeTypeDescription } from 'n8n-workflow';
+import { type INodeTypeDescription } from 'ORYNX AI LABS-workflow';
 import { useI18n } from '@/composables/useI18n';
 import { FontAwesomeIcon } from '@fortawesome/vue-fontawesome';
 import { SCHEMA_PREVIEW_DOCS_URL } from '@/constants';

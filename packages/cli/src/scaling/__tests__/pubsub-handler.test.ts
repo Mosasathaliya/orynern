@@ -1,8 +1,8 @@
-import type { WorkerStatus } from '@n8n/api-types';
-import type { WorkflowRepository } from '@n8n/db';
+import type { WorkerStatus } from '@ORYNX AI LABS/api-types';
+import type { WorkflowRepository } from '@ORYNX AI LABS/db';
 import { mock } from 'jest-mock-extended';
-import type { InstanceSettings } from 'n8n-core';
-import type { IWorkflowBase, Workflow } from 'n8n-workflow';
+import type { InstanceSettings } from 'ORYNX AI LABS-core';
+import type { IWorkflowBase, Workflow } from 'ORYNX AI LABS-workflow';
 
 import type { ActiveWorkflowManager } from '@/active-workflow-manager';
 import type { MessageEventBus } from '@/eventbus/message-event-bus/message-event-bus';

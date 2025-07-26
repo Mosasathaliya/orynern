@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { ViewableMimeTypes } from '@n8n/api-types';
+import { ViewableMimeTypes } from '@ORYNX AI LABS/api-types';
 import { useStorage } from '@/composables/useStorage';
 import { saveAs } from 'file-saver';
 import type {
@@ -15,13 +15,13 @@ import type {
 	NodeHint,
 	Workflow,
 	NodeConnectionType,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import {
 	parseErrorMetadata,
 	NodeConnectionTypes,
 	NodeHelpers,
 	TRIMMED_TASK_DATA_CONNECTIONS_KEY,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import { computed, defineAsyncComponent, onBeforeUnmount, onMounted, ref, toRef, watch } from 'vue';
 
 import type {
@@ -61,7 +61,7 @@ import { useToast } from '@/composables/useToast';
 import { dataPinningEventBus, ndvEventBus } from '@/event-bus';
 import { useNDVStore } from '@/stores/ndv.store';
 import { useNodeTypesStore } from '@/stores/nodeTypes.store';
-import { useRootStore } from '@n8n/stores/useRootStore';
+import { useRootStore } from '@ORYNX AI LABS/stores/useRootStore';
 import { useSourceControlStore } from '@/stores/sourceControl.store';
 import { useWorkflowsStore } from '@/stores/workflows.store';
 import { executionDataToJson } from '@/utils/nodeTypesUtils';
@@ -82,7 +82,7 @@ import {
 	N8nTabs,
 	N8nText,
 	N8nTooltip,
-} from '@n8n/design-system';
+} from '@ORYNX AI LABS/design-system';
 import { storeToRefs } from 'pinia';
 import { useRoute } from 'vue-router';
 import { useUIStore } from '@/stores/ui.store';
@@ -720,7 +720,7 @@ onMounted(() => {
 					node: node.value.type,
 					errorMessage: error.message,
 					nodeVersion: node.value.typeVersion,
-					n8nVersion: rootStore.versionCli,
+					ORYNX AI LABSVersion: rootStore.versionCli,
 				},
 				{
 					withPostHog: true,
@@ -1543,7 +1543,7 @@ defineExpose({ enterEditMode });
 		<div v-if="props.calloutMessage || $slots['callout-message']" :class="$style.hintCallout">
 			<N8nCallout theme="info" data-test-id="run-data-callout">
 				<slot name="callout-message">
-					<N8nText v-n8n-html="props.calloutMessage" size="small"></N8nText>
+					<N8nText v-ORYNX AI LABS-html="props.calloutMessage" size="small"></N8nText>
 				</slot>
 			</N8nCallout>
 		</div>
@@ -1555,7 +1555,7 @@ defineExpose({ enterEditMode });
 			:theme="hint.type || 'info'"
 			data-test-id="node-hint"
 		>
-			<N8nText v-n8n-html="hint.message" size="small"></N8nText>
+			<N8nText v-ORYNX AI LABS-html="hint.message" size="small"></N8nText>
 		</N8nCallout>
 
 		<div
@@ -1758,7 +1758,7 @@ defineExpose({ enterEditMode });
 				<N8nText :bold="true" color="text-dark" size="large">{{ tooMuchDataTitle }}</N8nText>
 				<N8nText align="center" tag="div"
 					><span
-						v-n8n-html="
+						v-ORYNX AI LABS-html="
 							i18n.baseText('ndv.output.tooMuchData.message', {
 								interpolate: { size: dataSizeInMB },
 							})

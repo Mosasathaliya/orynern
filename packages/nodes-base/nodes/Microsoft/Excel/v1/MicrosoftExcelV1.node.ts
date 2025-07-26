@@ -8,8 +8,8 @@ import type {
 	INodeTypeBaseDescription,
 	INodeTypeDescription,
 	JsonObject,
-} from 'n8n-workflow';
-import { NodeApiError, NodeConnectionTypes } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { NodeApiError, NodeConnectionTypes } from 'ORYNX AI LABS-workflow';
 
 import { oldVersionNotice } from '@utils/descriptions';
 

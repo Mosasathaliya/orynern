@@ -4,8 +4,8 @@ import type {
 	INodeExecutionData,
 	INodeType,
 	INodeTypeDescription,
-} from 'n8n-workflow';
-import { NodeConnectionTypes } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { NodeConnectionTypes } from 'ORYNX AI LABS-workflow';
 import type { LogOptions, SimpleGit, SimpleGitOptions } from 'simple-git';
 import simpleGit from 'simple-git';
 import { URL } from 'url';
@@ -238,7 +238,7 @@ export class Git implements INodeType {
 				const git: SimpleGit = simpleGit(gitOptions)
 					// Tell git not to ask for any information via the terminal like for
 					// example the username. As nobody will be able to answer it would
-					// n8n keep on waiting forever.
+					// ORYNX AI LABS keep on waiting forever.
 					.env('GIT_TERMINAL_PROMPT', '0');
 
 				if (operation === 'add') {

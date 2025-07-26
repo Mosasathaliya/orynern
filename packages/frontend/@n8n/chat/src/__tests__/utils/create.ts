@@ -1,4 +1,4 @@
-import { createChat } from '@n8n/chat/index';
+import { createChat } from '@ORYNX AI LABS/chat/index';
 
 export function createTestChat(options: Parameters<typeof createChat>[0] = {}): {
 	unmount: () => void;

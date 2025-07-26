@@ -1,13 +1,13 @@
 import { errorToast, successToast } from '../pages/notifications';
 
 const INVALID_NAMES = [
-	'https://n8n.io',
-	'http://n8n.io',
-	'www.n8n.io',
-	'n8n.io',
-	'n8n.бг',
-	'n8n.io/home',
-	'n8n.io/home?send=true',
+	'https://ORYNX AI LABS.io',
+	'http://ORYNX AI LABS.io',
+	'www.ORYNX AI LABS.io',
+	'ORYNX AI LABS.io',
+	'ORYNX AI LABS.бг',
+	'ORYNX AI LABS.io/home',
+	'ORYNX AI LABS.io/home?send=true',
 	'<a href="#">Jack</a>',
 	'<script>alert("Hello")</script>',
 ];
@@ -35,7 +35,7 @@ describe('Personal Settings', () => {
 			successToast().find('.el-notification__closeBtn').click();
 		});
 	});
-	// eslint-disable-next-line n8n-local-rules/no-skipped-tests
+	// eslint-disable-next-line ORYNX AI LABS-local-rules/no-skipped-tests
 	it('not allow malicious values for personal data', () => {
 		cy.visit('/settings/personal');
 		INVALID_NAMES.forEach((name) => {

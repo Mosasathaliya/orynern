@@ -3,18 +3,18 @@ import Modal from '@/components/Modal.vue';
 import { API_KEY_CREATE_OR_EDIT_MODAL_KEY, EnterpriseEditionFeature } from '@/constants';
 import { computed, onMounted, ref } from 'vue';
 import { useUIStore } from '@/stores/ui.store';
-import { createEventBus } from '@n8n/utils/event-bus';
+import { createEventBus } from '@ORYNX AI LABS/utils/event-bus';
 import { useI18n } from '@/composables/useI18n';
-import { useRootStore } from '@n8n/stores/useRootStore';
+import { useRootStore } from '@ORYNX AI LABS/stores/useRootStore';
 import { useDocumentTitle } from '@/composables/useDocumentTitle';
 import { useApiKeysStore } from '@/stores/apiKeys.store';
 import { useToast } from '@/composables/useToast';
 import type { BaseTextKey } from '@/plugins/i18n';
-import { N8nText } from '@n8n/design-system';
+import { N8nText } from '@ORYNX AI LABS/design-system';
 import { DateTime } from 'luxon';
-import type { ApiKey, ApiKeyWithRawValue, CreateApiKeyRequestDto } from '@n8n/api-types';
+import type { ApiKey, ApiKeyWithRawValue, CreateApiKeyRequestDto } from '@ORYNX AI LABS/api-types';
 import ApiKeyScopes from '@/components/ApiKeyScopes.vue';
-import type { ApiKeyScope } from '@n8n/permissions';
+import type { ApiKeyScope } from '@ORYNX AI LABS/permissions';
 import { useSettingsStore } from '@/stores/settings.store';
 
 const EXPIRATION_OPTIONS = {
@@ -250,7 +250,7 @@ async function handleEnterKey(event: KeyboardEvent) {
 	>
 		<template #content>
 			<div @keyup.enter="handleEnterKey">
-				<n8n-card v-if="newApiKey" class="mb-4xs">
+				<ORYNX AI LABS-card v-if="newApiKey" class="mb-4xs">
 					<CopyInput
 						:label="newApiKey.label"
 						:value="newApiKey.rawApiKey"
@@ -259,7 +259,7 @@ async function handleEnterKey(event: KeyboardEvent) {
 						:toast-title="i18n.baseText('settings.api.view.copy.toast')"
 						:hint="i18n.baseText('settings.api.view.copy')"
 					/>
-				</n8n-card>
+				</ORYNX AI LABS-card>
 
 				<div v-else :class="$style.form">
 					<N8nInputLabel

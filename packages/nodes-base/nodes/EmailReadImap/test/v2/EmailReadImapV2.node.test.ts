@@ -1,12 +1,12 @@
 import { mock } from 'jest-mock-extended';
-import { type INodeTypeBaseDescription, type ITriggerFunctions } from 'n8n-workflow';
+import { type INodeTypeBaseDescription, type ITriggerFunctions } from 'ORYNX AI LABS-workflow';
 
 import { type ICredentialsDataImap } from '@credentials/Imap.credentials';
 
 import { EmailReadImapV2 } from '../../v2/EmailReadImapV2.node';
 
-jest.mock('@n8n/imap', () => {
-	const originalModule = jest.requireActual('@n8n/imap');
+jest.mock('@ORYNX AI LABS/imap', () => {
+	const originalModule = jest.requireActual('@ORYNX AI LABS/imap');
 
 	return {
 		...originalModule,

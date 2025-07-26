@@ -1,7 +1,7 @@
 import { ZepVectorStore } from '@langchain/community/vectorstores/zep';
 import { ZepCloudVectorStore } from '@langchain/community/vectorstores/zep_cloud';
-import type { IDataObject, INodeProperties } from 'n8n-workflow';
-import { NodeOperationError } from 'n8n-workflow';
+import type { IDataObject, INodeProperties } from 'ORYNX AI LABS-workflow';
+import { NodeOperationError } from 'ORYNX AI LABS-workflow';
 
 import { metadataFilterField } from '@utils/sharedFields';
 
@@ -59,7 +59,7 @@ export class VectorStoreZep extends createVectorStoreNode<ZepVectorStore | ZepCl
 		],
 		icon: 'file:zep.png',
 		docsUrl:
-			'https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.vectorstorezep/',
+			'https://docs.ORYNX AI LABS.io/integrations/builtin/cluster-nodes/root-nodes/ORYNX AI LABS-nodes-langchain.vectorstorezep/',
 	},
 	sharedFields: [
 		{

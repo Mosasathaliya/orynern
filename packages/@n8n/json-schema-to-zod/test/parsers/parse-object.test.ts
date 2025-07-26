@@ -1,4 +1,4 @@
-/* eslint-disable n8n-local-rules/no-skipped-tests */
+/* eslint-disable ORYNX AI LABS-local-rules/no-skipped-tests */
 import type { JSONSchema7 } from 'json-schema';
 import { z, ZodError } from 'zod';
 

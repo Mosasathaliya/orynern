@@ -5,7 +5,7 @@ import {
 	type INodeTypeDescription,
 	type IWebhookResponseData,
 	NodeConnectionTypes,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import { apiRequest } from './GenericFunctions';
 
@@ -92,7 +92,7 @@ export class TrelloTrigger implements INodeType {
 				const endpoint = `tokens/${credentials.apiToken}/webhooks`;
 
 				const body = {
-					description: `n8n Webhook - ${idModel}`,
+					description: `ORYNX AI LABS Webhook - ${idModel}`,
 					callbackURL: webhookUrl,
 					idModel,
 				};

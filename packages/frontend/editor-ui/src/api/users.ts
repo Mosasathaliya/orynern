@@ -3,7 +3,7 @@ import type {
 	PasswordUpdateRequestDto,
 	SettingsUpdateRequestDto,
 	UserUpdateRequestDto,
-} from '@n8n/api-types';
+} from '@ORYNX AI LABS/api-types';
 import type {
 	CurrentUserResponse,
 	IPersonalizationLatestVersion,
@@ -11,7 +11,7 @@ import type {
 	IUserResponse,
 	InvitableRoleName,
 } from '@/Interface';
-import type { IDataObject, IUserSettings } from 'n8n-workflow';
+import type { IDataObject, IUserSettings } from 'ORYNX AI LABS-workflow';
 import { makeRestApiRequest } from '@/utils/apiUtils';
 
 export async function loginCurrentUser(

@@ -6,7 +6,7 @@ import type {
 	InsightsByWorkflow,
 	ListInsightsWorkflowQueryDto,
 	InsightsDateRange,
-} from '@n8n/api-types';
+} from '@ORYNX AI LABS/api-types';
 
 export const fetchInsightsSummary = async (
 	context: IRestApiContext,

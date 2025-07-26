@@ -1,17 +1,17 @@
-import type { WebhookEntity } from '@n8n/db';
-import { WorkflowRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
+import type { WebhookEntity } from '@ORYNX AI LABS/db';
+import { WorkflowRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
 import { mock } from 'jest-mock-extended';
-import { InstanceSettings } from 'n8n-core';
-import { FormTrigger } from 'n8n-nodes-base/nodes/Form/FormTrigger.node';
-import { ScheduleTrigger } from 'n8n-nodes-base/nodes/Schedule/ScheduleTrigger.node';
-import { NodeApiError, Workflow } from 'n8n-workflow';
+import { InstanceSettings } from 'ORYNX AI LABS-core';
+import { FormTrigger } from 'ORYNX AI LABS-nodes-base/nodes/Form/FormTrigger.node';
+import { ScheduleTrigger } from 'ORYNX AI LABS-nodes-base/nodes/Schedule/ScheduleTrigger.node';
+import { NodeApiError, Workflow } from 'ORYNX AI LABS-workflow';
 import type {
 	IWebhookData,
 	IWorkflowBase,
 	WorkflowActivateMode,
 	INodeTypeData,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import { ActiveExecutions } from '@/active-executions';
 import { ActiveWorkflowManager } from '@/active-workflow-manager';
@@ -51,11 +51,11 @@ beforeAll(async () => {
 	activeWorkflowManager = Container.get(ActiveWorkflowManager);
 
 	const nodes: INodeTypeData = {
-		'n8n-nodes-base.scheduleTrigger': {
+		'ORYNX AI LABS-nodes-base.scheduleTrigger': {
 			type: new ScheduleTrigger(),
 			sourcePath: '',
 		},
-		'n8n-nodes-base.formTrigger': {
+		'ORYNX AI LABS-nodes-base.formTrigger': {
 			type: new FormTrigger(),
 			sourcePath: '',
 		},
@@ -181,7 +181,7 @@ describe('add()', () => {
 					id: 'uuid-1',
 					parameters: { path: 'test-webhook-path', options: {} },
 					name: 'Form Trigger',
-					type: 'n8n-nodes-base.formTrigger',
+					type: 'ORYNX AI LABS-nodes-base.formTrigger',
 					typeVersion: 1,
 					position: [500, 300],
 				},

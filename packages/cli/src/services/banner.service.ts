@@ -1,7 +1,7 @@
-import type { BannerName } from '@n8n/api-types';
-import { SettingsRepository } from '@n8n/db';
-import { Service } from '@n8n/di';
-import { ErrorReporter } from 'n8n-core';
+import type { BannerName } from '@ORYNX AI LABS/api-types';
+import { SettingsRepository } from '@ORYNX AI LABS/db';
+import { Service } from '@ORYNX AI LABS/di';
+import { ErrorReporter } from 'ORYNX AI LABS-core';
 
 import config from '@/config';
 

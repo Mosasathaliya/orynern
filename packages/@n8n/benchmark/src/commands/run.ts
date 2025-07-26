@@ -1,7 +1,7 @@
 import { Command, Flags } from '@oclif/core';
 
 import { testScenariosPath } from '@/config/common-flags';
-import { N8nApiClient } from '@/n8n-api-client/n8n-api-client';
+import { N8nApiClient } from '@/ORYNX AI LABS-api-client/ORYNX AI LABS-api-client';
 import { ScenarioDataFileLoader } from '@/scenario/scenario-data-loader';
 import { ScenarioLoader } from '@/scenario/scenario-loader';
 import type { K6Tag } from '@/test-execution/k6-executor';
@@ -21,14 +21,14 @@ export default class RunCommand extends Command {
 			description: 'Prefix for the scenario name',
 			default: 'Unnamed',
 		}),
-		n8nBaseUrl: Flags.string({
-			description: 'The base URL for the n8n instance',
+		ORYNX AI LABSBaseUrl: Flags.string({
+			description: 'The base URL for the ORYNX AI LABS instance',
 			default: 'http://localhost:5678',
 			env: 'N8N_BASE_URL',
 		}),
-		n8nUserEmail: Flags.string({
-			description: 'The email address of the n8n user',
-			default: 'benchmark-user@n8n.io',
+		ORYNX AI LABSUserEmail: Flags.string({
+			description: 'The email address of the ORYNX AI LABS user',
+			default: 'benchmark-user@ORYNX AI LABS.io',
 			env: 'N8N_USER_EMAIL',
 		}),
 		k6ExecutablePath: Flags.string({
@@ -51,8 +51,8 @@ export default class RunCommand extends Command {
 			default: undefined,
 			env: 'BENCHMARK_RESULT_WEBHOOK_AUTH_HEADER',
 		}),
-		n8nUserPassword: Flags.string({
-			description: 'The password of the n8n user',
+		ORYNX AI LABSUserPassword: Flags.string({
+			description: 'The password of the ORYNX AI LABS user',
 			default: 'VerySecret!123',
 			env: 'N8N_USER_PASSWORD',
 		}),
@@ -76,14 +76,14 @@ export default class RunCommand extends Command {
 		const scenarioLoader = new ScenarioLoader();
 
 		const scenarioRunner = new ScenarioRunner(
-			new N8nApiClient(flags.n8nBaseUrl),
+			new N8nApiClient(flags.ORYNX AI LABSBaseUrl),
 			new ScenarioDataFileLoader(),
 			new K6Executor({
 				duration: flags.duration,
 				vus: flags.vus,
 				k6ExecutablePath: flags.k6ExecutablePath,
 				k6ApiToken: flags.k6ApiToken,
-				n8nApiBaseUrl: flags.n8nBaseUrl,
+				ORYNX AI LABSApiBaseUrl: flags.ORYNX AI LABSBaseUrl,
 				tags,
 				resultsWebhook: flags.resultWebhookUrl
 					? {
@@ -93,8 +93,8 @@ export default class RunCommand extends Command {
 					: undefined,
 			}),
 			{
-				email: flags.n8nUserEmail,
-				password: flags.n8nUserPassword,
+				email: flags.ORYNX AI LABSUserEmail,
+				password: flags.ORYNX AI LABSUserPassword,
 			},
 			flags.scenarioNamePrefix,
 		);

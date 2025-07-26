@@ -1,39 +1,39 @@
 {
-	"node": "n8n-nodes-base.github",
+	"node": "ORYNX AI LABS-nodes-base.github",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Development"],
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/credentials/github/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/credentials/github/"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.github/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/app-nodes/ORYNX AI LABS-nodes-base.github/"
 			}
 		],
 		"generic": [
 			{
-				"label": "Automatically pulling and visualizing data with n8n",
+				"label": "Automatically pulling and visualizing data with ORYNX AI LABS",
 				"icon": "📈",
-				"url": "https://n8n.io/blog/automatically-pulling-and-visualizing-data-with-n8n/"
+				"url": "https://ORYNX AI LABS.io/blog/automatically-pulling-and-visualizing-data-with-ORYNX AI LABS/"
 			},
 			{
 				"label": "How to automatically manage contributions to open-source projects",
 				"icon": "🏷️",
-				"url": "https://n8n.io/blog/automation-for-maintainers-of-open-source-projects/"
+				"url": "https://ORYNX AI LABS.io/blog/automation-for-maintainers-of-open-source-projects/"
 			},
 			{
-				"label": "5 workflow automations for Mattermost that we love at n8n",
+				"label": "5 workflow automations for Mattermost that we love at ORYNX AI LABS",
 				"icon": "🤖",
-				"url": "https://n8n.io/blog/5-workflow-automations-for-mattermost-that-we-love-at-n8n/"
+				"url": "https://ORYNX AI LABS.io/blog/5-workflow-automations-for-mattermost-that-we-love-at-ORYNX AI LABS/"
 			},
 			{
 				"label": "How to set up a no-code CI/CD pipeline with GitHub and TravisCI",
 				"icon": "🎡",
-				"url": "https://n8n.io/blog/how-to-set-up-a-ci-cd-pipeline-with-no-code/"
+				"url": "https://ORYNX AI LABS.io/blog/how-to-set-up-a-ci-cd-pipeline-with-no-code/"
 			}
 		]
 	}

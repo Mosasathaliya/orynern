@@ -1,8 +1,8 @@
-import { createHeartbeatMessage, type PushMessage } from '@n8n/api-types';
-import type { User } from '@n8n/db';
-import { Container } from '@n8n/di';
+import { createHeartbeatMessage, type PushMessage } from '@ORYNX AI LABS/api-types';
+import type { User } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
 import { EventEmitter } from 'events';
-import { Logger } from 'n8n-core';
+import { Logger } from 'ORYNX AI LABS-core';
 import type WebSocket from 'ws';
 
 import { WebSocketPush } from '@/push/websocket.push';

@@ -1,4 +1,4 @@
-import type { InsightsSummaryType } from '@n8n/api-types';
+import type { InsightsSummaryType } from '@ORYNX AI LABS/api-types';
 import { useI18n } from '@/composables/useI18n';
 import dateformat from 'dateformat';
 

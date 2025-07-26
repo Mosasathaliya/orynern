@@ -3,7 +3,7 @@ import type {
 	ICredentialDataDecryptedObject,
 	INodeProperties,
 	NodeParameterValueType,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import type { IUpdateInformation } from '@/Interface';
 import ParameterInputExpanded from '../ParameterInputExpanded.vue';
 import { computed } from 'vue';
@@ -45,7 +45,7 @@ function valueChanged(parameterData: IUpdateInformation) {
 			@submit.prevent
 		>
 			<!-- Why form? to break up inputs, to prevent Chrome autofill -->
-			<n8n-notice v-if="parameter.type === 'notice'" :content="parameter.displayName" />
+			<ORYNX AI LABS-notice v-if="parameter.type === 'notice'" :content="parameter.displayName" />
 			<ParameterInputExpanded
 				v-else
 				:parameter="parameter"

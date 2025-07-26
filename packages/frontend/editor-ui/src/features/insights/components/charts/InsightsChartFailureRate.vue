@@ -6,7 +6,7 @@ import {
 	INSIGHTS_UNIT_MAPPING,
 } from '@/features/insights/insights.constants';
 import { transformInsightsFailureRate } from '@/features/insights/insights.utils';
-import { smartDecimal } from '@n8n/utils/number/smartDecimal';
+import { smartDecimal } from '@ORYNX AI LABS/utils/number/smartDecimal';
 import { useCssVar } from '@vueuse/core';
 import type { ChartData } from 'chart.js';
 import { computed } from 'vue';

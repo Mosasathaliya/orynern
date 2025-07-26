@@ -4,7 +4,7 @@ import type { ChangeLocationSearchResult } from '@/Interface';
 import { useFoldersStore } from '@/stores/folders.store';
 import { useProjectsStore } from '@/stores/projects.store';
 import { type ProjectIcon as ItemProjectIcon, ProjectTypes } from '@/types/projects.types';
-import { N8nSelect } from '@n8n/design-system';
+import { N8nSelect } from '@ORYNX AI LABS/design-system';
 import { computed, onMounted, ref } from 'vue';
 
 /**
@@ -148,7 +148,7 @@ onMounted(() => {
 						size="mini"
 						color="text-dark"
 					/>
-					<n8n-icon v-else :class="$style['folder-icon']" icon="folder" />
+					<ORYNX AI LABS-icon v-else :class="$style['folder-icon']" icon="folder" />
 					<span :class="$style['folder-name']"> {{ location.name }}</span>
 				</div>
 			</N8nOption>

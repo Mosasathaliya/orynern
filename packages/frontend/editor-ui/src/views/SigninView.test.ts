@@ -79,13 +79,13 @@ describe('SigninView', () => {
 		await userEvent.tab();
 		expect(document.activeElement).toBe(emailInput);
 
-		await userEvent.type(emailInput, 'test@n8n.io');
+		await userEvent.type(emailInput, 'test@ORYNX AI LABS.io');
 		await userEvent.type(passwordInput, 'password');
 
 		await userEvent.click(submitButton);
 
 		expect(usersStore.loginWithCreds).toHaveBeenCalledWith({
-			emailOrLdapLoginId: 'test@n8n.io',
+			emailOrLdapLoginId: 'test@ORYNX AI LABS.io',
 			password: 'password',
 			mfaCode: undefined,
 			mfaRecoveryCode: undefined,

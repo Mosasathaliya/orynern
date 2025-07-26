@@ -1,5 +1,5 @@
 {
-  "name": "@n8n/json-schema-to-zod",
+  "name": "@ORYNX AI LABS/json-schema-to-zod",
   "version": "1.3.0",
   "description": "Converts JSON schema objects into Zod schemas",
   "types": "./dist/types/index.d.ts",
@@ -51,18 +51,18 @@
     "pevisscher (https://github.com/pevisscher)",
     "Aidin Abedi (https://github.com/aidinabedi)",
     "Brett Zamir (https://github.com/brettz9)",
-    "n8n (https://github.com/n8n-io)"
+    "ORYNX AI LABS (https://github.com/ORYNX AI LABS-io)"
   ],
   "license": "ISC",
   "repository": {
     "type": "git",
-    "url": "https://github.com/n8n-io/n8n"
+    "url": "https://github.com/ORYNX AI LABS-io/ORYNX AI LABS"
   },
   "peerDependencies": {
     "zod": "^3.0.0"
   },
   "devDependencies": {
-    "@n8n/typescript-config": "workspace:*",
+    "@ORYNX AI LABS/typescript-config": "workspace:*",
     "@types/json-schema": "^7.0.15",
     "zod": "catalog:"
   }

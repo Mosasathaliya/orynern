@@ -1,6 +1,6 @@
-import { CreateProjectDto, DeleteProjectDto, UpdateProjectDto } from '@n8n/api-types';
-import type { Project } from '@n8n/db';
-import { ProjectRepository } from '@n8n/db';
+import { CreateProjectDto, DeleteProjectDto, UpdateProjectDto } from '@ORYNX AI LABS/api-types';
+import type { Project } from '@ORYNX AI LABS/db';
+import { ProjectRepository } from '@ORYNX AI LABS/db';
 import {
 	Get,
 	Post,
@@ -13,11 +13,11 @@ import {
 	Body,
 	Param,
 	Query,
-} from '@n8n/decorators';
-import { combineScopes, getRoleScopes, hasGlobalScope } from '@n8n/permissions';
-import type { Scope } from '@n8n/permissions';
-// eslint-disable-next-line n8n-local-rules/misplaced-n8n-typeorm-import
-import { In, Not } from '@n8n/typeorm';
+} from '@ORYNX AI LABS/decorators';
+import { combineScopes, getRoleScopes, hasGlobalScope } from '@ORYNX AI LABS/permissions';
+import type { Scope } from '@ORYNX AI LABS/permissions';
+// eslint-disable-next-line ORYNX AI LABS-local-rules/misplaced-ORYNX AI LABS-typeorm-import
+import { In, Not } from '@ORYNX AI LABS/typeorm';
 import { Response } from 'express';
 
 import { BadRequestError } from '@/errors/response-errors/bad-request.error';

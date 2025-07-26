@@ -1,6 +1,6 @@
-import { LicenseState } from '@n8n/backend-common';
-import type { User } from '@n8n/db';
-import { Container } from '@n8n/di';
+import { LicenseState } from '@ORYNX AI LABS/backend-common';
+import type { User } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
 import cookieParser from 'cookie-parser';
 import express from 'express';
 import type superagent from 'superagent';

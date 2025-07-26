@@ -1,4 +1,4 @@
-import type { INodeProperties } from 'n8n-workflow';
+import type { INodeProperties } from 'ORYNX AI LABS-workflow';
 
 export const conditionFields: INodeProperties[] = [
 	{
@@ -47,7 +47,7 @@ export const conditionFields: INodeProperties[] = [
 		],
 		default: 'status',
 	},
-	// eslint-disable-next-line n8n-nodes-base/node-param-operation-without-no-data-expression
+	// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-operation-without-no-data-expression
 	{
 		displayName: 'Operation',
 		name: 'operation',
@@ -101,7 +101,7 @@ export const conditionFields: INodeProperties[] = [
 		},
 		default: 'is',
 	},
-	// eslint-disable-next-line n8n-nodes-base/node-param-operation-without-no-data-expression
+	// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-operation-without-no-data-expression
 	{
 		displayName: 'Operation',
 		name: 'operation',
@@ -251,12 +251,12 @@ export const conditionFields: INodeProperties[] = [
 		default: 'low',
 	},
 	{
-		// eslint-disable-next-line n8n-nodes-base/node-param-display-name-wrong-for-dynamic-options
+		// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-display-name-wrong-for-dynamic-options
 		displayName: 'Value',
 		name: 'value',
 		type: 'options',
 		description:
-			'Choose from the list, or specify an ID using an <a href="https://docs.n8n.io/code/expressions/">expression</a>',
+			'Choose from the list, or specify an ID using an <a href="https://docs.ORYNX AI LABS.io/code/expressions/">expression</a>',
 		typeOptions: {
 			loadOptionsMethod: 'getGroups',
 		},
@@ -271,12 +271,12 @@ export const conditionFields: INodeProperties[] = [
 		default: '',
 	},
 	{
-		// eslint-disable-next-line n8n-nodes-base/node-param-display-name-wrong-for-dynamic-options
+		// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-display-name-wrong-for-dynamic-options
 		displayName: 'Value',
 		name: 'value',
 		type: 'options',
 		description:
-			'Choose from the list, or specify an ID using an <a href="https://docs.n8n.io/code/expressions/">expression</a>',
+			'Choose from the list, or specify an ID using an <a href="https://docs.ORYNX AI LABS.io/code/expressions/">expression</a>',
 		typeOptions: {
 			loadOptionsMethod: 'getUsers',
 		},

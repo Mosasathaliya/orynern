@@ -3,7 +3,7 @@
 	"nodes": [
 		{
 			"parameters": {},
-			"type": "n8n-nodes-base.manualTrigger",
+			"type": "ORYNX AI LABS-nodes-base.manualTrigger",
 			"typeVersion": 1,
 			"position": [-100, 100],
 			"id": "da734910-1187-408a-bfa9-1f38cd8faf73",
@@ -11,7 +11,7 @@
 		},
 		{
 			"parameters": {},
-			"type": "n8n-nodes-base.noOp",
+			"type": "ORYNX AI LABS-nodes-base.noOp",
 			"typeVersion": 1,
 			"position": [340, 0],
 			"id": "086a9b07-77ee-4c99-9d4e-05fdb63914a4",
@@ -27,7 +27,7 @@
 					"status": "publish"
 				}
 			},
-			"type": "n8n-nodes-base.wordpress",
+			"type": "ORYNX AI LABS-nodes-base.wordpress",
 			"typeVersion": 1,
 			"position": [120, 0],
 			"id": "11bb21ca-d2c2-4ac8-8559-a0f44adcb9a4",
@@ -45,7 +45,7 @@
 				"returnAll": true,
 				"options": {}
 			},
-			"type": "n8n-nodes-base.wordpress",
+			"type": "ORYNX AI LABS-nodes-base.wordpress",
 			"typeVersion": 1,
 			"position": [120, -200],
 			"id": "01a19b2c-c0e6-49dc-9deb-4f1a52fbe9d4",
@@ -59,7 +59,7 @@
 		},
 		{
 			"parameters": {},
-			"type": "n8n-nodes-base.noOp",
+			"type": "ORYNX AI LABS-nodes-base.noOp",
 			"typeVersion": 1,
 			"position": [340, -200],
 			"id": "7353362c-e6dd-4812-b8e8-cc52044b0cf3",
@@ -71,7 +71,7 @@
 				"postId": "1",
 				"options": {}
 			},
-			"type": "n8n-nodes-base.wordpress",
+			"type": "ORYNX AI LABS-nodes-base.wordpress",
 			"typeVersion": 1,
 			"position": [120, 200],
 			"id": "702ca685-91f4-416d-8f91-9a75409b8460",
@@ -85,7 +85,7 @@
 		},
 		{
 			"parameters": {},
-			"type": "n8n-nodes-base.noOp",
+			"type": "ORYNX AI LABS-nodes-base.noOp",
 			"typeVersion": 1,
 			"position": [340, 200],
 			"id": "ca376415-c336-40ab-8ed7-7ddcf0d180cd",
@@ -106,7 +106,7 @@
 					"categories": [1]
 				}
 			},
-			"type": "n8n-nodes-base.wordpress",
+			"type": "ORYNX AI LABS-nodes-base.wordpress",
 			"typeVersion": 1,
 			"position": [120, 400],
 			"id": "3a022ad5-8ce7-4ff2-988f-a449c7f1466e",
@@ -120,7 +120,7 @@
 		},
 		{
 			"parameters": {},
-			"type": "n8n-nodes-base.noOp",
+			"type": "ORYNX AI LABS-nodes-base.noOp",
 			"typeVersion": 1,
 			"position": [340, 400],
 			"id": "54e3d212-9d19-4aa1-ad32-1ca0cc64c32b",

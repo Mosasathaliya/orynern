@@ -6,7 +6,7 @@ import type {
 	IHttpRequestMethods,
 	ILoadOptionsFunctions,
 	IRequestOptions,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import type {
 	AllFieldsUi,

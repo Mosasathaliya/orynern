@@ -1,10 +1,10 @@
-import type { SecurityConfig } from '@n8n/config';
-import { generateNanoId } from '@n8n/db';
-import { CredentialsRepository } from '@n8n/db';
-import { ExecutionDataRepository } from '@n8n/db';
-import { ExecutionRepository } from '@n8n/db';
-import { WorkflowRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
+import type { SecurityConfig } from '@ORYNX AI LABS/config';
+import { generateNanoId } from '@ORYNX AI LABS/db';
+import { CredentialsRepository } from '@ORYNX AI LABS/db';
+import { ExecutionDataRepository } from '@ORYNX AI LABS/db';
+import { ExecutionRepository } from '@ORYNX AI LABS/db';
+import { WorkflowRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
 import { mock } from 'jest-mock-extended';
 import { v4 as uuid } from 'uuid';
 
@@ -53,7 +53,7 @@ test('should report credentials not in any use', async () => {
 			{
 				id: uuid(),
 				name: 'My Node',
-				type: 'n8n-nodes-base.slack',
+				type: 'ORYNX AI LABS-nodes-base.slack',
 				typeVersion: 1,
 				position: [0, 0] as [number, number],
 			},
@@ -100,7 +100,7 @@ test('should report credentials not in active use', async () => {
 			{
 				id: uuid(),
 				name: 'My Node',
-				type: 'n8n-nodes-base.slack',
+				type: 'ORYNX AI LABS-nodes-base.slack',
 				typeVersion: 1,
 				position: [0, 0] as [number, number],
 			},
@@ -144,7 +144,7 @@ test('should report credential in not recently executed workflow', async () => {
 			{
 				id: uuid(),
 				name: 'My Node',
-				type: 'n8n-nodes-base.slack',
+				type: 'ORYNX AI LABS-nodes-base.slack',
 				typeVersion: 1,
 				position: [0, 0] as [number, number],
 				credentials: {
@@ -213,7 +213,7 @@ test('should not report credentials in recently executed workflow', async () => 
 			{
 				id: uuid(),
 				name: 'My Node',
-				type: 'n8n-nodes-base.slack',
+				type: 'ORYNX AI LABS-nodes-base.slack',
 				typeVersion: 1,
 				position: [0, 0] as [number, number],
 				credentials: {

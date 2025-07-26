@@ -1,12 +1,12 @@
 {
-	"node": "n8n-nodes-base.debughelper",
+	"node": "ORYNX AI LABS-nodes-base.debughelper",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Development"],
 	"resources": {
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.debughelper/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/core-nodes/ORYNX AI LABS-nodes-base.debughelper/"
 			}
 		]
 	},

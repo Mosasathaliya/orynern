@@ -1,4 +1,4 @@
-import type { INodeCredentials, INodeParameters, INodeTypeNameVersion } from 'n8n-workflow';
+import type { INodeCredentials, INodeParameters, INodeTypeNameVersion } from 'ORYNX AI LABS-workflow';
 import { z } from 'zod';
 import { Z } from 'zod-class';
 

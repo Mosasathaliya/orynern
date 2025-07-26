@@ -5,7 +5,7 @@
         "parameters": {},
         "id": "96490c63-a3f4-4923-b969-8f9adcbb1bbb",
         "name": "When clicking \"Execute Workflow\"",
-        "type": "n8n-nodes-base.manualTrigger",
+        "type": "ORYNX AI LABS-nodes-base.manualTrigger",
         "typeVersion": 1,
         "position": [
           -160,
@@ -53,7 +53,7 @@
         },
         "id": "48399b31-219a-42fa-bb5b-380dbb4a2e7d",
         "name": "If",
-        "type": "n8n-nodes-base.if",
+        "type": "ORYNX AI LABS-nodes-base.if",
         "typeVersion": 2,
         "position": [
           260,
@@ -64,7 +64,7 @@
         "parameters": {},
         "id": "8a59a941-bafd-46a6-8692-878de715d912",
         "name": "false",
-        "type": "n8n-nodes-base.noOp",
+        "type": "ORYNX AI LABS-nodes-base.noOp",
         "typeVersion": 1,
         "position": [
           560,
@@ -75,7 +75,7 @@
         "parameters": {},
         "id": "b82546fa-f9e9-4fa3-9dcb-e2c94a3784de",
         "name": "Then",
-        "type": "n8n-nodes-base.noOp",
+        "type": "ORYNX AI LABS-nodes-base.noOp",
         "typeVersion": 1,
         "position": [
           560,
@@ -88,7 +88,7 @@
         },
         "id": "674c5688-ac03-49a7-83fb-62460a10cc10",
         "name": "Code",
-        "type": "n8n-nodes-base.code",
+        "type": "ORYNX AI LABS-nodes-base.code",
         "typeVersion": 2,
         "position": [
           60,

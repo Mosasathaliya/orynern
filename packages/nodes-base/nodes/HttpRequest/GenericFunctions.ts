@@ -10,7 +10,7 @@ import {
 	type INodeProperties,
 	type IOAuth2Options,
 	type IRequestOptions,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import type { SecureContextOptions } from 'tls';
 
 import type { HttpSslAuthCredentials } from './interfaces';

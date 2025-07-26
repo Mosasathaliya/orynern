@@ -1,6 +1,6 @@
-import type { CredentialsEntity } from '@n8n/db';
-import type { User } from '@n8n/db';
-import { Container } from '@n8n/di';
+import type { CredentialsEntity } from '@ORYNX AI LABS/db';
+import type { User } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
 
 import { CredentialsFinderService } from '@/credentials/credentials-finder.service';
 import { CredentialsService } from '@/credentials/credentials.service';

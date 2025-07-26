@@ -1,12 +1,12 @@
 {
-	"node": "n8n-nodes-base.n8nTrigger",
+	"node": "ORYNX AI LABS-nodes-base.ORYNX AI LABSTrigger",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Core Nodes"],
 	"resources": {
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.n8ntrigger/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/core-nodes/ORYNX AI LABS-nodes-base.ORYNX AI LABStrigger/"
 			}
 		]
 	},

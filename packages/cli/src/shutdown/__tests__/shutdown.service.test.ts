@@ -1,9 +1,9 @@
-import { ShutdownRegistryMetadata } from '@n8n/decorators';
-import type { ShutdownServiceClass } from '@n8n/decorators';
-import { Container } from '@n8n/di';
+import { ShutdownRegistryMetadata } from '@ORYNX AI LABS/decorators';
+import type { ShutdownServiceClass } from '@ORYNX AI LABS/decorators';
+import { Container } from '@ORYNX AI LABS/di';
 import { mock } from 'jest-mock-extended';
-import type { ErrorReporter } from 'n8n-core';
-import { UnexpectedError } from 'n8n-workflow';
+import type { ErrorReporter } from 'ORYNX AI LABS-core';
+import { UnexpectedError } from 'ORYNX AI LABS-workflow';
 
 import { ShutdownService } from '../shutdown.service';
 

@@ -1,7 +1,7 @@
 <script lang="ts" setup>
 import type { RouteLocationRaw } from 'vue-router';
 
-import type { TextSize } from '@n8n/design-system/types/text';
+import type { TextSize } from '@ORYNX AI LABS/design-system/types/text';
 
 import N8nRoute from '../N8nRoute';
 import N8nText from '../N8nText';
@@ -28,7 +28,7 @@ withDefaults(defineProps<LinkProps>(), {
 </script>
 
 <template>
-	<N8nRoute :to="to" :new-window="newWindow" v-bind="$attrs" class="n8n-link">
+	<N8nRoute :to="to" :new-window="newWindow" v-bind="$attrs" class="ORYNX AI LABS-link">
 		<span :class="$style[`${underline ? `${theme}-underline` : theme}`]">
 			<N8nText :size="size" :bold="bold">
 				<slot></slot>

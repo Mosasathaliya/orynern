@@ -100,7 +100,7 @@ describe('generateNodesGraph', () => {
 					parameters: {},
 					id: 'fa7d5628-5a47-4c8f-98ef-fb3532e5a9f5',
 					name: 'When clicking "Execute Workflow"',
-					type: 'n8n-nodes-base.manualTrigger',
+					type: 'ORYNX AI LABS-nodes-base.manualTrigger',
 					typeVersion: 1,
 					position: [420, 420],
 				},
@@ -127,12 +127,12 @@ describe('generateNodesGraph', () => {
 		};
 		expect(generateNodesGraph(workflow, nodeTypes)).toEqual({
 			nodeGraph: {
-				node_types: ['n8n-nodes-base.manualTrigger', 'test.unknown'],
+				node_types: ['ORYNX AI LABS-nodes-base.manualTrigger', 'test.unknown'],
 				node_connections: [{ start: '0', end: '1' }],
 				nodes: {
 					'0': {
 						id: 'fa7d5628-5a47-4c8f-98ef-fb3532e5a9f5',
-						type: 'n8n-nodes-base.manualTrigger',
+						type: 'ORYNX AI LABS-nodes-base.manualTrigger',
 						version: 1,
 						position: [420, 420],
 					},
@@ -209,7 +209,7 @@ describe('generateNodesGraph', () => {
 					parameters: {},
 					id: 'fa7d5628-5a47-4c8f-98ef-fb3532e5a9f5',
 					name: 'When clicking "Execute Workflow"',
-					type: 'n8n-nodes-base.manualTrigger',
+					type: 'ORYNX AI LABS-nodes-base.manualTrigger',
 					typeVersion: 1,
 					position: [420, 420],
 				},
@@ -236,12 +236,12 @@ describe('generateNodesGraph', () => {
 		};
 		expect(generateNodesGraph(workflow, nodeTypes)).toEqual({
 			nodeGraph: {
-				node_types: ['n8n-nodes-base.manualTrigger', 'test.googleSheets'],
+				node_types: ['ORYNX AI LABS-nodes-base.manualTrigger', 'test.googleSheets'],
 				node_connections: [{ start: '0', end: '1' }],
 				nodes: {
 					'0': {
 						id: 'fa7d5628-5a47-4c8f-98ef-fb3532e5a9f5',
-						type: 'n8n-nodes-base.manualTrigger',
+						type: 'ORYNX AI LABS-nodes-base.manualTrigger',
 						version: 1,
 						position: [420, 420],
 					},
@@ -276,7 +276,7 @@ describe('generateNodesGraph', () => {
 					parameters: {},
 					id: 'fa7d5628-5a47-4c8f-98ef-fb3532e5a9f5',
 					name: 'When clicking "Execute Workflow"',
-					type: 'n8n-nodes-base.manualTrigger',
+					type: 'ORYNX AI LABS-nodes-base.manualTrigger',
 					typeVersion: 1,
 					position: [420, 420],
 				},
@@ -294,11 +294,11 @@ describe('generateNodesGraph', () => {
 				{
 					parameters: {
 						content:
-							"test\n\n## I'm a note \n**Double click** to edit me. [Guide](https://docs.n8n.io/workflows/sticky-notes/)",
+							"test\n\n## I'm a note \n**Double click** to edit me. [Guide](https://docs.ORYNX AI LABS.io/workflows/sticky-notes/)",
 					},
 					id: '03e85c3e-4303-4f93-8d62-e05d457e8f70',
 					name: 'Sticky Note',
-					type: 'n8n-nodes-base.stickyNote',
+					type: 'ORYNX AI LABS-nodes-base.stickyNote',
 					typeVersion: 1,
 					position: [240, 140],
 				},
@@ -314,12 +314,12 @@ describe('generateNodesGraph', () => {
 		};
 		expect(generateNodesGraph(workflow, nodeTypes)).toEqual({
 			nodeGraph: {
-				node_types: ['n8n-nodes-base.manualTrigger', 'test.googleSheets'],
+				node_types: ['ORYNX AI LABS-nodes-base.manualTrigger', 'test.googleSheets'],
 				node_connections: [{ start: '0', end: '1' }],
 				nodes: {
 					'0': {
 						id: 'fa7d5628-5a47-4c8f-98ef-fb3532e5a9f5',
-						type: 'n8n-nodes-base.manualTrigger',
+						type: 'ORYNX AI LABS-nodes-base.manualTrigger',
 						version: 1,
 						position: [420, 420],
 					},
@@ -354,7 +354,7 @@ describe('generateNodesGraph', () => {
 					parameters: {},
 					id: 'fa7d5628-5a47-4c8f-98ef-fb3532e5a9f5',
 					name: 'When clicking "Execute Workflow"',
-					type: 'n8n-nodes-base.manualTrigger',
+					type: 'ORYNX AI LABS-nodes-base.manualTrigger',
 					typeVersion: 1,
 					position: [420, 420],
 				},
@@ -372,13 +372,13 @@ describe('generateNodesGraph', () => {
 				{
 					parameters: {
 						content:
-							"test\n\n## I'm a note \n**Double click** to edit me. [Guide](https://docs.n8n.io/workflows/sticky-notes/)",
+							"test\n\n## I'm a note \n**Double click** to edit me. [Guide](https://docs.ORYNX AI LABS.io/workflows/sticky-notes/)",
 						height: 488,
 						width: 645,
 					},
 					id: '03e85c3e-4303-4f93-8d62-e05d457e8f70',
 					name: 'Sticky Note',
-					type: 'n8n-nodes-base.stickyNote',
+					type: 'ORYNX AI LABS-nodes-base.stickyNote',
 					typeVersion: 1,
 					position: [240, 140],
 				},
@@ -395,12 +395,12 @@ describe('generateNodesGraph', () => {
 		expect(generateNodesGraph(workflow, nodeTypes)).toEqual({
 			evaluationTriggerNodeNames: [],
 			nodeGraph: {
-				node_types: ['n8n-nodes-base.manualTrigger', 'test.googleSheets'],
+				node_types: ['ORYNX AI LABS-nodes-base.manualTrigger', 'test.googleSheets'],
 				node_connections: [{ start: '0', end: '1' }],
 				nodes: {
 					'0': {
 						id: 'fa7d5628-5a47-4c8f-98ef-fb3532e5a9f5',
-						type: 'n8n-nodes-base.manualTrigger',
+						type: 'ORYNX AI LABS-nodes-base.manualTrigger',
 						version: 1,
 						position: [420, 420],
 					},
@@ -428,7 +428,7 @@ describe('generateNodesGraph', () => {
 					parameters: {},
 					id: 'e59d3ad9-3448-4899-9f47-d2922c8727ce',
 					name: 'When clicking "Execute Workflow"',
-					type: 'n8n-nodes-base.manualTrigger',
+					type: 'ORYNX AI LABS-nodes-base.manualTrigger',
 					typeVersion: 1,
 					position: [460, 460],
 				},
@@ -445,12 +445,12 @@ describe('generateNodesGraph', () => {
 			nodeGraph: {
 				is_pinned: true,
 				node_connections: [],
-				node_types: ['n8n-nodes-base.manualTrigger'],
+				node_types: ['ORYNX AI LABS-nodes-base.manualTrigger'],
 				nodes: {
 					'0': {
 						id: 'e59d3ad9-3448-4899-9f47-d2922c8727ce',
 						position: [460, 460],
-						type: 'n8n-nodes-base.manualTrigger',
+						type: 'ORYNX AI LABS-nodes-base.manualTrigger',
 						version: 1,
 					},
 				},
@@ -471,7 +471,7 @@ describe('generateNodesGraph', () => {
 					},
 					id: '5e49e129-2c59-4650-95ea-14d4b94db1f3',
 					name: 'Webhook',
-					type: 'n8n-nodes-base.webhook',
+					type: 'ORYNX AI LABS-nodes-base.webhook',
 					typeVersion: 1.1,
 					position: [520, 380],
 					webhookId: 'bf4c0699-cff8-4440-8964-8e97fda8b4f8',
@@ -483,12 +483,12 @@ describe('generateNodesGraph', () => {
 		expect(generateNodesGraph(workflow, nodeTypes)).toEqual({
 			evaluationTriggerNodeNames: [],
 			nodeGraph: {
-				node_types: ['n8n-nodes-base.webhook'],
+				node_types: ['ORYNX AI LABS-nodes-base.webhook'],
 				node_connections: [],
 				nodes: {
 					'0': {
 						id: '5e49e129-2c59-4650-95ea-14d4b94db1f3',
-						type: 'n8n-nodes-base.webhook',
+						type: 'ORYNX AI LABS-nodes-base.webhook',
 						version: 1.1,
 						position: [520, 380],
 					},
@@ -513,7 +513,7 @@ describe('generateNodesGraph', () => {
 					},
 					id: '04d6e44f-09c1-454d-9225-60aeed7f022c',
 					name: 'HTTP Request V4 with generic auth',
-					type: 'n8n-nodes-base.httpRequest',
+					type: 'ORYNX AI LABS-nodes-base.httpRequest',
 					typeVersion: 4.1,
 					position: [780, 120],
 					credentials: {
@@ -530,12 +530,12 @@ describe('generateNodesGraph', () => {
 		expect(generateNodesGraph(workflow, nodeTypes)).toEqual({
 			evaluationTriggerNodeNames: [],
 			nodeGraph: {
-				node_types: ['n8n-nodes-base.httpRequest'],
+				node_types: ['ORYNX AI LABS-nodes-base.httpRequest'],
 				node_connections: [],
 				nodes: {
 					'0': {
 						id: '04d6e44f-09c1-454d-9225-60aeed7f022c',
-						type: 'n8n-nodes-base.httpRequest',
+						type: 'ORYNX AI LABS-nodes-base.httpRequest',
 						version: 4.1,
 						position: [780, 120],
 						credential_type: 'httpBasicAuth',
@@ -564,7 +564,7 @@ describe('generateNodesGraph', () => {
 					},
 					id: 'dcc4a9e1-c2c5-4d7e-aec0-2a23adabbb77',
 					name: 'HTTP Request V4 with predefined cred',
-					type: 'n8n-nodes-base.httpRequest',
+					type: 'ORYNX AI LABS-nodes-base.httpRequest',
 					typeVersion: 4.1,
 					position: [320, 220],
 					credentials: {
@@ -585,12 +585,12 @@ describe('generateNodesGraph', () => {
 		expect(generateNodesGraph(workflow, nodeTypes)).toEqual({
 			evaluationTriggerNodeNames: [],
 			nodeGraph: {
-				node_types: ['n8n-nodes-base.httpRequest'],
+				node_types: ['ORYNX AI LABS-nodes-base.httpRequest'],
 				node_connections: [],
 				nodes: {
 					'0': {
 						id: 'dcc4a9e1-c2c5-4d7e-aec0-2a23adabbb77',
-						type: 'n8n-nodes-base.httpRequest',
+						type: 'ORYNX AI LABS-nodes-base.httpRequest',
 						version: 4.1,
 						position: [320, 220],
 						credential_type: 'activeCampaignApi',
@@ -618,7 +618,7 @@ describe('generateNodesGraph', () => {
 						},
 						id: 'b468b603-3e59-4515-b555-90cfebd64d47',
 						name: 'Merge Node V3',
-						type: 'n8n-nodes-base.merge',
+						type: 'ORYNX AI LABS-nodes-base.merge',
 						typeVersion: 3,
 						position: [320, 460],
 					},
@@ -629,12 +629,12 @@ describe('generateNodesGraph', () => {
 			isCloudDeployment: false,
 			expected: {
 				nodeGraph: {
-					node_types: ['n8n-nodes-base.merge'],
+					node_types: ['ORYNX AI LABS-nodes-base.merge'],
 					node_connections: [],
 					nodes: {
 						'0': {
 							id: 'b468b603-3e59-4515-b555-90cfebd64d47',
-							type: 'n8n-nodes-base.merge',
+							type: 'ORYNX AI LABS-nodes-base.merge',
 							version: 3,
 							position: [320, 460],
 							operation: 'combineBySql',
@@ -657,7 +657,7 @@ describe('generateNodesGraph', () => {
 						},
 						id: 'b468b603-3e59-4515-b555-90cfebd64d47',
 						name: 'Merge Node V3',
-						type: 'n8n-nodes-base.merge',
+						type: 'ORYNX AI LABS-nodes-base.merge',
 						typeVersion: 3,
 						position: [320, 460],
 					},
@@ -668,12 +668,12 @@ describe('generateNodesGraph', () => {
 			isCloudDeployment: true,
 			expected: {
 				nodeGraph: {
-					node_types: ['n8n-nodes-base.merge'],
+					node_types: ['ORYNX AI LABS-nodes-base.merge'],
 					node_connections: [],
 					nodes: {
 						'0': {
 							id: 'b468b603-3e59-4515-b555-90cfebd64d47',
-							type: 'n8n-nodes-base.merge',
+							type: 'ORYNX AI LABS-nodes-base.merge',
 							version: 3,
 							position: [320, 460],
 							operation: 'append',
@@ -697,7 +697,7 @@ describe('generateNodesGraph', () => {
 						},
 						id: 'b468b603-3e59-4515-b555-90cfebd64d47',
 						name: 'Merge Node V3',
-						type: 'n8n-nodes-base.merge',
+						type: 'ORYNX AI LABS-nodes-base.merge',
 						typeVersion: 3,
 						position: [320, 460],
 					},
@@ -708,12 +708,12 @@ describe('generateNodesGraph', () => {
 			isCloudDeployment: true,
 			expected: {
 				nodeGraph: {
-					node_types: ['n8n-nodes-base.merge'],
+					node_types: ['ORYNX AI LABS-nodes-base.merge'],
 					node_connections: [],
 					nodes: {
 						'0': {
 							id: 'b468b603-3e59-4515-b555-90cfebd64d47',
-							type: 'n8n-nodes-base.merge',
+							type: 'ORYNX AI LABS-nodes-base.merge',
 							version: 3,
 							position: [320, 460],
 							operation: 'combineBySql',
@@ -742,7 +742,7 @@ describe('generateNodesGraph', () => {
 					},
 					id: 'b468b603-3e59-4515-b555-90cfebd64d47',
 					name: 'HTTP Request V1',
-					type: 'n8n-nodes-base.httpRequest',
+					type: 'ORYNX AI LABS-nodes-base.httpRequest',
 					typeVersion: 1,
 					position: [320, 460],
 				},
@@ -752,12 +752,12 @@ describe('generateNodesGraph', () => {
 		};
 		expect(generateNodesGraph(workflow, nodeTypes)).toEqual({
 			nodeGraph: {
-				node_types: ['n8n-nodes-base.httpRequest'],
+				node_types: ['ORYNX AI LABS-nodes-base.httpRequest'],
 				node_connections: [],
 				nodes: {
 					'0': {
 						id: 'b468b603-3e59-4515-b555-90cfebd64d47',
-						type: 'n8n-nodes-base.httpRequest',
+						type: 'ORYNX AI LABS-nodes-base.httpRequest',
 						version: 1,
 						position: [320, 460],
 						domain: 'google.com',
@@ -781,7 +781,7 @@ describe('generateNodesGraph', () => {
 					},
 					id: 'd002e66f-deba-455c-9f8b-65239db453c3',
 					name: 'HTTP Request v4 with defaults',
-					type: 'n8n-nodes-base.httpRequest',
+					type: 'ORYNX AI LABS-nodes-base.httpRequest',
 					typeVersion: 4.1,
 					position: [600, 240],
 				},
@@ -791,12 +791,12 @@ describe('generateNodesGraph', () => {
 		};
 		expect(generateNodesGraph(workflow, nodeTypes)).toEqual({
 			nodeGraph: {
-				node_types: ['n8n-nodes-base.httpRequest'],
+				node_types: ['ORYNX AI LABS-nodes-base.httpRequest'],
 				node_connections: [],
 				nodes: {
 					'0': {
 						id: 'd002e66f-deba-455c-9f8b-65239db453c3',
-						type: 'n8n-nodes-base.httpRequest',
+						type: 'ORYNX AI LABS-nodes-base.httpRequest',
 						version: 4.1,
 						position: [600, 240],
 						credential_set: false,
@@ -820,7 +820,7 @@ describe('generateNodesGraph', () => {
 					parameters: {},
 					id: 'fe69383c-e418-4f98-9c0e-924deafa7f93',
 					name: 'When clicking ‘Execute workflow’',
-					type: 'n8n-nodes-base.manualTrigger',
+					type: 'ORYNX AI LABS-nodes-base.manualTrigger',
 					typeVersion: 1,
 					position: [540, 220],
 				},
@@ -828,7 +828,7 @@ describe('generateNodesGraph', () => {
 					parameters: {},
 					id: 'c5c374f1-6fad-46bb-8eea-ceec126b300a',
 					name: 'Chain',
-					type: '@n8n/n8n-nodes-langchain.chainLlm',
+					type: '@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.chainLlm',
 					typeVersion: 1,
 					position: [760, 320],
 				},
@@ -838,7 +838,7 @@ describe('generateNodesGraph', () => {
 					},
 					id: '198133b6-95dd-4f7e-90e5-e16c4cdbad12',
 					name: 'Model',
-					type: '@n8n/n8n-nodes-langchain.lmChatOpenAi',
+					type: '@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.lmChatOpenAi',
 					typeVersion: 1,
 					position: [780, 500],
 				},
@@ -872,9 +872,9 @@ describe('generateNodesGraph', () => {
 		expect(generateNodesGraph(workflow, nodeTypes)).toEqual({
 			nodeGraph: {
 				node_types: [
-					'n8n-nodes-base.manualTrigger',
-					'@n8n/n8n-nodes-langchain.chainLlm',
-					'@n8n/n8n-nodes-langchain.lmChatOpenAi',
+					'ORYNX AI LABS-nodes-base.manualTrigger',
+					'@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.chainLlm',
+					'@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.lmChatOpenAi',
 				],
 				node_connections: [
 					{
@@ -889,19 +889,19 @@ describe('generateNodesGraph', () => {
 				nodes: {
 					'0': {
 						id: 'fe69383c-e418-4f98-9c0e-924deafa7f93',
-						type: 'n8n-nodes-base.manualTrigger',
+						type: 'ORYNX AI LABS-nodes-base.manualTrigger',
 						version: 1,
 						position: [540, 220],
 					},
 					'1': {
 						id: 'c5c374f1-6fad-46bb-8eea-ceec126b300a',
-						type: '@n8n/n8n-nodes-langchain.chainLlm',
+						type: '@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.chainLlm',
 						version: 1,
 						position: [760, 320],
 					},
 					'2': {
 						id: '198133b6-95dd-4f7e-90e5-e16c4cdbad12',
-						type: '@n8n/n8n-nodes-langchain.lmChatOpenAi',
+						type: '@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.lmChatOpenAi',
 						version: 1,
 						position: [780, 500],
 					},
@@ -970,12 +970,12 @@ describe('generateNodesGraph', () => {
 					},
 				],
 				node_types: [
-					'n8n-nodes-base.executeWorkflowTrigger',
-					'n8n-nodes-base.set',
-					'n8n-nodes-base.set',
-					'n8n-nodes-base.set',
-					'n8n-nodes-base.debugHelper',
-					'n8n-nodes-base.switch',
+					'ORYNX AI LABS-nodes-base.executeWorkflowTrigger',
+					'ORYNX AI LABS-nodes-base.set',
+					'ORYNX AI LABS-nodes-base.set',
+					'ORYNX AI LABS-nodes-base.set',
+					'ORYNX AI LABS-nodes-base.debugHelper',
+					'ORYNX AI LABS-nodes-base.switch',
 				],
 				nodes: {
 					'0': {
@@ -983,7 +983,7 @@ describe('generateNodesGraph', () => {
 						items_total: 1,
 						position: [1000, 240],
 						runs: 1,
-						type: 'n8n-nodes-base.executeWorkflowTrigger',
+						type: 'ORYNX AI LABS-nodes-base.executeWorkflowTrigger',
 						version: 1,
 					},
 					'1': {
@@ -991,7 +991,7 @@ describe('generateNodesGraph', () => {
 						items_total: 4,
 						position: [1460, 640],
 						runs: 2,
-						type: 'n8n-nodes-base.set',
+						type: 'ORYNX AI LABS-nodes-base.set',
 						version: 3.1,
 					},
 					'2': {
@@ -999,13 +999,13 @@ describe('generateNodesGraph', () => {
 						items_total: 4,
 						position: [1860, 260],
 						runs: 2,
-						type: 'n8n-nodes-base.set',
+						type: 'ORYNX AI LABS-nodes-base.set',
 						version: 3.4,
 					},
 					'3': {
 						id: '7a915fd5-5987-4ff1-9509-06b24a0a4613',
 						position: [1940, 680],
-						type: 'n8n-nodes-base.set',
+						type: 'ORYNX AI LABS-nodes-base.set',
 						version: 3.4,
 					},
 					'4': {
@@ -1013,7 +1013,7 @@ describe('generateNodesGraph', () => {
 						items_total: 3,
 						position: [1220, 240],
 						runs: 1,
-						type: 'n8n-nodes-base.debugHelper',
+						type: 'ORYNX AI LABS-nodes-base.debugHelper',
 						version: 1,
 					},
 					'5': {
@@ -1021,7 +1021,7 @@ describe('generateNodesGraph', () => {
 						items_total: 4,
 						position: [1680, 640],
 						runs: 2,
-						type: 'n8n-nodes-base.switch',
+						type: 'ORYNX AI LABS-nodes-base.switch',
 						version: 3.2,
 					},
 				},
@@ -1098,7 +1098,7 @@ describe('userInInstanceRanOutOfFreeAiCredits', () => {
 							id: '1',
 							typeVersion: 1,
 							name: 'OpenAI',
-							type: 'n8n-nodes-base.openAi',
+							type: 'ORYNX AI LABS-nodes-base.openAi',
 							parameters: {},
 							position: [100, 200],
 						},
@@ -1147,7 +1147,7 @@ describe('userInInstanceRanOutOfFreeAiCredits', () => {
 							id: '1',
 							typeVersion: 1,
 							name: 'OpenAI',
-							type: 'n8n-nodes-base.openAi',
+							type: 'ORYNX AI LABS-nodes-base.openAi',
 							parameters: {},
 							position: [100, 200],
 						},
@@ -1219,7 +1219,7 @@ describe('userInInstanceRanOutOfFreeAiCredits', () => {
 							id: '1',
 							typeVersion: 1,
 							name: 'OpenAI',
-							type: 'n8n-nodes-base.openAi',
+							type: 'ORYNX AI LABS-nodes-base.openAi',
 							parameters: {},
 							position: [100, 200],
 						},
@@ -1268,7 +1268,7 @@ describe('userInInstanceRanOutOfFreeAiCredits', () => {
 							id: '1',
 							typeVersion: 1,
 							name: 'OpenAI',
-							type: 'n8n-nodes-base.openAi',
+							type: 'ORYNX AI LABS-nodes-base.openAi',
 							parameters: {},
 							position: [100, 200],
 						},
@@ -1410,7 +1410,7 @@ function generateTestWorkflowAndRunData(): { workflow: Partial<IWorkflowBase>; r
 				parameters: {},
 				id: 'a2372c14-87de-42de-9f9e-1c499aa2c279',
 				name: 'Execute Workflow Trigger',
-				type: 'n8n-nodes-base.executeWorkflowTrigger',
+				type: 'ORYNX AI LABS-nodes-base.executeWorkflowTrigger',
 				typeVersion: 1,
 				position: [1000, 240],
 			},
@@ -1420,7 +1420,7 @@ function generateTestWorkflowAndRunData(): { workflow: Partial<IWorkflowBase>; r
 				},
 				id: '0f7aa00e-248c-452c-8cd0-62cb55941633',
 				name: 'Edit Fields',
-				type: 'n8n-nodes-base.set',
+				type: 'ORYNX AI LABS-nodes-base.set',
 				typeVersion: 3.1,
 				position: [1460, 640],
 			},
@@ -1430,7 +1430,7 @@ function generateTestWorkflowAndRunData(): { workflow: Partial<IWorkflowBase>; r
 				},
 				id: '9165c185-9f1c-4ec1-87bf-76ca66dfae38',
 				name: 'Edit Fields1',
-				type: 'n8n-nodes-base.set',
+				type: 'ORYNX AI LABS-nodes-base.set',
 				typeVersion: 3.4,
 				position: [1860, 260],
 			},
@@ -1440,7 +1440,7 @@ function generateTestWorkflowAndRunData(): { workflow: Partial<IWorkflowBase>; r
 				},
 				id: '7a915fd5-5987-4ff1-9509-06b24a0a4613',
 				name: 'Edit Fields2',
-				type: 'n8n-nodes-base.set',
+				type: 'ORYNX AI LABS-nodes-base.set',
 				typeVersion: 3.4,
 				position: [1940, 680],
 			},
@@ -1452,14 +1452,14 @@ function generateTestWorkflowAndRunData(): { workflow: Partial<IWorkflowBase>; r
 				},
 				id: '63050e7c-8ad5-4f44-8fdd-da555e40471b',
 				name: 'DebugHelper',
-				type: 'n8n-nodes-base.debugHelper',
+				type: 'ORYNX AI LABS-nodes-base.debugHelper',
 				typeVersion: 1,
 				position: [1220, 240],
 			},
 			{
 				id: 'fbf7525d-2d1d-4dcf-97a0-43b53d087ef3',
 				name: 'Switch',
-				type: 'n8n-nodes-base.switch',
+				type: 'ORYNX AI LABS-nodes-base.switch',
 				typeVersion: 3.2,
 				position: [1680, 640],
 				parameters: {},
@@ -1711,24 +1711,24 @@ describe('makeAIMetrics', () => {
 		const nodes = [
 			makeNode(
 				{
-					sendTo: "={{ /*n8n-auto-generated-fromAI-override*/ $fromAI('To', ``, 'string') }}",
-					sendTwo: "={{ /*n8n-auto-generated-fromAI-override*/ $fromAI('To', ``, 'string') }}",
+					sendTo: "={{ /*ORYNX AI LABS-auto-generated-fromAI-override*/ $fromAI('To', ``, 'string') }}",
+					sendTwo: "={{ /*ORYNX AI LABS-auto-generated-fromAI-override*/ $fromAI('To', ``, 'string') }}",
 					subject: "={{ $fromAI('Subject', ``, 'string') }}",
 				},
-				'n8n-nodes-base.gmailTool',
+				'ORYNX AI LABS-nodes-base.gmailTool',
 			),
 			makeNode(
 				{
 					subject: "={{ $fromAI('Subject', ``, 'string') }}",
 					verb: "={{ $fromAI('Verb', ``, 'string') }}",
 				},
-				'n8n-nodes-base.gmailTool',
+				'ORYNX AI LABS-nodes-base.gmailTool',
 			),
 			makeNode(
 				{
 					subject: "'A Subject'",
 				},
-				'n8n-nodes-base.gmailTool',
+				'ORYNX AI LABS-nodes-base.gmailTool',
 			),
 		];
 
@@ -1758,7 +1758,7 @@ describe('makeAIMetrics', () => {
 				{
 					sendTo: 'someone',
 				},
-				'n8n-nodes-base.gmail',
+				'ORYNX AI LABS-nodes-base.gmail',
 			),
 		];
 
@@ -1778,7 +1778,7 @@ describe('makeAIMetrics', () => {
 				{
 					sendTo: 'someone',
 				},
-				'n8n-nodes-base.gmailTool',
+				'ORYNX AI LABS-nodes-base.gmailTool',
 			),
 		];
 

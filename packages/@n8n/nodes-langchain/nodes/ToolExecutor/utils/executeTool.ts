@@ -1,5 +1,5 @@
 import type { StructuredTool } from 'langchain/tools';
-import { type IDataObject, type INodeExecutionData } from 'n8n-workflow';
+import { type IDataObject, type INodeExecutionData } from 'ORYNX AI LABS-workflow';
 
 import { convertObjectBySchema } from './convertToSchema';
 

@@ -1,4 +1,4 @@
-import { Container } from '@n8n/di';
+import { Container } from '@ORYNX AI LABS/di';
 
 import { License } from '@/license';
 
@@ -7,7 +7,7 @@ import { BaseCommand } from '../base-command';
 export class LicenseInfoCommand extends BaseCommand {
 	static description = 'Print license information';
 
-	static examples = ['$ n8n license:info'];
+	static examples = ['$ ORYNX AI LABS license:info'];
 
 	async run() {
 		const license = Container.get(License);

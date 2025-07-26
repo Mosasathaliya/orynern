@@ -5,7 +5,7 @@
       "parameters": {},
       "id": "de3c1210-3be7-49a6-86ef-9435e661f23f",
       "name": "When clicking ‘Execute workflow’",
-      "type": "n8n-nodes-base.manualTrigger",
+      "type": "ORYNX AI LABS-nodes-base.manualTrigger",
       "typeVersion": 1,
       "position": [
         480,
@@ -20,7 +20,7 @@
       },
       "id": "de3cb132-14ef-426b-ad33-8365a93dd11f",
       "name": "Default Data Loader",
-      "type": "@n8n/n8n-nodes-langchain.documentDefaultDataLoader",
+      "type": "@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.documentDefaultDataLoader",
       "typeVersion": 1,
       "position": [
         1100,
@@ -33,7 +33,7 @@
       },
       "id": "ce9d517e-2dd9-45e4-a566-79bd79cd809b",
       "name": "Code",
-      "type": "n8n-nodes-base.code",
+      "type": "ORYNX AI LABS-nodes-base.code",
       "typeVersion": 2,
       "position": [
         740,
@@ -46,7 +46,7 @@
       },
       "id": "ebe5f3a5-4d90-4a33-bf48-f160f0e83967",
       "name": "Character Text Splitter",
-      "type": "@n8n/n8n-nodes-langchain.textSplitterCharacterTextSplitter",
+      "type": "@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.textSplitterCharacterTextSplitter",
       "typeVersion": 1,
       "position": [
         1100,
@@ -70,7 +70,7 @@
       },
       "id": "0eac6c5b-89a9-48a4-bd21-19f2b20c3424",
       "name": "Fake Embeddings 3",
-      "type": "@n8n/n8n-nodes-langchain.code",
+      "type": "@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.code",
       "typeVersion": 1,
       "position": [
         660,
@@ -85,7 +85,7 @@
       },
       "id": "8c9b39bf-59d6-4769-98e1-54988d9d6b53",
       "name": "Get All VS",
-      "type": "@n8n/n8n-nodes-langchain.vectorStoreInMemory",
+      "type": "@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.vectorStoreInMemory",
       "typeVersion": 1,
       "position": [
         680,
@@ -109,7 +109,7 @@
       },
       "id": "e46004ec-baf6-425c-9897-3faec9e29676",
       "name": "Fake Embeddings",
-      "type": "@n8n/n8n-nodes-langchain.code",
+      "type": "@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.code",
       "typeVersion": 1,
       "position": [
         920,
@@ -124,7 +124,7 @@
       },
       "id": "b132b323-a813-469c-859b-f1b3ede743a3",
       "name": "Question and Answer Chain",
-      "type": "@n8n/n8n-nodes-langchain.chainRetrievalQa",
+      "type": "@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.chainRetrievalQa",
       "typeVersion": 1.3,
       "position": [
         1680,
@@ -135,7 +135,7 @@
       "parameters": {},
       "id": "b9c412e5-d739-4c82-9a2e-6c0af0cae8f9",
       "name": "Vector Store Retriever",
-      "type": "@n8n/n8n-nodes-langchain.retrieverVectorStore",
+      "type": "@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.retrieverVectorStore",
       "typeVersion": 1,
       "position": [
         1760,
@@ -159,7 +159,7 @@
       },
       "id": "962b4b87-ffd6-4ab8-8776-6e9c0920930a",
       "name": "Fake Language Model",
-      "type": "@n8n/n8n-nodes-langchain.code",
+      "type": "@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.code",
       "typeVersion": 1,
       "position": [
         1620,
@@ -183,7 +183,7 @@
       },
       "id": "c78be34f-6459-4414-86bd-f2670ece129d",
       "name": "Fake Embeddings 2",
-      "type": "@n8n/n8n-nodes-langchain.code",
+      "type": "@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.code",
       "typeVersion": 1,
       "position": [
         1700,
@@ -194,7 +194,7 @@
       "parameters": {},
       "id": "3cee9727-6b97-477c-8277-e8883a98786d",
       "name": "Retriever VS",
-      "type": "@n8n/n8n-nodes-langchain.vectorStoreInMemory",
+      "type": "@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.vectorStoreInMemory",
       "typeVersion": 1,
       "position": [
         1700,
@@ -207,7 +207,7 @@
       },
       "id": "5793ec6b-ac00-4a5d-a79c-ff557143e46b",
       "name": "Populate VS",
-      "type": "@n8n/n8n-nodes-langchain.vectorStoreInMemory",
+      "type": "@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.vectorStoreInMemory",
       "typeVersion": 1,
       "position": [
         980,

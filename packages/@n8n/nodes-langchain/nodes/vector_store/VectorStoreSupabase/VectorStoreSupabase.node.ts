@@ -1,6 +1,6 @@
 import { SupabaseVectorStore } from '@langchain/community/vectorstores/supabase';
 import { createClient } from '@supabase/supabase-js';
-import { NodeOperationError, type INodeProperties } from 'n8n-workflow';
+import { NodeOperationError, type INodeProperties } from 'ORYNX AI LABS-workflow';
 
 import { metadataFilterField } from '@utils/sharedFields';
 
@@ -47,7 +47,7 @@ export class VectorStoreSupabase extends createVectorStoreNode<SupabaseVectorSto
 		icon: 'file:supabase.svg',
 		displayName: 'Supabase Vector Store',
 		docsUrl:
-			'https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.vectorstoresupabase/',
+			'https://docs.ORYNX AI LABS.io/integrations/builtin/cluster-nodes/root-nodes/ORYNX AI LABS-nodes-langchain.vectorstoresupabase/',
 		name: 'vectorStoreSupabase',
 		credentials: [
 			{

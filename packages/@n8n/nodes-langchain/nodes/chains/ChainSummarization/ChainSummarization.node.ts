@@ -1,5 +1,5 @@
-import type { INodeTypeBaseDescription, IVersionedNodeType } from 'n8n-workflow';
-import { VersionedNodeType } from 'n8n-workflow';
+import type { INodeTypeBaseDescription, IVersionedNodeType } from 'ORYNX AI LABS-workflow';
+import { VersionedNodeType } from 'ORYNX AI LABS-workflow';
 
 import { ChainSummarizationV1 } from './V1/ChainSummarizationV1.node';
 import { ChainSummarizationV2 } from './V2/ChainSummarizationV2.node';
@@ -22,7 +22,7 @@ export class ChainSummarization extends VersionedNodeType {
 				resources: {
 					primaryDocumentation: [
 						{
-							url: 'https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.chainsummarization/',
+							url: 'https://docs.ORYNX AI LABS.io/integrations/builtin/cluster-nodes/root-nodes/ORYNX AI LABS-nodes-langchain.chainsummarization/',
 						},
 					],
 				},

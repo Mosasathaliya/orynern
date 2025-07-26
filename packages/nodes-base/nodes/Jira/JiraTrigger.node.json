@@ -1,17 +1,17 @@
 {
-	"node": "n8n-nodes-base.jiraTrigger",
+	"node": "ORYNX AI LABS-nodes-base.jiraTrigger",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Development", "Productivity"],
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/credentials/jira/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/credentials/jira/"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/trigger-nodes/n8n-nodes-base.jiratrigger/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/trigger-nodes/ORYNX AI LABS-nodes-base.jiratrigger/"
 			}
 		]
 	}

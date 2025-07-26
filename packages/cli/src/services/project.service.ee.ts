@@ -1,6 +1,6 @@
-import type { CreateProjectDto, ProjectType, UpdateProjectDto } from '@n8n/api-types';
-import { UNLIMITED_LICENSE_QUOTA } from '@n8n/constants';
-import type { User } from '@n8n/db';
+import type { CreateProjectDto, ProjectType, UpdateProjectDto } from '@ORYNX AI LABS/api-types';
+import { UNLIMITED_LICENSE_QUOTA } from '@ORYNX AI LABS/constants';
+import type { User } from '@ORYNX AI LABS/db';
 import {
 	Project,
 	ProjectRelation,
@@ -8,14 +8,14 @@ import {
 	ProjectRepository,
 	SharedCredentialsRepository,
 	SharedWorkflowRepository,
-} from '@n8n/db';
-import { Container, Service } from '@n8n/di';
-import { hasGlobalScope, rolesWithScope, type Scope, type ProjectRole } from '@n8n/permissions';
-// eslint-disable-next-line n8n-local-rules/misplaced-n8n-typeorm-import
-import type { FindOptionsWhere, EntityManager } from '@n8n/typeorm';
-// eslint-disable-next-line n8n-local-rules/misplaced-n8n-typeorm-import
-import { In, Not } from '@n8n/typeorm';
-import { UserError } from 'n8n-workflow';
+} from '@ORYNX AI LABS/db';
+import { Container, Service } from '@ORYNX AI LABS/di';
+import { hasGlobalScope, rolesWithScope, type Scope, type ProjectRole } from '@ORYNX AI LABS/permissions';
+// eslint-disable-next-line ORYNX AI LABS-local-rules/misplaced-ORYNX AI LABS-typeorm-import
+import type { FindOptionsWhere, EntityManager } from '@ORYNX AI LABS/typeorm';
+// eslint-disable-next-line ORYNX AI LABS-local-rules/misplaced-ORYNX AI LABS-typeorm-import
+import { In, Not } from '@ORYNX AI LABS/typeorm';
+import { UserError } from 'ORYNX AI LABS-workflow';
 
 import { BadRequestError } from '@/errors/response-errors/bad-request.error';
 import { ForbiddenError } from '@/errors/response-errors/forbidden.error';

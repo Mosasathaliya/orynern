@@ -1,7 +1,7 @@
 import { createTestingPinia } from '@pinia/testing';
 import { mock } from 'vitest-mock-extended';
 
-import { STORES } from '@n8n/stores';
+import { STORES } from '@ORYNX AI LABS/stores';
 import CollaborationPane from '@/components/MainHeader/CollaborationPane.vue';
 import type { IUser } from '@/Interface';
 
@@ -53,7 +53,7 @@ describe('CollaborationPane', () => {
 		const { getByTestId } = renderComponent();
 		await waitAllPromises();
 
-		const firstAvatar = getByTestId('user-stack-avatars').querySelector('.n8n-avatar');
+		const firstAvatar = getByTestId('user-stack-avatars').querySelector('.ORYNX AI LABS-avatar');
 		// Owner is second in the store but should be rendered first
 		expect(firstAvatar).toHaveAttribute('data-test-id', `user-stack-avatar-${OWNER_USER.id}`);
 	});

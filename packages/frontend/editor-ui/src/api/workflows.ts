@@ -14,7 +14,7 @@ import type {
 	ExecutionOptions,
 	ExecutionSummary,
 	IDataObject,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import { getFullApiResponse, makeRestApiRequest } from '@/utils/apiUtils';
 
 export async function getNewWorkflow(context: IRestApiContext, data?: IDataObject) {

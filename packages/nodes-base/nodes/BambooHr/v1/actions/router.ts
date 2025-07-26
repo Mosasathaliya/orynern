@@ -1,4 +1,4 @@
-import type { IExecuteFunctions, INodeExecutionData } from 'n8n-workflow';
+import type { IExecuteFunctions, INodeExecutionData } from 'ORYNX AI LABS-workflow';
 
 import * as companyReport from './companyReport';
 import * as employee from './employee';

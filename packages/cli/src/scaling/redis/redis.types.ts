@@ -1,13 +1,13 @@
 export type RedisClientType = N8nRedisClientType | BullRedisClientType;
 
 /**
- * Redis client used by n8n.
+ * Redis client used by ORYNX AI LABS.
  *
- * - `subscriber(n8n)` to listen for messages from scaling mode pubsub channels
- * - `publisher(n8n)` to send messages into scaling mode pubsub channels
- * - `cache(n8n)` for caching operations (variables, resource ownership, etc.)
+ * - `subscriber(ORYNX AI LABS)` to listen for messages from scaling mode pubsub channels
+ * - `publisher(ORYNX AI LABS)` to send messages into scaling mode pubsub channels
+ * - `cache(ORYNX AI LABS)` for caching operations (variables, resource ownership, etc.)
  */
-type N8nRedisClientType = 'subscriber(n8n)' | 'publisher(n8n)' | 'cache(n8n)';
+type N8nRedisClientType = 'subscriber(ORYNX AI LABS)' | 'publisher(ORYNX AI LABS)' | 'cache(ORYNX AI LABS)';
 
 /**
  * Redis client used internally by Bull. Suffixed with `(bull)` at `ScalingService.setupQueue`.

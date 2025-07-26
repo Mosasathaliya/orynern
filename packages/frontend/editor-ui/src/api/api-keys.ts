@@ -5,8 +5,8 @@ import type {
 	UpdateApiKeyRequestDto,
 	ApiKey,
 	ApiKeyWithRawValue,
-} from '@n8n/api-types';
-import type { ApiKeyScope } from '@n8n/permissions';
+} from '@ORYNX AI LABS/api-types';
+import type { ApiKeyScope } from '@ORYNX AI LABS/permissions';
 
 export async function getApiKeys(context: IRestApiContext): Promise<ApiKey[]> {
 	return await makeRestApiRequest(context, 'GET', '/api-keys');

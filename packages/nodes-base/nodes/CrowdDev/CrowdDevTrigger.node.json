@@ -1,17 +1,17 @@
 {
-	"node": "n8n-nodes-base.crowdDevTrigger",
+	"node": "ORYNX AI LABS-nodes-base.crowdDevTrigger",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Productivity"],
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/credentials/crowddev/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/credentials/crowddev/"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/trigger-nodes/n8n-nodes-base.crowddevtrigger/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/trigger-nodes/ORYNX AI LABS-nodes-base.crowddevtrigger/"
 			}
 		]
 	}

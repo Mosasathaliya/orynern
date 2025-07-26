@@ -1,8 +1,8 @@
-import type { AuthUser, SettingsRepository } from '@n8n/db';
-import type { AuthUserRepository } from '@n8n/db';
-import type { CredentialsRepository } from '@n8n/db';
-import type { WorkflowRepository } from '@n8n/db';
-import type { UserRepository } from '@n8n/db';
+import type { AuthUser, SettingsRepository } from '@ORYNX AI LABS/db';
+import type { AuthUserRepository } from '@ORYNX AI LABS/db';
+import type { CredentialsRepository } from '@ORYNX AI LABS/db';
+import type { WorkflowRepository } from '@ORYNX AI LABS/db';
+import type { UserRepository } from '@ORYNX AI LABS/db';
 import RudderStack from '@rudderstack/rudder-sdk-node';
 import type { Response } from 'express';
 import { mock } from 'jest-mock-extended';
@@ -40,7 +40,7 @@ describe('HooksService', () => {
 
 	it('hooksService.inviteUsers should call userService.inviteUsers', async () => {
 		// ARRANGE
-		const usersToInvite: Invitation[] = [{ email: 'test@n8n.io', role: 'global:member' }];
+		const usersToInvite: Invitation[] = [{ email: 'test@ORYNX AI LABS.io', role: 'global:member' }];
 
 		// ACT
 		await hooksService.inviteUsers(mockedUser, usersToInvite);

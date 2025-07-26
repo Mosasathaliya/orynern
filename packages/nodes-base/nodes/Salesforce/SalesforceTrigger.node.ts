@@ -1,5 +1,5 @@
 import { DateTime } from 'luxon';
-import { NodeApiError, NodeConnectionTypes } from 'n8n-workflow';
+import { NodeApiError, NodeConnectionTypes } from 'ORYNX AI LABS-workflow';
 import type {
 	IDataObject,
 	IPollFunctions,
@@ -9,7 +9,7 @@ import type {
 	ILoadOptionsFunctions,
 	INodePropertyOptions,
 	JsonObject,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import {
 	getQuery,
@@ -155,7 +155,7 @@ export class SalesforceTrigger implements INodeType {
 					},
 				},
 				description:
-					'Name of the custom object. Choose from the list, or specify an ID using an <a href="https://docs.n8n.io/code/expressions/">expression</a>.',
+					'Name of the custom object. Choose from the list, or specify an ID using an <a href="https://docs.ORYNX AI LABS.io/code/expressions/">expression</a>.',
 			},
 		],
 	};

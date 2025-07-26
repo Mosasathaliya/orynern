@@ -7,7 +7,7 @@
 			"parameters": {},
 			"id": "bb7f8bb3-840a-464c-a7de-d3a80538c2be",
 			"name": "When clicking ‘Execute workflow’",
-			"type": "n8n-nodes-base.manualTrigger",
+			"type": "ORYNX AI LABS-nodes-base.manualTrigger",
 			"typeVersion": 1,
 			"position": [0, 0]
 		},
@@ -24,7 +24,7 @@
 				},
 				"options": {}
 			},
-			"type": "n8n-nodes-base.executeWorkflow",
+			"type": "ORYNX AI LABS-nodes-base.executeWorkflow",
 			"typeVersion": 1.2,
 			"position": [500, 240],
 			"id": "6b6e2e34-c6ab-4083-b8e3-6b0d56be5453",

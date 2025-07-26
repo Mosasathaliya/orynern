@@ -1,8 +1,8 @@
 import 'reflect-metadata';
-import { inDevelopment, inTest, LicenseState } from '@n8n/backend-common';
-import { GlobalConfig } from '@n8n/config';
-import { LICENSE_FEATURES } from '@n8n/constants';
-import { Container } from '@n8n/di';
+import { inDevelopment, inTest, LicenseState } from '@ORYNX AI LABS/backend-common';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
+import { LICENSE_FEATURES } from '@ORYNX AI LABS/constants';
+import { Container } from '@ORYNX AI LABS/di';
 import { Command, Errors } from '@oclif/core';
 import {
 	BinaryDataConfig,
@@ -12,8 +12,8 @@ import {
 	ObjectStoreService,
 	DataDeduplicationService,
 	ErrorReporter,
-} from 'n8n-core';
-import { ensureError, sleep, UserError } from 'n8n-workflow';
+} from 'ORYNX AI LABS-core';
+import { ensureError, sleep, UserError } from 'ORYNX AI LABS-workflow';
 
 import type { AbstractServer } from '@/abstract-server';
 import config from '@/config';
@@ -111,7 +111,7 @@ export abstract class BaseCommand extends Command {
 			serverType: this.instanceSettings.instanceType,
 			dsn: backendDsn,
 			environment,
-			release: `n8n@${N8N_VERSION}`,
+			release: `ORYNX AI LABS@${N8N_VERSION}`,
 			serverName: deploymentName,
 			releaseDate: N8N_RELEASE_DATE,
 		});

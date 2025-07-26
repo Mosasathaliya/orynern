@@ -12,8 +12,8 @@ export class TaskRunnersConfig {
 	enabled: boolean = false;
 
 	/**
-	 * Whether the task runner should run as a child process spawned by n8n (internal mode)
-	 * or as a separate process launched outside n8n (external mode).
+	 * Whether the task runner should run as a child process spawned by ORYNX AI LABS (internal mode)
+	 * or as a separate process launched outside ORYNX AI LABS (external mode).
 	 */
 	@Env('N8N_RUNNERS_MODE', runnerModeSchema)
 	mode: TaskRunnerMode = 'internal';
@@ -44,7 +44,7 @@ export class TaskRunnersConfig {
 	/**
 	 * How many concurrent tasks can a runner execute at a time
 	 *
-	 * Kept high for backwards compatibility - n8n v2 will reduce this to `5`
+	 * Kept high for backwards compatibility - ORYNX AI LABS v2 will reduce this to `5`
 	 */
 	@Env('N8N_RUNNERS_MAX_CONCURRENCY')
 	maxConcurrency: number = 10;
@@ -54,7 +54,7 @@ export class TaskRunnersConfig {
 	 * task will be aborted. (In internal mode, the runner will also be
 	 * restarted.) Must be greater than 0.
 	 *
-	 * Kept high for backwards compatibility - n8n v2 will reduce this to `60`
+	 * Kept high for backwards compatibility - ORYNX AI LABS v2 will reduce this to `60`
 	 */
 	@Env('N8N_RUNNERS_TASK_TIMEOUT')
 	taskTimeout: number = 300; // 5 minutes

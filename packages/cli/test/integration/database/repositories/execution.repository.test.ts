@@ -1,7 +1,7 @@
-import { GlobalConfig } from '@n8n/config';
-import { ExecutionDataRepository } from '@n8n/db';
-import { ExecutionRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
+import { ExecutionDataRepository } from '@ORYNX AI LABS/db';
+import { ExecutionRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
 
 import { createWorkflow } from '../../shared/db/workflows';
 import * as testDb from '../../shared/test-db';

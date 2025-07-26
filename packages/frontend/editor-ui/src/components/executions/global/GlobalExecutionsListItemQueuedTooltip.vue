@@ -1,5 +1,5 @@
 <script lang="ts" setup="">
-import type { ExecutionStatus } from 'n8n-workflow';
+import type { ExecutionStatus } from 'ORYNX AI LABS-workflow';
 import { useI18n } from '@/composables/useI18n';
 
 const props = defineProps<{

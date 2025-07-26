@@ -1,8 +1,8 @@
-import { ExecutionRepository } from '@n8n/db';
-import { Service } from '@n8n/di';
+import { ExecutionRepository } from '@ORYNX AI LABS/db';
+import { Service } from '@ORYNX AI LABS/di';
 import { capitalize } from 'lodash';
-import { Logger } from 'n8n-core';
-import type { WorkflowExecuteMode as ExecutionMode } from 'n8n-workflow';
+import { Logger } from 'ORYNX AI LABS-core';
+import type { WorkflowExecuteMode as ExecutionMode } from 'ORYNX AI LABS-workflow';
 
 import config from '@/config';
 import { InvalidConcurrencyLimitError } from '@/errors/invalid-concurrency-limit.error';

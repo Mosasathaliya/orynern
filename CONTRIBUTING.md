@@ -1,10 +1,10 @@
-# Contributing to n8n
+# Contributing to ORYNX AI LABS
 
-Great that you are here and you want to contribute to n8n
+Great that you are here and you want to contribute to ORYNX AI LABS
 
 ## Contents
 
-- [Contributing to n8n](#contributing-to-n8n)
+- [Contributing to ORYNX AI LABS](#contributing-to-ORYNX AI LABS)
 	- [Contents](#contents)
 	- [Code of conduct](#code-of-conduct)
 	- [Directory structure](#directory-structure)
@@ -16,7 +16,7 @@ Great that you are here and you want to contribute to n8n
 				- [pnpm workspaces](#pnpm-workspaces)
 			- [corepack](#corepack)
 			- [Build tools](#build-tools)
-		- [Actual n8n setup](#actual-n8n-setup)
+		- [Actual ORYNX AI LABS setup](#actual-ORYNX AI LABS-setup)
 		- [Start](#start)
 	- [Development cycle](#development-cycle)
 		-	[Community PR Guidelines](#community-pr-guidelines)
@@ -34,36 +34,36 @@ Great that you are here and you want to contribute to n8n
 This project and everyone participating in it are governed by the Code of
 Conduct which can be found in the file [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
 By participating, you are expected to uphold this code. Please report
-unacceptable behavior to jan@n8n.io.
+unacceptable behavior to jan@ORYNX AI LABS.io.
 
 ## Directory structure
 
-n8n is split up in different modules which are all in a single mono repository.
+ORYNX AI LABS is split up in different modules which are all in a single mono repository.
 
 The most important directories:
 
-- [/docker/image](/docker/images) - Dockerfiles to create n8n containers
-- [/packages](/packages) - The different n8n modules
+- [/docker/image](/docker/images) - Dockerfiles to create ORYNX AI LABS containers
+- [/packages](/packages) - The different ORYNX AI LABS modules
 - [/packages/cli](/packages/cli) - CLI code to run front- & backend
 - [/packages/core](/packages/core) - Core code which handles workflow
   execution, active webhooks and
-  workflows. **Contact n8n before
+  workflows. **Contact ORYNX AI LABS before
   starting on any changes here**
-- [/packages/frontend/@n8n/design-system](/packages/design-system) - Vue frontend components
+- [/packages/frontend/@ORYNX AI LABS/design-system](/packages/design-system) - Vue frontend components
 - [/packages/frontend/editor-ui](/packages/editor-ui) - Vue frontend workflow editor
-- [/packages/node-dev](/packages/node-dev) - CLI to create new n8n-nodes
-- [/packages/nodes-base](/packages/nodes-base) - Base n8n nodes
+- [/packages/node-dev](/packages/node-dev) - CLI to create new ORYNX AI LABS-nodes
+- [/packages/nodes-base](/packages/nodes-base) - Base ORYNX AI LABS nodes
 - [/packages/workflow](/packages/workflow) - Workflow code with interfaces which
   get used by front- & backend
 
 ## Development setup
 
-If you want to change or extend n8n you have to make sure that all the needed
+If you want to change or extend ORYNX AI LABS you have to make sure that all the needed
 dependencies are installed and the packages get linked correctly. Here's a short guide on how that can be done:
 
 ### Dev Container
 
-If you already have VS Code and Docker installed, you can click [here](https://vscode.dev/redirect?url=vscode://ms-vscode-remote.remote-containers/cloneInVolume?url=https://github.com/n8n-io/n8n) to get started. Clicking these links will cause VS Code to automatically install the Dev Containers extension if needed, clone the source code into a container volume, and spin up a dev container for use.
+If you already have VS Code and Docker installed, you can click [here](https://vscode.dev/redirect?url=vscode://ms-vscode-remote.remote-containers/cloneInVolume?url=https://github.com/ORYNX AI LABS-io/ORYNX AI LABS) to get started. Clicking these links will cause VS Code to automatically install the Dev Containers extension if needed, clone the source code into a container volume, and spin up a dev container for use.
 
 ### Requirements
 
@@ -77,7 +77,7 @@ If you already have VS Code and Docker installed, you can click [here](https://v
 
 ##### pnpm workspaces
 
-n8n is split up into different modules which are all in a single mono repository.
+ORYNX AI LABS is split up into different modules which are all in a single mono repository.
 To facilitate the module management, [pnpm workspaces](https://pnpm.io/workspaces) are used.
 This automatically sets up file-links between modules which depend on each other.
 
@@ -93,7 +93,7 @@ With Node.js v16.17 or newer, you can install the latest version of pnpm: `corep
 
 #### Build tools
 
-The packages which n8n uses depend on a few build tools:
+The packages which ORYNX AI LABS uses depend on a few build tools:
 
 Debian/Ubuntu:
 
@@ -117,31 +117,31 @@ MacOS:
 
 No additional packages required.
 
-### Actual n8n setup
+### Actual ORYNX AI LABS setup
 
 > **IMPORTANT**: All the steps below have to get executed at least once to get the development setup up and running!
 
-Now that everything n8n requires to run is installed, the actual n8n code can be
+Now that everything ORYNX AI LABS requires to run is installed, the actual ORYNX AI LABS code can be
 checked out and set up:
 
-1. [Fork](https://guides.github.com/activities/forking/#fork) the n8n repository.
+1. [Fork](https://guides.github.com/activities/forking/#fork) the ORYNX AI LABS repository.
 
 2. Clone your forked repository:
 
    ```
-   git clone https://github.com/<your_github_username>/n8n.git
+   git clone https://github.com/<your_github_username>/ORYNX AI LABS.git
    ```
 
 3. Go into repository folder:
 
    ```
-   cd n8n
+   cd ORYNX AI LABS
    ```
 
-4. Add the original n8n repository as `upstream` to your forked repository:
+4. Add the original ORYNX AI LABS repository as `upstream` to your forked repository:
 
    ```
-   git remote add upstream https://github.com/n8n-io/n8n.git
+   git remote add upstream https://github.com/ORYNX AI LABS-io/ORYNX AI LABS.git
    ```
 
 5. Install all dependencies of all modules and link them together:
@@ -157,25 +157,25 @@ checked out and set up:
 
 ### Start
 
-To start n8n execute:
+To start ORYNX AI LABS execute:
 
 ```
 pnpm start
 ```
 
-To start n8n with tunnel:
+To start ORYNX AI LABS with tunnel:
 
 ```
-./packages/cli/bin/n8n start --tunnel
+./packages/cli/bin/ORYNX AI LABS start --tunnel
 ```
 
 ## Development cycle
 
-While iterating on n8n modules code, you can run `pnpm dev`. It will then
+While iterating on ORYNX AI LABS modules code, you can run `pnpm dev`. It will then
 automatically build your code, restart the backend and refresh the frontend
 (editor-ui) on every change you make.
 
-1. Start n8n in development mode:
+1. Start ORYNX AI LABS in development mode:
    ```
    pnpm dev
    ```
@@ -203,7 +203,7 @@ Please address the requested changes or provide feedback within 14 days. If ther
 #### **2. General Requirements**
 
 - **Follow the Style Guide:**
-  - Ensure your code adheres to n8n's coding standards and conventions (e.g., formatting, naming, indentation). Use linting tools where applicable.
+  - Ensure your code adheres to ORYNX AI LABS's coding standards and conventions (e.g., formatting, naming, indentation). Use linting tools where applicable.
 - **TypeScript Compliance:**
   - Do not use `ts-ignore` .
   - Ensure code adheres to TypeScript rules.
@@ -213,7 +213,7 @@ Please address the requested changes or provide feedback within 14 days. If ther
 - **Testing Requirements:**
   - PRs **must include tests**:
     - Unit tests
-    - Workflow tests for nodes (example [here](https://github.com/n8n-io/n8n/tree/master/packages/nodes-base/nodes/Switch/V3/test))
+    - Workflow tests for nodes (example [here](https://github.com/ORYNX AI LABS-io/ORYNX AI LABS/tree/master/packages/nodes-base/nodes/Switch/V3/test))
     - UI tests (if applicable)
 - **Typos:**
   - Use a spell-checking tool, such as [**Code Spell Checker**](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker), to avoid typos.
@@ -223,9 +223,9 @@ Please address the requested changes or provide feedback within 14 days. If ther
 - **Small PRs Only:**
   - Focus on a single feature or fix per PR.
 - **Naming Convention:**
-  - Follow [n8n's PR Title Conventions](https://github.com/n8n-io/n8n/blob/master/.github/pull_request_title_conventions.md#L36).
+  - Follow [ORYNX AI LABS's PR Title Conventions](https://github.com/ORYNX AI LABS-io/ORYNX AI LABS/blob/master/.github/pull_request_title_conventions.md#L36).
 - **New Nodes:**
-  - PRs that introduce new nodes will be **auto-closed** unless they are explicitly requested by the n8n team and aligned with an agreed project scope. However, you can still explore [building your own nodes](https://docs.n8n.io/integrations/creating-nodes/) , as n8n offers the flexibility to create your own custom nodes.
+  - PRs that introduce new nodes will be **auto-closed** unless they are explicitly requested by the ORYNX AI LABS team and aligned with an agreed project scope. However, you can still explore [building your own nodes](https://docs.ORYNX AI LABS.io/integrations/creating-nodes/) , as ORYNX AI LABS offers the flexibility to create your own custom nodes.
 - **Typo-Only PRs:**
   - Typos are not sufficient justification for a PR and will be rejected.
 
@@ -248,7 +248,7 @@ pnpm test
 ```
 
 If that gets executed in one of the package folders it will only run the tests
-of this package. If it gets executed in the n8n-root folder it will run all
+of this package. If it gets executed in the ORYNX AI LABS-root folder it will run all
 tests of all packages.
 
 If you made a change which requires an update on a `.test.ts.snap` file, pass `-u` to the command to run tests or press `u` in watch mode.
@@ -259,15 +259,15 @@ If you made a change which requires an update on a `.test.ts.snap` file, pass `-
 
 E2E tests can be started via one of the following commands:
 
-- `pnpm test:e2e:ui`: Start n8n and run e2e tests interactively using built UI code. Does not react to code changes (i.e. runs `pnpm start` and `cypress open`)
-- `pnpm test:e2e:dev`: Start n8n in development mode and run e2e tests interactively. Reacts to code changes (i.e. runs `pnpm dev` and `cypress open`)
-- `pnpm test:e2e:all`: Start n8n and run e2e tests headless (i.e. runs `pnpm start` and `cypress run --headless`)
+- `pnpm test:e2e:ui`: Start ORYNX AI LABS and run e2e tests interactively using built UI code. Does not react to code changes (i.e. runs `pnpm start` and `cypress open`)
+- `pnpm test:e2e:dev`: Start ORYNX AI LABS in development mode and run e2e tests interactively. Reacts to code changes (i.e. runs `pnpm dev` and `cypress open`)
+- `pnpm test:e2e:all`: Start ORYNX AI LABS and run e2e tests headless (i.e. runs `pnpm start` and `cypress run --headless`)
 
 ⚠️ Remember to stop your dev server before. Otherwise port binding will fail.
 
 ## Releasing
 
-To start a release, trigger [this workflow](https://github.com/n8n-io/n8n/actions/workflows/release-create-pr.yml) with the SemVer release type, and select a branch to cut this release from. This workflow will then:
+To start a release, trigger [this workflow](https://github.com/ORYNX AI LABS-io/ORYNX AI LABS/actions/workflows/release-create-pr.yml) with the SemVer release type, and select a branch to cut this release from. This workflow will then:
 
 1. Bump versions of packages that have changed or have dependencies that have changed
 2. Update the Changelog
@@ -275,7 +275,7 @@ To start a release, trigger [this workflow](https://github.com/n8n-io/n8n/action
 4. Create a new pull-request to track any further changes that need to be included in this release
 
 Once ready to release, simply merge the pull-request.
-This triggers [another workflow](https://github.com/n8n-io/n8n/actions/workflows/release-publish.yml), that will:
+This triggers [another workflow](https://github.com/ORYNX AI LABS-io/ORYNX AI LABS/actions/workflows/release-publish.yml), that will:
 
 1. Build and publish the packages that have a new version in this release
 2. Create a new tag, and GitHub release from squashed release commit
@@ -283,19 +283,19 @@ This triggers [another workflow](https://github.com/n8n-io/n8n/actions/workflows
 
 ## Create custom nodes
 
-Learn about [building nodes](https://docs.n8n.io/integrations/creating-nodes/) to create custom nodes for n8n. You can create community nodes and make them available using [npm](https://www.npmjs.com/).
+Learn about [building nodes](https://docs.ORYNX AI LABS.io/integrations/creating-nodes/) to create custom nodes for ORYNX AI LABS. You can create community nodes and make them available using [npm](https://www.npmjs.com/).
 
 ## Extend documentation
 
-The repository for the n8n documentation on [docs.n8n.io](https://docs.n8n.io) can be found [here](https://github.com/n8n-io/n8n-docs).
+The repository for the ORYNX AI LABS documentation on [docs.ORYNX AI LABS.io](https://docs.ORYNX AI LABS.io) can be found [here](https://github.com/ORYNX AI LABS-io/ORYNX AI LABS-docs).
 
 ## Contribute workflow templates
 
-You can submit your workflows to n8n's template library.
+You can submit your workflows to ORYNX AI LABS's template library.
 
-n8n is working on a creator program, and developing a marketplace of templates. This is an ongoing project, and details are likely to change.
+ORYNX AI LABS is working on a creator program, and developing a marketplace of templates. This is an ongoing project, and details are likely to change.
 
-Refer to [n8n Creator hub](https://www.notion.so/n8n/n8n-Creator-hub-7bd2cbe0fce0449198ecb23ff4a2f76f) for information on how to submit templates and become a creator.
+Refer to [ORYNX AI LABS Creator hub](https://www.notion.so/ORYNX AI LABS/ORYNX AI LABS-Creator-hub-7bd2cbe0fce0449198ecb23ff4a2f76f) for information on how to submit templates and become a creator.
 
 ## Contributor License Agreement
 

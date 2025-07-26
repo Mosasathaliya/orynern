@@ -1,17 +1,17 @@
 /* eslint-disable @typescript-eslint/no-unsafe-assignment */
 
-import { Container } from '@n8n/di';
+import { Container } from '@ORYNX AI LABS/di';
 import axios from 'axios';
 import type { AxiosRequestConfig, Method } from 'axios';
 import { Agent as HTTPSAgent } from 'https';
-import { jsonParse, MessageEventBusDestinationTypeNames } from 'n8n-workflow';
+import { jsonParse, MessageEventBusDestinationTypeNames } from 'ORYNX AI LABS-workflow';
 import type {
 	MessageEventBusDestinationOptions,
 	MessageEventBusDestinationWebhookParameterItem,
 	MessageEventBusDestinationWebhookParameterOptions,
 	IWorkflowExecuteAdditionalData,
 	MessageEventBusDestinationWebhookOptions,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import { CredentialsHelper } from '@/credentials-helper';
 import { SecretsHelper } from '@/secrets-helpers.ee';

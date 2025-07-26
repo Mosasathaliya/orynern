@@ -133,7 +133,7 @@ const receiveMessage = ({ data }: MessageEvent) => {
 	}
 	try {
 		const json = JSON.parse(data);
-		if (json.command === 'n8nReady') {
+		if (json.command === 'ORYNX AI LABSReady') {
 			onReady();
 		} else if (json.command === 'openNDV') {
 			onOpenNDV();
@@ -220,10 +220,10 @@ watch(
 <template>
 	<div :class="$style.container">
 		<div v-if="loaderType === 'image' && !showPreview" :class="$style.imageLoader">
-			<n8n-loading :loading="!showPreview" :rows="1" variant="image" />
+			<ORYNX AI LABS-loading :loading="!showPreview" :rows="1" variant="image" />
 		</div>
 		<div v-else-if="loaderType === 'spinner' && !showPreview" :class="$style.spinner">
-			<n8n-spinner type="dots" />
+			<ORYNX AI LABS-spinner type="dots" />
 		</div>
 		<iframe
 			ref="iframeRef"

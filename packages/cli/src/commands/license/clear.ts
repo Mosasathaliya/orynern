@@ -1,4 +1,4 @@
-import { Container } from '@n8n/di';
+import { Container } from '@ORYNX AI LABS/di';
 
 import { License } from '@/license';
 
@@ -7,7 +7,7 @@ import { BaseCommand } from '../base-command';
 export class ClearLicenseCommand extends BaseCommand {
 	static description = 'Clear local license certificate';
 
-	static examples = ['$ n8n license:clear'];
+	static examples = ['$ ORYNX AI LABS license:clear'];
 
 	async run() {
 		this.logger.info('Clearing license from database.');
@@ -16,7 +16,7 @@ export class ClearLicenseCommand extends BaseCommand {
 		const license = Container.get(License);
 		await license.init({ isCli: true });
 		await license.clear();
-		this.logger.info('Done. Restart n8n to take effect.');
+		this.logger.info('Done. Restart ORYNX AI LABS to take effect.');
 	}
 
 	async catch(error: Error) {

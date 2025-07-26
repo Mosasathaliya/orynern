@@ -7,7 +7,7 @@ import { useMessage } from '@/composables/useMessage';
 import { useToast } from '@/composables/useToast';
 import { useTelemetry } from '@/composables/useTelemetry';
 import { useDocumentTitle } from '@/composables/useDocumentTitle';
-import { useRootStore } from '@n8n/stores/useRootStore';
+import { useRootStore } from '@ORYNX AI LABS/stores/useRootStore';
 import { usePageRedirectionHelper } from '@/composables/usePageRedirectionHelper';
 
 const IdentityProviderSettingsType = {
@@ -180,10 +180,10 @@ onMounted(async () => {
 
 <template>
 	<div class="pb-3xl">
-		<n8n-heading size="2xlarge">{{ i18n.baseText('settings.sso.title') }}</n8n-heading>
+		<ORYNX AI LABS-heading size="2xlarge">{{ i18n.baseText('settings.sso.title') }}</ORYNX AI LABS-heading>
 		<div :class="$style.top">
-			<n8n-heading size="xlarge">{{ i18n.baseText('settings.sso.subtitle') }}</n8n-heading>
-			<n8n-tooltip
+			<ORYNX AI LABS-heading size="xlarge">{{ i18n.baseText('settings.sso.subtitle') }}</ORYNX AI LABS-heading>
+			<ORYNX AI LABS-tooltip
 				v-if="ssoStore.isEnterpriseSamlEnabled"
 				:disabled="ssoStore.isSamlLoginEnabled || ssoSettingsSaved"
 			>
@@ -199,14 +199,14 @@ onMounted(async () => {
 					:class="$style.switch"
 					:inactive-text="ssoActivatedLabel"
 				/>
-			</n8n-tooltip>
+			</ORYNX AI LABS-tooltip>
 		</div>
-		<n8n-info-tip>
+		<ORYNX AI LABS-info-tip>
 			{{ i18n.baseText('settings.sso.info') }}
-			<a href="https://docs.n8n.io/user-management/saml/" target="_blank">
+			<a href="https://docs.ORYNX AI LABS.io/user-management/saml/" target="_blank">
 				{{ i18n.baseText('settings.sso.info.link') }}
 			</a>
-		</n8n-info-tip>
+		</ORYNX AI LABS-info-tip>
 		<div v-if="ssoStore.isEnterpriseSamlEnabled" data-test-id="sso-content-licensed">
 			<div :class="$style.group">
 				<label>{{ i18n.baseText('settings.sso.settings.redirectUrl.label') }}</label>
@@ -229,10 +229,10 @@ onMounted(async () => {
 			<div :class="$style.group">
 				<label>{{ i18n.baseText('settings.sso.settings.ips.label') }}</label>
 				<div class="mt-2xs mb-s">
-					<n8n-radio-buttons v-model="ipsType" :options="ipsOptions" />
+					<ORYNX AI LABS-radio-buttons v-model="ipsType" :options="ipsOptions" />
 				</div>
 				<div v-show="ipsType === IdentityProviderSettingsType.URL">
-					<n8n-input
+					<ORYNX AI LABS-input
 						v-model="metadataUrl"
 						type="text"
 						name="metadataUrl"
@@ -243,7 +243,7 @@ onMounted(async () => {
 					<small>{{ i18n.baseText('settings.sso.settings.ips.url.help') }}</small>
 				</div>
 				<div v-show="ipsType === IdentityProviderSettingsType.XML">
-					<n8n-input
+					<ORYNX AI LABS-input
 						v-model="metadata"
 						type="textarea"
 						name="metadata"
@@ -254,10 +254,10 @@ onMounted(async () => {
 				</div>
 			</div>
 			<div :class="$style.buttons">
-				<n8n-button :disabled="!isSaveEnabled" size="large" data-test-id="sso-save" @click="onSave">
+				<ORYNX AI LABS-button :disabled="!isSaveEnabled" size="large" data-test-id="sso-save" @click="onSave">
 					{{ i18n.baseText('settings.sso.settings.save') }}
-				</n8n-button>
-				<n8n-button
+				</ORYNX AI LABS-button>
+				<ORYNX AI LABS-button
 					:disabled="!isTestEnabled"
 					size="large"
 					type="tertiary"
@@ -265,13 +265,13 @@ onMounted(async () => {
 					@click="onTest"
 				>
 					{{ i18n.baseText('settings.sso.settings.test') }}
-				</n8n-button>
+				</ORYNX AI LABS-button>
 			</div>
 			<footer :class="$style.footer">
 				{{ i18n.baseText('settings.sso.settings.footer.hint') }}
 			</footer>
 		</div>
-		<n8n-action-box
+		<ORYNX AI LABS-action-box
 			v-else
 			data-test-id="sso-content-unlicensed"
 			:class="$style.actionBox"
@@ -282,7 +282,7 @@ onMounted(async () => {
 			<template #heading>
 				<span>{{ i18n.baseText('settings.sso.actionBox.title') }}</span>
 			</template>
-		</n8n-action-box>
+		</ORYNX AI LABS-action-box>
 	</div>
 </template>
 

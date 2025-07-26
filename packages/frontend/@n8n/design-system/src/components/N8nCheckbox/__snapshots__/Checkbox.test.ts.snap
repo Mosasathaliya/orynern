@@ -3,7 +3,7 @@
 exports[`components > N8nCheckbox > should render with both child and label 1`] = `
 <div>
   <label
-    class="el-checkbox n8n-checkbox n8nCheckbox"
+    class="el-checkbox ORYNX AI LABS-checkbox ORYNX AI LABSCheckbox"
     labelsize="medium"
   >
     <span
@@ -35,7 +35,7 @@ exports[`components > N8nCheckbox > should render with both child and label 1`] 
           class="labelRow"
         >
           <label
-            class="n8n-input-label inputLabel heading medium"
+            class="ORYNX AI LABS-input-label inputLabel heading medium"
           >
             <div
               class="main-content"
@@ -44,7 +44,7 @@ exports[`components > N8nCheckbox > should render with both child and label 1`] 
                 class="title"
               >
                 <span
-                  class="n8n-text size-medium regular"
+                  class="ORYNX AI LABS-text size-medium regular"
                 >
                   
                   Checkbox 
@@ -77,7 +77,7 @@ exports[`components > N8nCheckbox > should render with both child and label 1`] 
 exports[`components > N8nCheckbox > should render with child 1`] = `
 <div>
   <label
-    class="el-checkbox n8n-checkbox n8nCheckbox"
+    class="el-checkbox ORYNX AI LABS-checkbox ORYNX AI LABSCheckbox"
     labelsize="medium"
   >
     <span
@@ -111,7 +111,7 @@ exports[`components > N8nCheckbox > should render with child 1`] = `
 exports[`components > N8nCheckbox > should render with label 1`] = `
 <div>
   <label
-    class="el-checkbox n8n-checkbox n8nCheckbox"
+    class="el-checkbox ORYNX AI LABS-checkbox ORYNX AI LABSCheckbox"
     labelsize="medium"
   >
     <span
@@ -140,7 +140,7 @@ exports[`components > N8nCheckbox > should render with label 1`] = `
           class="labelRow"
         >
           <label
-            class="n8n-input-label inputLabel heading medium"
+            class="ORYNX AI LABS-input-label inputLabel heading medium"
           >
             <div
               class="main-content"
@@ -149,7 +149,7 @@ exports[`components > N8nCheckbox > should render with label 1`] = `
                 class="title"
               >
                 <span
-                  class="n8n-text size-medium regular"
+                  class="ORYNX AI LABS-text size-medium regular"
                 >
                   
                   Checkbox 
@@ -182,7 +182,7 @@ exports[`components > N8nCheckbox > should render with label 1`] = `
 exports[`components > N8nCheckbox > should render without label and child content 1`] = `
 <div>
   <label
-    class="el-checkbox n8n-checkbox n8nCheckbox"
+    class="el-checkbox ORYNX AI LABS-checkbox ORYNX AI LABSCheckbox"
     labelsize="medium"
   >
     <span

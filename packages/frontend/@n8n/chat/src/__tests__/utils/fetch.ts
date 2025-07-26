@@ -1,4 +1,4 @@
-import type { LoadPreviousSessionResponse, SendMessageResponse } from '@n8n/chat/types';
+import type { LoadPreviousSessionResponse, SendMessageResponse } from '@ORYNX AI LABS/chat/types';
 
 export function createFetchResponse<T>(data: T) {
 	return async () =>

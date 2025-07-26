@@ -116,8 +116,8 @@ function fuzzyMatchRecursive(
 	if (matched) {
 		outScore = 100;
 
-		// Apply leading letter penalty (if not n8n-prefixed)
-		if (!target.toLowerCase().startsWith('n8n')) {
+		// Apply leading letter penalty (if not ORYNX AI LABS-prefixed)
+		if (!target.toLowerCase().startsWith('ORYNX AI LABS')) {
 			let penalty = LEADING_LETTER_PENALTY * matches[0];
 			penalty = penalty < MAX_LEADING_LETTER_PENALTY ? MAX_LEADING_LETTER_PENALTY : penalty;
 			outScore += penalty;

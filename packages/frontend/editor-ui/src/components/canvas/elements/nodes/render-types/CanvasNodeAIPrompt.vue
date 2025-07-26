@@ -30,7 +30,7 @@ async function onSubmit() {
 	<div v-if="isPromptVisible" :class="$style.container" data-test-id="canvas-ai-prompt">
 		<div :class="[$style.promptContainer, { [$style.focused]: isFocused }]">
 			<form :class="$style.form" @submit.prevent="onSubmit">
-				<n8n-input
+				<ORYNX AI LABS-input
 					v-model="prompt"
 					:class="$style.form_textarea"
 					type="textarea"
@@ -43,11 +43,11 @@ async function onSubmit() {
 					@keydown.meta.enter.stop="onSubmit"
 				/>
 				<div :class="$style.form_footer">
-					<n8n-button
+					<ORYNX AI LABS-button
 						native-type="submit"
 						:disabled="!hasContent || builderStore.streaming"
 						@keydown.enter="onSubmit"
-						>{{ i18n.baseText('aiAssistant.builder.buildWorkflow') }}</n8n-button
+						>{{ i18n.baseText('aiAssistant.builder.buildWorkflow') }}</ORYNX AI LABS-button
 					>
 				</div>
 			</form>

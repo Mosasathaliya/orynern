@@ -1,4 +1,4 @@
-import { Column, Entity, Index, ManyToOne } from '@n8n/typeorm';
+import { Column, Entity, Index, ManyToOne } from '@ORYNX AI LABS/typeorm';
 import { Length } from 'class-validator';
 
 import { WithTimestampsAndStringId } from './abstract-entity';

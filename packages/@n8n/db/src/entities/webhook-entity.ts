@@ -1,5 +1,5 @@
-import { Column, Entity, Index, PrimaryColumn } from '@n8n/typeorm';
-import { IHttpRequestMethods } from 'n8n-workflow';
+import { Column, Entity, Index, PrimaryColumn } from '@ORYNX AI LABS/typeorm';
+import { IHttpRequestMethods } from 'ORYNX AI LABS-workflow';
 
 @Entity()
 @Index(['webhookId', 'method', 'pathLength'])

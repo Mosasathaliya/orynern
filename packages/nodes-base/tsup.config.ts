@@ -4,7 +4,7 @@ import { resolve } from 'path';
 import { readFile } from 'fs/promises';
 
 const packagesDir = resolve(__dirname, '..');
-const aiNodesDir = resolve(packagesDir, '@n8n', 'nodes-langchain');
+const aiNodesDir = resolve(packagesDir, '@ORYNX AI LABS', 'nodes-langchain');
 const cliDir = resolve(packagesDir, 'cli');
 
 const externalFiles = [
@@ -17,7 +17,7 @@ const externalFilesContents = externalFiles.map((filePath) => readFile(filePath,
 // Files used in other packages
 const externalPackageImports = (await Promise.all(externalFilesContents)).reduce(
 	(acc, fileContents) => {
-		const regex = /from\s+['"](n8n-nodes-base[^'"]+)['"]/g;
+		const regex = /from\s+['"](ORYNX AI LABS-nodes-base[^'"]+)['"]/g;
 		let match;
 		while ((match = regex.exec(fileContents)) !== null) {
 			acc.add(match[1]);
@@ -29,7 +29,7 @@ const externalPackageImports = (await Promise.all(externalFilesContents)).reduce
 );
 
 const externalPackageDependencies = Array.from(externalPackageImports).map(
-	(i) => i.replace(/^n8n-nodes-base\/(dist\/)?/, '') + '.ts',
+	(i) => i.replace(/^ORYNX AI LABS-nodes-base\/(dist\/)?/, '') + '.ts',
 );
 
 const commonIgnoredFiles = ['!**/*.d.ts', '!**/*.test.ts'];

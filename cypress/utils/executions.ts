@@ -6,7 +6,7 @@ import type {
 	IRunExecutionData,
 	ITaskData,
 	ITaskDataConnections,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import { nanoid } from 'nanoid';
 
 import { clickExecuteWorkflowButton } from '../composables/workflow';

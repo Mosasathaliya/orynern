@@ -1,4 +1,4 @@
-import { Container } from '@n8n/di';
+import { Container } from '@ORYNX AI LABS/di';
 import fs from 'fs';
 import { mock } from 'jest-mock-extended';
 
@@ -40,14 +40,14 @@ describe('GlobalConfig', () => {
 				options: 'error',
 			},
 			mysqldb: {
-				database: 'n8n',
+				database: 'ORYNX AI LABS',
 				host: 'localhost',
 				password: '',
 				port: 3306,
 				user: 'root',
 			},
 			postgresdb: {
-				database: 'n8n',
+				database: 'ORYNX AI LABS',
 				host: 'localhost',
 				password: '',
 				poolSize: 2,
@@ -108,7 +108,7 @@ describe('GlobalConfig', () => {
 			crashRecoveryMode: 'extensive',
 			logWriter: {
 				keepLogCount: 3,
-				logBaseName: 'n8nEventLog',
+				logBaseName: 'ORYNX AI LABSEventLog',
 				maxFileSizeInKB: 10240,
 			},
 		},
@@ -124,7 +124,7 @@ describe('GlobalConfig', () => {
 				verifiedEnabled: true,
 				preventLoading: false,
 			},
-			errorTriggerType: 'n8n-nodes-base.errorTrigger',
+			errorTriggerType: 'ORYNX AI LABS-nodes-base.errorTrigger',
 			include: [],
 			exclude: [],
 		},
@@ -135,12 +135,12 @@ describe('GlobalConfig', () => {
 		},
 		templates: {
 			enabled: true,
-			host: 'https://api.n8n.io/api/',
+			host: 'https://api.ORYNX AI LABS.io/api/',
 		},
 		versionNotifications: {
 			enabled: true,
-			endpoint: 'https://api.n8n.io/api/versions/',
-			infoUrl: 'https://docs.n8n.io/hosting/installation/updating/',
+			endpoint: 'https://api.ORYNX AI LABS.io/api/versions/',
+			infoUrl: 'https://docs.ORYNX AI LABS.io/hosting/installation/updating/',
 		},
 		workflows: {
 			defaultName: 'My workflow',
@@ -150,7 +150,7 @@ describe('GlobalConfig', () => {
 		endpoints: {
 			metrics: {
 				enable: false,
-				prefix: 'n8n_',
+				prefix: 'ORYNX AI LABS_',
 				includeWorkflowIdLabel: false,
 				includeDefaultMetrics: true,
 				includeMessageEventBusMetrics: false,
@@ -244,7 +244,7 @@ describe('GlobalConfig', () => {
 			file: {
 				fileCountMax: 100,
 				fileSizeMax: 16,
-				location: 'logs/n8n.log',
+				location: 'logs/ORYNX AI LABS.log',
 			},
 			scopes: [],
 		},
@@ -259,7 +259,7 @@ describe('GlobalConfig', () => {
 			gracefulShutdownTimeout: 30,
 		},
 		license: {
-			serverUrl: 'https://license.n8n.io/v1',
+			serverUrl: 'https://license.ORYNX AI LABS.io/v1',
 			autoRenewalEnabled: true,
 			detachFloatingOnShutdown: true,
 			activationKey: '',
@@ -284,11 +284,11 @@ describe('GlobalConfig', () => {
 		},
 		diagnostics: {
 			enabled: true,
-			frontendConfig: '1zPn9bgWPzlQc0p8Gj1uiK6DOTn;https://telemetry.n8n.io',
-			backendConfig: '1zPn7YoGC3ZXE9zLeTKLuQCB4F6;https://telemetry.n8n.io',
+			frontendConfig: '1zPn9bgWPzlQc0p8Gj1uiK6DOTn;https://telemetry.ORYNX AI LABS.io',
+			backendConfig: '1zPn7YoGC3ZXE9zLeTKLuQCB4F6;https://telemetry.ORYNX AI LABS.io',
 			posthogConfig: {
 				apiKey: 'phc_4URIAm1uYfJO7j8kWSe0J8lc8IqnstRLS7Jx8NcakHo',
-				apiHost: 'https://ph.n8n.io',
+				apiHost: 'https://ph.ORYNX AI LABS.io',
 			},
 		},
 		aiAssistant: {
@@ -316,9 +316,9 @@ describe('GlobalConfig', () => {
 	it('should use values from env variables when defined', () => {
 		process.env = {
 			DB_POSTGRESDB_HOST: 'some-host',
-			DB_POSTGRESDB_USER: 'n8n',
+			DB_POSTGRESDB_USER: 'ORYNX AI LABS',
 			DB_TABLE_PREFIX: 'test_',
-			NODES_INCLUDE: '["n8n-nodes-base.hackerNews"]',
+			NODES_INCLUDE: '["ORYNX AI LABS-nodes-base.hackerNews"]',
 			DB_LOGGING_MAX_EXECUTION_TIME: '0',
 			N8N_METRICS: 'TRUE',
 			N8N_TEMPLATES_ENABLED: '0',
@@ -332,7 +332,7 @@ describe('GlobalConfig', () => {
 				postgresdb: {
 					...defaultConfig.database.postgresdb,
 					host: 'some-host',
-					user: 'n8n',
+					user: 'ORYNX AI LABS',
 				},
 				sqlite: defaultConfig.database.sqlite,
 				tablePrefix: 'test_',
@@ -347,7 +347,7 @@ describe('GlobalConfig', () => {
 			},
 			nodes: {
 				...defaultConfig.nodes,
-				include: ['n8n-nodes-base.hackerNews'],
+				include: ['ORYNX AI LABS-nodes-base.hackerNews'],
 			},
 			templates: {
 				...defaultConfig.templates,

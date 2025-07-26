@@ -6,7 +6,7 @@ import type {
 	INodeProperties,
 	NodeConnectionType,
 	NodeParameterValue,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import {
 	NodeHelpers,
 	NodeConnectionTypes,
@@ -15,7 +15,7 @@ import {
 	isINodePropertiesList,
 	isINodePropertyOptionsList,
 	displayParameter,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import type {
 	CurlToJSONResponse,
 	INodeUi,
@@ -41,7 +41,7 @@ import { useNodeTypesStore } from '@/stores/nodeTypes.store';
 import { useHistoryStore } from '@/stores/history.store';
 import { RenameNodeCommand } from '@/models/history';
 import { useCredentialsStore } from '@/stores/credentials.store';
-import type { EventBus } from '@n8n/utils/event-bus';
+import type { EventBus } from '@ORYNX AI LABS/utils/event-bus';
 import { useExternalHooks } from '@/composables/useExternalHooks';
 import { useNodeHelpers } from '@/composables/useNodeHelpers';
 import { useI18n } from '@/composables/useI18n';
@@ -1005,9 +1005,9 @@ onBeforeUnmount(() => {
 				<font-awesome-icon icon="exclamation-triangle" />
 			</p>
 			<div class="missingNodeTitleContainer mt-s mb-xs">
-				<n8n-text size="large" color="text-dark" bold>
+				<ORYNX AI LABS-text size="large" color="text-dark" bold>
 					{{ i18n.baseText('nodeSettings.communityNodeUnknown.title') }}
-				</n8n-text>
+				</ORYNX AI LABS-text>
 			</div>
 			<div v-if="isCommunityNode" :class="$style.descriptionContainer">
 				<div class="mb-l">
@@ -1025,12 +1025,12 @@ onBeforeUnmount(() => {
 						</template>
 					</i18n-t>
 				</div>
-				<n8n-link
+				<ORYNX AI LABS-link
 					:to="COMMUNITY_NODES_INSTALLATION_DOCS_URL"
 					@click="onMissingNodeLearnMoreLinkClick"
 				>
 					{{ i18n.baseText('nodeSettings.communityNodeUnknown.installLink.text') }}
-				</n8n-link>
+				</ORYNX AI LABS-link>
 			</div>
 			<i18n-t v-else keypath="nodeSettings.nodeTypeUnknown.description" tag="span">
 				<template #action>
@@ -1043,7 +1043,7 @@ onBeforeUnmount(() => {
 			</i18n-t>
 		</div>
 		<div v-if="node && nodeValid" class="node-parameters-wrapper" data-test-id="node-parameters">
-			<n8n-notice
+			<ORYNX AI LABS-notice
 				v-if="hasForeignCredential && !isHomeProjectTeam"
 				:content="
 					i18n.baseText('nodeSettings.hasForeignCredential', {
@@ -1078,9 +1078,9 @@ onBeforeUnmount(() => {
 					/>
 				</ParameterInputList>
 				<div v-if="parametersNoneSetting.length === 0" class="no-parameters">
-					<n8n-text>
+					<ORYNX AI LABS-text>
 						{{ i18n.baseText('nodeSettings.thisNodeDoesNotHaveAnyParameters') }}
-					</n8n-text>
+					</ORYNX AI LABS-text>
 				</div>
 
 				<div
@@ -1088,7 +1088,7 @@ onBeforeUnmount(() => {
 					class="parameter-item parameter-notice"
 					data-test-id="node-parameters-http-notice"
 				>
-					<n8n-notice
+					<ORYNX AI LABS-notice
 						:content="
 							i18n.baseText('nodeSettings.useTheHttpRequestNode', {
 								interpolate: { nodeTypeDisplayName: nodeType?.displayName ?? '' },
@@ -1138,7 +1138,7 @@ onBeforeUnmount(() => {
 			@switch-selected-node="onSwitchSelectedNode"
 			@open-connection-node-creator="onOpenConnectionNodeCreator"
 		/>
-		<n8n-block-ui :show="blockUI" />
+		<ORYNX AI LABS-block-ui :show="blockUI" />
 	</div>
 </template>
 

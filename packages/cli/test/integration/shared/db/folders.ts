@@ -1,8 +1,8 @@
-import type { Folder } from '@n8n/db';
-import type { Project } from '@n8n/db';
-import type { TagEntity } from '@n8n/db';
-import { FolderRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
+import type { Folder } from '@ORYNX AI LABS/db';
+import type { Project } from '@ORYNX AI LABS/db';
+import type { TagEntity } from '@ORYNX AI LABS/db';
+import { FolderRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
 
 import { randomName } from '@test-integration/random';
 

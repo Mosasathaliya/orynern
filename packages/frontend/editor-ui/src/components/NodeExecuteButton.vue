@@ -13,7 +13,7 @@ import {
 	AI_TRANSFORM_JS_CODE,
 	AI_TRANSFORM_NODE_TYPE,
 	type INodeTypeDescription,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import { useWorkflowsStore } from '@/stores/workflows.store';
 import { useNDVStore } from '@/stores/ndv.store';
 import { useNodeTypesStore } from '@/stores/nodeTypes.store';

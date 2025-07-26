@@ -1,4 +1,4 @@
-/* eslint-disable n8n-local-rules/no-unneeded-backticks */
+/* eslint-disable ORYNX AI LABS-local-rules/no-unneeded-backticks */
 import { createTestNode, createTestWorkflow, defaultNodeDescriptions } from '@/__tests__/mocks';
 import { createComponentRenderer } from '@/__tests__/render';
 import { useCanvasOperations } from '@/composables/useCanvasOperations';
@@ -11,9 +11,9 @@ import { useSettingsStore } from '@/stores/settings.store';
 import { useUIStore } from '@/stores/ui.store';
 import { useWorkflowsStore } from '@/stores/workflows.store';
 import { CanvasNodeDirtiness } from '@/types';
-import { type FrontendSettings } from '@n8n/api-types';
+import { type FrontendSettings } from '@ORYNX AI LABS/api-types';
 import { createTestingPinia } from '@pinia/testing';
-import { NodeConnectionTypes, type IConnections, type IRunData } from 'n8n-workflow';
+import { NodeConnectionTypes, type IConnections, type IRunData } from 'ORYNX AI LABS-workflow';
 import { defineComponent } from 'vue';
 import {
 	createRouter,

@@ -1,6 +1,6 @@
-import type { ExecutionsConfig } from '@n8n/config';
+import type { ExecutionsConfig } from '@ORYNX AI LABS/config';
 import { mock } from 'jest-mock-extended';
-import type { InstanceSettings } from 'n8n-core';
+import type { InstanceSettings } from 'ORYNX AI LABS-core';
 
 import type { DbConnection } from '@/databases/db-connection';
 import { mockLogger } from '@test/mocking';

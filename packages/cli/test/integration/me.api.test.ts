@@ -1,9 +1,9 @@
-import { GlobalConfig } from '@n8n/config';
-import type { User } from '@n8n/db';
-import { ProjectRepository } from '@n8n/db';
-import { UserRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
-import type { IPersonalizationSurveyAnswersV4 } from 'n8n-workflow';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
+import type { User } from '@ORYNX AI LABS/db';
+import { ProjectRepository } from '@ORYNX AI LABS/db';
+import { UserRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
+import type { IPersonalizationSurveyAnswersV4 } from 'ORYNX AI LABS-workflow';
 import validator from 'validator';
 
 import { mockInstance } from '@test/mocking';
@@ -286,7 +286,7 @@ describe('Owner', () => {
 const SURVEY: IPersonalizationSurveyAnswersV4 = {
 	version: 'v4',
 	personalization_survey_submitted_at: '2024-08-21T13:05:51.709Z',
-	personalization_survey_n8n_version: '1.0.0',
+	personalization_survey_ORYNX AI LABS_version: '1.0.0',
 	automationGoalDevops: ['test'],
 	automationGoalDevopsOther: 'test',
 	companyIndustryExtended: ['test'],
@@ -306,7 +306,7 @@ const SURVEY: IPersonalizationSurveyAnswersV4 = {
 const EMPTY_SURVEY: IPersonalizationSurveyAnswersV4 = {
 	version: 'v4',
 	personalization_survey_submitted_at: '2024-08-21T13:05:51.709Z',
-	personalization_survey_n8n_version: '1.0.0',
+	personalization_survey_ORYNX AI LABS_version: '1.0.0',
 };
 
 const VALID_PATCH_ME_PAYLOADS = [

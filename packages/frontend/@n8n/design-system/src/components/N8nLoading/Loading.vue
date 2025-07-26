@@ -38,7 +38,7 @@ withDefaults(defineProps<LoadingProps>(), {
 	<ElSkeleton
 		:loading="loading"
 		:animated="animated"
-		:class="['n8n-loading', `n8n-loading-${variant}`]"
+		:class="['ORYNX AI LABS-loading', `ORYNX AI LABS-loading-${variant}`]"
 	>
 		<template v-if="cols" #template>
 			<ElSkeletonItem v-for="i in cols" :key="i" />
@@ -88,7 +88,7 @@ withDefaults(defineProps<LoadingProps>(), {
 </style>
 
 <style lang="scss">
-.n8n-loading-custom.el-skeleton {
+.ORYNX AI LABS-loading-custom.el-skeleton {
 	&,
 	.el-skeleton__item {
 		width: 100%;

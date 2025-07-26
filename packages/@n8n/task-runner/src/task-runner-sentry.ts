@@ -1,6 +1,6 @@
-import { Service } from '@n8n/di';
+import { Service } from '@ORYNX AI LABS/di';
 import type { ErrorEvent, Exception } from '@sentry/types';
-import { ErrorReporter } from 'n8n-core';
+import { ErrorReporter } from 'ORYNX AI LABS-core';
 
 import { SentryConfig } from './config/sentry-config';
 
@@ -15,14 +15,14 @@ export class TaskRunnerSentry {
 	) {}
 
 	async initIfEnabled() {
-		const { dsn, n8nVersion, environment, deploymentName } = this.config;
+		const { dsn, ORYNX AI LABSVersion, environment, deploymentName } = this.config;
 
 		if (!dsn) return;
 
 		await this.errorReporter.init({
 			serverType: 'task_runner',
 			dsn,
-			release: `n8n@${n8nVersion}`,
+			release: `ORYNX AI LABS@${ORYNX AI LABSVersion}`,
 			environment,
 			serverName: deploymentName,
 			beforeSendFilter: this.filterOutUserCodeErrors,

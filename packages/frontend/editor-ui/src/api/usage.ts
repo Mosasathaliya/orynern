@@ -1,4 +1,4 @@
-import type { CommunityRegisteredRequestDto } from '@n8n/api-types';
+import type { CommunityRegisteredRequestDto } from '@ORYNX AI LABS/api-types';
 import { makeRestApiRequest } from '@/utils/apiUtils';
 import type { IRestApiContext, UsageState } from '@/Interface';
 

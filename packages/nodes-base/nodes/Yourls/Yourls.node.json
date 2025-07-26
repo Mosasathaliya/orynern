@@ -1,17 +1,17 @@
 {
-	"node": "n8n-nodes-base.yourls",
+	"node": "ORYNX AI LABS-nodes-base.yourls",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Utility"],
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/credentials/yourls/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/credentials/yourls/"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.yourls/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/app-nodes/ORYNX AI LABS-nodes-base.yourls/"
 			}
 		]
 	}

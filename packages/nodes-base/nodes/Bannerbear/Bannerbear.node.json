@@ -1,34 +1,34 @@
 {
-	"node": "n8n-nodes-base.bannerbear",
+	"node": "ORYNX AI LABS-nodes-base.bannerbear",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Marketing"],
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/credentials/bannerbear/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/credentials/bannerbear/"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.bannerbear/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/app-nodes/ORYNX AI LABS-nodes-base.bannerbear/"
 			}
 		],
 		"generic": [
 			{
-				"label": "Automate Designs with Bannerbear and n8n",
+				"label": "Automate Designs with Bannerbear and ORYNX AI LABS",
 				"icon": "🎨",
-				"url": "https://n8n.io/blog/automate-designs-with-bannerbear-and-n8n/"
+				"url": "https://ORYNX AI LABS.io/blog/automate-designs-with-bannerbear-and-ORYNX AI LABS/"
 			},
 			{
-				"label": "Automating Conference Organization Processes with n8n",
+				"label": "Automating Conference Organization Processes with ORYNX AI LABS",
 				"icon": "🙋‍♀️",
-				"url": "https://n8n.io/blog/automating-conference-organization-processes-with-n8n/"
+				"url": "https://ORYNX AI LABS.io/blog/automating-conference-organization-processes-with-ORYNX AI LABS/"
 			},
 			{
-				"label": "Benefits of automation and n8n: An interview with HubSpot's Hugh Durkin",
+				"label": "Benefits of automation and ORYNX AI LABS: An interview with HubSpot's Hugh Durkin",
 				"icon": "🎖",
-				"url": "https://n8n.io/blog/benefits-of-automation-and-n8n-an-interview-with-hubspots-hugh-durkin/"
+				"url": "https://ORYNX AI LABS.io/blog/benefits-of-automation-and-ORYNX AI LABS-an-interview-with-hubspots-hugh-durkin/"
 			}
 		]
 	}

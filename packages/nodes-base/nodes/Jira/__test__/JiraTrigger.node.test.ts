@@ -4,7 +4,7 @@ import type {
 	IDataObject,
 	IHookFunctions,
 	INode,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import { testWebhookTriggerNode } from '@test/nodes/TriggerHelpers';
 
@@ -23,7 +23,7 @@ describe('JiraTrigger', () => {
 		) {
 			const baseUrl = 'https://jira.local';
 			const credential = {
-				email: 'test@n8n.io',
+				email: 'test@ORYNX AI LABS.io',
 				password: 'secret',
 				domain: baseUrl,
 			};
@@ -31,7 +31,7 @@ describe('JiraTrigger', () => {
 			return mockDeep<IHookFunctions>({
 				getWorkflowStaticData: () => staticData,
 				getNode: jest.fn(() => mock<INode>({ typeVersion: 1 })),
-				getNodeWebhookUrl: jest.fn(() => 'https://n8n.local/webhook/id'),
+				getNodeWebhookUrl: jest.fn(() => 'https://ORYNX AI LABS.local/webhook/id'),
 				getNodeParameter: jest.fn((param: string) => {
 					if (param === 'events') return ['jira:issue_created'];
 					return {};
@@ -84,8 +84,8 @@ describe('JiraTrigger', () => {
 						events: ['jira:issue_created'],
 						excludeBody: false,
 						filters: {},
-						name: 'n8n-webhook:https://n8n.local/webhook/id',
-						url: 'https://n8n.local/webhook/id',
+						name: 'ORYNX AI LABS-webhook:https://ORYNX AI LABS.local/webhook/id',
+						url: 'https://ORYNX AI LABS.local/webhook/id',
 					}),
 				}),
 			);
@@ -147,8 +147,8 @@ describe('JiraTrigger', () => {
 						events: ['jira:issue_created'],
 						excludeBody: false,
 						filters: {},
-						name: 'n8n-webhook:https://n8n.local/webhook/id',
-						url: 'https://n8n.local/webhook/id',
+						name: 'ORYNX AI LABS-webhook:https://ORYNX AI LABS.local/webhook/id',
+						url: 'https://ORYNX AI LABS.local/webhook/id',
 					}),
 				}),
 			);
@@ -210,8 +210,8 @@ describe('JiraTrigger', () => {
 						events: ['jira:issue_created'],
 						excludeBody: false,
 						filters: {},
-						name: 'n8n-webhook:https://n8n.local/webhook/id',
-						url: 'https://n8n.local/webhook/id',
+						name: 'ORYNX AI LABS-webhook:https://ORYNX AI LABS.local/webhook/id',
+						url: 'https://ORYNX AI LABS.local/webhook/id',
 					}),
 				}),
 			);

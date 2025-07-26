@@ -1,5 +1,5 @@
 {
-	"node": "n8n-nodes-base.googleChat",
+	"node": "ORYNX AI LABS-nodes-base.googleChat",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Communication", "HITL"],
@@ -9,12 +9,12 @@
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/credentials/google/service-account/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/credentials/google/service-account/"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.googlechat/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/app-nodes/ORYNX AI LABS-nodes-base.googlechat/"
 			}
 		]
 	},

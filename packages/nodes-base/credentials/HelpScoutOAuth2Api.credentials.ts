@@ -1,4 +1,4 @@
-import type { ICredentialType, INodeProperties } from 'n8n-workflow';
+import type { ICredentialType, INodeProperties } from 'ORYNX AI LABS-workflow';
 
 export class HelpScoutOAuth2Api implements ICredentialType {
 	name = 'helpScoutOAuth2Api';

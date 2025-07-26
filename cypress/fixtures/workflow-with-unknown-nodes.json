@@ -7,7 +7,7 @@
       "parameters": {},
       "id": "40720511-19b6-4421-bdb0-3fb6efef4bc5",
       "name": "When clicking ‘Execute workflow’",
-      "type": "n8n-nodes-base.manualTrigger",
+      "type": "ORYNX AI LABS-nodes-base.manualTrigger",
       "typeVersion": 1,
       "position": [
         280,
@@ -18,7 +18,7 @@
       "parameters": {},
       "id": "acdd1bdc-c642-4ea6-ad67-f4201b640cfa",
       "name": "Unknown node 1",
-      "type": "n8n-nodes-base.thisNodeDoesntExist",
+      "type": "ORYNX AI LABS-nodes-base.thisNodeDoesntExist",
       "typeVersion": 1,
       "position": [
         400,
@@ -29,7 +29,7 @@
       "parameters": {},
       "id": "acdd1bdc-c642-4ea6-ad67-f4201b640ffa",
       "name": "Unknown node 2",
-      "type": "n8n-nodes-base.thisNodeDoesntExistEither",
+      "type": "ORYNX AI LABS-nodes-base.thisNodeDoesntExistEither",
       "typeVersion": 1,
       "position": [
         600,
@@ -42,7 +42,7 @@
       },
       "id": "fbe5163b-7474-4741-980a-e4956789be0a",
       "name": "Edit Fields",
-      "type": "n8n-nodes-base.set",
+      "type": "ORYNX AI LABS-nodes-base.set",
       "typeVersion": 3.2,
       "position": [
         500,
@@ -55,7 +55,7 @@
       },
       "id": "163313b9-64ff-4ffc-b00f-09b267d8132c",
       "name": "Edit Fields1",
-      "type": "n8n-nodes-base.set",
+      "type": "ORYNX AI LABS-nodes-base.set",
       "typeVersion": 3.2,
       "position": [
         720,

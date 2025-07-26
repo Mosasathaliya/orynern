@@ -3,8 +3,8 @@ import type {
 	IExecuteFunctions,
 	INodeExecutionData,
 	IDataObject,
-} from 'n8n-workflow';
-import { ApplicationError, NodeOperationError, updateDisplayOptions } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { ApplicationError, NodeOperationError, updateDisplayOptions } from 'ORYNX AI LABS-workflow';
 
 import { apiRequest } from '../../transport';
 import { assistantRLC, modelRLC } from '../descriptions';
@@ -36,11 +36,11 @@ const properties: INodeProperties[] = [
 			},
 
 			{
-				// eslint-disable-next-line n8n-nodes-base/node-param-display-name-wrong-for-dynamic-multi-options
+				// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-display-name-wrong-for-dynamic-multi-options
 				displayName: 'Files',
 				name: 'file_ids',
 				type: 'multiOptions',
-				// eslint-disable-next-line n8n-nodes-base/node-param-description-wrong-for-dynamic-multi-options
+				// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-description-wrong-for-dynamic-multi-options
 				description:
 					'The files to be used by the assistant, there can be a maximum of 20 files attached to the assistant. You can use expression to pass file IDs as an array or comma-separated string.',
 				typeOptions: {

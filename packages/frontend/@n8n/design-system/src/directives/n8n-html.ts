@@ -2,13 +2,13 @@ import sanitize from 'sanitize-html';
 import type { DirectiveBinding, FunctionDirective } from 'vue';
 
 /**
- * Custom directive `n8nHtml` to replace v-html from Vue to sanitize content.
+ * Custom directive `ORYNX AI LABSHtml` to replace v-html from Vue to sanitize content.
  *
  * Usage:
- * In your Vue template, use the directive `v-n8n-html` passing the unsafe HTML.
+ * In your Vue template, use the directive `v-ORYNX AI LABS-html` passing the unsafe HTML.
  *
  * Example:
- * <p v-n8n-html="'<a href="https://site.com" onclick="alert(1)">link</a>'">
+ * <p v-ORYNX AI LABS-html="'<a href="https://site.com" onclick="alert(1)">link</a>'">
  *
  * Compiles to: <p><a href="https://site.com">link</a></p>
  *
@@ -28,7 +28,7 @@ const configuredSanitize = (html: string) =>
 		},
 	});
 
-export const n8nHtml: FunctionDirective<HTMLElement, string> = (
+export const ORYNX AI LABSHtml: FunctionDirective<HTMLElement, string> = (
 	el: HTMLElement,
 	binding: DirectiveBinding<string>,
 ) => {

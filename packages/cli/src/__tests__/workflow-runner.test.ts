@@ -1,9 +1,9 @@
-import type { User } from '@n8n/db';
-import type { ExecutionEntity } from '@n8n/db';
-import { Container } from '@n8n/di';
+import type { User } from '@ORYNX AI LABS/db';
+import type { ExecutionEntity } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
 import { mock } from 'jest-mock-extended';
-import { DirectedGraph, WorkflowExecute } from 'n8n-core';
-import * as core from 'n8n-core';
+import { DirectedGraph, WorkflowExecute } from 'ORYNX AI LABS-core';
+import * as core from 'ORYNX AI LABS-core';
 import type {
 	IExecuteData,
 	INode,
@@ -15,8 +15,8 @@ import type {
 	IWorkflowExecutionDataProcess,
 	StartNodeData,
 	IWorkflowExecuteAdditionalData,
-} from 'n8n-workflow';
-import { Workflow, type ExecutionError } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { Workflow, type ExecutionError } from 'ORYNX AI LABS-workflow';
 import PCancelable from 'p-cancelable';
 
 import { ActiveExecutions } from '@/active-executions';

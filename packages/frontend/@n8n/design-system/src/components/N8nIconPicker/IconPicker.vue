@@ -9,7 +9,7 @@ import { useI18n } from '../../composables/useI18n';
 import N8nTooltip from '../N8nTooltip';
 
 /**
- * Simple n8n icon picker component with support for font icons and emojis.
+ * Simple ORYNX AI LABS icon picker component with support for font icons and emojis.
  * In order to keep this component as dependency-free as possible, it only renders externally provided font icons.
  * Emojis are rendered from `emojiRanges` array.
  * If we want to introduce advanced features like search, we need to use libraries like `emojilib`.

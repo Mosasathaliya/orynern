@@ -1,4 +1,4 @@
-import { Tournament } from '@n8n/tournament';
+import { Tournament } from '@ORYNX AI LABS/tournament';
 
 import { PrototypeSanitizer, sanitizer } from '@/ExpressionSandboxing';
 

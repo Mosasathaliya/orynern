@@ -1,5 +1,5 @@
-import { NodeConnectionTypes } from 'n8n-workflow';
-import type { IDisplayOptions, INodeProperties } from 'n8n-workflow';
+import { NodeConnectionTypes } from 'ORYNX AI LABS-workflow';
+import type { IDisplayOptions, INodeProperties } from 'ORYNX AI LABS-workflow';
 
 export const metadataFilterField: INodeProperties = {
 	displayName: 'Metadata Filter',

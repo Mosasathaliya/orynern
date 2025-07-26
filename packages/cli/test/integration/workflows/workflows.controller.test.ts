@@ -1,14 +1,14 @@
-import type { User } from '@n8n/db';
-import type { ListQueryDb } from '@n8n/db';
-import type { WorkflowFolderUnionFull } from '@n8n/db';
-import { ProjectRepository } from '@n8n/db';
-import { WorkflowHistoryRepository } from '@n8n/db';
-import { SharedWorkflowRepository } from '@n8n/db';
-import { WorkflowRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
-import type { Scope } from '@n8n/permissions';
+import type { User } from '@ORYNX AI LABS/db';
+import type { ListQueryDb } from '@ORYNX AI LABS/db';
+import type { WorkflowFolderUnionFull } from '@ORYNX AI LABS/db';
+import { ProjectRepository } from '@ORYNX AI LABS/db';
+import { WorkflowHistoryRepository } from '@ORYNX AI LABS/db';
+import { SharedWorkflowRepository } from '@ORYNX AI LABS/db';
+import { WorkflowRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
+import type { Scope } from '@ORYNX AI LABS/permissions';
 import { DateTime } from 'luxon';
-import { PROJECT_ROOT, type INode, type IPinData, type IWorkflowBase } from 'n8n-workflow';
+import { PROJECT_ROOT, type INode, type IPinData, type IWorkflowBase } from 'ORYNX AI LABS-workflow';
 import { v4 as uuid } from 'uuid';
 
 import { ActiveWorkflowManager } from '@/active-workflow-manager';
@@ -106,7 +106,7 @@ describe('POST /workflows', () => {
 					id: 'uuid-1234',
 					parameters: {},
 					name: 'Start',
-					type: 'n8n-nodes-base.start',
+					type: 'ORYNX AI LABS-nodes-base.start',
 					typeVersion: 1,
 					position: [240, 300],
 				},
@@ -154,7 +154,7 @@ describe('POST /workflows', () => {
 					id: 'uuid-1234',
 					parameters: {},
 					name: 'Start',
-					type: 'n8n-nodes-base.start',
+					type: 'ORYNX AI LABS-nodes-base.start',
 					typeVersion: 1,
 					position: [240, 300],
 				},
@@ -203,7 +203,7 @@ describe('POST /workflows', () => {
 					id: 'uuid-1234',
 					parameters: {},
 					name: 'Start',
-					type: 'n8n-nodes-base.start',
+					type: 'ORYNX AI LABS-nodes-base.start',
 					typeVersion: 1,
 					position: [240, 300],
 				},
@@ -582,7 +582,7 @@ describe('GET /workflows', () => {
 			{
 				id: uuid(),
 				name: 'Action Network',
-				type: 'n8n-nodes-base.actionNetwork',
+				type: 'ORYNX AI LABS-nodes-base.actionNetwork',
 				parameters: {},
 				typeVersion: 1,
 				position: [0, 0],
@@ -666,7 +666,7 @@ describe('GET /workflows', () => {
 			{
 				id: uuid(),
 				name: 'Action Network',
-				type: 'n8n-nodes-base.actionNetwork',
+				type: 'ORYNX AI LABS-nodes-base.actionNetwork',
 				parameters: {},
 				typeVersion: 1,
 				position: [0, 0],
@@ -1379,7 +1379,7 @@ describe('GET /workflows?includeFolders=true', () => {
 			{
 				id: uuid(),
 				name: 'Action Network',
-				type: 'n8n-nodes-base.actionNetwork',
+				type: 'ORYNX AI LABS-nodes-base.actionNetwork',
 				parameters: {},
 				typeVersion: 1,
 				position: [0, 0],
@@ -1483,7 +1483,7 @@ describe('GET /workflows?includeFolders=true', () => {
 			{
 				id: uuid(),
 				name: 'Action Network',
-				type: 'n8n-nodes-base.actionNetwork',
+				type: 'ORYNX AI LABS-nodes-base.actionNetwork',
 				parameters: {},
 				typeVersion: 1,
 				position: [0, 0],
@@ -2074,7 +2074,7 @@ describe('PATCH /workflows/:workflowId', () => {
 					id: 'uuid-1234',
 					parameters: {},
 					name: 'Start',
-					type: 'n8n-nodes-base.start',
+					type: 'ORYNX AI LABS-nodes-base.start',
 					typeVersion: 1,
 					position: [240, 300],
 				},
@@ -2082,7 +2082,7 @@ describe('PATCH /workflows/:workflowId', () => {
 					id: 'uuid-1234',
 					parameters: {},
 					name: 'Cron',
-					type: 'n8n-nodes-base.cron',
+					type: 'ORYNX AI LABS-nodes-base.cron',
 					typeVersion: 1,
 					position: [400, 300],
 				},
@@ -2132,7 +2132,7 @@ describe('PATCH /workflows/:workflowId', () => {
 					id: 'uuid-1234',
 					parameters: {},
 					name: 'Start',
-					type: 'n8n-nodes-base.start',
+					type: 'ORYNX AI LABS-nodes-base.start',
 					typeVersion: 1,
 					position: [240, 300],
 				},
@@ -2140,7 +2140,7 @@ describe('PATCH /workflows/:workflowId', () => {
 					id: 'uuid-1234',
 					parameters: {},
 					name: 'Cron',
-					type: 'n8n-nodes-base.cron',
+					type: 'ORYNX AI LABS-nodes-base.cron',
 					typeVersion: 1,
 					position: [400, 300],
 				},

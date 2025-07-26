@@ -3,8 +3,8 @@ import type {
 	IExecuteFunctions,
 	INodeExecutionData,
 	INodeProperties,
-} from 'n8n-workflow';
-import { NodeOperationError } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { NodeOperationError } from 'ORYNX AI LABS-workflow';
 
 import { getResolvables, updateDisplayOptions } from '@utils/utilities';
 
@@ -21,7 +21,7 @@ const properties: INodeProperties[] = [
 		placeholder: 'e.g. SELECT id, name FROM product WHERE id < 40',
 		required: true,
 		description:
-			"The SQL query to execute. You can use n8n expressions and $1, $2, $3, etc to refer to the 'Query Parameters' set in options below.",
+			"The SQL query to execute. You can use ORYNX AI LABS expressions and $1, $2, $3, etc to refer to the 'Query Parameters' set in options below.",
 		noDataExpression: true,
 		typeOptions: {
 			editor: 'sqlEditor',

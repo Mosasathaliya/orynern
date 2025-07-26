@@ -1,8 +1,8 @@
-import type { User } from '@n8n/db';
-import { SharedWorkflowRepository, WorkflowRepository } from '@n8n/db';
-import { Service } from '@n8n/di';
-import { hasGlobalScope } from '@n8n/permissions';
-import { Logger } from 'n8n-core';
+import type { User } from '@ORYNX AI LABS/db';
+import { SharedWorkflowRepository, WorkflowRepository } from '@ORYNX AI LABS/db';
+import { Service } from '@ORYNX AI LABS/di';
+import { hasGlobalScope } from '@ORYNX AI LABS/permissions';
+import { Logger } from 'ORYNX AI LABS-core';
 
 import { ActivationErrorsService } from '@/activation-errors.service';
 import { BadRequestError } from '@/errors/response-errors/bad-request.error';

@@ -1,7 +1,7 @@
-import { LicenseState } from '@n8n/backend-common';
-import { Service } from '@n8n/di';
+import { LicenseState } from '@ORYNX AI LABS/backend-common';
+import { Service } from '@ORYNX AI LABS/di';
 import { strict } from 'assert';
-import { Logger } from 'n8n-core';
+import { Logger } from 'ORYNX AI LABS-core';
 
 import { Time } from '@/constants';
 

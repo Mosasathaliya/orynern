@@ -6,8 +6,8 @@ import type {
 	IHttpRequestOptions,
 	ILoadOptionsFunctions,
 	JsonObject,
-} from 'n8n-workflow';
-import { NodeApiError } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { NodeApiError } from 'ORYNX AI LABS-workflow';
 
 /**
  * Make an authenticated API request to Wise.
@@ -33,7 +33,7 @@ export async function wiseApiRequest(
 
 	const options: IHttpRequestOptions = {
 		headers: {
-			'user-agent': 'n8n',
+			'user-agent': 'ORYNX AI LABS',
 			Authorization: `Bearer ${apiToken}`,
 		},
 		method,
@@ -78,7 +78,7 @@ export async function wiseApiRequest(
 		if (!privateKey) {
 			throw new NodeApiError(this.getNode(), {
 				message:
-					'This request requires Strong Customer Authentication (SCA). Please add a key pair to your account and n8n credentials. See https://api-docs.transferwise.com/#strong-customer-authentication-personal-token',
+					'This request requires Strong Customer Authentication (SCA). Please add a key pair to your account and ORYNX AI LABS credentials. See https://api-docs.transferwise.com/#strong-customer-authentication-personal-token',
 				headers: response.headers,
 				body: response.body,
 			});

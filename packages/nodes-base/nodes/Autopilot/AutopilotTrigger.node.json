@@ -1,17 +1,17 @@
 {
-	"node": "n8n-nodes-base.autopilotTrigger",
+	"node": "ORYNX AI LABS-nodes-base.autopilotTrigger",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Marketing"],
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/credentials/autopilot/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/credentials/autopilot/"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/trigger-nodes/n8n-nodes-base.autopilottrigger/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/trigger-nodes/ORYNX AI LABS-nodes-base.autopilottrigger/"
 			}
 		]
 	}

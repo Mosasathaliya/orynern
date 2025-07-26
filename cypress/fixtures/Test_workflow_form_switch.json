@@ -15,8 +15,8 @@
         "options": {}
       },
       "id": "9e685367-fb94-4376-a9a4-7f311d9f7e2d",
-      "name": "n8n Form Trigger",
-      "type": "n8n-nodes-base.formTrigger",
+      "name": "ORYNX AI LABS Form Trigger",
+      "type": "ORYNX AI LABS-nodes-base.formTrigger",
       "typeVersion": 2,
       "position": [
         620,
@@ -28,7 +28,7 @@
       "parameters": {},
       "id": "0f4dfe66-51c0-4378-9eab-680f8140a572",
       "name": "Switch",
-      "type": "n8n-nodes-base.switch",
+      "type": "ORYNX AI LABS-nodes-base.switch",
       "typeVersion": 2,
       "position": [
         800,
@@ -37,7 +37,7 @@
     }
   ],
   "pinData": {
-    "n8n Form Trigger": [
+    "ORYNX AI LABS Form Trigger": [
       {
         "json": {
           "name": "First item",
@@ -53,7 +53,7 @@
     ]
   },
   "connections": {
-    "n8n Form Trigger": {
+    "ORYNX AI LABS Form Trigger": {
       "main": [
         [
           {

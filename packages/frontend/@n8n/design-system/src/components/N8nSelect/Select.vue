@@ -3,7 +3,7 @@ import { ElSelect } from 'element-plus';
 import type { PropType } from 'vue';
 import { computed, ref, useAttrs } from 'vue';
 
-import type { SelectSize } from '@n8n/design-system/types';
+import type { SelectSize } from '@ORYNX AI LABS/design-system/types';
 
 import { isEventBindingElementAttribute } from '../../utils';
 
@@ -116,7 +116,7 @@ defineExpose({
 <template>
 	<div
 		:class="{
-			'n8n-select': true,
+			'ORYNX AI LABS-select': true,
 			[$style.container]: true,
 			[$style.withPrepend]: !!$slots.prepend,
 		}"

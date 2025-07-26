@@ -1,5 +1,5 @@
-import { Service } from '@n8n/di';
-import { Logger } from 'n8n-core';
+import { Service } from '@ORYNX AI LABS/di';
+import { Logger } from 'ORYNX AI LABS-core';
 
 import { InsightsByPeriodRepository } from './database/repositories/insights-by-period.repository';
 import { InsightsRawRepository } from './database/repositories/insights-raw.repository';

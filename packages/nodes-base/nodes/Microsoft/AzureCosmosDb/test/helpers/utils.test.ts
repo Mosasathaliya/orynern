@@ -5,8 +5,8 @@ import type {
 	IHttpRequestOptions,
 	INode,
 	INodeExecutionData,
-} from 'n8n-workflow';
-import { NodeApiError, NodeOperationError, OperationalError } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { NodeApiError, NodeOperationError, OperationalError } from 'ORYNX AI LABS-workflow';
 
 const azureCosmosDbApiRequest = jest.fn();
 jest.mock('../../transport', () => ({ azureCosmosDbApiRequest }));

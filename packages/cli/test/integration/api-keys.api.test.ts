@@ -1,13 +1,13 @@
-import type { ApiKeyWithRawValue } from '@n8n/api-types';
-import { GlobalConfig } from '@n8n/config';
-import type { User } from '@n8n/db';
-import { ApiKeyRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
+import type { ApiKeyWithRawValue } from '@ORYNX AI LABS/api-types';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
+import type { User } from '@ORYNX AI LABS/db';
+import { ApiKeyRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
 import {
 	getApiKeyScopesForRole,
 	getOwnerOnlyApiKeyScopes,
 	type ApiKeyScope,
-} from '@n8n/permissions';
+} from '@ORYNX AI LABS/permissions';
 import { mock } from 'jest-mock-extended';
 
 import type { License } from '@/license';

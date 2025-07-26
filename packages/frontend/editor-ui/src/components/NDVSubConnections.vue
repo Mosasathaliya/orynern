@@ -3,7 +3,7 @@ import type { INodeUi } from '@/Interface';
 import { useNodeTypesStore } from '@/stores/nodeTypes.store';
 import { useWorkflowsStore } from '@/stores/workflows.store';
 import { computed, ref, watch } from 'vue';
-import { NodeHelpers } from 'n8n-workflow';
+import { NodeHelpers } from 'ORYNX AI LABS-workflow';
 import { useNodeHelpers } from '@/composables/useNodeHelpers';
 import NodeIcon from '@/components/NodeIcon.vue';
 import TitledList from '@/components/TitledList.vue';
@@ -11,7 +11,7 @@ import type {
 	NodeConnectionType,
 	INodeInputConfiguration,
 	INodeTypeDescription,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import { useDebounce } from '@/composables/useDebounce';
 import { OnClickOutside } from '@vueuse/components';
 import { useI18n } from '@/composables/useI18n';
@@ -233,7 +233,7 @@ defineExpose({
 								}"
 								@click="onPlusClick(connection.type)"
 							>
-								<n8n-tooltip
+								<ORYNX AI LABS-tooltip
 									placement="top"
 									:teleported="true"
 									:offset="10"
@@ -252,13 +252,13 @@ defineExpose({
 											/>
 										</template>
 									</template>
-									<n8n-icon-button
+									<ORYNX AI LABS-icon-button
 										size="medium"
 										icon="plus"
 										type="tertiary"
 										:data-test-id="`add-subnode-${connection.type}`"
 									/>
-								</n8n-tooltip>
+								</ORYNX AI LABS-tooltip>
 							</div>
 							<div
 								v-if="connectedNodes[connection.type].length > 0"
@@ -275,7 +275,7 @@ defineExpose({
 									:data-node-name="node.node.name"
 									:style="`--node-index: ${index}`"
 								>
-									<n8n-tooltip
+									<ORYNX AI LABS-tooltip
 										:key="node.node.name"
 										placement="top"
 										:teleported="true"
@@ -305,7 +305,7 @@ defineExpose({
 												circle
 											/>
 										</div>
-									</n8n-tooltip>
+									</ORYNX AI LABS-tooltip>
 								</div>
 							</div>
 						</div>

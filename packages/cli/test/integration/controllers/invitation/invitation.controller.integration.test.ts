@@ -1,8 +1,8 @@
-import type { User } from '@n8n/db';
-import { ProjectRelationRepository } from '@n8n/db';
-import { UserRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
-import { Not } from '@n8n/typeorm';
+import type { User } from '@ORYNX AI LABS/db';
+import { ProjectRelationRepository } from '@ORYNX AI LABS/db';
+import { UserRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
+import { Not } from '@ORYNX AI LABS/typeorm';
 
 import { EventService } from '@/events/event.service';
 import { ExternalHooks } from '@/external-hooks';

@@ -21,7 +21,7 @@ const locale = useI18n();
 			<span :class="$style.titleText">
 				{{ modelValue.value }}
 			</span>
-			<n8n-icon-button
+			<ORYNX AI LABS-icon-button
 				:class="$style.editInputButton"
 				icon="pen"
 				type="tertiary"

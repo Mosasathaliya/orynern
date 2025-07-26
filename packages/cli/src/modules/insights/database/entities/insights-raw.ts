@@ -1,8 +1,8 @@
-import { GlobalConfig } from '@n8n/config';
-import { DateTimeColumn } from '@n8n/db';
-import { Container } from '@n8n/di';
-import { BaseEntity, Column, Entity, PrimaryGeneratedColumn } from '@n8n/typeorm';
-import { UnexpectedError } from 'n8n-workflow';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
+import { DateTimeColumn } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
+import { BaseEntity, Column, Entity, PrimaryGeneratedColumn } from '@ORYNX AI LABS/typeorm';
+import { UnexpectedError } from 'ORYNX AI LABS-workflow';
 
 import { isValidTypeNumber, NumberToType, TypeToNumber } from './insights-shared';
 

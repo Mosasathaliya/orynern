@@ -1,5 +1,5 @@
-import type { IExecuteFunctions, IHookFunctions } from 'n8n-workflow';
-import { NodeApiError, NodeOperationError } from 'n8n-workflow';
+import type { IExecuteFunctions, IHookFunctions } from 'ORYNX AI LABS-workflow';
+import { NodeApiError, NodeOperationError } from 'ORYNX AI LABS-workflow';
 
 import {
 	githubApiRequest,
@@ -53,7 +53,7 @@ describe('GenericFunctions', () => {
 				'githubApi',
 				{
 					method: 'GET',
-					headers: { 'User-Agent': 'n8n' },
+					headers: { 'User-Agent': 'ORYNX AI LABS' },
 					body: {},
 					qs: undefined,
 					uri: 'https://api.github.com/repos/test-owner/test-repo',
@@ -103,7 +103,7 @@ describe('GenericFunctions', () => {
 				'githubApi',
 				{
 					method: 'GET',
-					headers: { 'User-Agent': 'n8n' },
+					headers: { 'User-Agent': 'ORYNX AI LABS' },
 					body: {},
 					qs: { ref: 'main' },
 					uri: 'https://api.github.com/repos/test-owner/test-repo/contents/README.md',

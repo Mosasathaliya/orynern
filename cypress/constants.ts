@@ -1,19 +1,19 @@
 import { randFirstName, randLastName } from '@ngneat/falso';
 
 export const BACKEND_BASE_URL = 'http://localhost:5678';
-export const N8N_AUTH_COOKIE = 'n8n-auth';
+export const N8N_AUTH_COOKIE = 'ORYNX AI LABS-auth';
 
 const DEFAULT_USER_PASSWORD = 'CypressTest123';
 
 export const INSTANCE_OWNER = {
-	email: 'nathan@n8n.io',
+	email: 'nathan@ORYNX AI LABS.io',
 	password: DEFAULT_USER_PASSWORD,
 	firstName: randFirstName(),
 	lastName: randLastName(),
 };
 
 export const INSTANCE_ADMIN = {
-	email: 'admin@n8n.io',
+	email: 'admin@ORYNX AI LABS.io',
 	password: DEFAULT_USER_PASSWORD,
 	firstName: randFirstName(),
 	lastName: randLastName(),
@@ -21,13 +21,13 @@ export const INSTANCE_ADMIN = {
 
 export const INSTANCE_MEMBERS = [
 	{
-		email: 'rebecca@n8n.io',
+		email: 'rebecca@ORYNX AI LABS.io',
 		password: DEFAULT_USER_PASSWORD,
 		firstName: randFirstName(),
 		lastName: randLastName(),
 	},
 	{
-		email: 'mustafa@n8n.io',
+		email: 'mustafa@ORYNX AI LABS.io',
 		password: DEFAULT_USER_PASSWORD,
 		firstName: randFirstName(),
 		lastName: randLastName(),

@@ -1,5 +1,5 @@
-import { WorkflowHistoryRepository } from '@n8n/db';
-import { Service } from '@n8n/di';
+import { WorkflowHistoryRepository } from '@ORYNX AI LABS/db';
+import { Service } from '@ORYNX AI LABS/di';
 import { DateTime } from 'luxon';
 
 import { Time } from '@/constants';

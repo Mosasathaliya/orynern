@@ -1,7 +1,7 @@
 {
 	"extends": [
-		"@n8n/typescript-config/tsconfig.common.json",
-		"@n8n/typescript-config/tsconfig.backend.json"
+		"@ORYNX AI LABS/typescript-config/tsconfig.common.json",
+		"@ORYNX AI LABS/typescript-config/tsconfig.backend.json"
 	],
 	"compilerOptions": {
 		"rootDir": ".",
@@ -23,16 +23,16 @@
 		{ "path": "../core/tsconfig.build.json" },
 		{ "path": "../nodes-base/tsconfig.build.json" },
 		{ "path": "../workflow/tsconfig.build.json" },
-		{ "path": "../@n8n/api-types/tsconfig.build.json" },
-		{ "path": "../@n8n/client-oauth2/tsconfig.build.json" },
-		{ "path": "../@n8n/config/tsconfig.build.json" },
-		{ "path": "../@n8n/constants/tsconfig.build.json" },
-		{ "path": "../@n8n/decorators/tsconfig.build.json" },
-		{ "path": "../@n8n/db/tsconfig.build.json" },
-		{ "path": "../@n8n/backend-common/tsconfig.build.json" },
-		{ "path": "../@n8n/integration-test-utils/tsconfig.build.json" },
-		{ "path": "../@n8n/di/tsconfig.build.json" },
-		{ "path": "../@n8n/nodes-langchain/tsconfig.build.json" },
-		{ "path": "../@n8n/permissions/tsconfig.build.json" }
+		{ "path": "../@ORYNX AI LABS/api-types/tsconfig.build.json" },
+		{ "path": "../@ORYNX AI LABS/client-oauth2/tsconfig.build.json" },
+		{ "path": "../@ORYNX AI LABS/config/tsconfig.build.json" },
+		{ "path": "../@ORYNX AI LABS/constants/tsconfig.build.json" },
+		{ "path": "../@ORYNX AI LABS/decorators/tsconfig.build.json" },
+		{ "path": "../@ORYNX AI LABS/db/tsconfig.build.json" },
+		{ "path": "../@ORYNX AI LABS/backend-common/tsconfig.build.json" },
+		{ "path": "../@ORYNX AI LABS/integration-test-utils/tsconfig.build.json" },
+		{ "path": "../@ORYNX AI LABS/di/tsconfig.build.json" },
+		{ "path": "../@ORYNX AI LABS/nodes-langchain/tsconfig.build.json" },
+		{ "path": "../@ORYNX AI LABS/permissions/tsconfig.build.json" }
 	]
 }

@@ -1,8 +1,8 @@
-import { GlobalConfig } from '@n8n/config';
-import type { InstalledNodes } from '@n8n/db';
-import type { InstalledPackages } from '@n8n/db';
-import { WorkflowRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
+import type { InstalledNodes } from '@ORYNX AI LABS/db';
+import type { InstalledPackages } from '@ORYNX AI LABS/db';
+import { WorkflowRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
 import nock from 'nock';
 import { v4 as uuid } from 'uuid';
 
@@ -47,7 +47,7 @@ export async function saveManualTriggerWorkflow() {
 			{
 				id: uuid(),
 				name: 'My Node',
-				type: 'n8n-nodes-base.manualTrigger',
+				type: 'ORYNX AI LABS-nodes-base.manualTrigger',
 				typeVersion: 1,
 				position: [0, 0] as [number, number],
 			},
@@ -61,7 +61,7 @@ export const MOCK_09990_N8N_VERSION = {
 	name: '0.999.0',
 	nodes: [
 		{
-			name: 'n8n-nodes-base.testNode',
+			name: 'ORYNX AI LABS-nodes-base.testNode',
 			displayName: 'Test Node',
 			icon: 'file:testNode.svg',
 			defaults: {
@@ -72,7 +72,7 @@ export const MOCK_09990_N8N_VERSION = {
 	createdAt: '2022-11-11T11:11:11.111Z',
 	description:
 		'Includes <strong>new nodes</strong>, <strong>node enhancements</strong>, <strong>core functionality</strong> and <strong>bug fixes</strong>',
-	documentationUrl: 'https://docs.n8n.io/reference/release-notes/#n8n09990',
+	documentationUrl: 'https://docs.ORYNX AI LABS.io/reference/release-notes/#ORYNX AI LABS09990',
 	hasBreakingChange: false,
 	hasSecurityFix: false,
 	hasSecurityIssue: false,
@@ -85,7 +85,7 @@ export const MOCK_01110_N8N_VERSION = {
 	createdAt: '2022-01-01T00:00:00.000Z',
 	description:
 		'Includes <strong>new nodes</strong>, <strong>node enhancements</strong>, <strong>core functionality</strong> and <strong>bug fixes</strong>',
-	documentationUrl: 'https://docs.n8n.io/reference/release-notes/#n8n01110',
+	documentationUrl: 'https://docs.ORYNX AI LABS.io/reference/release-notes/#ORYNX AI LABS01110',
 	hasBreakingChange: false,
 	hasSecurityFix: false,
 	hasSecurityIssue: false,
@@ -96,7 +96,7 @@ export const MOCK_PACKAGE: InstalledPackages[] = [
 	{
 		createdAt: new Date(),
 		updatedAt: new Date(),
-		packageName: 'n8n-nodes-test',
+		packageName: 'ORYNX AI LABS-nodes-test',
 		installedVersion: '1.1.2',
 		authorName: 'test',
 		authorEmail: 'test@test.com',

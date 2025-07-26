@@ -8,7 +8,7 @@ import {
 	FORM_TRIGGER_NODE_TYPE,
 } from '@/constants';
 import type { INodeUi } from '@/Interface';
-import type { INodeTypeDescription } from 'n8n-workflow';
+import type { INodeTypeDescription } from 'ORYNX AI LABS-workflow';
 import { getTriggerNodeServiceName } from '@/utils/nodeTypesUtils';
 import NodeExecuteButton from '@/components/NodeExecuteButton.vue';
 import CopyInput from '@/components/CopyInput.vue';
@@ -17,7 +17,7 @@ import { useUIStore } from '@/stores/ui.store';
 import { useWorkflowsStore } from '@/stores/workflows.store';
 import { useNDVStore } from '@/stores/ndv.store';
 import { useNodeTypesStore } from '@/stores/nodeTypes.store';
-import { createEventBus } from '@n8n/utils/event-bus';
+import { createEventBus } from '@ORYNX AI LABS/utils/event-bus';
 import { useRouter } from 'vue-router';
 import { useWorkflowHelpers } from '@/composables/useWorkflowHelpers';
 import { isTriggerPanelObject } from '@/utils/typeGuards';
@@ -368,21 +368,21 @@ const onNodeExecute = () => {
 		<transition name="fade" mode="out-in">
 			<div v-if="hasIssues || hideContent" key="empty"></div>
 			<div v-else-if="isListeningForEvents" key="listening">
-				<n8n-pulse>
+				<ORYNX AI LABS-pulse>
 					<NodeIcon :node-type="nodeType" :size="40"></NodeIcon>
-				</n8n-pulse>
+				</ORYNX AI LABS-pulse>
 				<div v-if="isWebhookNode">
-					<n8n-text tag="div" size="large" color="text-dark" class="mb-2xs" bold>{{
+					<ORYNX AI LABS-text tag="div" size="large" color="text-dark" class="mb-2xs" bold>{{
 						i18n.baseText('ndv.trigger.webhookNode.listening')
-					}}</n8n-text>
+					}}</ORYNX AI LABS-text>
 					<div :class="[$style.shake, 'mb-xs']">
-						<n8n-text>
+						<ORYNX AI LABS-text>
 							{{
 								i18n.baseText('ndv.trigger.webhookNode.requestHint', {
 									interpolate: { type: webhookHttpMethod ?? '' },
 								})
 							}}
-						</n8n-text>
+						</ORYNX AI LABS-text>
 					</div>
 					<CopyInput
 						:value="webhookTestUrl"
@@ -402,18 +402,18 @@ const onNodeExecute = () => {
 					/>
 				</div>
 				<div v-else>
-					<n8n-text tag="div" size="large" color="text-dark" class="mb-2xs" bold>{{
+					<ORYNX AI LABS-text tag="div" size="large" color="text-dark" class="mb-2xs" bold>{{
 						listeningTitle
-					}}</n8n-text>
+					}}</ORYNX AI LABS-text>
 					<div :class="[$style.shake, 'mb-xs']">
-						<n8n-text tag="div">
+						<ORYNX AI LABS-text tag="div">
 							{{ listeningHint }}
-						</n8n-text>
+						</ORYNX AI LABS-text>
 					</div>
 					<div v-if="displayChatButton">
-						<n8n-button class="mb-xl" @click="openWebhookUrl()">
+						<ORYNX AI LABS-button class="mb-xl" @click="openWebhookUrl()">
 							{{ i18n.baseText('ndv.trigger.chatTrigger.openChat') }}
-						</n8n-button>
+						</ORYNX AI LABS-button>
 					</div>
 
 					<NodeExecuteButton
@@ -427,17 +427,17 @@ const onNodeExecute = () => {
 			</div>
 			<div v-else key="default">
 				<div v-if="isActivelyPolling" class="mb-xl">
-					<n8n-spinner type="ring" />
+					<ORYNX AI LABS-spinner type="ring" />
 				</div>
 
 				<div :class="$style.action">
 					<div :class="$style.header">
-						<n8n-heading v-if="header" tag="h1" bold>
+						<ORYNX AI LABS-heading v-if="header" tag="h1" bold>
 							{{ header }}
-						</n8n-heading>
-						<n8n-text v-if="subheader">
+						</ORYNX AI LABS-heading>
+						<ORYNX AI LABS-text v-if="subheader">
 							<span v-text="subheader" />
-						</n8n-text>
+						</ORYNX AI LABS-text>
 					</div>
 
 					<NodeExecuteButton
@@ -449,16 +449,16 @@ const onNodeExecute = () => {
 					/>
 				</div>
 
-				<n8n-text v-if="activationHint" size="small" @click="onLinkClick">
-					<span v-n8n-html="activationHint"></span>&nbsp;
-				</n8n-text>
-				<n8n-link
+				<ORYNX AI LABS-text v-if="activationHint" size="small" @click="onLinkClick">
+					<span v-ORYNX AI LABS-html="activationHint"></span>&nbsp;
+				</ORYNX AI LABS-text>
+				<ORYNX AI LABS-link
 					v-if="activationHint && executionsHelp"
 					size="small"
 					@click="expandExecutionHelp"
-					>{{ i18n.baseText('ndv.trigger.moreInfo') }}</n8n-link
+					>{{ i18n.baseText('ndv.trigger.moreInfo') }}</ORYNX AI LABS-link
 				>
-				<n8n-info-accordion
+				<ORYNX AI LABS-info-accordion
 					v-if="executionsHelp"
 					ref="help"
 					:class="$style.accordion"
@@ -466,7 +466,7 @@ const onNodeExecute = () => {
 					:description="executionsHelp"
 					:event-bus="executionsHelpEventBus"
 					@click:body="onLinkClick"
-				></n8n-info-accordion>
+				></ORYNX AI LABS-info-accordion>
 			</div>
 		</transition>
 	</div>

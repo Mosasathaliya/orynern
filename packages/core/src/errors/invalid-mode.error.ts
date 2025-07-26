@@ -1,4 +1,4 @@
-import { ApplicationError } from 'n8n-workflow';
+import { ApplicationError } from 'ORYNX AI LABS-workflow';
 
 import { CONFIG_MODES } from '../binary-data/utils';
 

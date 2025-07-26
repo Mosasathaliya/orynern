@@ -38,7 +38,7 @@ class CommunityPackagesConfig {
 	@Env('N8N_UNVERIFIED_PACKAGES_ENABLED')
 	unverifiedEnabled: boolean = true;
 
-	/** Whether to enable and show search suggestion of packages verified by n8n */
+	/** Whether to enable and show search suggestion of packages verified by ORYNX AI LABS */
 	@Env('N8N_VERIFIED_PACKAGES_ENABLED')
 	verifiedEnabled: boolean = true;
 
@@ -49,17 +49,17 @@ class CommunityPackagesConfig {
 
 @Config
 export class NodesConfig {
-	/** Node types to load. Includes all if unspecified. @example '["n8n-nodes-base.hackerNews"]' */
+	/** Node types to load. Includes all if unspecified. @example '["ORYNX AI LABS-nodes-base.hackerNews"]' */
 	@Env('NODES_INCLUDE')
 	include: JsonStringArray = [];
 
-	/** Node types not to load. Excludes none if unspecified. @example '["n8n-nodes-base.hackerNews"]' */
+	/** Node types not to load. Excludes none if unspecified. @example '["ORYNX AI LABS-nodes-base.hackerNews"]' */
 	@Env('NODES_EXCLUDE')
 	exclude: JsonStringArray = [];
 
 	/** Node type to use as error trigger */
 	@Env('NODES_ERROR_TRIGGER_TYPE')
-	errorTriggerType: string = 'n8n-nodes-base.errorTrigger';
+	errorTriggerType: string = 'ORYNX AI LABS-nodes-base.errorTrigger';
 
 	@Nested
 	communityPackages: CommunityPackagesConfig;

@@ -2,10 +2,10 @@
 /* eslint-disable @typescript-eslint/no-unsafe-member-access */
 /* eslint-disable @typescript-eslint/no-shadow */
 /* eslint-disable @typescript-eslint/no-unsafe-assignment */
-import { ExecutionRepository } from '@n8n/db';
-import { Container, Service } from '@n8n/di';
-import type { ExecutionLifecycleHooks } from 'n8n-core';
-import { ErrorReporter, InstanceSettings, Logger, WorkflowExecute } from 'n8n-core';
+import { ExecutionRepository } from '@ORYNX AI LABS/db';
+import { Container, Service } from '@ORYNX AI LABS/di';
+import type { ExecutionLifecycleHooks } from 'ORYNX AI LABS-core';
+import { ErrorReporter, InstanceSettings, Logger, WorkflowExecute } from 'ORYNX AI LABS-core';
 import type {
 	ExecutionError,
 	IDeferredPromise,
@@ -14,8 +14,8 @@ import type {
 	IRun,
 	WorkflowExecuteMode,
 	IWorkflowExecutionDataProcess,
-} from 'n8n-workflow';
-import { ExecutionCancelledError, Workflow } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { ExecutionCancelledError, Workflow } from 'ORYNX AI LABS-workflow';
 import PCancelable from 'p-cancelable';
 
 import { ActiveExecutions } from '@/active-executions';

@@ -1,9 +1,9 @@
-import type { SamlPreferences } from '@n8n/api-types';
+import type { SamlPreferences } from '@ORYNX AI LABS/api-types';
 import { computed, reactive } from 'vue';
 import { useRoute } from 'vue-router';
 import { defineStore } from 'pinia';
 import { EnterpriseEditionFeature } from '@/constants';
-import { useRootStore } from '@n8n/stores/useRootStore';
+import { useRootStore } from '@ORYNX AI LABS/stores/useRootStore';
 import { useSettingsStore } from '@/stores/settings.store';
 import * as ssoApi from '@/api/sso';
 import type { SamlPreferencesExtractedData } from '@/Interface';

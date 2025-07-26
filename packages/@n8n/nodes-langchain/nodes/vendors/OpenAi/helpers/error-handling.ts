@@ -1,10 +1,10 @@
-import { OperationalError } from 'n8n-workflow';
+import { OperationalError } from 'ORYNX AI LABS-workflow';
 import { RateLimitError } from 'openai';
 import { OpenAIError } from 'openai/error';
 
 const errorMap: Record<string, string> = {
 	insufficient_quota:
-		'Insufficient quota detected. <a href="https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-langchain.openai/common-issues/#insufficient-quota" target="_blank">Learn more</a> about resolving this issue',
+		'Insufficient quota detected. <a href="https://docs.ORYNX AI LABS.io/integrations/builtin/app-nodes/ORYNX AI LABS-nodes-langchain.openai/common-issues/#insufficient-quota" target="_blank">Learn more</a> about resolving this issue',
 	rate_limit_exceeded: 'OpenAI: Rate limit reached',
 };
 

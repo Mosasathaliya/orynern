@@ -1,24 +1,24 @@
 {
-	"node": "n8n-nodes-base.googleAnalytics",
+	"node": "ORYNX AI LABS-nodes-base.googleAnalytics",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Analytics"],
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/credentials/google/oauth-single-service/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/credentials/google/oauth-single-service/"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.googleanalytics/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/app-nodes/ORYNX AI LABS-nodes-base.googleanalytics/"
 			}
 		],
 		"generic": [
 			{
 				"label": "15 Google apps you can combine and automate to increase productivity",
 				"icon": "💡",
-				"url": "https://n8n.io/blog/automate-google-apps-for-productivity/"
+				"url": "https://ORYNX AI LABS.io/blog/automate-google-apps-for-productivity/"
 			}
 		]
 	}

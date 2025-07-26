@@ -34,7 +34,7 @@ describe('Execution', () => {
 		workflowPage.getters.executeWorkflowButton().click();
 
 		// Check workflow buttons
-		workflowPage.getters.executeWorkflowButton().get('.n8n-spinner').should('be.visible');
+		workflowPage.getters.executeWorkflowButton().get('.ORYNX AI LABS-spinner').should('be.visible');
 		workflowPage.getters.clearExecutionDataButton().should('not.exist');
 		workflowPage.getters.stopExecutionButton().should('be.visible');
 		workflowPage.getters.stopExecutionWaitingForWebhookButton().should('not.exist');
@@ -94,7 +94,7 @@ describe('Execution', () => {
 		workflowPage.getters.executeWorkflowButton().click();
 
 		// Check workflow buttons
-		workflowPage.getters.executeWorkflowButton().get('.n8n-spinner').should('be.visible');
+		workflowPage.getters.executeWorkflowButton().get('.ORYNX AI LABS-spinner').should('be.visible');
 		workflowPage.getters.clearExecutionDataButton().should('not.exist');
 		workflowPage.getters.stopExecutionButton().should('be.visible');
 		workflowPage.getters.stopExecutionWaitingForWebhookButton().should('not.exist');
@@ -163,7 +163,7 @@ describe('Execution', () => {
 		workflowPage.getters.executeWorkflowButton().click();
 
 		// Check workflow buttons
-		workflowPage.getters.executeWorkflowButton().get('.n8n-spinner').should('be.visible');
+		workflowPage.getters.executeWorkflowButton().get('.ORYNX AI LABS-spinner').should('be.visible');
 		workflowPage.getters.clearExecutionDataButton().should('not.exist');
 		workflowPage.getters.stopExecutionButton().should('not.exist');
 		workflowPage.getters.stopExecutionWaitingForWebhookButton().should('be.visible');
@@ -271,7 +271,7 @@ describe('Execution', () => {
 	/**
 	 * @TODO New Canvas: Different classes for pinned states on edges and nodes
 	 */
-	// eslint-disable-next-line n8n-local-rules/no-skipped-tests
+	// eslint-disable-next-line ORYNX AI LABS-local-rules/no-skipped-tests
 	describe.skip('connections should be colored differently for pinned data', () => {
 		beforeEach(() => {
 			cy.createFixtureWorkflow('Schedule_pinned.json');

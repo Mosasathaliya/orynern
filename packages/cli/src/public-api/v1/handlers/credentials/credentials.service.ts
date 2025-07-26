@@ -1,19 +1,19 @@
-import type { User, ICredentialsDb } from '@n8n/db';
+import type { User, ICredentialsDb } from '@ORYNX AI LABS/db';
 import {
 	CredentialsEntity,
 	SharedCredentials,
 	CredentialsRepository,
 	ProjectRepository,
 	SharedCredentialsRepository,
-} from '@n8n/db';
-import { Container } from '@n8n/di';
-import { Credentials } from 'n8n-core';
+} from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
+import { Credentials } from 'ORYNX AI LABS-core';
 import type {
 	DisplayCondition,
 	IDataObject,
 	INodeProperties,
 	INodePropertyOptions,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import { EventService } from '@/events/event.service';
 import { ExternalHooks } from '@/external-hooks';

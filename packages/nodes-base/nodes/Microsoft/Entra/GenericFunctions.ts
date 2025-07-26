@@ -12,8 +12,8 @@ import type {
 	INodePropertyOptions,
 	INodeListSearchResult,
 	INodeListSearchItems,
-} from 'n8n-workflow';
-import { NodeApiError } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { NodeApiError } from 'ORYNX AI LABS-workflow';
 import { parseStringPromise } from 'xml2js';
 
 export async function microsoftApiRequest(
@@ -135,7 +135,7 @@ export async function handleErrorPostReceive(
 					errorCode === 'BadRequest' &&
 					errorMessage === 'Empty Payload. JSON content expected.'
 				) {
-					// Ignore empty payload error. Currently n8n deletes the empty body object from the request.
+					// Ignore empty payload error. Currently ORYNX AI LABS deletes the empty body object from the request.
 					return data;
 				}
 				if (errorCode === 'Request_ResourceNotFound') {
@@ -209,7 +209,7 @@ export async function handleErrorPostReceive(
 					errorCode === 'BadRequest' &&
 					errorMessage === 'Empty Payload. JSON content expected.'
 				) {
-					// Ignore empty payload error. Currently n8n deletes the empty body object from the request.
+					// Ignore empty payload error. Currently ORYNX AI LABS deletes the empty body object from the request.
 					return data;
 				}
 				if (errorCode === 'Request_ResourceNotFound') {

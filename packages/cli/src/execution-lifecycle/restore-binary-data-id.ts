@@ -1,7 +1,7 @@
-import { Container } from '@n8n/di';
-import type { BinaryData } from 'n8n-core';
-import { BinaryDataConfig, BinaryDataService, Logger } from 'n8n-core';
-import type { IRun, WorkflowExecuteMode } from 'n8n-workflow';
+import { Container } from '@ORYNX AI LABS/di';
+import type { BinaryData } from 'ORYNX AI LABS-core';
+import { BinaryDataConfig, BinaryDataService, Logger } from 'ORYNX AI LABS-core';
+import type { IRun, WorkflowExecuteMode } from 'ORYNX AI LABS-workflow';
 
 /**
  * Whenever the execution ID is not available to the binary data service at the

@@ -3,8 +3,8 @@ import { useI18n } from '@/composables/useI18n';
 import { useStyles } from '@/composables/useStyles';
 import { useAssistantStore } from '@/stores/assistant.store';
 import { useLogsStore } from '@/stores/logs.store';
-import AssistantAvatar from '@n8n/design-system/components/AskAssistantAvatar/AssistantAvatar.vue';
-import AskAssistantButton from '@n8n/design-system/components/AskAssistantButton/AskAssistantButton.vue';
+import AssistantAvatar from '@ORYNX AI LABS/design-system/components/AskAssistantAvatar/AssistantAvatar.vue';
+import AskAssistantButton from '@ORYNX AI LABS/design-system/components/AskAssistantButton/AskAssistantButton.vue';
 import { computed } from 'vue';
 
 const assistantStore = useAssistantStore();
@@ -43,7 +43,7 @@ const onClick = () => {
 		data-test-id="ask-assistant-floating-button"
 		:style="{ '--canvas-panel-height-offset': `${logsStore.height}px` }"
 	>
-		<n8n-tooltip
+		<ORYNX AI LABS-tooltip
 			:z-index="APP_Z_INDEXES.ASK_ASSISTANT_FLOATING_BUTTON_TOOLTIP"
 			placement="top"
 			:visible="!!lastUnread"
@@ -57,7 +57,7 @@ const onClick = () => {
 				</div>
 			</template>
 			<AskAssistantButton :unread-count="assistantStore.unreadCount" @click="onClick" />
-		</n8n-tooltip>
+		</ORYNX AI LABS-tooltip>
 	</div>
 </template>
 

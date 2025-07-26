@@ -1,11 +1,11 @@
-import { ApplicationError } from 'n8n-workflow';
+import { ApplicationError } from 'ORYNX AI LABS-workflow';
 import type {
 	ITriggerFunctions,
 	IDataObject,
 	ILoadOptionsFunctions,
 	INodeListSearchResult,
 	INodeListSearchItems,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import { configurePostgres } from './transport';
 import type { PgpDatabase, PostgresNodeCredentials } from './v2/helpers/interfaces';
@@ -18,14 +18,14 @@ export function prepareNames(id: string, mode: string, additionalFields: IDataOb
 	}
 
 	let functionName =
-		(additionalFields.functionName as string) || `n8n_trigger_function_${suffix}()`;
+		(additionalFields.functionName as string) || `ORYNX AI LABS_trigger_function_${suffix}()`;
 
 	if (!(functionName.includes('(') && functionName.includes(')'))) {
 		functionName = `${functionName}()`;
 	}
 
-	const triggerName = (additionalFields.triggerName as string) || `n8n_trigger_${suffix}`;
-	const channelName = (additionalFields.channelName as string) || `n8n_channel_${suffix}`;
+	const triggerName = (additionalFields.triggerName as string) || `ORYNX AI LABS_trigger_${suffix}`;
+	const channelName = (additionalFields.channelName as string) || `ORYNX AI LABS_channel_${suffix}`;
 
 	if (channelName.includes('-')) {
 		throw new ApplicationError('Channel name cannot contain hyphens (-)', { level: 'warning' });

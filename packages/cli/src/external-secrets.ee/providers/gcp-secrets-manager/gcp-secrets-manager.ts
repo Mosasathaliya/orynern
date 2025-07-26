@@ -1,7 +1,7 @@
 import type { SecretManagerServiceClient as GcpClient } from '@google-cloud/secret-manager';
-import { Container } from '@n8n/di';
-import { Logger } from 'n8n-core';
-import { ensureError, jsonParse, type INodeProperties } from 'n8n-workflow';
+import { Container } from '@ORYNX AI LABS/di';
+import { Logger } from 'ORYNX AI LABS-core';
+import { ensureError, jsonParse, type INodeProperties } from 'ORYNX AI LABS-workflow';
 
 import type {
 	GcpSecretsManagerContext,

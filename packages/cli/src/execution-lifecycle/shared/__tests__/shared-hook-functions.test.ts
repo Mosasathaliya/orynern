@@ -1,6 +1,6 @@
 import { mock } from 'jest-mock-extended';
-import type { IRun } from 'n8n-workflow';
-import { NodeOperationError } from 'n8n-workflow';
+import type { IRun } from 'ORYNX AI LABS-workflow';
+import { NodeOperationError } from 'ORYNX AI LABS-workflow';
 
 import { determineFinalExecutionStatus } from '../shared-hook-functions';
 

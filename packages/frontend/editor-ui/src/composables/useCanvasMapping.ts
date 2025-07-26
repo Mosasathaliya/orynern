@@ -37,13 +37,13 @@ import type {
 	INodeTypeDescription,
 	ITaskData,
 	Workflow,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import {
 	NodeConnectionTypes,
 	NodeHelpers,
 	SEND_AND_WAIT_OPERATION,
 	WAIT_INDEFINITELY,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import type { INodeUi } from '@/Interface';
 import {
 	CUSTOM_API_CALL_KEY,

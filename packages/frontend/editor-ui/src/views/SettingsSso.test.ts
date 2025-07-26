@@ -1,4 +1,4 @@
-import type { SamlPreferences } from '@n8n/api-types';
+import type { SamlPreferences } from '@ORYNX AI LABS/api-types';
 import { createTestingPinia } from '@pinia/testing';
 import { within, waitFor } from '@testing-library/vue';
 import { mockedStore, retry } from '@/__tests__/utils';
@@ -20,8 +20,8 @@ const samlConfig = {
 	metadata: 'metadata dummy',
 	metadataUrl:
 		'https://dev-qqkrykgkoo0p63d5.eu.auth0.com/samlp/metadata/KR1cSrRrxaZT2gV8ZhPAUIUHtEY4duhN',
-	entityID: 'https://n8n-tunnel.myhost.com/rest/sso/saml/metadata',
-	returnUrl: 'https://n8n-tunnel.myhost.com/rest/sso/saml/acs',
+	entityID: 'https://ORYNX AI LABS-tunnel.myhost.com/rest/sso/saml/metadata',
+	returnUrl: 'https://ORYNX AI LABS-tunnel.myhost.com/rest/sso/saml/acs',
 } as SamlPreferences & SamlPreferencesExtractedData;
 
 const telemetryTrack = vi.fn();

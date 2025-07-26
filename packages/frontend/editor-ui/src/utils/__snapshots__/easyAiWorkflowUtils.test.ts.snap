@@ -29,7 +29,7 @@ exports[`getEasyAiWorkflowJson > should return expected easy ai workflow 1`] = `
   "meta": {
     "templateId": "self-building-ai-agent",
   },
-  "name": "Demo: My first AI Agent in n8n",
+  "name": "Demo: My first AI Agent in ORYNX AI LABS",
   "nodes": [
     {
       "id": "b24b05a7-d802-4413-bfb1-23e1e76f6203",
@@ -41,7 +41,7 @@ exports[`getEasyAiWorkflowJson > should return expected easy ai workflow 1`] = `
         360,
         20,
       ],
-      "type": "@n8n/n8n-nodes-langchain.chatTrigger",
+      "type": "@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.chatTrigger",
       "typeVersion": 1.1,
       "webhookId": "a889d2ae-2159-402f-b326-5f61e90f602e",
     },
@@ -58,7 +58,7 @@ exports[`getEasyAiWorkflowJson > should return expected easy ai workflow 1`] = `
         180,
         -40,
       ],
-      "type": "n8n-nodes-base.stickyNote",
+      "type": "ORYNX AI LABS-nodes-base.stickyNote",
       "typeVersion": 1,
     },
     {
@@ -71,7 +71,7 @@ exports[`getEasyAiWorkflowJson > should return expected easy ai workflow 1`] = `
         500,
         240,
       ],
-      "type": "@n8n/n8n-nodes-langchain.lmChatOpenAi",
+      "type": "@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.lmChatOpenAi",
       "typeVersion": 1,
     },
     {
@@ -90,7 +90,7 @@ exports[`getEasyAiWorkflowJson > should return expected easy ai workflow 1`] = `
         "text": "=## Steps to follow
 
 {{ $agentInfo.memoryConnectedToAgent ? '1. Skip': \`1. STOP and output the following:
-"Welcome to n8n. Let's start with the first step to give me memory: \\n"Click the **+** button on the agent that says 'memory' and choose 'Simple memory.' Just tell me once you've done that."
+"Welcome to ORYNX AI LABS. Let's start with the first step to give me memory: \\n"Click the **+** button on the agent that says 'memory' and choose 'Simple memory.' Just tell me once you've done that."
 ----- END OF OUTPUT && IGNORE BELOW -----\` }} 
 
 
@@ -134,7 +134,7 @@ Open the Google Calendar tool (double-click) and click the :sparks: button next 
         580,
         20,
       ],
-      "type": "@n8n/n8n-nodes-langchain.agent",
+      "type": "@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.agent",
       "typeVersion": 1.7,
     },
   ],

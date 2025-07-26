@@ -1,7 +1,7 @@
-import { CredentialsEntity } from '@n8n/db';
-import { Project } from '@n8n/db';
-import { User } from '@n8n/db';
-import { randomInt } from 'n8n-workflow';
+import { CredentialsEntity } from '@ORYNX AI LABS/db';
+import { Project } from '@ORYNX AI LABS/db';
+import { User } from '@ORYNX AI LABS/db';
+import { randomInt } from 'ORYNX AI LABS-workflow';
 
 import {
 	randomCredentialPayload,
@@ -25,5 +25,5 @@ export const mockProject = (): Project =>
 	Object.assign(new Project(), {
 		id: uniqueId(),
 		type: 'personal',
-		name: 'Nathan Fillion <nathan.fillion@n8n.io>',
+		name: 'Nathan Fillion <nathan.fillion@ORYNX AI LABS.io>',
 	});

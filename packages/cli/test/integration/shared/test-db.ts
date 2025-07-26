@@ -1,14 +1,14 @@
-import { GlobalConfig } from '@n8n/config';
-import type { entities } from '@n8n/db';
-import { Container } from '@n8n/di';
-import type { DataSourceOptions } from '@n8n/typeorm';
-import { DataSource as Connection } from '@n8n/typeorm';
-import { randomString } from 'n8n-workflow';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
+import type { entities } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
+import type { DataSourceOptions } from '@ORYNX AI LABS/typeorm';
+import { DataSource as Connection } from '@ORYNX AI LABS/typeorm';
+import { randomString } from 'ORYNX AI LABS-workflow';
 
 import { DbConnection } from '@/databases/db-connection';
 import { DbConnectionOptions } from '@/databases/db-connection-options';
 
-export const testDbPrefix = 'n8n_test_';
+export const testDbPrefix = 'ORYNX AI LABS_test_';
 
 /**
  * Initialize one test DB per suite run, with bootstrap connection if needed.

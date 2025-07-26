@@ -1,4 +1,4 @@
-import type { INodeProperties } from 'n8n-workflow';
+import type { INodeProperties } from 'ORYNX AI LABS-workflow';
 
 import * as classify from './classify.operation';
 import * as message from './message.operation';
@@ -16,7 +16,7 @@ export const description: INodeProperties[] = [
 				name: 'Message a Model',
 				value: 'message',
 				action: 'Message a model',
-				// eslint-disable-next-line n8n-nodes-base/node-param-description-excess-final-period
+				// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-description-excess-final-period
 				description: 'Create a completion with GPT 3, 4, etc.',
 			},
 			{

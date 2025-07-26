@@ -1,13 +1,13 @@
-import type { Project } from '@n8n/db';
-import type { User } from '@n8n/db';
-import { TagEntity } from '@n8n/db';
-import { CredentialsRepository } from '@n8n/db';
-import { TagRepository } from '@n8n/db';
-import { SharedWorkflowRepository } from '@n8n/db';
-import { WorkflowRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
+import type { Project } from '@ORYNX AI LABS/db';
+import type { User } from '@ORYNX AI LABS/db';
+import { TagEntity } from '@ORYNX AI LABS/db';
+import { CredentialsRepository } from '@ORYNX AI LABS/db';
+import { TagRepository } from '@ORYNX AI LABS/db';
+import { SharedWorkflowRepository } from '@ORYNX AI LABS/db';
+import { WorkflowRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
 import { mock } from 'jest-mock-extended';
-import type { INode } from 'n8n-workflow';
+import type { INode } from 'ORYNX AI LABS-workflow';
 import { v4 as uuid } from 'uuid';
 
 import { ImportService } from '@/services/import.service';
@@ -109,16 +109,16 @@ describe('ImportService', () => {
 
 	test('should leave intact new-format credentials', async () => {
 		const credential = {
-			n8nApi: { id: '123', name: 'n8n API' },
+			ORYNX AI LABSApi: { id: '123', name: 'ORYNX AI LABS API' },
 		};
 
 		const nodes: INode[] = [
 			{
 				id: uuid(),
-				name: 'n8n',
+				name: 'ORYNX AI LABS',
 				parameters: {},
 				position: [0, 0],
-				type: 'n8n-nodes-base.n8n',
+				type: 'ORYNX AI LABS-nodes-base.ORYNX AI LABS',
 				typeVersion: 1,
 				credentials: credential,
 			},

@@ -1,16 +1,16 @@
-import { GlobalConfig } from '@n8n/config';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
 import {
 	ProjectRelationRepository,
 	ProjectRepository,
 	WorkflowRepository,
 	UserRepository,
-} from '@n8n/db';
-import { OnShutdown } from '@n8n/decorators';
-import { Container, Service } from '@n8n/di';
+} from '@ORYNX AI LABS/db';
+import { OnShutdown } from '@ORYNX AI LABS/decorators';
+import { Container, Service } from '@ORYNX AI LABS/di';
 import type RudderStack from '@rudderstack/rudder-sdk-node';
 import axios from 'axios';
-import { InstanceSettings, Logger } from 'n8n-core';
-import type { ITelemetryTrackProperties } from 'n8n-workflow';
+import { InstanceSettings, Logger } from 'ORYNX AI LABS-core';
+import type { ITelemetryTrackProperties } from 'ORYNX AI LABS-workflow';
 
 import { LOWEST_SHUTDOWN_PRIORITY, N8N_VERSION } from '@/constants';
 import type { IExecutionTrackProperties } from '@/interfaces';
@@ -51,35 +51,38 @@ export class Telemetry {
 		private readonly instanceSettings: InstanceSettings,
 		private readonly workflowRepository: WorkflowRepository,
 		private readonly globalConfig: GlobalConfig,
-	) {}
+	) {
+		this.logger = this.logger.scoped('telemetry');
+	}
 
 	async init() {
-		const { enabled, backendConfig } = this.globalConfig.diagnostics;
-		if (enabled) {
-			const [key, dataPlaneUrl] = backendConfig.split(';');
+		// const { enabled, backendConfig } = this.globalConfig.diagnostics;
+		// if (enabled) {
+		// 	const [key, dataPlaneUrl] = backendConfig.split(';');
 
-			if (!key || !dataPlaneUrl) {
-				this.logger.warn('Diagnostics backend config is invalid');
-				return;
-			}
+		// 	if (!key || !dataPlaneUrl) {
+		// 		this.logger.warn('Diagnostics backend config is invalid');
+		// 		return;
+		// 	}
 
-			const logLevel = this.globalConfig.logging.level;
+		// 	const logLevel = this.globalConfig.logging.level;
 
-			const { default: RudderStack } = await import('@rudderstack/rudder-sdk-node');
-			const axiosInstance = axios.create();
-			axiosInstance.interceptors.request.use((cfg) => {
-				cfg.headers.setContentType('application/json', false);
-				return cfg;
-			});
-			this.rudderStack = new RudderStack(key, {
-				axiosInstance,
-				logLevel,
-				dataPlaneUrl,
-				gzip: false,
-			});
+		// 	const { default: RudderStack } = await import('@rudderstack/rudder-sdk-node');
+		// 	const axiosInstance = axios.create();
+		// 	axiosInstance.interceptors.request.use((cfg) => {
+		// 		cfg.headers.setContentType('application/json', false);
+		// 		return cfg;
+		// 	});
+		// 	this.rudderStack = new RudderStack(key, {
+		// 		axiosInstance,
+		// 		logLevel,
+		// 		dataPlaneUrl,
+		// 		gzip: false,
+		// 	});
 
-			this.startPulse();
-		}
+		// 	this.startPulse();
+		// }
+		this.logger.debug('Telemetry initialization skipped');
 	}
 
 	private startPulse() {
@@ -92,89 +95,90 @@ export class Telemetry {
 	}
 
 	private async pulse() {
-		if (!this.rudderStack) {
-			return;
-		}
+		// if (!this.rudderStack) {
+		// 	return;
+		// }
 
-		const workflowIdsToReport = Object.keys(this.executionCountsBuffer).filter((workflowId) => {
-			const data = this.executionCountsBuffer[workflowId];
-			const sum =
-				(data.manual_error?.count ?? 0) +
-				(data.manual_success?.count ?? 0) +
-				(data.prod_error?.count ?? 0) +
-				(data.prod_success?.count ?? 0);
-			return sum > 0;
-		});
+		// const workflowIdsToReport = Object.keys(this.executionCountsBuffer).filter((workflowId) => {
+		// 	const data = this.executionCountsBuffer[workflowId];
+		// 	const sum =
+		// 		(data.manual_error?.count ?? 0) +
+		// 		(data.manual_success?.count ?? 0) +
+		// 		(data.prod_error?.count ?? 0) +
+		// 		(data.prod_success?.count ?? 0);
+		// 	return sum > 0;
+		// });
 
-		for (const workflowId of workflowIdsToReport) {
-			this.track('Workflow execution count', {
-				event_version: '2',
-				workflow_id: workflowId,
-				...this.executionCountsBuffer[workflowId],
-			});
-		}
+		// for (const workflowId of workflowIdsToReport) {
+		// 	this.track('Workflow execution count', {
+		// 		event_version: '2',
+		// 		workflow_id: workflowId,
+		// 		...this.executionCountsBuffer[workflowId],
+		// 	});
+		// }
 
-		this.executionCountsBuffer = {};
+		// this.executionCountsBuffer = {};
 
-		const sourceControlPreferences = Container.get(
-			SourceControlPreferencesService,
-		).getPreferences();
+		// const sourceControlPreferences = Container.get(
+		// 	SourceControlPreferencesService,
+		// ).getPreferences();
 
-		// License info
-		const pulsePacket = {
-			plan_name_current: this.license.getPlanName(),
-			quota: this.license.getTriggerLimit(),
-			usage: await this.workflowRepository.getActiveTriggerCount(),
-			role_count: await Container.get(UserRepository).countUsersByRole(),
-			source_control_set_up: Container.get(SourceControlPreferencesService).isSourceControlSetup(),
-			branchName: sourceControlPreferences.branchName,
-			read_only_instance: sourceControlPreferences.branchReadOnly,
-			team_projects: (await Container.get(ProjectRepository).getProjectCounts()).team,
-			project_role_count: await Container.get(ProjectRelationRepository).countUsersByRole(),
-		};
+		// // License info
+		// const pulsePacket = {
+		// 	plan_name_current: this.license.getPlanName(),
+		// 	quota: this.license.getTriggerLimit(),
+		// 	usage: await this.workflowRepository.getActiveTriggerCount(),
+		// 	role_count: await Container.get(UserRepository).countUsersByRole(),
+		// 	source_control_set_up: Container.get(SourceControlPreferencesService).isSourceControlSetup(),
+		// 	branchName: sourceControlPreferences.branchName,
+		// 	read_only_instance: sourceControlPreferences.branchReadOnly,
+		// 	team_projects: (await Container.get(ProjectRepository).getProjectCounts()).team,
+		// 	project_role_count: await Container.get(ProjectRelationRepository).countUsersByRole(),
+		// };
 
-		this.track('pulse', pulsePacket);
+		// this.track('pulse', pulsePacket);
 	}
 
 	trackWorkflowExecution(properties: IExecutionTrackProperties) {
-		if (this.rudderStack) {
-			const execTime = new Date();
-			const workflowId = properties.workflow_id;
+		// if (this.rudderStack) {
+		// 	const execTime = new Date();
+		// 	const workflowId = properties.workflow_id;
 
-			this.executionCountsBuffer[workflowId] = this.executionCountsBuffer[workflowId] ?? {
-				user_id: properties.user_id,
-			};
+		// 	this.executionCountsBuffer[workflowId] = this.executionCountsBuffer[workflowId] ?? {
+		// 		user_id: properties.user_id,
+		// 	};
 
-			const key: ExecutionTrackDataKey = `${properties.is_manual ? 'manual' : 'prod'}_${
-				properties.success ? 'success' : 'error'
-			}`;
+		// 	const key: ExecutionTrackDataKey = `${properties.is_manual ? 'manual' : 'prod'}_${
+		// 		properties.success ? 'success' : 'error'
+		// 	}`;
 
-			const executionTrackDataKey = this.executionCountsBuffer[workflowId][key];
+		// 	const executionTrackDataKey = this.executionCountsBuffer[workflowId][key];
 
-			if (!executionTrackDataKey) {
-				this.executionCountsBuffer[workflowId][key] = {
-					count: 1,
-					first: execTime,
-				};
-			} else {
-				executionTrackDataKey.count++;
-			}
+		// 	if (!executionTrackDataKey) {
+		// 		this.executionCountsBuffer[workflowId][key] = {
+		// 			count: 1,
+		// 			first: execTime,
+		// 		};
+		// 	} else {
+		// 		executionTrackDataKey.count++;
+		// 	}
 
-			if (
-				!properties.success &&
-				properties.is_manual &&
-				properties.error_node_type?.startsWith('n8n-nodes-base')
-			) {
-				this.track('Workflow execution errored', properties);
-			}
-		}
+		// 	if (
+		// 		!properties.success &&
+		// 		properties.is_manual &&
+		// 		properties.error_node_type?.startsWith('ORYNX AI LABS-nodes-base')
+		// 	) {
+		// 		this.track('Workflow execution errored', properties);
+		// 	}
+		// }
 	}
 
 	@OnShutdown(LOWEST_SHUTDOWN_PRIORITY)
 	async stopTracking(): Promise<void> {
 		clearInterval(this.pulseIntervalReference);
 
-		await Promise.all([this.postHog.stop(), this.rudderStack?.flush()]);
+		// await Promise.all([this.postHog.stop(), this.rudderStack?.flush()]);
+		await Promise.all([this.postHog.stop()]);
 	}
 
 	identify(traits?: { [key: string]: string | number | boolean | object | undefined | null }) {
@@ -199,9 +203,9 @@ export class Telemetry {
 		properties: ITelemetryTrackProperties = {},
 		{ withPostHog } = { withPostHog: false }, // whether to additionally track with PostHog
 	) {
-		if (!this.rudderStack) {
-			return;
-		}
+		// if (!this.rudderStack) {
+		// 	return;
+		// }
 
 		const { instanceId } = this.instanceSettings;
 		const { user_id } = properties;
@@ -218,15 +222,15 @@ export class Telemetry {
 			context: {},
 		};
 
-		if (withPostHog) {
-			this.postHog?.track(payload);
-		}
+		// if (withPostHog) {
+		// 	this.postHog?.track(payload);
+		// }
 
-		return this.rudderStack.track({
-			...payload,
-			// provide a fake IP address to instruct RudderStack to not use the user's IP address
-			context: { ...payload.context, ip: '0.0.0.0' },
-		});
+		// return this.rudderStack.track({
+		// 	...payload,
+		// 	// provide a fake IP address to instruct RudderStack to not use the user's IP address
+		// 	context: { ...payload.context, ip: '0.0.0.0' },
+		// });
 	}
 
 	// test helpers

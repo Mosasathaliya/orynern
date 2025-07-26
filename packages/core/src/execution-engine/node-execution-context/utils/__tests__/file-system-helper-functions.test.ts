@@ -1,5 +1,5 @@
-import { Container } from '@n8n/di';
-import type { INode } from 'n8n-workflow';
+import { Container } from '@ORYNX AI LABS/di';
+import type { INode } from 'ORYNX AI LABS-workflow';
 import { createReadStream } from 'node:fs';
 import { access as fsAccess } from 'node:fs/promises';
 import { join } from 'node:path';
@@ -45,7 +45,7 @@ describe('isFilePathBlocked', () => {
 	});
 
 	it('should return true for restricted paths', () => {
-		const restrictedPath = instanceSettings.n8nFolder;
+		const restrictedPath = instanceSettings.ORYNX AI LABSFolder;
 		expect(isFilePathBlocked(restrictedPath)).toBe(true);
 	});
 
@@ -75,13 +75,13 @@ describe('isFilePathBlocked', () => {
 
 	it('should return false when BLOCK_FILE_ACCESS_TO_N8N_FILES is false', () => {
 		process.env[BLOCK_FILE_ACCESS_TO_N8N_FILES] = 'false';
-		const restrictedPath = instanceSettings.n8nFolder;
+		const restrictedPath = instanceSettings.ORYNX AI LABSFolder;
 		expect(isFilePathBlocked(restrictedPath)).toBe(false);
 	});
 
 	it('should return true when path is in allowed paths but still restricted', () => {
 		process.env[RESTRICT_FILE_ACCESS_TO] = '/some/allowed/path';
-		const restrictedPath = instanceSettings.n8nFolder;
+		const restrictedPath = instanceSettings.ORYNX AI LABSFolder;
 		expect(isFilePathBlocked(restrictedPath)).toBe(true);
 	});
 
@@ -136,7 +136,7 @@ describe('getFileSystemHelperFunctions', () => {
 
 	describe('getStoragePath', () => {
 		it('returns correct path', () => {
-			const expectedPath = join(instanceSettings.n8nFolder, `storage/${node.type}`);
+			const expectedPath = join(instanceSettings.ORYNX AI LABSFolder, `storage/${node.type}`);
 			expect(helperFunctions.getStoragePath()).toBe(expectedPath);
 		});
 	});
@@ -176,7 +176,7 @@ describe('getFileSystemHelperFunctions', () => {
 
 			await expect(
 				helperFunctions.writeContentToFile(
-					instanceSettings.n8nFolder + '/test.txt',
+					instanceSettings.ORYNX AI LABSFolder + '/test.txt',
 					'content',
 					'w',
 				),

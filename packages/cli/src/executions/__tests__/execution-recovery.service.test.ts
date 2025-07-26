@@ -1,9 +1,9 @@
-import { ExecutionRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
+import { ExecutionRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
 import { stringify } from 'flatted';
 import { mock } from 'jest-mock-extended';
-import { InstanceSettings } from 'n8n-core';
-import { randomInt } from 'n8n-workflow';
+import { InstanceSettings } from 'ORYNX AI LABS-core';
+import { randomInt } from 'ORYNX AI LABS-workflow';
 import assert from 'node:assert';
 
 import { ARTIFICIAL_TASK_DATA } from '@/constants';
@@ -235,7 +235,7 @@ describe('ExecutionRecoveryService', () => {
 				 */
 
 				const startOfLastNodeRun = messages
-					.find((m) => m.eventName === 'n8n.node.started' && m.payload.nodeName === 'DebugHelper')
+					.find((m) => m.eventName === 'ORYNX AI LABS.node.started' && m.payload.nodeName === 'DebugHelper')
 					?.ts.toJSDate();
 
 				expect(amendedExecution).toEqual(
@@ -292,12 +292,12 @@ describe('ExecutionRecoveryService', () => {
 				const messages = setupMessages(execution.id, workflow.name);
 				messages.push(
 					new EventMessageNode({
-						eventName: 'n8n.node.finished',
+						eventName: 'ORYNX AI LABS.node.finished',
 						payload: {
 							executionId: execution.id,
 							workflowName: workflow.name,
 							nodeName: 'DebugHelper',
-							nodeType: 'n8n-nodes-base.debugHelper',
+							nodeType: 'ORYNX AI LABS-nodes-base.debugHelper',
 						},
 					}),
 				);
@@ -314,7 +314,7 @@ describe('ExecutionRecoveryService', () => {
 				 * Assert
 				 */
 				const endOfLastNoderun = messages
-					.find((m) => m.eventName === 'n8n.node.finished' && m.payload.nodeName === 'DebugHelper')
+					.find((m) => m.eventName === 'ORYNX AI LABS.node.finished' && m.payload.nodeName === 'DebugHelper')
 					?.ts.toJSDate();
 
 				expect(amendedExecution).toEqual(

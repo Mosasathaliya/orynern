@@ -1,4 +1,4 @@
-import { Get, Post, RestController } from '@n8n/decorators';
+import { Get, Post, RestController } from '@ORYNX AI LABS/decorators';
 
 import { BadRequestError } from '@/errors/response-errors/bad-request.error';
 import { ExternalHooks } from '@/external-hooks';

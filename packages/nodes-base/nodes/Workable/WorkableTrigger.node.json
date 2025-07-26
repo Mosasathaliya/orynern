@@ -1,17 +1,17 @@
 {
-	"node": "n8n-nodes-base.workableTrigger",
+	"node": "ORYNX AI LABS-nodes-base.workableTrigger",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Miscellaneous"],
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/credentials/workable/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/credentials/workable/"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/trigger-nodes/n8n-nodes-base.workabletrigger/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/trigger-nodes/ORYNX AI LABS-nodes-base.workabletrigger/"
 			}
 		]
 	}

@@ -2,7 +2,7 @@
 import Modal from './Modal.vue';
 import { SOURCE_CONTROL_PUSH_MODAL_KEY, VIEWS } from '@/constants';
 import { computed, onMounted, ref, toRaw, watch } from 'vue';
-import type { EventBus } from '@n8n/utils/event-bus';
+import type { EventBus } from '@ORYNX AI LABS/utils/event-bus';
 import { useI18n } from '@/composables/useI18n';
 import { useLoadingService } from '@/composables/useLoadingService';
 import { useToast } from '@/composables/useToast';
@@ -28,13 +28,13 @@ import {
 	N8nOption,
 	N8nInputLabel,
 	N8nInfoTip,
-} from '@n8n/design-system';
+} from '@ORYNX AI LABS/design-system';
 import {
 	type SourceControlledFile,
 	SOURCE_CONTROL_FILE_STATUS,
 	SOURCE_CONTROL_FILE_TYPE,
 	SOURCE_CONTROL_FILE_LOCATION,
-} from '@n8n/api-types';
+} from '@ORYNX AI LABS/api-types';
 import { orderBy, groupBy } from 'lodash-es';
 import { getStatusText, getStatusTheme, getPushPriorityByStatus } from '@/utils/sourceControlUtils';
 import { useTelemetry } from '@/composables/useTelemetry';

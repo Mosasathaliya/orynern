@@ -160,7 +160,7 @@ function onCommunityNodeTooltipClick(event: MouseEvent) {
 			#tooltip
 		>
 			<p
-				v-n8n-html="
+				v-ORYNX AI LABS-html="
 					i18n.baseText('generic.communityNode.tooltip', {
 						interpolate: {
 							packageName: nodeType.name.split('.')[0],

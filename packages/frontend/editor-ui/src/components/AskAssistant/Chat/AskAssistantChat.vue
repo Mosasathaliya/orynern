@@ -2,7 +2,7 @@
 import { useAssistantStore } from '@/stores/assistant.store';
 import { useUsersStore } from '@/stores/users.store';
 import { computed } from 'vue';
-import AskAssistantChat from '@n8n/design-system/components/AskAssistantChat/AskAssistantChat.vue';
+import AskAssistantChat from '@ORYNX AI LABS/design-system/components/AskAssistantChat/AskAssistantChat.vue';
 import { useTelemetry } from '@/composables/useTelemetry';
 import { useBuilderStore } from '@/stores/builder.store';
 import { useI18n } from '@/composables/useI18n';
@@ -72,7 +72,7 @@ async function undoCodeDiff(index: number) {
 			:session-id="assistantStore.currentSessionId"
 			:title="
 				builderStore.isAIBuilderEnabled
-					? i18n.baseText('aiAssistant.n8nAi')
+					? i18n.baseText('aiAssistant.ORYNX AI LABSAi')
 					: i18n.baseText('aiAssistant.assistant')
 			"
 			@close="emit('close')"

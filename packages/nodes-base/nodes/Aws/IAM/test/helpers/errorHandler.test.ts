@@ -1,5 +1,5 @@
-import { NodeApiError } from 'n8n-workflow';
-import type { INodeExecutionData, IN8nHttpFullResponse, JsonObject } from 'n8n-workflow';
+import { NodeApiError } from 'ORYNX AI LABS-workflow';
+import type { INodeExecutionData, IN8nHttpFullResponse, JsonObject } from 'ORYNX AI LABS-workflow';
 
 import { ERROR_DESCRIPTIONS } from '../../helpers/constants';
 import { handleError } from '../../helpers/errorHandler';

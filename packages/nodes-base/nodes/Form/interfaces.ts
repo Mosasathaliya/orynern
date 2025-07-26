@@ -25,7 +25,7 @@ export type FormTriggerData = {
 	formSubmittedHeader?: string;
 	formSubmittedText?: string;
 	redirectUrl?: string;
-	n8nWebsiteLink: string;
+	ORYNX AI LABSWebsiteLink: string;
 	formFields: FormTriggerInput[];
 	useResponseData?: boolean;
 	appendAttribution?: boolean;

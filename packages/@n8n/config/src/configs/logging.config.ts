@@ -39,9 +39,9 @@ class FileLoggingConfig {
 	@Env('N8N_LOG_FILE_SIZE_MAX')
 	fileSizeMax: number = 16;
 
-	/** Location of the log files inside `~/.n8n`. Only for `file` log output. */
+	/** Location of the log files inside `~/.ORYNX AI LABS`. Only for `file` log output. */
 	@Env('N8N_LOG_FILE_LOCATION')
-	location: string = 'logs/n8n.log';
+	location: string = 'logs/ORYNX AI LABS.log';
 }
 
 const logLevelSchema = z.enum(['error', 'warn', 'info', 'debug', 'silent']);

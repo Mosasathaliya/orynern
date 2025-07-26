@@ -2,7 +2,7 @@ import { jest } from '@jest/globals';
 import type { Tool } from '@langchain/core/tools';
 import type { Request, Response } from 'express';
 import { mock } from 'jest-mock-extended';
-import type { IWebhookFunctions } from 'n8n-workflow';
+import type { IWebhookFunctions } from 'ORYNX AI LABS-workflow';
 
 import type { McpServer } from '../McpServer';
 import { McpTrigger } from '../McpTrigger.node';

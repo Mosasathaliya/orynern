@@ -97,6 +97,6 @@ module.exports = {
 		'@typescript-eslint/no-unsafe-member-access': 'off',
 
 		// TODO: remove these
-		'n8n-local-rules/no-plain-errors': 'off',
+		'ORYNX AI LABS-local-rules/no-plain-errors': 'off',
 	},
 };

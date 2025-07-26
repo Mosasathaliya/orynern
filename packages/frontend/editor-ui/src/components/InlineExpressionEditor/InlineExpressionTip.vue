@@ -106,20 +106,20 @@ watchDebounced(
 
 <template>
 	<div :class="[$style.tip, { [$style.drag]: tip === 'drag' }]">
-		<n8n-text size="small" :class="$style.tipText"
+		<ORYNX AI LABS-text size="small" :class="$style.tipText"
 			>{{ i18n.baseText('parameterInput.tip') }}:
-		</n8n-text>
+		</ORYNX AI LABS-text>
 
 		<div v-if="tip === 'drag'" :class="$style.content">
-			<n8n-text size="small" :class="$style.text">
+			<ORYNX AI LABS-text size="small" :class="$style.text">
 				{{ i18n.baseText('parameterInput.dragTipBeforePill') }}
-			</n8n-text>
+			</ORYNX AI LABS-text>
 			<div :class="[$style.pill, { [$style.highlight]: !ndvStore.isMappingOnboarded }]">
 				{{ i18n.baseText('parameterInput.inputField') }}
 			</div>
-			<n8n-text size="small" :class="$style.text">
+			<ORYNX AI LABS-text size="small" :class="$style.text">
 				{{ i18n.baseText('parameterInput.dragTipAfterPill') }}
-			</n8n-text>
+			</ORYNX AI LABS-text>
 		</div>
 
 		<div v-else-if="tip === 'executePrevious'" :class="$style.content">
@@ -127,15 +127,15 @@ watchDebounced(
 		</div>
 
 		<div v-else-if="tip === 'dotPrimitive'" :class="$style.content">
-			<span v-n8n-html="i18n.baseText('expressionTip.typeDotPrimitive')" />
+			<span v-ORYNX AI LABS-html="i18n.baseText('expressionTip.typeDotPrimitive')" />
 		</div>
 
 		<div v-else-if="tip === 'dotObject'" :class="$style.content">
-			<span v-n8n-html="i18n.baseText('expressionTip.typeDotObject')" />
+			<span v-ORYNX AI LABS-html="i18n.baseText('expressionTip.typeDotObject')" />
 		</div>
 
 		<div v-else :class="$style.content">
-			<span v-n8n-html="i18n.baseText('expressionTip.javascript')" />
+			<span v-ORYNX AI LABS-html="i18n.baseText('expressionTip.javascript')" />
 		</div>
 	</div>
 </template>

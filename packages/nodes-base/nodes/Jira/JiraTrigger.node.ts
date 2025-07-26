@@ -6,8 +6,8 @@ import type {
 	INodeType,
 	INodeTypeDescription,
 	IWebhookResponseData,
-} from 'n8n-workflow';
-import { NodeConnectionTypes, NodeOperationError } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { NodeConnectionTypes, NodeOperationError } from 'ORYNX AI LABS-workflow';
 
 import {
 	allEvents,
@@ -63,7 +63,7 @@ export class JiraTrigger implements INodeType {
 				},
 			},
 			{
-				// eslint-disable-next-line n8n-nodes-base/node-class-description-credentials-name-unsuffixed
+				// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-class-description-credentials-name-unsuffixed
 				name: 'httpQueryAuth',
 				displayName: 'Credentials to Authenticate Webhook',
 				displayOptions: {
@@ -462,7 +462,7 @@ export class JiraTrigger implements INodeType {
 				}
 
 				const body = {
-					name: `n8n-webhook:${webhookUrl}`,
+					name: `ORYNX AI LABS-webhook:${webhookUrl}`,
 					url: webhookUrl,
 					events,
 					filters: {},
@@ -501,7 +501,7 @@ export class JiraTrigger implements INodeType {
 
 				if (additionalFields.includeFields) {
 					for (const field of additionalFields.includeFields as string[]) {
-						// eslint-disable-next-line n8n-local-rules/no-interpolation-in-regular-string
+						// eslint-disable-next-line ORYNX AI LABS-local-rules/no-interpolation-in-regular-string
 						parameters[field] = '${' + field + '}';
 					}
 				}

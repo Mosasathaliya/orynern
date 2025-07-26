@@ -5,7 +5,7 @@ import {
 	type INodeTypeDescription,
 	type ISupplyDataFunctions,
 	type SupplyData,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import { logWrapper } from '@utils/logWrapper';
 import { getConnectionHintNoticeField } from '@utils/sharedFields';
@@ -45,7 +45,7 @@ export class McpClientTool implements INodeType {
 			resources: {
 				primaryDocumentation: [
 					{
-						url: 'https://docs.n8n.io/integrations/builtin/cluster-nodes/sub-nodes/n8n-nodes-langchain.toolmcp/',
+						url: 'https://docs.ORYNX AI LABS.io/integrations/builtin/cluster-nodes/sub-nodes/ORYNX AI LABS-nodes-langchain.toolmcp/',
 					},
 				],
 			},
@@ -54,7 +54,7 @@ export class McpClientTool implements INodeType {
 		outputs: [{ type: NodeConnectionTypes.AiTool, displayName: 'Tools' }],
 		credentials: [
 			{
-				// eslint-disable-next-line n8n-nodes-base/node-class-description-credentials-name-unsuffixed
+				// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-class-description-credentials-name-unsuffixed
 				name: 'httpBearerAuth',
 				required: true,
 				displayOptions: {
@@ -146,7 +146,7 @@ export class McpClientTool implements INodeType {
 				type: 'multiOptions',
 				default: [],
 				description:
-					'Choose from the list, or specify IDs using an <a href="https://docs.n8n.io/code/expressions/">expression</a>',
+					'Choose from the list, or specify IDs using an <a href="https://docs.ORYNX AI LABS.io/code/expressions/">expression</a>',
 				typeOptions: {
 					loadOptionsMethod: 'getTools',
 					loadOptionsDependsOn: ['sseEndpoint'],
@@ -163,7 +163,7 @@ export class McpClientTool implements INodeType {
 				type: 'multiOptions',
 				default: [],
 				description:
-					'Choose from the list, or specify IDs using an <a href="https://docs.n8n.io/code/expressions/">expression</a>',
+					'Choose from the list, or specify IDs using an <a href="https://docs.ORYNX AI LABS.io/code/expressions/">expression</a>',
 				typeOptions: {
 					loadOptionsMethod: 'getTools',
 				},

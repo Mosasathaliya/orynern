@@ -8,7 +8,7 @@ import type {
 	FieldTypeMap,
 	INode,
 	INodeProperties,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import { computed, reactive, watch } from 'vue';
 import DropArea from '../DropArea/DropArea.vue';
 import ParameterOptions from '../ParameterOptions.vue';
@@ -129,7 +129,7 @@ function optionSelected(action: string) {
 		:class="{ [$style.assignmentCollection]: true, [$style.empty]: empty }"
 		:data-test-id="`assignment-collection-${parameter.name}`"
 	>
-		<n8n-input-label
+		<ORYNX AI LABS-input-label
 			:label="parameter.displayName"
 			:show-expression-selector="false"
 			size="small"
@@ -146,7 +146,7 @@ function optionSelected(action: string) {
 					@update:model-value="optionSelected"
 				/>
 			</template>
-		</n8n-input-label>
+		</ORYNX AI LABS-input-label>
 		<div :class="$style.content">
 			<div :class="$style.assignments">
 				<Draggable

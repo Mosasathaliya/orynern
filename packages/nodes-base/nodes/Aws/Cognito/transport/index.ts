@@ -5,7 +5,7 @@ import type {
 	IExecuteSingleFunctions,
 	IDataObject,
 	IHttpRequestMethods,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import type { AwsCredentialsType } from '../../../../credentials/Aws.credentials';
 

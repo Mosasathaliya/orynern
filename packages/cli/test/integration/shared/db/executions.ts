@@ -1,11 +1,11 @@
-import type { ExecutionEntity } from '@n8n/db';
-import type { ExecutionData } from '@n8n/db';
-import { ExecutionDataRepository } from '@n8n/db';
-import { ExecutionMetadataRepository } from '@n8n/db';
-import { ExecutionRepository } from '@n8n/db';
-import { AnnotationTagRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
-import type { AnnotationVote, IWorkflowBase } from 'n8n-workflow';
+import type { ExecutionEntity } from '@ORYNX AI LABS/db';
+import type { ExecutionData } from '@ORYNX AI LABS/db';
+import { ExecutionDataRepository } from '@ORYNX AI LABS/db';
+import { ExecutionMetadataRepository } from '@ORYNX AI LABS/db';
+import { ExecutionRepository } from '@ORYNX AI LABS/db';
+import { AnnotationTagRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
+import type { AnnotationVote, IWorkflowBase } from 'ORYNX AI LABS-workflow';
 
 import { ExecutionService } from '@/executions/execution.service';
 import { Telemetry } from '@/telemetry';

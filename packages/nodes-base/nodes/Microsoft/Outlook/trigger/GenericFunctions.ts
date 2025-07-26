@@ -1,5 +1,5 @@
-import { NodeApiError } from 'n8n-workflow';
-import type { JsonObject, IDataObject, INodeExecutionData, IPollFunctions } from 'n8n-workflow';
+import { NodeApiError } from 'ORYNX AI LABS-workflow';
+import type { JsonObject, IDataObject, INodeExecutionData, IPollFunctions } from 'ORYNX AI LABS-workflow';
 
 import { prepareFilterString, simplifyOutputMessages } from '../v2/helpers/utils';
 import {

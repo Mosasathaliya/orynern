@@ -1,4 +1,4 @@
-import { Column, Entity, PrimaryGeneratedColumn } from '@n8n/typeorm';
+import { Column, Entity, PrimaryGeneratedColumn } from '@ORYNX AI LABS/typeorm';
 
 import { DateTimeColumn } from './abstract-entity';
 import { AuthProviderType, RunningMode, SyncStatus } from './types-db';

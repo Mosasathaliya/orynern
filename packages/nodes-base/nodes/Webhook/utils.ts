@@ -1,12 +1,12 @@
 import basicAuth from 'basic-auth';
 import jwt from 'jsonwebtoken';
-import { NodeOperationError } from 'n8n-workflow';
+import { NodeOperationError } from 'ORYNX AI LABS-workflow';
 import type {
 	IWebhookFunctions,
 	INodeExecutionData,
 	IDataObject,
 	ICredentialDataDecryptedObject,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import { WebhookAuthorizationError } from './error';
 import { formatPrivateKey } from '../../utils/utilities';
@@ -152,7 +152,7 @@ export const checkResponseModeConfiguration = (context: IWebhookFunctions) => {
 	const connectedNodes = context.getChildNodes(context.getNode().name);
 
 	const isRespondToWebhookConnected = connectedNodes.some(
-		(node) => node.type === 'n8n-nodes-base.respondToWebhook',
+		(node) => node.type === 'ORYNX AI LABS-nodes-base.respondToWebhook',
 	);
 
 	if (!isRespondToWebhookConnected && responseMode === 'responseNode') {

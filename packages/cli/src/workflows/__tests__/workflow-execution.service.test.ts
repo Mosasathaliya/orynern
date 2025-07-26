@@ -1,6 +1,6 @@
-import type { User } from '@n8n/db';
+import type { User } from '@ORYNX AI LABS/db';
 import { mock } from 'jest-mock-extended';
-import type { INode, IWorkflowBase, INodeType, IWorkflowExecuteAdditionalData } from 'n8n-workflow';
+import type { INode, IWorkflowBase, INodeType, IWorkflowExecuteAdditionalData } from 'ORYNX AI LABS-workflow';
 
 import type { NodeTypes } from '@/node-types';
 import * as WorkflowExecuteAdditionalData from '@/workflow-execute-additional-data';
@@ -11,7 +11,7 @@ import type { WorkflowRequest } from '../workflow.request';
 
 const webhookNode: INode = {
 	name: 'Webhook',
-	type: 'n8n-nodes-base.webhook',
+	type: 'ORYNX AI LABS-nodes-base.webhook',
 	id: '111f1db0-e7be-44c5-9ce9-3e35362490f0',
 	parameters: {},
 	typeVersion: 1,
@@ -27,7 +27,7 @@ const secondWebhookNode = {
 
 const executeWorkflowTriggerNode: INode = {
 	name: 'Execute Workflow Trigger',
-	type: 'n8n-nodes-base.executeWorkflowTrigger',
+	type: 'ORYNX AI LABS-nodes-base.executeWorkflowTrigger',
 	id: '78d63bca-bb6c-4568-948f-8ed9aacb1fe9',
 	parameters: {},
 	typeVersion: 1,
@@ -36,7 +36,7 @@ const executeWorkflowTriggerNode: INode = {
 
 const respondToWebhookNode: INode = {
 	name: 'Respond to Webhook',
-	type: 'n8n-nodes-base.respondToWebhook',
+	type: 'ORYNX AI LABS-nodes-base.respondToWebhook',
 	id: '66d63bca-bb6c-4568-948f-8ed9aacb1fe9',
 	parameters: {},
 	typeVersion: 1,
@@ -45,7 +45,7 @@ const respondToWebhookNode: INode = {
 
 const hackerNewsNode: INode = {
 	name: 'Hacker News',
-	type: 'n8n-nodes-base.hackerNews',
+	type: 'ORYNX AI LABS-nodes-base.hackerNews',
 	id: '55d63bca-bb6c-4568-948f-8ed9aacb1fe9',
 	parameters: {},
 	typeVersion: 1,
@@ -154,13 +154,13 @@ describe('WorkflowExecutionService', () => {
 		[
 			{
 				name: 'trigger',
-				type: 'n8n-nodes-base.airtableTrigger',
+				type: 'ORYNX AI LABS-nodes-base.airtableTrigger',
 				// Avoid mock constructor evaluated as true
 				disabled: undefined,
 			},
 			{
 				name: 'webhook',
-				type: 'n8n-nodes-base.webhook',
+				type: 'ORYNX AI LABS-nodes-base.webhook',
 				disabled: undefined,
 			},
 		].forEach((triggerNode: Partial<INode>) => {
@@ -219,7 +219,7 @@ describe('WorkflowExecutionService', () => {
 				position: [1, 2],
 				parameters: {},
 				name: 'pinned',
-				type: 'n8n-nodes-base.airtableTrigger',
+				type: 'ORYNX AI LABS-nodes-base.airtableTrigger',
 			};
 
 			const unexecutedTrigger: INode = {
@@ -228,7 +228,7 @@ describe('WorkflowExecutionService', () => {
 				position: [1, 2],
 				parameters: {},
 				name: 'to-start-from',
-				type: 'n8n-nodes-base.airtableTrigger',
+				type: 'ORYNX AI LABS-nodes-base.airtableTrigger',
 			};
 
 			const runPayload: WorkflowRequest.ManualRunPayload = {
@@ -287,7 +287,7 @@ describe('WorkflowExecutionService', () => {
 				position: [1, 2],
 				parameters: {},
 				name: 'pinned',
-				type: 'n8n-nodes-base.airtableTrigger',
+				type: 'ORYNX AI LABS-nodes-base.airtableTrigger',
 			};
 
 			const unexecutedTrigger: INode = {
@@ -296,7 +296,7 @@ describe('WorkflowExecutionService', () => {
 				position: [1, 2],
 				parameters: {},
 				name: 'to-start-from',
-				type: 'n8n-nodes-base.airtableTrigger',
+				type: 'ORYNX AI LABS-nodes-base.airtableTrigger',
 			};
 
 			const runPayload: WorkflowRequest.ManualRunPayload = {

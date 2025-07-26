@@ -1,10 +1,10 @@
 <script setup lang="ts">
-import type { FrontendSettings } from '@n8n/api-types';
+import type { FrontendSettings } from '@ORYNX AI LABS/api-types';
 import { computed, onMounted, useCssModule, useTemplateRef } from 'vue';
 import { useFavicon } from '@vueuse/core';
 
-import LogoIcon from './logo-icon.svg';
-import LogoText from './logo-text.svg';
+// import LogoIcon from './logo-icon.svg';
+// import LogoText from './logo-text.svg';
 
 const props = defineProps<
 	(
@@ -56,9 +56,10 @@ onMounted(() => {
 </script>
 
 <template>
-	<div :class="containerClasses" data-test-id="n8n-logo">
-		<LogoIcon ref="logo" :class="$style.logo" />
-		<LogoText v-if="showLogoText" :class="$style.logoText" />
+	<div :class="containerClasses" data-test-id="ORYNX AI LABS-logo">
+		<!-- <LogoIcon ref="logo" :class="$style.logo" />
+		<LogoText v-if="showLogoText" :class="$style.logoText" /> -->
+		<img ref="logo" :src="'/home/user/n8n/WhatsApp Image 2025-07-26 at 09.54.22_ad27ac1b.jpg'" width="100px" height="50px"/>
 		<slot />
 	</div>
 </template>

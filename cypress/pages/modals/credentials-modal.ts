@@ -19,7 +19,7 @@ export class CredentialsModal extends BasePage {
 			cy.getByTestId('new-credential-type-select-option').contains(credentialType),
 		newCredentialTypeButton: () => cy.getByTestId('new-credential-type-button'),
 		connectionParameter: (fieldName: string) =>
-			this.getters.credentialInputs().find(`:contains('${fieldName}') .n8n-input input`),
+			this.getters.credentialInputs().find(`:contains('${fieldName}') .ORYNX AI LABS-input input`),
 		name: () => cy.getByTestId('credential-name'),
 		nameInput: () => cy.getByTestId('credential-name').find('input'),
 		deleteButton: () => cy.getByTestId('credential-delete-button'),
@@ -32,7 +32,7 @@ export class CredentialsModal extends BasePage {
 			this.getters.credentialsAuthTypeSelector().find('label.el-radio'),
 		credentialInputs: () => cy.getByTestId('credential-connection-parameter'),
 		menu: () => this.getters.editCredentialModal().get('.menu-container'),
-		menuItem: (name: string) => this.getters.menu().get('.n8n-menu-item').contains(name),
+		menuItem: (name: string) => this.getters.menu().get('.ORYNX AI LABS-menu-item').contains(name),
 		usersSelect: () => cy.getByTestId('project-sharing-select').filter(':visible'),
 		testSuccessTag: () => cy.getByTestId('credentials-config-container-test-success'),
 	};

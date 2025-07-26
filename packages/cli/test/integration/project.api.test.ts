@@ -1,12 +1,12 @@
-import type { Project } from '@n8n/db';
-import { FolderRepository } from '@n8n/db';
-import { ProjectRelationRepository } from '@n8n/db';
-import { ProjectRepository } from '@n8n/db';
-import { SharedCredentialsRepository } from '@n8n/db';
-import { SharedWorkflowRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
-import { getRoleScopes, type GlobalRole, type ProjectRole, type Scope } from '@n8n/permissions';
-import { EntityNotFoundError } from '@n8n/typeorm';
+import type { Project } from '@ORYNX AI LABS/db';
+import { FolderRepository } from '@ORYNX AI LABS/db';
+import { ProjectRelationRepository } from '@ORYNX AI LABS/db';
+import { ProjectRepository } from '@ORYNX AI LABS/db';
+import { SharedCredentialsRepository } from '@ORYNX AI LABS/db';
+import { SharedWorkflowRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
+import { getRoleScopes, type GlobalRole, type ProjectRole, type Scope } from '@ORYNX AI LABS/permissions';
+import { EntityNotFoundError } from '@ORYNX AI LABS/typeorm';
 
 import { ActiveWorkflowManager } from '@/active-workflow-manager';
 import { getWorkflowById } from '@/public-api/v1/handlers/workflows/workflows.service';

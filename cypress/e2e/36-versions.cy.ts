@@ -15,8 +15,8 @@ describe('Versions', () => {
 			versionCli: '1.0.0',
 			versionNotifications: {
 				enabled: true,
-				endpoint: 'https://api.n8n.io/api/versions/',
-				infoUrl: 'https://docs.n8n.io/getting-started/installation/updating.html',
+				endpoint: 'https://api.ORYNX AI LABS.io/api/versions/',
+				infoUrl: 'https://docs.ORYNX AI LABS.io/getting-started/installation/updating.html',
 			},
 		});
 

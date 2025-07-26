@@ -6,8 +6,8 @@ import type {
 	INodeTypeDescription,
 	IWebhookResponseData,
 	JsonObject,
-} from 'n8n-workflow';
-import { NodeConnectionTypes, NodeApiError, NodeOperationError } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { NodeConnectionTypes, NodeApiError, NodeOperationError } from 'ORYNX AI LABS-workflow';
 
 import { githubApiRequest } from './GenericFunctions';
 import { getRepositories, getUsers } from './SearchFunctions';
@@ -101,7 +101,7 @@ export class GithubTrigger implements INodeType {
 						displayName: 'Link',
 						name: 'url',
 						type: 'string',
-						placeholder: 'e.g. https://github.com/n8n-io',
+						placeholder: 'e.g. https://github.com/ORYNX AI LABS-io',
 						extractValue: {
 							type: 'regex',
 							regex: 'https:\\/\\/github.com\\/([-_0-9a-zA-Z]+)',
@@ -120,7 +120,7 @@ export class GithubTrigger implements INodeType {
 						displayName: 'By Name',
 						name: 'name',
 						type: 'string',
-						placeholder: 'e.g. n8n-io',
+						placeholder: 'e.g. ORYNX AI LABS-io',
 						validation: [
 							{
 								type: 'regex',
@@ -155,7 +155,7 @@ export class GithubTrigger implements INodeType {
 						displayName: 'Link',
 						name: 'url',
 						type: 'string',
-						placeholder: 'e.g. https://github.com/n8n-io/n8n',
+						placeholder: 'e.g. https://github.com/ORYNX AI LABS-io/ORYNX AI LABS',
 						extractValue: {
 							type: 'regex',
 							regex: 'https:\\/\\/github.com\\/(?:[-_0-9a-zA-Z]+)\\/([-_.0-9a-zA-Z]+)',
@@ -174,7 +174,7 @@ export class GithubTrigger implements INodeType {
 						displayName: 'By Name',
 						name: 'name',
 						type: 'string',
-						placeholder: 'e.g. n8n',
+						placeholder: 'e.g. ORYNX AI LABS',
 						validation: [
 							{
 								type: 'regex',
@@ -447,7 +447,7 @@ export class GithubTrigger implements INodeType {
 						type: 'boolean',
 						default: false,
 						description:
-							'Whether the SSL certificate of the n8n host be verified by GitHub when delivering payloads',
+							'Whether the SSL certificate of the ORYNX AI LABS host be verified by GitHub when delivering payloads',
 					},
 				],
 			},
@@ -494,7 +494,7 @@ export class GithubTrigger implements INodeType {
 				if (webhookUrl.includes('//localhost')) {
 					throw new NodeOperationError(
 						this.getNode(),
-						'The Webhook can not work on "localhost". Please, either setup n8n on a custom domain or start with "--tunnel"!',
+						'The Webhook can not work on "localhost". Please, either setup ORYNX AI LABS on a custom domain or start with "--tunnel"!',
 					);
 				}
 

@@ -58,7 +58,7 @@ onBeforeUnmount(() => {
 </script>
 
 <template>
-	<n8n-button
+	<ORYNX AI LABS-button
 		v-if="showButton"
 		:label="i18n.baseText('nodeView.setupTemplate')"
 		data-test-id="setup-credentials-button"

@@ -5,7 +5,7 @@ A package to convert JSON schema (draft 4+) objects into Zod schemas in the form
 ## Installation
 
 ```sh
-npm install @n8n/json-schema-to-zod
+npm install @ORYNX AI LABS/json-schema-to-zod
 ```
 
 ### Simple example

@@ -46,5 +46,5 @@ const scopesFullContent = computed((): string => {
 </script>
 
 <template>
-	<n8n-notice :content="scopesShortContent" :full-content="scopesFullContent" />
+	<ORYNX AI LABS-notice :content="scopesShortContent" :full-content="scopesFullContent" />
 </template>

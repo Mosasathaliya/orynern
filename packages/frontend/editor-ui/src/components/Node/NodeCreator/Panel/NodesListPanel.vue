@@ -220,7 +220,7 @@ function onBackButton() {
 			<CommunityNodeInfo v-if="communityNodeDetails && !isActionsMode" />
 
 			<div :class="$style.renderedItems">
-				<n8n-notice
+				<ORYNX AI LABS-notice
 					v-if="activeViewStack.info && !activeViewStack.search"
 					:class="$style.info"
 					:content="activeViewStack.info"
@@ -370,7 +370,7 @@ function onBackButton() {
 <style lang="scss">
 @each $node-type in $supplemental-node-types {
 	.nodes-list-panel-#{$node-type} .nodes-list-panel-header {
-		.n8n-node-icon svg {
+		.ORYNX AI LABS-node-icon svg {
 			color: var(--node-type-#{$node-type}-color);
 		}
 	}

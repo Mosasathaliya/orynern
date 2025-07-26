@@ -1,8 +1,8 @@
-import type { ShutdownHandler } from '@n8n/decorators';
-import { ShutdownRegistryMetadata } from '@n8n/decorators';
-import { Container, Service } from '@n8n/di';
-import { ErrorReporter, Logger } from 'n8n-core';
-import { assert, UnexpectedError, UserError } from 'n8n-workflow';
+import type { ShutdownHandler } from '@ORYNX AI LABS/decorators';
+import { ShutdownRegistryMetadata } from '@ORYNX AI LABS/decorators';
+import { Container, Service } from '@ORYNX AI LABS/di';
+import { ErrorReporter, Logger } from 'ORYNX AI LABS-core';
+import { assert, UnexpectedError, UserError } from 'ORYNX AI LABS-workflow';
 
 /** Error reported when a listener fails to shutdown gracefully */
 export class ComponentShutdownError extends UnexpectedError {

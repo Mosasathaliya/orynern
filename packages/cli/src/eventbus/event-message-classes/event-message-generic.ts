@@ -1,11 +1,11 @@
-import type { JsonObject } from 'n8n-workflow';
-import { EventMessageTypeNames } from 'n8n-workflow';
+import type { JsonObject } from 'ORYNX AI LABS-workflow';
+import { EventMessageTypeNames } from 'ORYNX AI LABS-workflow';
 
 import { AbstractEventMessage, isEventMessageOptionsWithType } from './abstract-event-message';
 import type { AbstractEventMessageOptions } from './abstract-event-message-options';
 import type { AbstractEventPayload } from './abstract-event-payload';
 
-export const eventMessageGenericDestinationTestEvent = 'n8n.destination.test';
+export const eventMessageGenericDestinationTestEvent = 'ORYNX AI LABS.destination.test';
 
 export interface EventPayloadGeneric extends AbstractEventPayload {
 	msg?: string;

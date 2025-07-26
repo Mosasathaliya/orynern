@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { createEventBus } from '@n8n/utils/event-bus';
+import { createEventBus } from '@ORYNX AI LABS/utils/event-bus';
 import Modal from './Modal.vue';
 import { ABOUT_MODAL_KEY } from '../constants';
-import { useRootStore } from '@n8n/stores/useRootStore';
+import { useRootStore } from '@ORYNX AI LABS/stores/useRootStore';
 import { useToast } from '@/composables/useToast';
 import { useClipboard } from '@/composables/useClipboard';
 import { useDebugInfo } from '@/composables/useDebugInfo';
@@ -42,45 +42,45 @@ const copyDebugInfoToClipboard = async () => {
 			<div :class="$style.container">
 				<el-row>
 					<el-col :span="8" class="info-name">
-						<n8n-text>{{ i18n.baseText('about.n8nVersion') }}</n8n-text>
+						<ORYNX AI LABS-text>{{ i18n.baseText('about.ORYNX AI LABSVersion') }}</ORYNX AI LABS-text>
 					</el-col>
 					<el-col :span="16">
-						<n8n-text>{{ rootStore.versionCli }}</n8n-text>
+						<ORYNX AI LABS-text>{{ rootStore.versionCli }}</ORYNX AI LABS-text>
 					</el-col>
 				</el-row>
 				<el-row>
 					<el-col :span="8" class="info-name">
-						<n8n-text>{{ i18n.baseText('about.sourceCode') }}</n8n-text>
+						<ORYNX AI LABS-text>{{ i18n.baseText('about.sourceCode') }}</ORYNX AI LABS-text>
 					</el-col>
 					<el-col :span="16">
-						<n8n-link to="https://github.com/n8n-io/n8n">https://github.com/n8n-io/n8n</n8n-link>
+						<ORYNX AI LABS-link to="https://github.com/ORYNX AI LABS-io/ORYNX AI LABS">https://github.com/ORYNX AI LABS-io/ORYNX AI LABS</ORYNX AI LABS-link>
 					</el-col>
 				</el-row>
 				<el-row>
 					<el-col :span="8" class="info-name">
-						<n8n-text>{{ i18n.baseText('about.license') }}</n8n-text>
+						<ORYNX AI LABS-text>{{ i18n.baseText('about.license') }}</ORYNX AI LABS-text>
 					</el-col>
 					<el-col :span="16">
-						<n8n-link to="https://github.com/n8n-io/n8n/blob/master/LICENSE.md">
-							{{ i18n.baseText('about.n8nLicense') }}
-						</n8n-link>
+						<ORYNX AI LABS-link to="https://github.com/ORYNX AI LABS-io/ORYNX AI LABS/blob/master/LICENSE.md">
+							{{ i18n.baseText('about.ORYNX AI LABSLicense') }}
+						</ORYNX AI LABS-link>
 					</el-col>
 				</el-row>
 				<el-row>
 					<el-col :span="8" class="info-name">
-						<n8n-text>{{ i18n.baseText('about.instanceID') }}</n8n-text>
+						<ORYNX AI LABS-text>{{ i18n.baseText('about.instanceID') }}</ORYNX AI LABS-text>
 					</el-col>
 					<el-col :span="16">
-						<n8n-text>{{ rootStore.instanceId }}</n8n-text>
+						<ORYNX AI LABS-text>{{ rootStore.instanceId }}</ORYNX AI LABS-text>
 					</el-col>
 				</el-row>
 				<el-row>
 					<el-col :span="8" class="info-name">
-						<n8n-text>{{ i18n.baseText('about.debug.title') }}</n8n-text>
+						<ORYNX AI LABS-text>{{ i18n.baseText('about.debug.title') }}</ORYNX AI LABS-text>
 					</el-col>
 					<el-col :span="16">
 						<div :class="$style.debugInfo" @click="copyDebugInfoToClipboard">
-							<n8n-link>{{ i18n.baseText('about.debug.message') }}</n8n-link>
+							<ORYNX AI LABS-link>{{ i18n.baseText('about.debug.message') }}</ORYNX AI LABS-link>
 						</div>
 					</el-col>
 				</el-row>
@@ -89,7 +89,7 @@ const copyDebugInfoToClipboard = async () => {
 
 		<template #footer>
 			<div class="action-buttons">
-				<n8n-button
+				<ORYNX AI LABS-button
 					float="right"
 					:label="i18n.baseText('about.close')"
 					data-test-id="close-about-modal-button"

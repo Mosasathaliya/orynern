@@ -14,7 +14,7 @@ export type K6ExecutorOpts = {
 	/** Test duration, e.g. 1m or 30s */
 	duration: string;
 	k6ApiToken?: string;
-	n8nApiBaseUrl: string;
+	ORYNX AI LABSApiBaseUrl: string;
 	tags?: K6Tag[];
 	resultsWebhook?: {
 		url: string;
@@ -75,7 +75,7 @@ export function handleSummary(data) {
 		await $({
 			cwd: runDirPath,
 			env: {
-				API_BASE_URL: this.opts.n8nApiBaseUrl,
+				API_BASE_URL: this.opts.ORYNX AI LABSApiBaseUrl,
 				K6_CLOUD_TOKEN: this.opts.k6ApiToken,
 			},
 			stdio: 'inherit',

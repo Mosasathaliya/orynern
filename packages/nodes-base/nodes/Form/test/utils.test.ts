@@ -9,7 +9,7 @@ import type {
 	IWebhookFunctions,
 	MultiPartFormData,
 	NodeTypeAndVersion,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import {
 	formWebhook,
@@ -200,8 +200,8 @@ describe('FormTrigger, formWebhook', () => {
 			],
 			formSubmittedText: 'Your response has been recorded',
 			formTitle: 'Test Form',
-			n8nWebsiteLink:
-				'https://n8n.io/?utm_source=n8n-internal&utm_medium=form-trigger&utm_campaign=instanceId',
+			ORYNX AI LABSWebsiteLink:
+				'https://ORYNX AI LABS.io/?utm_source=ORYNX AI LABS-internal&utm_medium=form-trigger&utm_campaign=instanceId',
 			testRun: true,
 			useResponseData: false,
 		});
@@ -246,8 +246,8 @@ describe('FormTrigger, formWebhook', () => {
 				],
 				formSubmittedText: 'Your response has been recorded',
 				formTitle: 'Test Form',
-				n8nWebsiteLink:
-					'https://n8n.io/?utm_source=n8n-internal&utm_medium=form-trigger&utm_campaign=instanceId',
+				ORYNX AI LABSWebsiteLink:
+					'https://ORYNX AI LABS.io/?utm_source=ORYNX AI LABS-internal&utm_medium=form-trigger&utm_campaign=instanceId',
 				testRun: true,
 				useResponseData: false,
 			});
@@ -356,8 +356,8 @@ describe('FormTrigger, prepareFormData', () => {
 			formDescription: 'This is a test form',
 			formDescriptionMetadata: 'This is a test form',
 			formSubmittedText: 'Thank you for your submission',
-			n8nWebsiteLink:
-				'https://n8n.io/?utm_source=n8n-internal&utm_medium=form-trigger&utm_campaign=test-instance',
+			ORYNX AI LABSWebsiteLink:
+				'https://ORYNX AI LABS.io/?utm_source=ORYNX AI LABS-internal&utm_medium=form-trigger&utm_campaign=test-instance',
 			formFields: [
 				{
 					id: 'field-0',
@@ -457,7 +457,7 @@ describe('FormTrigger, prepareFormData', () => {
 			formDescription: 'This is a test form',
 			formDescriptionMetadata: 'This is a test form',
 			formSubmittedText: 'Your response has been recorded',
-			n8nWebsiteLink: 'https://n8n.io/?utm_source=n8n-internal&utm_medium=form-trigger',
+			ORYNX AI LABSWebsiteLink: 'https://ORYNX AI LABS.io/?utm_source=ORYNX AI LABS-internal&utm_medium=form-trigger',
 			formFields: [
 				{
 					id: 'field-0',
@@ -609,7 +609,7 @@ describe('prepareFormReturnItem', () => {
 			copyBinaryFile: jest.fn().mockResolvedValue({}),
 		}),
 	});
-	const formNode = mock<INode>({ type: 'n8n-nodes-base.formTrigger' });
+	const formNode = mock<INode>({ type: 'ORYNX AI LABS-nodes-base.formTrigger' });
 
 	beforeEach(() => {
 		jest.clearAllMocks();
@@ -935,7 +935,7 @@ describe('FormTrigger, isFormConnected', () => {
 	it('should return false if Wait node is connected but resume parameter is not form', async () => {
 		const result = isFormConnected([
 			mock<NodeTypeAndVersion>({
-				type: 'n8n-nodes-base.wait',
+				type: 'ORYNX AI LABS-nodes-base.wait',
 				parameters: {
 					resume: 'timeInterval',
 				},
@@ -946,7 +946,7 @@ describe('FormTrigger, isFormConnected', () => {
 	it('should return true if Wait node is connected and resume parameter is form', async () => {
 		const result = isFormConnected([
 			mock<NodeTypeAndVersion>({
-				type: 'n8n-nodes-base.wait',
+				type: 'ORYNX AI LABS-nodes-base.wait',
 				parameters: {
 					resume: 'form',
 				},
@@ -957,7 +957,7 @@ describe('FormTrigger, isFormConnected', () => {
 	it('should return true if Form node is connected', async () => {
 		const result = isFormConnected([
 			mock<NodeTypeAndVersion>({
-				type: 'n8n-nodes-base.form',
+				type: 'ORYNX AI LABS-nodes-base.form',
 			}),
 		]);
 		expect(result).toBe(true);
@@ -993,7 +993,7 @@ describe('validateResponseModeConfiguration', () => {
 			typeVersion: 2.1,
 		} as INode);
 		webhookFunctions.getChildNodes.mockReturnValue([
-			{ type: 'n8n-nodes-base.respondToWebhook' } as NodeTypeAndVersion,
+			{ type: 'ORYNX AI LABS-nodes-base.respondToWebhook' } as NodeTypeAndVersion,
 		]);
 
 		expect(() => validateResponseModeConfiguration(webhookFunctions)).toThrow(
@@ -1004,11 +1004,11 @@ describe('validateResponseModeConfiguration', () => {
 	test('throws error if "Respond to Webhook" node is connected, version >= 2.2', () => {
 		webhookFunctions.getNodeParameter.mockReturnValue('responseNode');
 		webhookFunctions.getChildNodes.mockReturnValue([
-			{ type: 'n8n-nodes-base.respondToWebhook' } as NodeTypeAndVersion,
+			{ type: 'ORYNX AI LABS-nodes-base.respondToWebhook' } as NodeTypeAndVersion,
 		]);
 
 		expect(() => validateResponseModeConfiguration(webhookFunctions)).toThrow(
-			'The "Respond to Webhook" node is not supported in workflows initiated by the "n8n Form Trigger"',
+			'The "Respond to Webhook" node is not supported in workflows initiated by the "ORYNX AI LABS Form Trigger"',
 		);
 	});
 

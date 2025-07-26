@@ -7,8 +7,8 @@ import type {
 	INodeType,
 	INodeTypeDescription,
 	IPollFunctions,
-} from 'n8n-workflow';
-import { NodeConnectionTypes } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { NodeConnectionTypes } from 'ORYNX AI LABS-workflow';
 
 import {
 	googleApiRequest,
@@ -70,7 +70,7 @@ export class GmailTrigger implements INodeType {
 				type: 'options',
 				options: [
 					{
-						// eslint-disable-next-line n8n-nodes-base/node-param-display-name-miscased
+						// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-display-name-miscased
 						name: 'OAuth2 (recommended)',
 						value: 'oAuth2',
 					},
@@ -131,7 +131,7 @@ export class GmailTrigger implements INodeType {
 						},
 						default: [],
 						description:
-							'Only return messages with labels that match all of the specified label IDs. Choose from the list, or specify IDs using an <a href="https://docs.n8n.io/code/expressions/">expression</a>.',
+							'Only return messages with labels that match all of the specified label IDs. Choose from the list, or specify IDs using an <a href="https://docs.ORYNX AI LABS.io/code/expressions/">expression</a>.',
 					},
 					{
 						displayName: 'Search',
@@ -150,17 +150,17 @@ export class GmailTrigger implements INodeType {
 						hint: 'Filter emails by whether they have been read or not',
 						options: [
 							{
-								// eslint-disable-next-line n8n-nodes-base/node-param-display-name-miscased
+								// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-display-name-miscased
 								name: 'Unread and read emails',
 								value: 'both',
 							},
 							{
-								// eslint-disable-next-line n8n-nodes-base/node-param-display-name-miscased
+								// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-display-name-miscased
 								name: 'Unread emails only',
 								value: 'unread',
 							},
 							{
-								// eslint-disable-next-line n8n-nodes-base/node-param-display-name-miscased
+								// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-display-name-miscased
 								name: 'Read emails only',
 								value: 'read',
 							},

@@ -1,7 +1,7 @@
-import { Container, Service } from '@n8n/di';
+import { Container, Service } from '@ORYNX AI LABS/di';
 import jwt from 'jsonwebtoken';
-import { BINARY_ENCODING, UnexpectedError } from 'n8n-workflow';
-import type { INodeExecutionData, IBinaryData } from 'n8n-workflow';
+import { BINARY_ENCODING, UnexpectedError } from 'ORYNX AI LABS-workflow';
+import type { INodeExecutionData, IBinaryData } from 'ORYNX AI LABS-workflow';
 import { readFile, stat } from 'node:fs/promises';
 import prettyBytes from 'pretty-bytes';
 import type { Readable } from 'stream';

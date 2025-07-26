@@ -60,7 +60,7 @@ export namespace PubSub {
 		export type ClearTestWebhooks = ToCommand<'clear-test-webhooks'>;
 	}
 
-	/** Command sent via the `n8n.commands` pubsub channel. */
+	/** Command sent via the `ORYNX AI LABS.commands` pubsub channel. */
 	export type Command =
 		| Commands.ReloadLicense
 		| Commands.RestartEventBus
@@ -102,7 +102,7 @@ export namespace PubSub {
 		_ToWorkerResponse<WorkerResponseKey>
 	>;
 
-	/** Response sent via the `n8n.worker-response` pubsub channel. */
+	/** Response sent via the `ORYNX AI LABS.worker-response` pubsub channel. */
 	export type WorkerResponse = ToWorkerResponse<'response-to-get-worker-status'>;
 
 	// ----------------------------------

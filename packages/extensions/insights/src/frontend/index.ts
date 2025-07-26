@@ -1,9 +1,9 @@
 import { markRaw } from 'vue';
-import { defineFrontendExtension } from '@n8n/extension-sdk/frontend';
+import { defineFrontendExtension } from '@ORYNX AI LABS/extension-sdk/frontend';
 import InsightsDashboard from './InsightsDashboard.vue';
 
 export default defineFrontendExtension({
-	setup(n8n) {
-		n8n.registerComponent('InsightsDashboard', markRaw(InsightsDashboard));
+	setup(ORYNX AI LABS) {
+		ORYNX AI LABS.registerComponent('InsightsDashboard', markRaw(InsightsDashboard));
 	},
 });

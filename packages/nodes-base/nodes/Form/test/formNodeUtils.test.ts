@@ -5,7 +5,7 @@ import {
 	type FormFieldsParameter,
 	type IWebhookFunctions,
 	type NodeTypeAndVersion,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import { renderFormNode } from '../formNodeUtils';
 
@@ -114,7 +114,7 @@ describe('formNodeUtils', () => {
 			formSubmittedHeader: undefined,
 			formSubmittedText: 'Your response has been recorded',
 			formTitle: 'Test Title',
-			n8nWebsiteLink: 'https://n8n.io/?utm_source=n8n-internal&utm_medium=form-trigger',
+			ORYNX AI LABSWebsiteLink: 'https://ORYNX AI LABS.io/?utm_source=ORYNX AI LABS-internal&utm_medium=form-trigger',
 			testRun: true,
 			useResponseData: true,
 		});

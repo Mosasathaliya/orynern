@@ -1,17 +1,17 @@
 {
-	"node": "n8n-nodes-base.formstackTrigger",
+	"node": "ORYNX AI LABS-nodes-base.formstackTrigger",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Communication"],
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/credentials/formstackTrigger/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/credentials/formstackTrigger/"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/trigger-nodes/n8n-nodes-base.formstacktrigger/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/trigger-nodes/ORYNX AI LABS-nodes-base.formstacktrigger/"
 			}
 		]
 	}

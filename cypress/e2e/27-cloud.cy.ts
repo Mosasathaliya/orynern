@@ -23,7 +23,7 @@ describe('Cloud', () => {
 	beforeEach(() => {
 		cy.overrideSettings({
 			deployment: { type: 'cloud' },
-			n8nMetadata: { userId: '1' },
+			ORYNX AI LABSMetadata: { userId: '1' },
 			aiCredits: {
 				enabled: true,
 				credits: NUMBER_OF_AI_CREDITS,

@@ -1,6 +1,6 @@
-import { TagRepository } from '@n8n/db';
-import { WorkflowTagMappingRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
+import { TagRepository } from '@ORYNX AI LABS/db';
+import { WorkflowTagMappingRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
 
 import { createWorkflow } from './shared/db/workflows';
 import * as testDb from './shared/test-db';

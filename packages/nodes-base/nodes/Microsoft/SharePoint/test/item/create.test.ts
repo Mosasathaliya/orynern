@@ -48,7 +48,7 @@ describe('Microsoft SharePoint Node', () => {
 						lastModifiedBy: {
 							application: {
 								id: 'b9c26603-3c9b-4050-b848-27dfab0a52fa',
-								displayName: 'sharepoint-n8n-test',
+								displayName: 'sharepoint-ORYNX AI LABS-test',
 							},
 							user: {
 								displayName: 'John Doe',
@@ -62,7 +62,7 @@ describe('Microsoft SharePoint Node', () => {
 							listId: 'list1',
 							siteId: 'site1',
 						},
-						webUrl: 'https://mydomain.sharepoint.com/sites/n8ntest10/Lists/test/41_.000',
+						webUrl: 'https://mydomain.sharepoint.com/sites/ORYNX AI LABStest10/Lists/test/41_.000',
 						contentType: {
 							id: '0x0100362657F7588C5C438072A77E0EF184F4000272C0D1046D984B8097B3C00D199EDE',
 							name: 'Item',

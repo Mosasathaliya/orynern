@@ -1,5 +1,5 @@
-import { GlobalConfig } from '@n8n/config';
-import type { Project, User } from '@n8n/db';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
+import type { Project, User } from '@ORYNX AI LABS/db';
 import {
 	WorkflowEntity,
 	WorkflowTagMapping,
@@ -7,10 +7,10 @@ import {
 	TagRepository,
 	SharedWorkflowRepository,
 	WorkflowRepository,
-} from '@n8n/db';
-import { Container } from '@n8n/di';
-import type { Scope, WorkflowSharingRole } from '@n8n/permissions';
-import type { WorkflowId } from 'n8n-workflow';
+} from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
+import type { Scope, WorkflowSharingRole } from '@ORYNX AI LABS/permissions';
+import type { WorkflowId } from 'ORYNX AI LABS-workflow';
 
 import { License } from '@/license';
 import { WorkflowSharingService } from '@/workflows/workflow-sharing.service';

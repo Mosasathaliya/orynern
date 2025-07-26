@@ -5,8 +5,8 @@ import type {
 	INodeExecutionData,
 	INodeProperties,
 	IPairedItemData,
-} from 'n8n-workflow';
-import { ApplicationError, jsonParse, randomInt } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { ApplicationError, jsonParse, randomInt } from 'ORYNX AI LABS-workflow';
 
 /**
  * Creates an array of elements split into groups the length of `size`.
@@ -463,7 +463,7 @@ export function sortItemKeysByPriorityList(data: INodeExecutionData[], priorityL
 }
 
 export function createUtmCampaignLink(nodeType: string, instanceId?: string) {
-	return `https://n8n.io/?utm_source=n8n-internal&utm_medium=powered_by&utm_campaign=${encodeURIComponent(
+	return `https://ORYNX AI LABS.io/?utm_source=ORYNX AI LABS-internal&utm_medium=powered_by&utm_campaign=${encodeURIComponent(
 		nodeType,
 	)}${instanceId ? '_' + instanceId : ''}`;
 }

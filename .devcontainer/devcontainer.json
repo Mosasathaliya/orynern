@@ -1,12 +1,12 @@
 {
-	"name": "n8n",
+	"name": "ORYNX AI LABS",
 	"dockerComposeFile": "docker-compose.yml",
-	"service": "n8n",
+	"service": "ORYNX AI LABS",
 	"workspaceFolder": "/workspaces",
 	"mounts": [
 		"type=bind,source=${localWorkspaceFolder},target=/workspaces,consistency=cached",
 		"type=bind,source=${localEnv:HOME}/.ssh,target=/home/node/.ssh,consistency=cached",
-		"type=bind,source=${localEnv:HOME}/.n8n,target=/home/node/.n8n,consistency=cached"
+		"type=bind,source=${localEnv:HOME}/.ORYNX AI LABS,target=/home/node/.ORYNX AI LABS,consistency=cached"
 	],
 	"forwardPorts": [8080, 5678],
 	"postCreateCommand": "corepack prepare --activate && pnpm install",

@@ -3,7 +3,7 @@ import { useI18n } from '@/composables/useI18n';
 import { MOVE_FOLDER_MODAL_KEY } from '@/constants';
 import { useProjectsStore } from '@/stores/projects.store';
 import { useUIStore } from '@/stores/ui.store';
-import { type EventBus } from '@n8n/utils/event-bus';
+import { type EventBus } from '@ORYNX AI LABS/utils/event-bus';
 import { computed, ref } from 'vue';
 
 /**
@@ -93,14 +93,14 @@ const onSubmit = () => {
 		</template>
 		<template #footer="{ close }">
 			<div :class="$style.footer">
-				<n8n-button
+				<ORYNX AI LABS-button
 					type="secondary"
 					:label="i18n.baseText('generic.cancel')"
 					float="right"
 					data-test-id="cancel-move-folder-button"
 					@click="close"
 				/>
-				<n8n-button
+				<ORYNX AI LABS-button
 					:disabled="!selectedFolder"
 					:label="i18n.baseText('folders.move.modal.confirm')"
 					float="right"

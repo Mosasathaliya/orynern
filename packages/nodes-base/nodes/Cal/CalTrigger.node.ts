@@ -8,7 +8,7 @@ import {
 	type INodeTypeDescription,
 	type IWebhookResponseData,
 	NodeConnectionTypes,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import { calApiRequest, sortOptionParameters } from './GenericFunctions';
 
@@ -136,7 +136,7 @@ export class CalTrigger implements INodeType {
 							loadOptionsMethod: 'getEventTypes',
 						},
 						description:
-							'The EventType to monitor. Choose from the list, or specify an ID using an <a href="https://docs.n8n.io/code/expressions/">expression</a>.',
+							'The EventType to monitor. Choose from the list, or specify an ID using an <a href="https://docs.ORYNX AI LABS.io/code/expressions/">expression</a>.',
 						default: '',
 					},
 					{

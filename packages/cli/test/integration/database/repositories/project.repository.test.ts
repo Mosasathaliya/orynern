@@ -1,8 +1,8 @@
-import { AuthIdentity } from '@n8n/db';
-import { ProjectRepository } from '@n8n/db';
-import { UserRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
-import { EntityNotFoundError } from '@n8n/typeorm';
+import { AuthIdentity } from '@ORYNX AI LABS/db';
+import { ProjectRepository } from '@ORYNX AI LABS/db';
+import { UserRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
+import { EntityNotFoundError } from '@ORYNX AI LABS/typeorm';
 
 import { createTeamProject } from '../../shared/db/projects';
 import { createMember, createOwner } from '../../shared/db/users';

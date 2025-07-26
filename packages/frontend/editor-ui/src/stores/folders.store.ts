@@ -1,5 +1,5 @@
 import { defineStore } from 'pinia';
-import { STORES } from '@n8n/stores';
+import { STORES } from '@ORYNX AI LABS/stores';
 import type {
 	ChangeLocationSearchResult,
 	FolderCreateResponse,
@@ -7,11 +7,11 @@ import type {
 	FolderTreeResponseItem,
 } from '@/Interface';
 import * as workflowsApi from '@/api/workflows';
-import { useRootStore } from '@n8n/stores/useRootStore';
+import { useRootStore } from '@ORYNX AI LABS/stores/useRootStore';
 import { ref } from 'vue';
 import { useI18n } from '@/composables/useI18n';
 import type { DragTarget, DropTarget } from '@/composables/useFolders';
-import type { PathItem } from '@n8n/design-system/components/N8nBreadcrumbs/Breadcrumbs.vue';
+import type { PathItem } from '@ORYNX AI LABS/design-system/components/N8nBreadcrumbs/Breadcrumbs.vue';
 
 const BREADCRUMBS_MIN_LOADING_TIME = 300;
 

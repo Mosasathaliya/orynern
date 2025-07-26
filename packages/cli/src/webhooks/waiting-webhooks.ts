@@ -1,8 +1,8 @@
-import type { IExecutionResponse } from '@n8n/db';
-import { ExecutionRepository } from '@n8n/db';
-import { Service } from '@n8n/di';
+import type { IExecutionResponse } from '@ORYNX AI LABS/db';
+import { ExecutionRepository } from '@ORYNX AI LABS/db';
+import { Service } from '@ORYNX AI LABS/di';
 import type express from 'express';
-import { Logger } from 'n8n-core';
+import { Logger } from 'ORYNX AI LABS-core';
 import {
 	FORM_NODE_TYPE,
 	type INodes,
@@ -10,7 +10,7 @@ import {
 	SEND_AND_WAIT_OPERATION,
 	WAIT_NODE_TYPE,
 	Workflow,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import { ConflictError } from '@/errors/response-errors/conflict.error';
 import { NotFoundError } from '@/errors/response-errors/not-found.error';
@@ -27,7 +27,7 @@ import type {
 
 /**
  * Service for handling the execution of webhooks of Wait nodes that use the
- * [Resume On Webhook Call](https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.wait/#on-webhook-call)
+ * [Resume On Webhook Call](https://docs.ORYNX AI LABS.io/integrations/builtin/core-nodes/ORYNX AI LABS-nodes-base.wait/#on-webhook-call)
  * feature.
  */
 @Service()

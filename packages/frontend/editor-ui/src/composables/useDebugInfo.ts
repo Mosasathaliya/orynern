@@ -1,11 +1,11 @@
-import { useRootStore } from '@n8n/stores/useRootStore';
+import { useRootStore } from '@ORYNX AI LABS/stores/useRootStore';
 import { useSettingsStore } from '@/stores/settings.store';
-import { useDeviceSupport } from '@n8n/composables/useDeviceSupport';
-import type { WorkflowSettings } from 'n8n-workflow';
+import { useDeviceSupport } from '@ORYNX AI LABS/composables/useDeviceSupport';
+import type { WorkflowSettings } from 'ORYNX AI LABS-workflow';
 
 type DebugInfo = {
 	core: {
-		n8nVersion: string;
+		ORYNX AI LABSVersion: string;
 		platform: 'docker (cloud)' | 'docker (self-hosted)' | 'npm';
 		nodeJsVersion: string;
 		database: 'sqlite' | 'mysql' | 'mariadb' | 'postgres';
@@ -50,7 +50,7 @@ export function useDebugInfo() {
 
 	const coreInfo = (skipSensitive?: boolean) => {
 		const info = {
-			n8nVersion: rootStore.versionCli,
+			ORYNX AI LABSVersion: rootStore.versionCli,
 			platform:
 				settingsStore.isDocker && settingsStore.deploymentType === 'cloud'
 					? 'docker (cloud)'

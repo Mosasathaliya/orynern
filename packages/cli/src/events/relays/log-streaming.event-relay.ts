@@ -1,6 +1,6 @@
-import { Redactable } from '@n8n/decorators';
-import { Service } from '@n8n/di';
-import type { IWorkflowBase } from 'n8n-workflow';
+import { Redactable } from '@ORYNX AI LABS/decorators';
+import { Service } from '@ORYNX AI LABS/di';
+import type { IWorkflowBase } from 'ORYNX AI LABS-workflow';
 
 import { MessageEventBus } from '@/eventbus/message-event-bus/message-event-bus';
 import { EventService } from '@/events/event.service';
@@ -71,7 +71,7 @@ export class LogStreamingEventRelay extends EventRelay {
 	@Redactable()
 	private workflowCreated({ user, workflow }: RelayEventMap['workflow-created']) {
 		void this.eventBus.sendAuditEvent({
-			eventName: 'n8n.audit.workflow.created',
+			eventName: 'ORYNX AI LABS.audit.workflow.created',
 			payload: {
 				...user,
 				workflowId: workflow.id,
@@ -83,7 +83,7 @@ export class LogStreamingEventRelay extends EventRelay {
 	@Redactable()
 	private workflowDeleted({ user, workflowId }: RelayEventMap['workflow-deleted']) {
 		void this.eventBus.sendAuditEvent({
-			eventName: 'n8n.audit.workflow.deleted',
+			eventName: 'ORYNX AI LABS.audit.workflow.deleted',
 			payload: { ...user, workflowId },
 		});
 	}
@@ -91,7 +91,7 @@ export class LogStreamingEventRelay extends EventRelay {
 	@Redactable()
 	private workflowArchived({ user, workflowId }: RelayEventMap['workflow-archived']) {
 		void this.eventBus.sendAuditEvent({
-			eventName: 'n8n.audit.workflow.archived',
+			eventName: 'ORYNX AI LABS.audit.workflow.archived',
 			payload: { ...user, workflowId },
 		});
 	}
@@ -99,7 +99,7 @@ export class LogStreamingEventRelay extends EventRelay {
 	@Redactable()
 	private workflowUnarchived({ user, workflowId }: RelayEventMap['workflow-unarchived']) {
 		void this.eventBus.sendAuditEvent({
-			eventName: 'n8n.audit.workflow.unarchived',
+			eventName: 'ORYNX AI LABS.audit.workflow.unarchived',
 			payload: { ...user, workflowId },
 		});
 	}
@@ -107,7 +107,7 @@ export class LogStreamingEventRelay extends EventRelay {
 	@Redactable()
 	private workflowSaved({ user, workflow }: RelayEventMap['workflow-saved']) {
 		void this.eventBus.sendAuditEvent({
-			eventName: 'n8n.audit.workflow.updated',
+			eventName: 'ORYNX AI LABS.audit.workflow.updated',
 			payload: {
 				...user,
 				workflowId: workflow.id,
@@ -135,7 +135,7 @@ export class LogStreamingEventRelay extends EventRelay {
 					};
 
 		void this.eventBus.sendWorkflowEvent({
-			eventName: 'n8n.workflow.started',
+			eventName: 'ORYNX AI LABS.workflow.started',
 			payload,
 		});
 	}
@@ -153,7 +153,7 @@ export class LogStreamingEventRelay extends EventRelay {
 
 		if (payload.success) {
 			void this.eventBus.sendWorkflowEvent({
-				eventName: 'n8n.workflow.success',
+				eventName: 'ORYNX AI LABS.workflow.success',
 				payload,
 			});
 
@@ -161,7 +161,7 @@ export class LogStreamingEventRelay extends EventRelay {
 		}
 
 		void this.eventBus.sendWorkflowEvent({
-			eventName: 'n8n.workflow.failed',
+			eventName: 'ORYNX AI LABS.workflow.failed',
 			payload: {
 				...payload,
 				lastNodeExecuted: runData?.data.resultData.lastNodeExecuted,
@@ -180,7 +180,7 @@ export class LogStreamingEventRelay extends EventRelay {
 
 	private nodePreExecute({ workflow, executionId, nodeName }: RelayEventMap['node-pre-execute']) {
 		void this.eventBus.sendNodeEvent({
-			eventName: 'n8n.node.started',
+			eventName: 'ORYNX AI LABS.node.started',
 			payload: {
 				workflowId: workflow.id,
 				workflowName: workflow.name,
@@ -193,7 +193,7 @@ export class LogStreamingEventRelay extends EventRelay {
 
 	private nodePostExecute({ workflow, executionId, nodeName }: RelayEventMap['node-post-execute']) {
 		void this.eventBus.sendNodeEvent({
-			eventName: 'n8n.node.finished',
+			eventName: 'ORYNX AI LABS.node.finished',
 			payload: {
 				workflowId: workflow.id,
 				workflowName: workflow.name,
@@ -211,7 +211,7 @@ export class LogStreamingEventRelay extends EventRelay {
 	@Redactable()
 	private userDeleted({ user }: RelayEventMap['user-deleted']) {
 		void this.eventBus.sendAuditEvent({
-			eventName: 'n8n.audit.user.deleted',
+			eventName: 'ORYNX AI LABS.audit.user.deleted',
 			payload: user,
 		});
 	}
@@ -219,7 +219,7 @@ export class LogStreamingEventRelay extends EventRelay {
 	@Redactable()
 	private userInvited({ user, targetUserId }: RelayEventMap['user-invited']) {
 		void this.eventBus.sendAuditEvent({
-			eventName: 'n8n.audit.user.invited',
+			eventName: 'ORYNX AI LABS.audit.user.invited',
 			payload: { ...user, targetUserId },
 		});
 	}
@@ -227,7 +227,7 @@ export class LogStreamingEventRelay extends EventRelay {
 	@Redactable()
 	private userReinvited({ user, targetUserId }: RelayEventMap['user-reinvited']) {
 		void this.eventBus.sendAuditEvent({
-			eventName: 'n8n.audit.user.reinvited',
+			eventName: 'ORYNX AI LABS.audit.user.reinvited',
 			payload: { ...user, targetUserId },
 		});
 	}
@@ -235,7 +235,7 @@ export class LogStreamingEventRelay extends EventRelay {
 	@Redactable()
 	private userUpdated({ user, fieldsChanged }: RelayEventMap['user-updated']) {
 		void this.eventBus.sendAuditEvent({
-			eventName: 'n8n.audit.user.updated',
+			eventName: 'ORYNX AI LABS.audit.user.updated',
 			payload: { ...user, fieldsChanged },
 		});
 	}
@@ -247,7 +247,7 @@ export class LogStreamingEventRelay extends EventRelay {
 	@Redactable()
 	private userSignedUp({ user }: RelayEventMap['user-signed-up']) {
 		void this.eventBus.sendAuditEvent({
-			eventName: 'n8n.audit.user.signedup',
+			eventName: 'ORYNX AI LABS.audit.user.signedup',
 			payload: user,
 		});
 	}
@@ -255,7 +255,7 @@ export class LogStreamingEventRelay extends EventRelay {
 	@Redactable()
 	private userLoggedIn({ user, authenticationMethod }: RelayEventMap['user-logged-in']) {
 		void this.eventBus.sendAuditEvent({
-			eventName: 'n8n.audit.user.login.success',
+			eventName: 'ORYNX AI LABS.audit.user.login.success',
 			payload: { ...user, authenticationMethod },
 		});
 	}
@@ -264,7 +264,7 @@ export class LogStreamingEventRelay extends EventRelay {
 		event: RelayEventMap['user-login-failed'] /* exception: no `UserLike` to redact */,
 	) {
 		void this.eventBus.sendAuditEvent({
-			eventName: 'n8n.audit.user.login.failed',
+			eventName: 'ORYNX AI LABS.audit.user.login.failed',
 			payload: event,
 		});
 	}
@@ -277,7 +277,7 @@ export class LogStreamingEventRelay extends EventRelay {
 	@Redactable('invitee')
 	private userInviteEmailClick(event: RelayEventMap['user-invite-email-click']) {
 		void this.eventBus.sendAuditEvent({
-			eventName: 'n8n.audit.user.invitation.accepted',
+			eventName: 'ORYNX AI LABS.audit.user.invitation.accepted',
 			payload: event,
 		});
 	}
@@ -285,7 +285,7 @@ export class LogStreamingEventRelay extends EventRelay {
 	@Redactable()
 	private userPasswordResetEmailClick({ user }: RelayEventMap['user-password-reset-email-click']) {
 		void this.eventBus.sendAuditEvent({
-			eventName: 'n8n.audit.user.reset',
+			eventName: 'ORYNX AI LABS.audit.user.reset',
 			payload: user,
 		});
 	}
@@ -295,7 +295,7 @@ export class LogStreamingEventRelay extends EventRelay {
 		user,
 	}: RelayEventMap['user-password-reset-request-click']) {
 		void this.eventBus.sendAuditEvent({
-			eventName: 'n8n.audit.user.reset.requested',
+			eventName: 'ORYNX AI LABS.audit.user.reset.requested',
 			payload: user,
 		});
 	}
@@ -307,7 +307,7 @@ export class LogStreamingEventRelay extends EventRelay {
 	@Redactable()
 	private publicApiKeyCreated({ user }: RelayEventMap['public-api-key-created']) {
 		void this.eventBus.sendAuditEvent({
-			eventName: 'n8n.audit.user.api.created',
+			eventName: 'ORYNX AI LABS.audit.user.api.created',
 			payload: user,
 		});
 	}
@@ -315,7 +315,7 @@ export class LogStreamingEventRelay extends EventRelay {
 	@Redactable()
 	private publicApiKeyDeleted({ user }: RelayEventMap['public-api-key-deleted']) {
 		void this.eventBus.sendAuditEvent({
-			eventName: 'n8n.audit.user.api.deleted',
+			eventName: 'ORYNX AI LABS.audit.user.api.deleted',
 			payload: user,
 		});
 	}
@@ -327,7 +327,7 @@ export class LogStreamingEventRelay extends EventRelay {
 	@Redactable()
 	private emailFailed({ user, messageType }: RelayEventMap['email-failed']) {
 		void this.eventBus.sendAuditEvent({
-			eventName: 'n8n.audit.user.email.failed',
+			eventName: 'ORYNX AI LABS.audit.user.email.failed',
 			payload: { ...user, messageType },
 		});
 	}
@@ -339,7 +339,7 @@ export class LogStreamingEventRelay extends EventRelay {
 	@Redactable()
 	private credentialsCreated({ user, ...rest }: RelayEventMap['credentials-created']) {
 		void this.eventBus.sendAuditEvent({
-			eventName: 'n8n.audit.user.credentials.created',
+			eventName: 'ORYNX AI LABS.audit.user.credentials.created',
 			payload: { ...user, ...rest },
 		});
 	}
@@ -347,7 +347,7 @@ export class LogStreamingEventRelay extends EventRelay {
 	@Redactable()
 	private credentialsDeleted({ user, ...rest }: RelayEventMap['credentials-deleted']) {
 		void this.eventBus.sendAuditEvent({
-			eventName: 'n8n.audit.user.credentials.deleted',
+			eventName: 'ORYNX AI LABS.audit.user.credentials.deleted',
 			payload: { ...user, ...rest },
 		});
 	}
@@ -355,7 +355,7 @@ export class LogStreamingEventRelay extends EventRelay {
 	@Redactable()
 	private credentialsShared({ user, ...rest }: RelayEventMap['credentials-shared']) {
 		void this.eventBus.sendAuditEvent({
-			eventName: 'n8n.audit.user.credentials.shared',
+			eventName: 'ORYNX AI LABS.audit.user.credentials.shared',
 			payload: { ...user, ...rest },
 		});
 	}
@@ -363,7 +363,7 @@ export class LogStreamingEventRelay extends EventRelay {
 	@Redactable()
 	private credentialsUpdated({ user, ...rest }: RelayEventMap['credentials-updated']) {
 		void this.eventBus.sendAuditEvent({
-			eventName: 'n8n.audit.user.credentials.updated',
+			eventName: 'ORYNX AI LABS.audit.user.credentials.updated',
 			payload: { ...user, ...rest },
 		});
 	}
@@ -378,7 +378,7 @@ export class LogStreamingEventRelay extends EventRelay {
 		...rest
 	}: RelayEventMap['community-package-installed']) {
 		void this.eventBus.sendAuditEvent({
-			eventName: 'n8n.audit.package.installed',
+			eventName: 'ORYNX AI LABS.audit.package.installed',
 			payload: { ...user, ...rest },
 		});
 	}
@@ -386,7 +386,7 @@ export class LogStreamingEventRelay extends EventRelay {
 	@Redactable()
 	private communityPackageUpdated({ user, ...rest }: RelayEventMap['community-package-updated']) {
 		void this.eventBus.sendAuditEvent({
-			eventName: 'n8n.audit.package.updated',
+			eventName: 'ORYNX AI LABS.audit.package.updated',
 			payload: { ...user, ...rest },
 		});
 	}
@@ -394,7 +394,7 @@ export class LogStreamingEventRelay extends EventRelay {
 	@Redactable()
 	private communityPackageDeleted({ user, ...rest }: RelayEventMap['community-package-deleted']) {
 		void this.eventBus.sendAuditEvent({
-			eventName: 'n8n.audit.package.deleted',
+			eventName: 'ORYNX AI LABS.audit.package.deleted',
 			payload: { ...user, ...rest },
 		});
 	}
@@ -405,7 +405,7 @@ export class LogStreamingEventRelay extends EventRelay {
 
 	private executionThrottled({ executionId, type }: RelayEventMap['execution-throttled']) {
 		void this.eventBus.sendExecutionEvent({
-			eventName: 'n8n.execution.throttled',
+			eventName: 'ORYNX AI LABS.execution.throttled',
 			payload: { executionId, type },
 		});
 	}
@@ -414,7 +414,7 @@ export class LogStreamingEventRelay extends EventRelay {
 		executionId,
 	}: RelayEventMap['execution-started-during-bootup']) {
 		void this.eventBus.sendExecutionEvent({
-			eventName: 'n8n.execution.started-during-bootup',
+			eventName: 'ORYNX AI LABS.execution.started-during-bootup',
 			payload: { executionId },
 		});
 	}
@@ -427,98 +427,98 @@ export class LogStreamingEventRelay extends EventRelay {
 		payload: RelayEventMap['ai-messages-retrieved-from-memory'],
 	) {
 		void this.eventBus.sendAiNodeEvent({
-			eventName: 'n8n.ai.memory.get.messages',
+			eventName: 'ORYNX AI LABS.ai.memory.get.messages',
 			payload,
 		});
 	}
 
 	private aiMessageAddedToMemory(payload: RelayEventMap['ai-message-added-to-memory']) {
 		void this.eventBus.sendAiNodeEvent({
-			eventName: 'n8n.ai.memory.added.message',
+			eventName: 'ORYNX AI LABS.ai.memory.added.message',
 			payload,
 		});
 	}
 
 	private aiOutputParsed(payload: RelayEventMap['ai-output-parsed']) {
 		void this.eventBus.sendAiNodeEvent({
-			eventName: 'n8n.ai.output.parser.parsed',
+			eventName: 'ORYNX AI LABS.ai.output.parser.parsed',
 			payload,
 		});
 	}
 
 	private aiDocumentsRetrieved(payload: RelayEventMap['ai-documents-retrieved']) {
 		void this.eventBus.sendAiNodeEvent({
-			eventName: 'n8n.ai.retriever.get.relevant.documents',
+			eventName: 'ORYNX AI LABS.ai.retriever.get.relevant.documents',
 			payload,
 		});
 	}
 
 	private aiDocumentEmbedded(payload: RelayEventMap['ai-document-embedded']) {
 		void this.eventBus.sendAiNodeEvent({
-			eventName: 'n8n.ai.embeddings.embedded.document',
+			eventName: 'ORYNX AI LABS.ai.embeddings.embedded.document',
 			payload,
 		});
 	}
 
 	private aiQueryEmbedded(payload: RelayEventMap['ai-query-embedded']) {
 		void this.eventBus.sendAiNodeEvent({
-			eventName: 'n8n.ai.embeddings.embedded.query',
+			eventName: 'ORYNX AI LABS.ai.embeddings.embedded.query',
 			payload,
 		});
 	}
 
 	private aiDocumentProcessed(payload: RelayEventMap['ai-document-processed']) {
 		void this.eventBus.sendAiNodeEvent({
-			eventName: 'n8n.ai.document.processed',
+			eventName: 'ORYNX AI LABS.ai.document.processed',
 			payload,
 		});
 	}
 
 	private aiTextSplitIntoChunks(payload: RelayEventMap['ai-text-split']) {
 		void this.eventBus.sendAiNodeEvent({
-			eventName: 'n8n.ai.text.splitter.split',
+			eventName: 'ORYNX AI LABS.ai.text.splitter.split',
 			payload,
 		});
 	}
 
 	private aiToolCalled(payload: RelayEventMap['ai-tool-called']) {
 		void this.eventBus.sendAiNodeEvent({
-			eventName: 'n8n.ai.tool.called',
+			eventName: 'ORYNX AI LABS.ai.tool.called',
 			payload,
 		});
 	}
 
 	private aiVectorStoreSearched(payload: RelayEventMap['ai-vector-store-searched']) {
 		void this.eventBus.sendAiNodeEvent({
-			eventName: 'n8n.ai.vector.store.searched',
+			eventName: 'ORYNX AI LABS.ai.vector.store.searched',
 			payload,
 		});
 	}
 
 	private aiLlmGeneratedOutput(payload: RelayEventMap['ai-llm-generated-output']) {
 		void this.eventBus.sendAiNodeEvent({
-			eventName: 'n8n.ai.llm.generated',
+			eventName: 'ORYNX AI LABS.ai.llm.generated',
 			payload,
 		});
 	}
 
 	private aiLlmErrored(payload: RelayEventMap['ai-llm-errored']) {
 		void this.eventBus.sendAiNodeEvent({
-			eventName: 'n8n.ai.llm.error',
+			eventName: 'ORYNX AI LABS.ai.llm.error',
 			payload,
 		});
 	}
 
 	private aiVectorStorePopulated(payload: RelayEventMap['ai-vector-store-populated']) {
 		void this.eventBus.sendAiNodeEvent({
-			eventName: 'n8n.ai.vector.store.populated',
+			eventName: 'ORYNX AI LABS.ai.vector.store.populated',
 			payload,
 		});
 	}
 
 	private aiVectorStoreUpdated(payload: RelayEventMap['ai-vector-store-updated']) {
 		void this.eventBus.sendAiNodeEvent({
-			eventName: 'n8n.ai.vector.store.updated',
+			eventName: 'ORYNX AI LABS.ai.vector.store.updated',
 			payload,
 		});
 	}

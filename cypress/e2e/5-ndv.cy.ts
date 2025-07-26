@@ -123,7 +123,7 @@ describe('NDV', () => {
 			.nodeRunErrorDescription()
 			.should(
 				'contains.text',
-				"An expression here won't work because it uses .item and n8n can't figure out the matching item.",
+				"An expression here won't work because it uses .item and ORYNX AI LABS can't figure out the matching item.",
 			);
 		ndv.getters.nodeRunErrorIndicator().should('be.visible');
 		ndv.getters.nodeRunTooltipIndicator().should('be.visible');
@@ -213,7 +213,7 @@ describe('NDV', () => {
 			workflowPage.actions.deselectAll();
 			workflowPage.getters.canvasNodeByName('Set').click();
 			workflowPage.actions.addNodeToCanvas(
-				'Customer Datastore (n8n training)',
+				'Customer Datastore (ORYNX AI LABS training)',
 				true,
 				true,
 				'Get All People',

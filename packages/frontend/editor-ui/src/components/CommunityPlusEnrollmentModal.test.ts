@@ -158,7 +158,7 @@ describe('CommunityPlusEnrollmentModal', () => {
 
 		usersStore.currentUser = {
 			id: '1',
-			email: 'test@n8n.io',
+			email: 'test@ORYNX AI LABS.io',
 			isDefaultUser: false,
 			isPending: false,
 			mfaEnabled: false,
@@ -174,7 +174,7 @@ describe('CommunityPlusEnrollmentModal', () => {
 
 		const { getByRole } = renderComponent({ props });
 		const emailInput = getByRole('textbox');
-		expect(emailInput).toHaveValue('test@n8n.io');
+		expect(emailInput).toHaveValue('test@ORYNX AI LABS.io');
 	});
 
 	it('should not throw error if no close callback provided', async () => {

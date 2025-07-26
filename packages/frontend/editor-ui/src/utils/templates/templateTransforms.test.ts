@@ -13,7 +13,7 @@ describe('templateTransforms', () => {
 			};
 			const node = mock<IWorkflowTemplateNode>({
 				id: 'twitter',
-				type: 'n8n-nodes-base.twitter',
+				type: 'ORYNX AI LABS-nodes-base.twitter',
 				credentials: {
 					twitterOAuth1Api: 'old1',
 				},
@@ -43,7 +43,7 @@ describe('templateTransforms', () => {
 			};
 			const node = mock<IWorkflowTemplateNode>({
 				id: 'twitter',
-				type: 'n8n-nodes-base.twitter',
+				type: 'ORYNX AI LABS-nodes-base.twitter',
 			});
 			const toReplaceWith = {
 				[keyFromCredentialTypeAndName('twitterOAuth1Api', 'old1')]: {

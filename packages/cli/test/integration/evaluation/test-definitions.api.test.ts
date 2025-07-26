@@ -1,9 +1,9 @@
-import type { User } from '@n8n/db';
-import type { AnnotationTagEntity } from '@n8n/db';
-import { TestDefinitionRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
-import { mockInstance } from 'n8n-core/test/utils';
-import type { IWorkflowBase } from 'n8n-workflow';
+import type { User } from '@ORYNX AI LABS/db';
+import type { AnnotationTagEntity } from '@ORYNX AI LABS/db';
+import { TestDefinitionRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
+import { mockInstance } from 'ORYNX AI LABS-core/test/utils';
+import type { IWorkflowBase } from 'ORYNX AI LABS-workflow';
 
 import { TestRunnerService } from '@/evaluation.ee/test-runner/test-runner.service.ee';
 import { createAnnotationTags } from '@test-integration/db/executions';

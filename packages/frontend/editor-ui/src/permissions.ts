@@ -1,5 +1,5 @@
-import type { Scope } from '@n8n/permissions';
-import { RESOURCES } from '@n8n/permissions';
+import type { Scope } from '@ORYNX AI LABS/permissions';
+import { RESOURCES } from '@ORYNX AI LABS/permissions';
 
 type ExtractScopePrefixSuffix<T> = T extends `${infer Prefix}:${infer Suffix}`
 	? [Prefix, Suffix]

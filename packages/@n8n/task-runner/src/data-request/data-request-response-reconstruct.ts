@@ -1,4 +1,4 @@
-import type { IExecuteData, INodeExecutionData, ITaskDataConnections } from 'n8n-workflow';
+import type { IExecuteData, INodeExecutionData, ITaskDataConnections } from 'ORYNX AI LABS-workflow';
 
 import type { DataRequestResponse, InputDataChunkDefinition } from '@/runner-types';
 

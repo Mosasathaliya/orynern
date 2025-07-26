@@ -9,8 +9,8 @@ import type {
 	INodePropertyOptions,
 	IRequestOptions,
 	JsonObject,
-} from 'n8n-workflow';
-import { NodeApiError } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { NodeApiError } from 'ORYNX AI LABS-workflow';
 
 function convertLosslessNumber(_: any, value: any) {
 	if (value?.isLosslessNumber) {
@@ -36,7 +36,7 @@ export async function goToWebinarApiRequest(
 
 	const options: IRequestOptions = {
 		headers: {
-			'user-agent': 'n8n',
+			'user-agent': 'ORYNX AI LABS',
 			Accept: 'application/json',
 			'Content-Type': 'application/json',
 		},

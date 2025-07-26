@@ -1,4 +1,4 @@
-import type { INodeProperties } from 'n8n-workflow';
+import type { INodeProperties } from 'ORYNX AI LABS-workflow';
 
 export const pipelineOperations: INodeProperties[] = [
 	{
@@ -73,7 +73,7 @@ export const pipelineFields: INodeProperties[] = [
 			},
 		},
 		default: '',
-		placeholder: 'n8n-io/n8n',
+		placeholder: 'ORYNX AI LABS-io/ORYNX AI LABS',
 		description: 'Project slug in the form org-name/repo-name',
 	},
 

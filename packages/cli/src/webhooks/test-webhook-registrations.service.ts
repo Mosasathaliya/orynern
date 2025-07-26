@@ -1,6 +1,6 @@
-import { Service } from '@n8n/di';
-import { InstanceSettings } from 'n8n-core';
-import type { IWebhookData, IWorkflowBase } from 'n8n-workflow';
+import { Service } from '@ORYNX AI LABS/di';
+import { InstanceSettings } from 'ORYNX AI LABS-core';
+import type { IWebhookData, IWorkflowBase } from 'ORYNX AI LABS-workflow';
 
 import { TEST_WEBHOOK_TIMEOUT, TEST_WEBHOOK_TIMEOUT_BUFFER } from '@/constants';
 import { CacheService } from '@/services/cache/cache.service';

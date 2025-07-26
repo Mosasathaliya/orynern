@@ -10,7 +10,7 @@ exports[`component > Text overflow behavior > displays ellipsis with options 1`]
       class="labelRow"
     >
       <label
-        class="n8n-input-label inputLabel heading medium"
+        class="ORYNX AI LABS-input-label inputLabel heading medium"
       >
         <div
           class="main-content"
@@ -19,7 +19,7 @@ exports[`component > Text overflow behavior > displays ellipsis with options 1`]
             class="title"
           >
             <span
-              class="n8n-text size-medium bold textEllipses textEllipses"
+              class="ORYNX AI LABS-text size-medium bold textEllipses textEllipses"
             >
               
               a label 
@@ -55,7 +55,7 @@ exports[`component > Text overflow behavior > displays full text without options
       class="labelRow"
     >
       <label
-        class="n8n-input-label inputLabel heading medium"
+        class="ORYNX AI LABS-input-label inputLabel heading medium"
       >
         <div
           class="main-content"
@@ -64,7 +64,7 @@ exports[`component > Text overflow behavior > displays full text without options
             class="title"
           >
             <span
-              class="n8n-text size-medium bold"
+              class="ORYNX AI LABS-text size-medium bold"
             >
               
               a label 

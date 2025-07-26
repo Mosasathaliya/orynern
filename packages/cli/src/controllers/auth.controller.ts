@@ -1,10 +1,10 @@
-import { LoginRequestDto, ResolveSignupTokenQueryDto } from '@n8n/api-types';
-import type { User, PublicUser } from '@n8n/db';
-import { UserRepository } from '@n8n/db';
-import { Body, Get, Post, Query, RestController } from '@n8n/decorators';
+import { LoginRequestDto, ResolveSignupTokenQueryDto } from '@ORYNX AI LABS/api-types';
+import type { User, PublicUser } from '@ORYNX AI LABS/db';
+import { UserRepository } from '@ORYNX AI LABS/db';
+import { Body, Get, Post, Query, RestController } from '@ORYNX AI LABS/decorators';
 import { isEmail } from 'class-validator';
 import { Response } from 'express';
-import { Logger } from 'n8n-core';
+import { Logger } from 'ORYNX AI LABS-core';
 
 import { handleEmailLogin, handleLdapLogin } from '@/auth';
 import { AuthService } from '@/auth/auth.service';

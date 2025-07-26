@@ -11,9 +11,9 @@ import type {
 	ClientOAuth2RequestObject,
 	ClientOAuth2TokenData,
 	OAuth2CredentialData,
-} from '@n8n/client-oauth2';
-import { ClientOAuth2 } from '@n8n/client-oauth2';
-import { Container } from '@n8n/di';
+} from '@ORYNX AI LABS/client-oauth2';
+import { ClientOAuth2 } from '@ORYNX AI LABS/client-oauth2';
+import { Container } from '@ORYNX AI LABS/di';
 import type { AxiosError, AxiosHeaders, AxiosRequestConfig, AxiosResponse } from 'axios';
 import axios from 'axios';
 import crypto, { createHmac } from 'crypto';
@@ -47,7 +47,7 @@ import type {
 	RequestHelperFunctions,
 	Workflow,
 	WorkflowExecuteMode,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import {
 	NodeApiError,
 	NodeOperationError,
@@ -57,7 +57,7 @@ import {
 	jsonParse,
 	ApplicationError,
 	sleep,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import type { Token } from 'oauth-1.0a';
 import clientOAuth1 from 'oauth-1.0a';
 import { stringify } from 'qs';
@@ -271,7 +271,7 @@ async function generateContentLengthHeader(config: AxiosRequestConfig) {
 /**
  * This function is a temporary implementation that translates all http requests
  * done via the request library to axios directly.
- * We are not using n8n's interface as it would an unnecessary step,
+ * We are not using ORYNX AI LABS's interface as it would an unnecessary step,
  * considering the `request` helper has been be deprecated and should be removed.
  * @deprecated This is only used by legacy request helpers, that are also deprecated
  */
@@ -721,9 +721,9 @@ export async function proxyRequestToAxios(
 }
 
 // eslint-disable-next-line complexity
-export function convertN8nRequestToAxios(n8nRequest: IHttpRequestOptions): AxiosRequestConfig {
+export function convertN8nRequestToAxios(ORYNX AI LABSRequest: IHttpRequestOptions): AxiosRequestConfig {
 	// Destructure properties with the same name first.
-	const { headers, method, timeout, auth, proxy, url } = n8nRequest;
+	const { headers, method, timeout, auth, proxy, url } = ORYNX AI LABSRequest;
 
 	const axiosRequest: AxiosRequestConfig = {
 		headers: headers ?? {},
@@ -736,43 +736,43 @@ export function convertN8nRequestToAxios(n8nRequest: IHttpRequestOptions): Axios
 		maxContentLength: Infinity,
 	} as AxiosRequestConfig;
 
-	axiosRequest.params = n8nRequest.qs;
+	axiosRequest.params = ORYNX AI LABSRequest.qs;
 
-	if (n8nRequest.abortSignal) {
-		axiosRequest.signal = n8nRequest.abortSignal;
+	if (ORYNX AI LABSRequest.abortSignal) {
+		axiosRequest.signal = ORYNX AI LABSRequest.abortSignal;
 	}
 
-	if (n8nRequest.baseURL !== undefined) {
-		axiosRequest.baseURL = n8nRequest.baseURL;
+	if (ORYNX AI LABSRequest.baseURL !== undefined) {
+		axiosRequest.baseURL = ORYNX AI LABSRequest.baseURL;
 	}
 
-	if (n8nRequest.disableFollowRedirect === true) {
+	if (ORYNX AI LABSRequest.disableFollowRedirect === true) {
 		axiosRequest.maxRedirects = 0;
 	}
 
-	if (n8nRequest.encoding !== undefined) {
-		axiosRequest.responseType = n8nRequest.encoding;
+	if (ORYNX AI LABSRequest.encoding !== undefined) {
+		axiosRequest.responseType = ORYNX AI LABSRequest.encoding;
 	}
 
-	const host = getHostFromRequestObject(n8nRequest);
+	const host = getHostFromRequestObject(ORYNX AI LABSRequest);
 	const agentOptions: AgentOptions = {};
 	if (host) {
 		agentOptions.servername = host;
 	}
-	if (n8nRequest.skipSslCertificateValidation === true) {
+	if (ORYNX AI LABSRequest.skipSslCertificateValidation === true) {
 		agentOptions.rejectUnauthorized = false;
 	}
 	axiosRequest.httpsAgent = new Agent(agentOptions);
 
 	axiosRequest.beforeRedirect = getBeforeRedirectFn(agentOptions, axiosRequest);
 
-	if (n8nRequest.arrayFormat !== undefined) {
+	if (ORYNX AI LABSRequest.arrayFormat !== undefined) {
 		axiosRequest.paramsSerializer = (params) => {
-			return stringify(params, { arrayFormat: n8nRequest.arrayFormat });
+			return stringify(params, { arrayFormat: ORYNX AI LABSRequest.arrayFormat });
 		};
 	}
 
-	const { body } = n8nRequest;
+	const { body } = ORYNX AI LABSRequest;
 	if (body) {
 		// Let's add some useful header standards here.
 		const existingContentTypeHeaderKey = searchForHeader(axiosRequest, 'content-type');
@@ -791,7 +791,7 @@ export function convertN8nRequestToAxios(n8nRequest: IHttpRequestOptions): Axios
 		} else if (
 			axiosRequest.headers?.[existingContentTypeHeaderKey] === 'application/x-www-form-urlencoded'
 		) {
-			axiosRequest.data = new URLSearchParams(n8nRequest.body as Record<string, string>);
+			axiosRequest.data = new URLSearchParams(ORYNX AI LABSRequest.body as Record<string, string>);
 		}
 		// if there is a body and it's empty (does not have properties),
 		// make sure not to send anything in it as some services fail when
@@ -801,7 +801,7 @@ export function convertN8nRequestToAxios(n8nRequest: IHttpRequestOptions): Axios
 		}
 	}
 
-	if (n8nRequest.json) {
+	if (ORYNX AI LABSRequest.json) {
 		const key = searchForHeader(axiosRequest, 'accept');
 		// If key exists, then the user has set both accept
 		// header and the json flag. Header should take precedence.
@@ -819,11 +819,11 @@ export function convertN8nRequestToAxios(n8nRequest: IHttpRequestOptions): Axios
 	if (!userAgentHeader) {
 		axiosRequest.headers = {
 			...axiosRequest.headers,
-			'User-Agent': 'n8n',
+			'User-Agent': 'ORYNX AI LABS',
 		};
 	}
 
-	if (n8nRequest.ignoreHttpStatusErrors) {
+	if (ORYNX AI LABSRequest.ignoreHttpStatusErrors) {
 		axiosRequest.validateStatus = () => true;
 	}
 

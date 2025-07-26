@@ -1,17 +1,17 @@
 {
-	"node": "n8n-nodes-base.bitly",
+	"node": "ORYNX AI LABS-nodes-base.bitly",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Utility"],
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/credentials/bitly/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/credentials/bitly/"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.bitly/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/app-nodes/ORYNX AI LABS-nodes-base.bitly/"
 			}
 		]
 	}

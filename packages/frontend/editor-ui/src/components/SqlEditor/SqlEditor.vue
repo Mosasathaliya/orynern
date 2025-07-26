@@ -2,10 +2,10 @@
 import InlineExpressionEditorOutput from '@/components/InlineExpressionEditor/InlineExpressionEditorOutput.vue';
 import { useExpressionEditor } from '@/composables/useExpressionEditor';
 import { codeNodeEditorEventBus } from '@/event-bus';
-import { n8nCompletionSources } from '@/plugins/codemirror/completions/addCompletions';
+import { ORYNX AI LABSCompletionSources } from '@/plugins/codemirror/completions/addCompletions';
 import { dropInExpressionEditor, mappingDropCursor } from '@/plugins/codemirror/dragAndDrop';
 import { editorKeymap } from '@/plugins/codemirror/keymap';
-import { n8nAutocompletion } from '@/plugins/codemirror/n8nLang';
+import { ORYNX AI LABSAutocompletion } from '@/plugins/codemirror/ORYNX AI LABSLang';
 import { ifNotIn } from '@codemirror/autocomplete';
 import { history } from '@codemirror/commands';
 import { LanguageSupport, bracketMatching, foldGutter, indentOnInput } from '@codemirror/language';
@@ -28,7 +28,7 @@ import {
 	SQLite,
 	StandardSQL,
 	keywordCompletionSource,
-} from '@n8n/codemirror-lang-sql';
+} from '@ORYNX AI LABS/codemirror-lang-sql';
 import { onClickOutside } from '@vueuse/core';
 import { computed, onBeforeUnmount, onMounted, ref, toRaw, watch } from 'vue';
 import { codeEditorTheme } from '../CodeNodeEditor/theme';
@@ -79,7 +79,7 @@ const extensions = computed(() => {
 			dialect.language.data.of({
 				autocomplete: ifNotIn(['Resolvable'], keywordCompletionSource(dialect, true)),
 			}),
-			n8nCompletionSources().map((source) => dialect.language.data.of(source)),
+			ORYNX AI LABSCompletionSources().map((source) => dialect.language.data.of(source)),
 		]);
 	}
 
@@ -100,7 +100,7 @@ const extensions = computed(() => {
 		return baseExtensions.concat([
 			history(),
 			Prec.highest(keymap.of(editorKeymap)),
-			n8nAutocompletion(),
+			ORYNX AI LABSAutocompletion(),
 			indentOnInput(),
 			highlightActiveLine(),
 			highlightActiveLineGutter(),

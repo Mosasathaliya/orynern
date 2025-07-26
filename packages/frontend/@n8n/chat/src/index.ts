@@ -2,10 +2,10 @@ import './main.scss';
 
 import { createApp } from 'vue';
 
-import { defaultMountingTarget, defaultOptions } from '@n8n/chat/constants';
-import { ChatPlugin } from '@n8n/chat/plugins';
-import type { ChatOptions } from '@n8n/chat/types';
-import { createDefaultMountingTarget } from '@n8n/chat/utils';
+import { defaultMountingTarget, defaultOptions } from '@ORYNX AI LABS/chat/constants';
+import { ChatPlugin } from '@ORYNX AI LABS/chat/plugins';
+import type { ChatOptions } from '@ORYNX AI LABS/chat/types';
+import { createDefaultMountingTarget } from '@ORYNX AI LABS/chat/utils';
 
 import App from './App.vue';
 

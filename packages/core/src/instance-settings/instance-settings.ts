@@ -1,9 +1,9 @@
-import { inTest } from '@n8n/backend-common';
-import { InstanceSettingsConfig } from '@n8n/config';
-import { Memoized } from '@n8n/decorators';
-import { Service } from '@n8n/di';
+import { inTest } from '@ORYNX AI LABS/backend-common';
+import { InstanceSettingsConfig } from '@ORYNX AI LABS/config';
+import { Memoized } from '@ORYNX AI LABS/decorators';
+import { Service } from '@ORYNX AI LABS/di';
 import { createHash, randomBytes } from 'crypto';
-import { ApplicationError, jsonParse, ALPHABET, toResult } from 'n8n-workflow';
+import { ApplicationError, jsonParse, ALPHABET, toResult } from 'ORYNX AI LABS-workflow';
 import { customAlphabet } from 'nanoid';
 import { chmodSync, existsSync, mkdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import path from 'path';
@@ -30,26 +30,26 @@ export type InstanceType = 'main' | 'webhook' | 'worker';
 
 @Service()
 export class InstanceSettings {
-	/** The path to the n8n folder in which all n8n related data gets saved */
-	readonly n8nFolder = this.config.n8nFolder;
+	/** The path to the ORYNX AI LABS folder in which all ORYNX AI LABS related data gets saved */
+	readonly ORYNX AI LABSFolder = this.config.ORYNX AI LABSFolder;
 
 	/** The path to the folder where all generated static assets are copied to */
-	readonly staticCacheDir = path.join(this.config.userHome, '.cache/n8n/public');
+	readonly staticCacheDir = path.join(this.config.userHome, '.cache/ORYNX AI LABS/public');
 
 	/** The path to the folder containing custom nodes and credentials */
-	readonly customExtensionDir = path.join(this.n8nFolder, 'custom');
+	readonly customExtensionDir = path.join(this.ORYNX AI LABSFolder, 'custom');
 
 	/** The path to the folder containing installed nodes (like community nodes) */
-	readonly nodesDownloadDir = path.join(this.n8nFolder, 'nodes');
+	readonly nodesDownloadDir = path.join(this.ORYNX AI LABSFolder, 'nodes');
 
-	private readonly settingsFile = path.join(this.n8nFolder, 'config');
+	private readonly settingsFile = path.join(this.ORYNX AI LABSFolder, 'config');
 
 	readonly enforceSettingsFilePermissions = this.loadEnforceSettingsFilePermissionsFlag();
 
 	private settings: Settings;
 
 	/**
-	 * Fixed ID of this n8n instance, for telemetry.
+	 * Fixed ID of this ORYNX AI LABS instance, for telemetry.
 	 * Derived from encryption key. Do not confuse with `hostId`.
 	 *
 	 * @example '258fce876abf5ea60eb86a2e777e5e190ff8f3e36b5b37aafec6636c31d4d1f9'
@@ -83,7 +83,7 @@ export class InstanceSettings {
 	instanceRole: InstanceRole = 'unset';
 
 	/**
-	 * Transient ID of this n8n instance, for scaling mode.
+	 * Transient ID of this ORYNX AI LABS instance, for scaling mode.
 	 * Reset on restart. Do not confuse with `instanceId`.
 	 *
 	 * @example 'main-bnxa1riryKUNHtln'
@@ -185,7 +185,7 @@ export class InstanceSettings {
 			this.ensureSettingsFilePermissions();
 
 			const settings = jsonParse<Settings>(content, {
-				errorMessage: `Error parsing n8n-config file "${this.settingsFile}". It does not seem to be valid JSON.`,
+				errorMessage: `Error parsing ORYNX AI LABS-config file "${this.settingsFile}". It does not seem to be valid JSON.`,
 			});
 
 			if (!inTest) console.info(`User settings loaded from: ${this.settingsFile}`);
@@ -194,7 +194,7 @@ export class InstanceSettings {
 
 			if (encryptionKeyFromEnv && encryptionKey !== encryptionKeyFromEnv) {
 				throw new ApplicationError(
-					`Mismatching encryption keys. The encryption key in the settings file ${this.settingsFile} does not match the N8N_ENCRYPTION_KEY env var. Please make sure both keys match. More information: https://docs.n8n.io/hosting/environment-variables/configuration-methods/#encryption-key`,
+					`Mismatching encryption keys. The encryption key in the settings file ${this.settingsFile} does not match the N8N_ENCRYPTION_KEY env var. Please make sure both keys match. More information: https://docs.ORYNX AI LABS.io/hosting/environment-variables/configuration-methods/#encryption-key`,
 				);
 			}
 
@@ -213,7 +213,7 @@ export class InstanceSettings {
 			}
 		}
 
-		mkdirSync(this.n8nFolder, { recursive: true });
+		mkdirSync(this.ORYNX AI LABSFolder, { recursive: true });
 
 		const encryptionKey = encryptionKeyFromEnv ?? randomBytes(24).toString('base64');
 
@@ -298,7 +298,7 @@ export class InstanceSettings {
 		// If the permissions are incorrect and the flag is not set, log a warning
 		if (!this.enforceSettingsFilePermissions.isSet) {
 			this.logger.warn(
-				`Permissions 0${permissionsResult.result.toString(8)} for n8n settings file ${this.settingsFile} are too wide. This is ignored for now, but in the future n8n will attempt to change the permissions automatically. To automatically enforce correct permissions now set N8N_ENFORCE_SETTINGS_FILE_PERMISSIONS=true (recommended), or turn this check off set N8N_ENFORCE_SETTINGS_FILE_PERMISSIONS=false.`,
+				`Permissions 0${permissionsResult.result.toString(8)} for ORYNX AI LABS settings file ${this.settingsFile} are too wide. This is ignored for now, but in the future ORYNX AI LABS will attempt to change the permissions automatically. To automatically enforce correct permissions now set N8N_ENFORCE_SETTINGS_FILE_PERMISSIONS=true (recommended), or turn this check off set N8N_ENFORCE_SETTINGS_FILE_PERMISSIONS=false.`,
 			);
 			// The default is false so we skip the enforcement for now
 			return;
@@ -306,7 +306,7 @@ export class InstanceSettings {
 
 		if (this.enforceSettingsFilePermissions.enforce) {
 			this.logger.warn(
-				`Permissions 0${permissionsResult.result.toString(8)} for n8n settings file ${this.settingsFile} are too wide. Changing permissions to 0600..`,
+				`Permissions 0${permissionsResult.result.toString(8)} for ORYNX AI LABS settings file ${this.settingsFile} are too wide. Changing permissions to 0600..`,
 			);
 			const chmodResult = toResult(() => chmodSync(this.settingsFile, 0o600));
 			if (!chmodResult.ok) {

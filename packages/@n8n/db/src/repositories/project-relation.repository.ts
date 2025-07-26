@@ -1,6 +1,6 @@
-import { Service } from '@n8n/di';
-import type { ProjectRole } from '@n8n/permissions';
-import { DataSource, In, Repository } from '@n8n/typeorm';
+import { Service } from '@ORYNX AI LABS/di';
+import type { ProjectRole } from '@ORYNX AI LABS/permissions';
+import { DataSource, In, Repository } from '@ORYNX AI LABS/typeorm';
 
 import { ProjectRelation } from '../entities';
 

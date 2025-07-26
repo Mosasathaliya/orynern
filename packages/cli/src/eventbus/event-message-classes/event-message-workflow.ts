@@ -1,6 +1,6 @@
-import type { IExecutionBase } from '@n8n/db';
-import type { IWorkflowBase, JsonObject } from 'n8n-workflow';
-import { EventMessageTypeNames } from 'n8n-workflow';
+import type { IExecutionBase } from '@ORYNX AI LABS/db';
+import type { IWorkflowBase, JsonObject } from 'ORYNX AI LABS-workflow';
+import { EventMessageTypeNames } from 'ORYNX AI LABS-workflow';
 
 import type { EventNamesWorkflowType } from '.';
 import { AbstractEventMessage, isEventMessageOptionsWithType } from './abstract-event-message';

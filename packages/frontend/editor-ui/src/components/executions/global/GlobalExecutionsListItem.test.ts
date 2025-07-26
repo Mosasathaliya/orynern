@@ -1,6 +1,6 @@
 import { vi } from 'vitest';
 import { fireEvent } from '@testing-library/vue';
-import { WAIT_INDEFINITELY } from 'n8n-workflow';
+import { WAIT_INDEFINITELY } from 'ORYNX AI LABS-workflow';
 import GlobalExecutionsListItem from '@/components/executions/global/GlobalExecutionsListItem.vue';
 import { createComponentRenderer } from '@/__tests__/render';
 import { DateTime } from 'luxon';
@@ -20,11 +20,11 @@ const globalExecutionsListItemQueuedTooltipRenderSpy = vi.fn();
 
 const renderComponent = createComponentRenderer(GlobalExecutionsListItem, {
 	global: {
-		//stubs: ['font-awesome-icon', 'n8n-tooltip', 'n8n-button', 'i18n-t'],
+		//stubs: ['font-awesome-icon', 'ORYNX AI LABS-tooltip', 'ORYNX AI LABS-button', 'i18n-t'],
 		stubs: {
 			'font-awesome-icon': true,
-			'n8n-tooltip': true,
-			'n8n-button': true,
+			'ORYNX AI LABS-tooltip': true,
+			'ORYNX AI LABS-button': true,
 			'i18n-t': true,
 			GlobalExecutionsListItemQueuedTooltip: {
 				render: globalExecutionsListItemQueuedTooltipRenderSpy,

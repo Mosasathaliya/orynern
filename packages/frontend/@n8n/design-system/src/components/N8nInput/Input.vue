@@ -2,8 +2,8 @@
 import { ElInput } from 'element-plus';
 import { computed, ref } from 'vue';
 
-import type { ElementPlusSizePropType, InputAutocompletePropType } from '@n8n/design-system/types';
-import type { InputSize, InputType } from '@n8n/design-system/types/input';
+import type { ElementPlusSizePropType, InputAutocompletePropType } from '@ORYNX AI LABS/design-system/types';
+import type { InputSize, InputType } from '@ORYNX AI LABS/design-system/types/input';
 
 import { uid } from '../../utils';
 
@@ -72,7 +72,7 @@ defineExpose({ focus, blur, select });
 		:model-value="modelValue"
 		:type="type"
 		:size="resolvedSize"
-		:class="['n8n-input', ...classes]"
+		:class="['ORYNX AI LABS-input', ...classes]"
 		:autocomplete="autocomplete"
 		:name="name"
 		:placeholder="placeholder"

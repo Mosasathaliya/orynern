@@ -3,8 +3,8 @@ import type {
 	IExecuteFunctions,
 	IDataObject,
 	INodeExecutionData,
-} from 'n8n-workflow';
-import { updateDisplayOptions } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { updateDisplayOptions } from 'ORYNX AI LABS-workflow';
 
 import { apiRequest } from '../../transport';
 

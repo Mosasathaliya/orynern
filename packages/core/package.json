@@ -1,13 +1,13 @@
 {
-  "name": "n8n-core",
+  "name": "ORYNX AI LABS-core",
   "version": "1.92.0",
-  "description": "Core functionality of n8n",
+  "description": "Core functionality of ORYNX AI LABS",
   "main": "dist/index",
   "types": "dist/index.d.ts",
   "bin": {
-    "n8n-copy-static-files": "./bin/copy-static-files",
-    "n8n-generate-translations": "./bin/generate-translations",
-    "n8n-generate-metadata": "./bin/generate-metadata"
+    "ORYNX AI LABS-copy-static-files": "./bin/copy-static-files",
+    "ORYNX AI LABS-generate-translations": "./bin/generate-translations",
+    "ORYNX AI LABS-generate-metadata": "./bin/generate-metadata"
   },
   "scripts": {
     "clean": "rimraf dist .turbo",
@@ -27,7 +27,7 @@
     "bin"
   ],
   "devDependencies": {
-    "@n8n/typescript-config": "workspace:*",
+    "@ORYNX AI LABS/typescript-config": "workspace:*",
     "@types/express": "catalog:",
     "@types/jsonwebtoken": "catalog:",
     "@types/lodash": "catalog:",
@@ -38,11 +38,11 @@
   "dependencies": {
     "@aws-sdk/client-s3": "3.808.0",
     "@langchain/core": "catalog:",
-    "@n8n/backend-common": "workspace:^",
-    "@n8n/client-oauth2": "workspace:*",
-    "@n8n/config": "workspace:*",
-    "@n8n/decorators": "workspace:*",
-    "@n8n/di": "workspace:*",
+    "@ORYNX AI LABS/backend-common": "workspace:^",
+    "@ORYNX AI LABS/client-oauth2": "workspace:*",
+    "@ORYNX AI LABS/config": "workspace:*",
+    "@ORYNX AI LABS/decorators": "workspace:*",
+    "@ORYNX AI LABS/di": "workspace:*",
     "@sentry/node": "catalog:",
     "axios": "catalog:",
     "callsites": "catalog:",
@@ -56,7 +56,7 @@
     "lodash": "catalog:",
     "luxon": "catalog:",
     "mime-types": "2.1.35",
-    "n8n-workflow": "workspace:*",
+    "ORYNX AI LABS-workflow": "workspace:*",
     "nanoid": "catalog:",
     "oauth-1.0a": "2.2.6",
     "p-cancelable": "2.1.1",

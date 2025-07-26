@@ -1,10 +1,10 @@
 import * as communityNodesApi from '@/api/communityNodes';
 import { getAvailableCommunityPackageCount } from '@/api/settings';
 import { defineStore } from 'pinia';
-import { useRootStore } from '@n8n/stores/useRootStore';
-import type { PublicInstalledPackage } from 'n8n-workflow';
+import { useRootStore } from '@ORYNX AI LABS/stores/useRootStore';
+import type { PublicInstalledPackage } from 'ORYNX AI LABS-workflow';
 import type { CommunityPackageMap } from '@/Interface';
-import { STORES } from '@n8n/stores';
+import { STORES } from '@ORYNX AI LABS/stores';
 import { computed, ref } from 'vue';
 
 const LOADER_DELAY = 300;

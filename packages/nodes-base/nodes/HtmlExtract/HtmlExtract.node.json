@@ -1,34 +1,34 @@
 {
-	"node": "n8n-nodes-base.htmlExtract",
+	"node": "ORYNX AI LABS-nodes-base.htmlExtract",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Core Nodes"],
 	"resources": {
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.html/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/core-nodes/ORYNX AI LABS-nodes-base.html/"
 			}
 		],
 		"generic": [
 			{
-				"label": "Why business process automation with n8n can change your daily life",
+				"label": "Why business process automation with ORYNX AI LABS can change your daily life",
 				"icon": "🧬",
-				"url": "https://n8n.io/blog/why-business-process-automation-with-n8n-can-change-your-daily-life/"
+				"url": "https://ORYNX AI LABS.io/blog/why-business-process-automation-with-ORYNX AI LABS-can-change-your-daily-life/"
 			},
 			{
 				"label": "5 tasks you can automate with the new Notion API ",
 				"icon": "⚡️",
-				"url": "https://n8n.io/blog/5-tasks-you-can-automate-with-notion-api/"
+				"url": "https://ORYNX AI LABS.io/blog/5-tasks-you-can-automate-with-notion-api/"
 			},
 			{
 				"label": "How uProc scraped a multi-page website with a low-code workflow",
 				"icon": " 🕸️",
-				"url": "https://n8n.io/blog/how-uproc-scraped-a-multi-page-website-with-a-low-code-workflow/"
+				"url": "https://ORYNX AI LABS.io/blog/how-uproc-scraped-a-multi-page-website-with-a-low-code-workflow/"
 			},
 			{
 				"label": "How to use the HTTP Request Node - The Swiss Army Knife for Workflow Automation",
 				"icon": "🧰",
-				"url": "https://n8n.io/blog/how-to-use-the-http-request-node-the-swiss-army-knife-for-workflow-automation/"
+				"url": "https://ORYNX AI LABS.io/blog/how-to-use-the-http-request-node-the-swiss-army-knife-for-workflow-automation/"
 			}
 		]
 	},

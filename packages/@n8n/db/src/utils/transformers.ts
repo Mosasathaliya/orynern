@@ -1,7 +1,7 @@
-import { GlobalConfig } from '@n8n/config';
-import { Container } from '@n8n/di';
-import type { ValueTransformer, FindOperator } from '@n8n/typeorm';
-import { jsonParse } from 'n8n-workflow';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
+import { Container } from '@ORYNX AI LABS/di';
+import type { ValueTransformer, FindOperator } from '@ORYNX AI LABS/typeorm';
+import { jsonParse } from 'ORYNX AI LABS-workflow';
 
 export const idStringifier = {
 	from: (value?: number): string | undefined => value?.toString(),

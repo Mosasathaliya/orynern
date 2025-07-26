@@ -1,5 +1,5 @@
 import countryCodes from 'currency-codes';
-import { SEND_AND_WAIT_OPERATION, type INodeProperties } from 'n8n-workflow';
+import { SEND_AND_WAIT_OPERATION, type INodeProperties } from 'ORYNX AI LABS-workflow';
 
 import {
 	cleanPhoneNumber,
@@ -795,7 +795,7 @@ export const messageTypeFields: INodeProperties[] = [
 		name: 'mediaPath',
 		type: 'options',
 		default: 'useMediaLink',
-		description: 'Use a link, an ID, or n8n to upload an audio file',
+		description: 'Use a link, an ID, or ORYNX AI LABS to upload an audio file',
 		options: [
 			{
 				name: 'Link',
@@ -809,9 +809,9 @@ export const messageTypeFields: INodeProperties[] = [
 				description: 'If you have already uploaded the audio to WhatsApp',
 			},
 			{
-				// eslint-disable-next-line n8n-nodes-base/node-param-display-name-miscased
-				name: 'n8n',
-				value: 'useMedian8n',
+				// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-display-name-miscased
+				name: 'ORYNX AI LABS',
+				value: 'useMediaORYNX AI LABS',
 				description: 'Use binary data passed into this node',
 			},
 		],
@@ -827,7 +827,7 @@ export const messageTypeFields: INodeProperties[] = [
 		name: 'mediaPath',
 		type: 'options',
 		default: 'useMediaLink',
-		description: 'Use a link, an ID, or n8n to upload a document',
+		description: 'Use a link, an ID, or ORYNX AI LABS to upload a document',
 		options: [
 			{
 				name: 'Link',
@@ -841,10 +841,10 @@ export const messageTypeFields: INodeProperties[] = [
 				description: 'You can use an ID if you have already uploaded the document to WhatsApp',
 			},
 			{
-				// eslint-disable-next-line n8n-nodes-base/node-param-display-name-miscased
-				name: 'n8n',
-				value: 'useMedian8n',
-				description: 'Upload a binary file on the item being processed in n8n',
+				// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-display-name-miscased
+				name: 'ORYNX AI LABS',
+				value: 'useMediaORYNX AI LABS',
+				description: 'Upload a binary file on the item being processed in ORYNX AI LABS',
 			},
 		],
 		displayOptions: {
@@ -859,7 +859,7 @@ export const messageTypeFields: INodeProperties[] = [
 		name: 'mediaPath',
 		type: 'options',
 		default: 'useMediaLink',
-		description: 'Use a link, an ID, or n8n to upload an image',
+		description: 'Use a link, an ID, or ORYNX AI LABS to upload an image',
 		options: [
 			{
 				name: 'Link',
@@ -873,10 +873,10 @@ export const messageTypeFields: INodeProperties[] = [
 				description: 'You can use an ID if you have already uploaded the image to WhatsApp',
 			},
 			{
-				// eslint-disable-next-line n8n-nodes-base/node-param-display-name-miscased
-				name: 'n8n',
-				value: 'useMedian8n',
-				description: 'Upload a binary file on the item being processed in n8n',
+				// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-display-name-miscased
+				name: 'ORYNX AI LABS',
+				value: 'useMediaORYNX AI LABS',
+				description: 'Upload a binary file on the item being processed in ORYNX AI LABS',
 			},
 		],
 		displayOptions: {
@@ -891,7 +891,7 @@ export const messageTypeFields: INodeProperties[] = [
 		name: 'mediaPath',
 		type: 'options',
 		default: 'useMediaLink',
-		description: 'Use a link, an ID, or n8n to upload a video',
+		description: 'Use a link, an ID, or ORYNX AI LABS to upload a video',
 		options: [
 			{
 				name: 'Link',
@@ -905,10 +905,10 @@ export const messageTypeFields: INodeProperties[] = [
 				description: 'You can use an ID if you have already uploaded the video to WhatsApp',
 			},
 			{
-				// eslint-disable-next-line n8n-nodes-base/node-param-display-name-miscased
-				name: 'n8n',
-				value: 'useMedian8n',
-				description: 'Upload a binary file on the item being processed in n8n',
+				// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-display-name-miscased
+				name: 'ORYNX AI LABS',
+				value: 'useMediaORYNX AI LABS',
+				description: 'Upload a binary file on the item being processed in ORYNX AI LABS',
 			},
 		],
 		displayOptions: {
@@ -969,7 +969,7 @@ export const messageTypeFields: INodeProperties[] = [
 			show: {
 				operation: ['send'],
 				messageType: mediaTypes,
-				mediaPath: ['useMedian8n'],
+				mediaPath: ['useMediaORYNX AI LABS'],
 			},
 		},
 		routing: {

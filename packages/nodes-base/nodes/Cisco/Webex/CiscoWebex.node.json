@@ -1,17 +1,17 @@
 {
-	"node": "n8n-nodes-base.ciscoWebex",
+	"node": "ORYNX AI LABS-nodes-base.ciscoWebex",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Communication"],
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/credentials/ciscoWebex/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/credentials/ciscoWebex/"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.ciscowebex/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/app-nodes/ORYNX AI LABS-nodes-base.ciscowebex/"
 			}
 		]
 	}

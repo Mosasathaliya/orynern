@@ -6,12 +6,12 @@
 			"recentViews": 9887,
 			"totalViews": 650,
 			"createdAt": "2021-11-29T13:59:16.771Z",
-			"description": "This workflow will take all emails you put into a certain folder, upload any attachements to Nextcloud, and mark the emails as read (configurable).\n\nAttachements will be saved with automatically generated filenames:\n`2021-01-01_From-Sender-Name_Filename-of-attachement.pdf`\n\nInstructions:\n1. **Allow lodash to be used in n8n** (or rewrite the code...)\n  `NODE_FUNCTION_ALLOW_EXTERNAL=lodash` (environment variable)\n2. Import workflow\n3. Set credentials for Email & Nextcloud nodes\n4. Configure to use correct folder / custom filters\n5. Activate\n\nCustom filter examples:\n- Only unread emails:\n  `Custom Email Config` = `[\"UNSEEN\"]`\n- Filter emails by 'to' address:\n  `Custom Email Config` = `[[\"TO\", \"example+invoices@posteo.de\"]]`",
+			"description": "This workflow will take all emails you put into a certain folder, upload any attachements to Nextcloud, and mark the emails as read (configurable).\n\nAttachements will be saved with automatically generated filenames:\n`2021-01-01_From-Sender-Name_Filename-of-attachement.pdf`\n\nInstructions:\n1. **Allow lodash to be used in ORYNX AI LABS** (or rewrite the code...)\n  `NODE_FUNCTION_ALLOW_EXTERNAL=lodash` (environment variable)\n2. Import workflow\n3. Set credentials for Email & Nextcloud nodes\n4. Configure to use correct folder / custom filters\n5. Activate\n\nCustom filter examples:\n- Only unread emails:\n  `Custom Email Config` = `[\"UNSEEN\"]`\n- Filter emails by 'to' address:\n  `Custom Email Config` = `[[\"TO\", \"example+invoices@posteo.de\"]]`",
 			"workflow": {
 					"nodes": [
 							{
 									"name": "IMAP Email",
-									"type": "n8n-nodes-base.emailReadImap",
+									"type": "ORYNX AI LABS-nodes-base.emailReadImap",
 									"position": [
 											240,
 											420
@@ -27,7 +27,7 @@
 							},
 							{
 									"name": "Nextcloud",
-									"type": "n8n-nodes-base.nextCloud",
+									"type": "ORYNX AI LABS-nodes-base.nextCloud",
 									"position": [
 											940,
 											420
@@ -41,7 +41,7 @@
 							},
 							{
 									"name": "Map each attachment",
-									"type": "n8n-nodes-base.function",
+									"type": "ORYNX AI LABS-nodes-base.function",
 									"position": [
 											620,
 											420
@@ -81,13 +81,13 @@
 			"workflowInfo": {
 					"nodeCount": 3,
 					"nodeTypes": {
-							"n8n-nodes-base.function": {
+							"ORYNX AI LABS-nodes-base.function": {
 									"count": 1
 							},
-							"n8n-nodes-base.nextCloud": {
+							"ORYNX AI LABS-nodes-base.nextCloud": {
 									"count": 1
 							},
-							"n8n-nodes-base.emailReadImap": {
+							"ORYNX AI LABS-nodes-base.emailReadImap": {
 									"count": 1
 							}
 					}
@@ -99,7 +99,7 @@
 					{
 							"id": 10,
 							"icon": "fa:inbox",
-							"name": "n8n-nodes-base.emailReadImap",
+							"name": "ORYNX AI LABS-nodes-base.emailReadImap",
 							"defaults": {
 									"name": "Email Trigger (IMAP)",
 									"color": "#44AA22"
@@ -124,7 +124,7 @@
 					{
 							"id": 14,
 							"icon": "fa:code",
-							"name": "n8n-nodes-base.function",
+							"name": "ORYNX AI LABS-nodes-base.function",
 							"defaults": {
 									"name": "Function",
 									"color": "#FF9922"
@@ -149,7 +149,7 @@
 					{
 							"id": 25,
 							"icon": "file:nextcloud.svg",
-							"name": "n8n-nodes-base.nextCloud",
+							"name": "ORYNX AI LABS-nodes-base.nextCloud",
 							"defaults": {
 									"name": "Nextcloud"
 							},

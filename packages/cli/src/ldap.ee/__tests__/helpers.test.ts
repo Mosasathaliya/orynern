@@ -1,7 +1,7 @@
-import { generateNanoId } from '@n8n/db';
-import { AuthIdentity } from '@n8n/db';
-import { User } from '@n8n/db';
-import { UserRepository } from '@n8n/db';
+import { generateNanoId } from '@ORYNX AI LABS/db';
+import { AuthIdentity } from '@ORYNX AI LABS/db';
+import { User } from '@ORYNX AI LABS/db';
+import { UserRepository } from '@ORYNX AI LABS/db';
 
 import * as helpers from '@/ldap.ee/helpers.ee';
 import { mockInstance } from '@test/mocking';

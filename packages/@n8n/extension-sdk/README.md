@@ -1,1 +1,1 @@
-# @n8n/plugin-sdk
+# @ORYNX AI LABS/plugin-sdk

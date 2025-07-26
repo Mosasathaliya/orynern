@@ -1,17 +1,17 @@
 {
-	"node": "n8n-nodes-base.asanaTrigger",
+	"node": "ORYNX AI LABS-nodes-base.asanaTrigger",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Productivity"],
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/credentials/asana/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/credentials/asana/"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/trigger-nodes/n8n-nodes-base.asanatrigger/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/trigger-nodes/ORYNX AI LABS-nodes-base.asanatrigger/"
 			}
 		]
 	}

@@ -27,7 +27,7 @@ import {
 	type NodeParameterValueType,
 	type ResourceMapperField,
 	type Themed,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 /*
 	Constants and utility functions mainly used to get information about
@@ -36,7 +36,7 @@ import {
 
 const CRED_KEYWORDS_TO_FILTER = ['API', 'OAuth1', 'OAuth2'];
 const NODE_KEYWORDS_TO_FILTER = ['Trigger'];
-const COMMUNITY_PACKAGE_NAME_REGEX = /^(?!@n8n\/)(@\w+\/)?n8n-nodes-(?!base\b)\b\w+/g;
+const COMMUNITY_PACKAGE_NAME_REGEX = /^(?!@ORYNX AI LABS\/)(@\w+\/)?ORYNX AI LABS-nodes-(?!base\b)\b\w+/g;
 const RESOURCE_MAPPER_FIELD_NAME_REGEX = /value\[\"(.+)\"\]/;
 
 export function getAppNameFromCredType(name: string) {
@@ -74,7 +74,7 @@ export function filterTemplateNodes(nodes: ITemplatesNode[]) {
 
 export function isCommunityPackageName(packageName: string): boolean {
 	COMMUNITY_PACKAGE_NAME_REGEX.lastIndex = 0;
-	// Community packages names start with <@username/>n8n-nodes- not followed by word 'base'
+	// Community packages names start with <@username/>ORYNX AI LABS-nodes- not followed by word 'base'
 	const nameMatch = COMMUNITY_PACKAGE_NAME_REGEX.exec(packageName);
 
 	return !!nameMatch;

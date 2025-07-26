@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import NodeIcon from '@/components/NodeIcon.vue';
 import { useI18n } from '@/composables/useI18n';
-import type { INodeTypeDescription } from 'n8n-workflow';
+import type { INodeTypeDescription } from 'ORYNX AI LABS-workflow';
 import { computed, nextTick, ref } from 'vue';
 
 type Props = {
@@ -49,26 +49,26 @@ function onRename() {
 		<span :class="$style.iconWrapper">
 			<NodeIcon :node-type="nodeType" :size="18" />
 		</span>
-		<n8n-popover placement="right" width="200" :visible="editName" :disabled="!editable">
+		<ORYNX AI LABS-popover placement="right" width="200" :visible="editName" :disabled="!editable">
 			<div
 				:class="$style.editContainer"
 				@keydown.enter="onRename"
 				@keydown.stop
 				@keydown.esc="editName = false"
 			>
-				<n8n-text :bold="true" color="text-base" tag="div">{{
+				<ORYNX AI LABS-text :bold="true" color="text-base" tag="div">{{
 					i18n.baseText('ndv.title.renameNode')
-				}}</n8n-text>
-				<n8n-input ref="input" v-model="newName" size="small" data-test-id="node-rename-input" />
+				}}</ORYNX AI LABS-text>
+				<ORYNX AI LABS-input ref="input" v-model="newName" size="small" data-test-id="node-rename-input" />
 				<div :class="$style.editButtons">
-					<n8n-button
+					<ORYNX AI LABS-button
 						type="secondary"
 						size="small"
 						:label="i18n.baseText('ndv.title.cancel')"
 						@click="editName = false"
 						@keydown.enter.stop
 					/>
-					<n8n-button
+					<ORYNX AI LABS-button
 						type="primary"
 						size="small"
 						:label="i18n.baseText('ndv.title.rename')"
@@ -84,7 +84,7 @@ function onRename() {
 					</div>
 				</div>
 			</template>
-		</n8n-popover>
+		</ORYNX AI LABS-popover>
 	</span>
 </template>
 

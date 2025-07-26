@@ -66,7 +66,7 @@ exports[`AskAssistantChat > does not render retry button if no error is present 
         class="back"
         data-test-id="close-chat-button"
       >
-        <n8n-icon-stub
+        <ORYNX AI LABS-icon-stub
           color="text-base"
           icon="arrow-right"
         />
@@ -174,7 +174,7 @@ exports[`AskAssistantChat > does not render retry button if no error is present 
         rows="1"
         wrap="hard"
       />
-      <n8n-icon-button-stub
+      <ORYNX AI LABS-icon-button-stub
         class="sendButton"
         data-test-id="send-message-button"
         disabled="true"
@@ -254,7 +254,7 @@ exports[`AskAssistantChat > renders chat with messages correctly 1`] = `
         class="back"
         data-test-id="close-chat-button"
       >
-        <n8n-icon-stub
+        <ORYNX AI LABS-icon-stub
           color="text-base"
           icon="arrow-right"
         />
@@ -600,7 +600,7 @@ exports[`AskAssistantChat > renders chat with messages correctly 1`] = `
                 <div
                   class="actions"
                 >
-                  <n8n-button-stub
+                  <ORYNX AI LABS-button-stub
                     data-test-id="replace-code-button"
                     disabled="false"
                     icon="refresh"
@@ -624,7 +624,7 @@ exports[`AskAssistantChat > renders chat with messages correctly 1`] = `
                 class="roleName"
               >
                 
-                <n8n-avatar-stub
+                <ORYNX AI LABS-avatar-stub
                   first-name="Kobi"
                   last-name="Dog"
                   size="xsmall"
@@ -896,7 +896,7 @@ Testing more code
                 <div
                   class="actions"
                 >
-                  <n8n-button-stub
+                  <ORYNX AI LABS-button-stub
                     data-test-id="replace-code-button"
                     disabled="false"
                     icon="refresh"
@@ -920,7 +920,7 @@ Testing more code
               <div
                 data-test-id="quick-replies"
               >
-                <n8n-button-stub
+                <ORYNX AI LABS-button-stub
                   size="mini"
                   type="secondary"
                 />
@@ -928,7 +928,7 @@ Testing more code
               <div
                 data-test-id="quick-replies"
               >
-                <n8n-button-stub
+                <ORYNX AI LABS-button-stub
                   size="mini"
                   type="secondary"
                 />
@@ -953,7 +953,7 @@ Testing more code
         rows="1"
         wrap="hard"
       />
-      <n8n-icon-button-stub
+      <ORYNX AI LABS-icon-button-stub
         class="sendButton"
         data-test-id="send-message-button"
         disabled="true"
@@ -1033,7 +1033,7 @@ exports[`AskAssistantChat > renders default placeholder chat correctly 1`] = `
         class="back"
         data-test-id="close-chat-button"
       >
-        <n8n-icon-stub
+        <ORYNX AI LABS-icon-stub
           color="text-base"
           icon="arrow-right"
         />
@@ -1056,7 +1056,7 @@ exports[`AskAssistantChat > renders default placeholder chat correctly 1`] = `
           class="info"
         >
           <p>
-            I can answer most questions about building workflows in n8n.
+            I can answer most questions about building workflows in ORYNX AI LABS.
           </p>
           <p>
             For specific tasks, you’ll see the 
@@ -1134,7 +1134,7 @@ exports[`AskAssistantChat > renders default placeholder chat correctly 1`] = `
         rows="1"
         wrap="hard"
       />
-      <n8n-icon-button-stub
+      <ORYNX AI LABS-icon-button-stub
         class="sendButton"
         data-test-id="send-message-button"
         disabled="true"
@@ -1214,7 +1214,7 @@ exports[`AskAssistantChat > renders end of session chat correctly 1`] = `
         class="back"
         data-test-id="close-chat-button"
       >
-        <n8n-icon-stub
+        <ORYNX AI LABS-icon-stub
           color="text-base"
           icon="arrow-right"
         />
@@ -1374,7 +1374,7 @@ exports[`AskAssistantChat > renders end of session chat correctly 1`] = `
                   </div>
                 </button>
                 <span>
-                  button in n8n
+                  button in ORYNX AI LABS
                 </span>
               </div>
               
@@ -1399,7 +1399,7 @@ exports[`AskAssistantChat > renders end of session chat correctly 1`] = `
         rows="1"
         wrap="hard"
       />
-      <n8n-icon-button-stub
+      <ORYNX AI LABS-icon-button-stub
         class="sendButton"
         data-test-id="send-message-button"
         disabled="true"
@@ -1479,7 +1479,7 @@ exports[`AskAssistantChat > renders error message correctly with retry button 1`
         class="back"
         data-test-id="close-chat-button"
       >
-        <n8n-icon-stub
+        <ORYNX AI LABS-icon-stub
           color="text-base"
           icon="arrow-right"
         />
@@ -1554,14 +1554,14 @@ exports[`AskAssistantChat > renders error message correctly with retry button 1`
                 <p
                   class="errorText"
                 >
-                  <n8n-icon-stub
+                  <ORYNX AI LABS-icon-stub
                     class="errorIcon"
                     icon="exclamation-triangle"
                     size="small"
                   />
                    This is an error message.
                 </p>
-                <n8n-button-stub
+                <ORYNX AI LABS-button-stub
                   class="retryButton"
                   data-test-id="error-retry-button"
                   size="mini"
@@ -1589,7 +1589,7 @@ exports[`AskAssistantChat > renders error message correctly with retry button 1`
         rows="1"
         wrap="hard"
       />
-      <n8n-icon-button-stub
+      <ORYNX AI LABS-icon-button-stub
         class="sendButton"
         data-test-id="send-message-button"
         disabled="true"
@@ -1669,7 +1669,7 @@ exports[`AskAssistantChat > renders message with code snippet 1`] = `
         class="back"
         data-test-id="close-chat-button"
       >
-        <n8n-icon-stub
+        <ORYNX AI LABS-icon-stub
           color="text-base"
           icon="arrow-right"
         />
@@ -1847,7 +1847,7 @@ catch(e) {
         rows="1"
         wrap="hard"
       />
-      <n8n-icon-button-stub
+      <ORYNX AI LABS-icon-button-stub
         class="sendButton"
         data-test-id="send-message-button"
         disabled="true"
@@ -1927,7 +1927,7 @@ exports[`AskAssistantChat > renders streaming chat correctly 1`] = `
         class="back"
         data-test-id="close-chat-button"
       >
-        <n8n-icon-stub
+        <ORYNX AI LABS-icon-stub
           color="text-base"
           icon="arrow-right"
         />
@@ -2038,7 +2038,7 @@ exports[`AskAssistantChat > renders streaming chat correctly 1`] = `
         rows="1"
         wrap="hard"
       />
-      <n8n-icon-button-stub
+      <ORYNX AI LABS-icon-button-stub
         class="sendButton"
         data-test-id="send-message-button"
         disabled="true"

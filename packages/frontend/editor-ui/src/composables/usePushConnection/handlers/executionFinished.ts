@@ -1,4 +1,4 @@
-import type { ExecutionFinished } from '@n8n/api-types/push/execution';
+import type { ExecutionFinished } from '@ORYNX AI LABS/api-types/push/execution';
 import { useUIStore } from '@/stores/ui.store';
 import type { IExecutionResponse } from '@/Interface';
 import { WORKFLOW_SETTINGS_MODAL_KEY } from '@/constants';
@@ -18,8 +18,8 @@ import { parse } from 'flatted';
 import { useToast } from '@/composables/useToast';
 import type { useRouter } from 'vue-router';
 import { useI18n } from '@/composables/useI18n';
-import { TelemetryHelpers } from 'n8n-workflow';
-import type { IWorkflowBase, ExpressionError, IDataObject, IRunExecutionData } from 'n8n-workflow';
+import { TelemetryHelpers } from 'ORYNX AI LABS-workflow';
+import type { IWorkflowBase, ExpressionError, IDataObject, IRunExecutionData } from 'ORYNX AI LABS-workflow';
 import { codeNodeEditorEventBus, globalLinkActionsEventBus } from '@/event-bus';
 import { getTriggerNodeServiceName } from '@/utils/nodeTypesUtils';
 import { useExternalHooks } from '@/composables/useExternalHooks';

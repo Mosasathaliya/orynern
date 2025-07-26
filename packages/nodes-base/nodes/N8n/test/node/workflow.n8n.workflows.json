@@ -5,7 +5,7 @@
       "parameters": {},
       "id": "798b312a-c922-4f11-8b96-496802bd327b",
       "name": "When clicking \"Execute Workflow\"",
-      "type": "n8n-nodes-base.manualTrigger",
+      "type": "ORYNX AI LABS-nodes-base.manualTrigger",
       "typeVersion": 1,
       "position": [
         640,
@@ -15,27 +15,27 @@
     {
       "parameters": {
         "filters": {
-          "tags": "n8n-test"
+          "tags": "ORYNX AI LABS-test"
         }
       },
       "id": "90a66b97-baf9-4388-aee6-ce46dfce2749",
-      "name": "n8n",
-      "type": "n8n-nodes-base.n8n",
+      "name": "ORYNX AI LABS",
+      "type": "ORYNX AI LABS-nodes-base.ORYNX AI LABS",
       "typeVersion": 1,
       "position": [
         900,
         360
       ],
       "credentials": {
-        "n8nApi": {
+        "ORYNX AI LABSApi": {
           "id": "7",
-          "name": "n8n account"
+          "name": "ORYNX AI LABS account"
         }
       }
     }
   ],
   "pinData": {
-    "n8n": [
+    "ORYNX AI LABS": [
       {
         "json": {
           "createdAt": "2023-02-07T10:30:32.416Z",
@@ -48,7 +48,7 @@
               "parameters": {},
               "id": "9f880c6f-b5e0-4453-b1d7-550beb1febe8",
               "name": "When clicking \"Execute Workflow\"",
-              "type": "n8n-nodes-base.manualTrigger",
+              "type": "ORYNX AI LABS-nodes-base.manualTrigger",
               "typeVersion": 1,
               "position": [
                 700,
@@ -61,7 +61,7 @@
               },
               "id": "263d9c7f-32d4-4112-b271-73d09b73809a",
               "name": "Code",
-              "type": "n8n-nodes-base.code",
+              "type": "ORYNX AI LABS-nodes-base.code",
               "typeVersion": 1,
               "position": [
                 900,
@@ -74,7 +74,7 @@
               },
               "id": "3defcf5a-ec5e-4d23-a1f6-a99b7362a241",
               "name": "Code1",
-              "type": "n8n-nodes-base.code",
+              "type": "ORYNX AI LABS-nodes-base.code",
               "typeVersion": 1,
               "position": [
                 900,
@@ -96,7 +96,7 @@
               },
               "id": "7120cd6f-29f3-4f5b-aa25-babebd6335d3",
               "name": "Merge",
-              "type": "n8n-nodes-base.merge",
+              "type": "ORYNX AI LABS-nodes-base.merge",
               "typeVersion": 2,
               "position": [
                 1320,
@@ -119,7 +119,7 @@
               },
               "id": "1d6973e5-0716-4d47-85ef-298d3f86bb9d",
               "name": "Merge1",
-              "type": "n8n-nodes-base.merge",
+              "type": "ORYNX AI LABS-nodes-base.merge",
               "typeVersion": 2,
               "position": [
                 1320,
@@ -142,7 +142,7 @@
               },
               "id": "dd75b8c0-21bf-460f-9920-644a467ed356",
               "name": "Merge2",
-              "type": "n8n-nodes-base.merge",
+              "type": "ORYNX AI LABS-nodes-base.merge",
               "typeVersion": 2,
               "position": [
                 1320,
@@ -165,7 +165,7 @@
               },
               "id": "3545877d-6e4f-437e-b91f-4c792d714e73",
               "name": "Merge3",
-              "type": "n8n-nodes-base.merge",
+              "type": "ORYNX AI LABS-nodes-base.merge",
               "typeVersion": 2,
               "position": [
                 1320,
@@ -188,7 +188,7 @@
               },
               "id": "4b6ac099-6e6f-4e91-bcfe-74d7524fad54",
               "name": "Merge4",
-              "type": "n8n-nodes-base.merge",
+              "type": "ORYNX AI LABS-nodes-base.merge",
               "typeVersion": 2,
               "position": [
                 1320,
@@ -211,7 +211,7 @@
               },
               "id": "fb4fef36-26ea-4fc0-b6e9-a4b2781c94fa",
               "name": "Merge5",
-              "type": "n8n-nodes-base.merge",
+              "type": "ORYNX AI LABS-nodes-base.merge",
               "typeVersion": 2,
               "position": [
                 1320,
@@ -234,7 +234,7 @@
               },
               "id": "0b4fbaaa-cf0b-4da5-b35f-da3f49409965",
               "name": "Merge6",
-              "type": "n8n-nodes-base.merge",
+              "type": "ORYNX AI LABS-nodes-base.merge",
               "typeVersion": 2,
               "position": [
                 1320,
@@ -262,7 +262,7 @@
               },
               "id": "25489a7a-74c1-48d5-a03d-1bbd2aba2abe",
               "name": "Merge7",
-              "type": "n8n-nodes-base.merge",
+              "type": "ORYNX AI LABS-nodes-base.merge",
               "typeVersion": 2,
               "position": [
                 1320,
@@ -560,7 +560,7 @@
               "createdAt": "2023-02-10T11:27:50.689Z",
               "updatedAt": "2023-02-10T11:27:50.689Z",
               "id": "2",
-              "name": "n8n-test"
+              "name": "ORYNX AI LABS-test"
             }
           ]
         }
@@ -577,7 +577,7 @@
               "parameters": {},
               "id": "e5fd1ef8-5528-4626-a523-7668969b2123",
               "name": "When clicking \"Execute Workflow\"",
-              "type": "n8n-nodes-base.manualTrigger",
+              "type": "ORYNX AI LABS-nodes-base.manualTrigger",
               "typeVersion": 1,
               "position": [
                 880,
@@ -590,7 +590,7 @@
               },
               "id": "9c40a026-fa38-4c91-a4a1-5332f762c3dd",
               "name": "RSS Read",
-              "type": "n8n-nodes-base.rssFeedRead",
+              "type": "ORYNX AI LABS-nodes-base.rssFeedRead",
               "typeVersion": 1,
               "position": [
                 1080,
@@ -663,7 +663,7 @@
               "createdAt": "2023-02-10T11:27:50.689Z",
               "updatedAt": "2023-02-10T11:27:50.689Z",
               "id": "2",
-              "name": "n8n-test"
+              "name": "ORYNX AI LABS-test"
             }
           ]
         }
@@ -675,7 +675,7 @@
       "main": [
         [
           {
-            "node": "n8n",
+            "node": "ORYNX AI LABS",
             "type": "main",
             "index": 0
           }

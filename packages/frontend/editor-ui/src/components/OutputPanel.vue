@@ -5,7 +5,7 @@ import {
 	type IRunData,
 	type IRunExecutionData,
 	type Workflow,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import RunData from './RunData.vue';
 import RunInfo from './RunInfo.vue';
 import { storeToRefs } from 'pinia';
@@ -19,7 +19,7 @@ import { usePinnedData } from '@/composables/usePinnedData';
 import { useTelemetry } from '@/composables/useTelemetry';
 import { useI18n } from '@/composables/useI18n';
 import { waitingNodeTooltip } from '@/utils/executionUtils';
-import { N8nRadioButtons, N8nText } from '@n8n/design-system';
+import { N8nRadioButtons, N8nText } from '@ORYNX AI LABS/design-system';
 import { useSettingsStore } from '@/stores/settings.store';
 import { useNodeDirtiness } from '@/composables/useNodeDirtiness';
 import { CanvasNodeDirtiness } from '@/types';
@@ -403,7 +403,7 @@ const activatePane = () => {
 
 		<template #node-waiting>
 			<N8nText :bold="true" color="text-dark" size="large">Waiting for input</N8nText>
-			<N8nText v-n8n-html="waitingNodeTooltip(node)"></N8nText>
+			<N8nText v-ORYNX AI LABS-html="waitingNodeTooltip(node)"></N8nText>
 		</template>
 
 		<template #no-output-data>

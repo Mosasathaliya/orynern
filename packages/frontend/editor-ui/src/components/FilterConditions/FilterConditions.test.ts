@@ -1,7 +1,7 @@
 import { createComponentRenderer } from '@/__tests__/render';
 import { cleanupAppModals, createAppModals, SETTINGS_STORE_DEFAULT_STATE } from '@/__tests__/utils';
 import FilterConditions from '@/components/FilterConditions/FilterConditions.vue';
-import { STORES } from '@n8n/stores';
+import { STORES } from '@ORYNX AI LABS/stores';
 import { useNDVStore } from '@/stores/ndv.store';
 import { createTestingPinia } from '@pinia/testing';
 import userEvent from '@testing-library/user-event';
@@ -21,7 +21,7 @@ const DEFAULT_SETUP = {
 			parameters: {},
 			id: 'f63efb2d-3cc5-4500-89f9-b39aab19baf5',
 			name: 'If',
-			type: 'n8n-nodes-base.if',
+			type: 'ORYNX AI LABS-nodes-base.if',
 			typeVersion: 2,
 			position: [1120, 380],
 			credentials: {},

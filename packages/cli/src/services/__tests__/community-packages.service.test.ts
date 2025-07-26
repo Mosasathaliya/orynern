@@ -1,16 +1,16 @@
-import type { GlobalConfig } from '@n8n/config';
-import { LICENSE_FEATURES } from '@n8n/constants';
-import { InstalledNodes } from '@n8n/db';
-import { InstalledPackages } from '@n8n/db';
-import { InstalledNodesRepository } from '@n8n/db';
-import { InstalledPackagesRepository } from '@n8n/db';
+import type { GlobalConfig } from '@ORYNX AI LABS/config';
+import { LICENSE_FEATURES } from '@ORYNX AI LABS/constants';
+import { InstalledNodes } from '@ORYNX AI LABS/db';
+import { InstalledPackages } from '@ORYNX AI LABS/db';
+import { InstalledNodesRepository } from '@ORYNX AI LABS/db';
+import { InstalledPackagesRepository } from '@ORYNX AI LABS/db';
 import axios from 'axios';
 import { exec } from 'child_process';
 import { mkdir as fsMkdir, readFile, writeFile } from 'fs/promises';
 import { mocked } from 'jest-mock';
 import { mock } from 'jest-mock-extended';
-import type { Logger, InstanceSettings, PackageDirectoryLoader } from 'n8n-core';
-import type { PublicInstalledPackage } from 'n8n-workflow';
+import type { Logger, InstanceSettings, PackageDirectoryLoader } from 'ORYNX AI LABS-core';
+import type { PublicInstalledPackage } from 'ORYNX AI LABS-workflow';
 
 import {
 	NODE_PACKAGE_PREFIX,
@@ -74,7 +74,7 @@ describe('CommunityPackagesService', () => {
 	});
 
 	const instanceSettings = mock<InstanceSettings>({
-		nodesDownloadDir: '/tmp/n8n-jest-global-downloads',
+		nodesDownloadDir: '/tmp/ORYNX AI LABS-jest-global-downloads',
 	});
 
 	const logger = mock<Logger>();
@@ -124,7 +124,7 @@ describe('CommunityPackagesService', () => {
 		});
 
 		test('should parse valid package name, scope and version', () => {
-			const scope = '@n8n';
+			const scope = '@ORYNX AI LABS';
 			const name = mockPackageName();
 			const version = '0.1.1';
 			const fullPackageName = `${scope}/${name}@${version}`;
@@ -373,7 +373,7 @@ describe('CommunityPackagesService', () => {
 	};
 
 	describe('updatePackage', () => {
-		const PACKAGE_NAME = 'n8n-nodes-test';
+		const PACKAGE_NAME = 'ORYNX AI LABS-nodes-test';
 		const installedPackageForUpdateTest = mock<InstalledPackages>({
 			packageName: PACKAGE_NAME,
 		});

@@ -1,6 +1,6 @@
-import { GlobalConfig } from '@n8n/config';
-import { Service } from '@n8n/di';
-import { Logger } from 'n8n-core';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
+import { Service } from '@ORYNX AI LABS/di';
+import { Logger } from 'ORYNX AI LABS-core';
 
 import config from '@/config';
 
@@ -48,15 +48,15 @@ export class DeprecationService {
 		},
 		{
 			envVar: 'N8N_SKIP_WEBHOOK_DEREGISTRATION_SHUTDOWN',
-			message: `n8n no longer deregisters webhooks at startup and shutdown. ${SAFE_TO_REMOVE}`,
+			message: `ORYNX AI LABS no longer deregisters webhooks at startup and shutdown. ${SAFE_TO_REMOVE}`,
 		},
 		{
 			envVar: 'N8N_RUNNERS_ENABLED',
 			message:
-				'Running n8n without task runners is deprecated. Task runners will be turned on by default in a future version. Please set `N8N_RUNNERS_ENABLED=true` to enable task runners now and avoid potential issues in the future. Learn more: https://docs.n8n.io/hosting/configuration/task-runners/',
+				'Running ORYNX AI LABS without task runners is deprecated. Task runners will be turned on by default in a future version. Please set `N8N_RUNNERS_ENABLED=true` to enable task runners now and avoid potential issues in the future. Learn more: https://docs.ORYNX AI LABS.io/hosting/configuration/task-runners/',
 			checkValue: (value?: string) => value?.toLowerCase() !== 'true' && value !== '1',
 			warnIfMissing: true,
-			disableIf: () => this.globalConfig.nodes.exclude.includes('n8n-nodes-base.code'),
+			disableIf: () => this.globalConfig.nodes.exclude.includes('ORYNX AI LABS-nodes-base.code'),
 		},
 		{
 			envVar: 'OFFLOAD_MANUAL_EXECUTIONS_TO_WORKERS',
@@ -78,11 +78,11 @@ export class DeprecationService {
 		},
 		{
 			envVar: 'N8N_EXPRESSION_EVALUATOR',
-			message: `n8n has replaced \`tmpl\` with \`tournament\` as expression evaluator. ${SAFE_TO_REMOVE}`,
+			message: `ORYNX AI LABS has replaced \`tmpl\` with \`tournament\` as expression evaluator. ${SAFE_TO_REMOVE}`,
 		},
 		{
 			envVar: 'N8N_EXPRESSION_REPORT_DIFFERENCE',
-			message: `n8n has replaced \`tmpl\` with \`tournament\` as expression evaluator. ${SAFE_TO_REMOVE}`,
+			message: `ORYNX AI LABS has replaced \`tmpl\` with \`tournament\` as expression evaluator. ${SAFE_TO_REMOVE}`,
 		},
 		{
 			envVar: 'EXECUTIONS_PROCESS',
@@ -92,7 +92,7 @@ export class DeprecationService {
 		{
 			envVar: 'EXECUTIONS_PROCESS',
 			message:
-				'n8n does not support `own` mode since May 2023. Please remove this environment variable to allow n8n to start. If you need the isolation and performance gains, please consider queue mode: https://docs.n8n.io/hosting/scaling/queue-mode/',
+				'ORYNX AI LABS does not support `own` mode since May 2023. Please remove this environment variable to allow ORYNX AI LABS to start. If you need the isolation and performance gains, please consider queue mode: https://docs.ORYNX AI LABS.io/hosting/scaling/queue-mode/',
 			checkValue: (value: string) => value === 'own',
 		},
 	];

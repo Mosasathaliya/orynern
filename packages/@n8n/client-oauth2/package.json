@@ -1,5 +1,5 @@
 {
-  "name": "@n8n/client-oauth2",
+  "name": "@ORYNX AI LABS/client-oauth2",
   "version": "0.24.0",
   "scripts": {
     "clean": "rimraf dist .turbo",
@@ -24,6 +24,6 @@
     "axios": "catalog:"
   },
   "devDependencies": {
-    "@n8n/typescript-config": "workspace:*"
+    "@ORYNX AI LABS/typescript-config": "workspace:*"
   }
 }

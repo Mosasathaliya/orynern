@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import type { TextSize } from '@n8n/design-system/types/text';
+import type { TextSize } from '@ORYNX AI LABS/design-system/types/text';
 
 import N8nText from '../N8nText';
 
@@ -30,7 +30,7 @@ withDefaults(defineProps<BadgeProps>(), {
 </script>
 
 <template>
-	<span :class="['n8n-badge', { [$style[theme]]: true, [$style.border]: showBorder }]">
+	<span :class="['ORYNX AI LABS-badge', { [$style[theme]]: true, [$style.border]: showBorder }]">
 		<N8nText :size="size" :bold="bold" :compact="true">
 			<slot></slot>
 		</N8nText>

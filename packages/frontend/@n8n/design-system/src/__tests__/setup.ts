@@ -2,7 +2,7 @@ import '@testing-library/jest-dom';
 import { configure } from '@testing-library/vue';
 import { config } from '@vue/test-utils';
 
-import { N8nPlugin } from '@n8n/design-system/plugin';
+import { N8nPlugin } from '@ORYNX AI LABS/design-system/plugin';
 
 configure({ testIdAttribute: 'data-test-id' });
 

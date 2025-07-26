@@ -1,7 +1,7 @@
-import { StatisticsNames, type WorkflowStatistics } from '@n8n/db';
-import { WorkflowStatisticsRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
-import type { Workflow } from 'n8n-workflow';
+import { StatisticsNames, type WorkflowStatistics } from '@ORYNX AI LABS/db';
+import { WorkflowStatisticsRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
+import type { Workflow } from 'ORYNX AI LABS-workflow';
 
 export async function createWorkflowStatisticsItem(
 	workflowId: Workflow['id'],

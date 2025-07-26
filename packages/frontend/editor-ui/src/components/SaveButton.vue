@@ -44,7 +44,7 @@ const shortcutTooltipLabel = computed(() => {
 				:shortcut="{ keys: ['s'], metaKey: true }"
 				placement="bottom"
 			>
-				<n8n-button
+				<ORYNX AI LABS-button
 					:label="saveButtonLabel"
 					:loading="isSaving"
 					:disabled="disabled"
@@ -52,7 +52,7 @@ const shortcutTooltipLabel = computed(() => {
 					:type="type"
 				/>
 			</KeyboardShortcutTooltip>
-			<n8n-button
+			<ORYNX AI LABS-button
 				v-else
 				:label="saveButtonLabel"
 				:loading="isSaving"

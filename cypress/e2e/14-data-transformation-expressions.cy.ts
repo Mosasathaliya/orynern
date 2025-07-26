@@ -24,14 +24,14 @@ describe('Data transformation expressions', () => {
 		ndv.getters.outputDataContainer().contains(output);
 	});
 
-	it('$json + n8n string methods', () => {
+	it('$json + ORYNX AI LABS string methods', () => {
 		wf.actions.addInitialNodeToCanvas('Schedule Trigger', { keepNdvOpen: true });
-		ndv.actions.setPinnedData([{ myStr: 'hello@n8n.io is an email' }]);
+		ndv.actions.setPinnedData([{ myStr: 'hello@ORYNX AI LABS.io is an email' }]);
 		ndv.actions.close();
 		addEditFields();
 
 		const input = '{{$json.myStr.extractEmail() + " " + $json.myStr.isEmpty()';
-		const output = 'hello@n8n.io false';
+		const output = 'hello@ORYNX AI LABS.io false';
 
 		ndv.getters.inlineExpressionEditorInput().clear().type(input);
 		ndv.getters.inlineExpressionEditorOutput().should('have.text', output);
@@ -56,14 +56,14 @@ describe('Data transformation expressions', () => {
 		ndv.getters.outputDataContainer().contains(output);
 	});
 
-	it('$json + n8n numeric methods', () => {
+	it('$json + ORYNX AI LABS numeric methods', () => {
 		wf.actions.addInitialNodeToCanvas('Schedule Trigger', { keepNdvOpen: true });
-		ndv.actions.setPinnedData([{ myStr: 'hello@n8n.io is an email' }]);
+		ndv.actions.setPinnedData([{ myStr: 'hello@ORYNX AI LABS.io is an email' }]);
 		ndv.actions.close();
 		addEditFields();
 
 		const input = '{{$json.myStr.extractEmail() + " " + $json.myStr.isEmpty()';
-		const output = 'hello@n8n.io false';
+		const output = 'hello@ORYNX AI LABS.io false';
 
 		ndv.getters.inlineExpressionEditorInput().clear().type(input);
 		ndv.getters.inlineExpressionEditorOutput().should('have.text', output);
@@ -87,7 +87,7 @@ describe('Data transformation expressions', () => {
 		ndv.getters.outputDataContainer().find('[class*=value_]').should('contain', output);
 	});
 
-	it('$json + n8n array methods', () => {
+	it('$json + ORYNX AI LABS array methods', () => {
 		wf.actions.addInitialNodeToCanvas('Schedule Trigger', { keepNdvOpen: true });
 		ndv.actions.setPinnedData([{ myArr: [1, 2, 3] }]);
 		ndv.actions.close();

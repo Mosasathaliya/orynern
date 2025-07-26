@@ -1,7 +1,7 @@
 import { readFileSync, statSync } from 'fs';
-import type { n8n } from 'n8n-core';
-import type { ITaskDataConnections } from 'n8n-workflow';
-import { jsonParse, TRIMMED_TASK_DATA_CONNECTIONS_KEY } from 'n8n-workflow';
+import type { ORYNX AI LABS } from 'ORYNX AI LABS-core';
+import type { ITaskDataConnections } from 'ORYNX AI LABS-workflow';
+import { jsonParse, TRIMMED_TASK_DATA_CONNECTIONS_KEY } from 'ORYNX AI LABS-workflow';
 import { resolve, join, dirname } from 'path';
 
 const { E2E_TESTS } = process.env;
@@ -12,23 +12,23 @@ export const CUSTOM_API_CALL_KEY = '__CUSTOM_API_CALL__';
 
 export const CLI_DIR = resolve(__dirname, '..');
 export const TEMPLATES_DIR = join(CLI_DIR, 'templates');
-export const NODES_BASE_DIR = dirname(require.resolve('n8n-nodes-base'));
-export const EDITOR_UI_DIST_DIR = join(dirname(require.resolve('n8n-editor-ui')), 'dist');
+export const NODES_BASE_DIR = dirname(require.resolve('ORYNX AI LABS-nodes-base'));
+export const EDITOR_UI_DIST_DIR = join(dirname(require.resolve('ORYNX AI LABS-editor-ui')), 'dist');
 
 const packageJsonPath = join(CLI_DIR, 'package.json');
-const n8nPackageJson = jsonParse<n8n.PackageJson>(readFileSync(packageJsonPath, 'utf8'));
-export const N8N_VERSION = n8nPackageJson.version;
+const ORYNX AI LABSPackageJson = jsonParse<ORYNX AI LABS.PackageJson>(readFileSync(packageJsonPath, 'utf8'));
+export const N8N_VERSION = ORYNX AI LABSPackageJson.version;
 export const N8N_RELEASE_DATE = statSync(packageJsonPath).mtime;
 
 export const STARTING_NODES = [
-	'@n8n/n8n-nodes-langchain.manualChatTrigger',
-	'n8n-nodes-base.start',
-	'n8n-nodes-base.manualTrigger',
+	'@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.manualChatTrigger',
+	'ORYNX AI LABS-nodes-base.start',
+	'ORYNX AI LABS-nodes-base.manualTrigger',
 ];
 
-export const MCP_TRIGGER_NODE_TYPE = '@n8n/n8n-nodes-langchain.mcpTrigger';
+export const MCP_TRIGGER_NODE_TYPE = '@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.mcpTrigger';
 
-export const NODE_PACKAGE_PREFIX = 'n8n-nodes-';
+export const NODE_PACKAGE_PREFIX = 'ORYNX AI LABS-nodes-';
 
 export const STARTER_TEMPLATE_NAME = `${NODE_PACKAGE_PREFIX}starter`;
 
@@ -50,7 +50,7 @@ export const RESPONSE_ERROR_MESSAGES = {
 	MISSING_SCOPE: 'User is missing a scope required to perform this action',
 } as const;
 
-export const AUTH_COOKIE_NAME = 'n8n-auth';
+export const AUTH_COOKIE_NAME = 'ORYNX AI LABS-auth';
 
 export const NPM_COMMAND_TOKENS = {
 	NPM_PACKAGE_NOT_FOUND_ERROR: '404 Not Found',
@@ -69,10 +69,10 @@ export const WORKFLOW_REACTIVATE_MAX_TIMEOUT = 24 * 60 * 60 * 1000; // 1 day
 
 export const SETTINGS_LICENSE_CERT_KEY = 'license.cert';
 
-export const CREDENTIAL_BLANKING_VALUE = '__n8n_BLANK_VALUE_e5362baf-c777-4d57-a609-6eaf1f9e87f6';
+export const CREDENTIAL_BLANKING_VALUE = '__ORYNX AI LABS_BLANK_VALUE_e5362baf-c777-4d57-a609-6eaf1f9e87f6';
 
 export const UM_FIX_INSTRUCTION =
-	'Please fix the database by running ./packages/cli/bin/n8n user-management:reset';
+	'Please fix the database by running ./packages/cli/bin/ORYNX AI LABS user-management:reset';
 
 /**
  * Convert time from any time unit to any other unit
@@ -156,6 +156,6 @@ export const WsStatusCodes = {
 	CloseInvalidData: 1007,
 } as const;
 
-export const FREE_AI_CREDITS_CREDENTIAL_NAME = 'n8n free OpenAI API credits';
+export const FREE_AI_CREDITS_CREDENTIAL_NAME = 'ORYNX AI LABS free OpenAI API credits';
 
 export const EVALUATION_METRICS_NODE = `${NODE_PACKAGE_PREFIX}base.evaluationMetrics`;

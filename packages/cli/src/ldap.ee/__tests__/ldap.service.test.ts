@@ -1,11 +1,11 @@
-import { LDAP_FEATURE_NAME, type LdapConfig } from '@n8n/constants';
-import type { Settings } from '@n8n/db';
-import { AuthIdentityRepository, SettingsRepository } from '@n8n/db';
-import { QueryFailedError } from '@n8n/typeorm';
+import { LDAP_FEATURE_NAME, type LdapConfig } from '@ORYNX AI LABS/constants';
+import type { Settings } from '@ORYNX AI LABS/db';
+import { AuthIdentityRepository, SettingsRepository } from '@ORYNX AI LABS/db';
+import { QueryFailedError } from '@ORYNX AI LABS/typeorm';
 import { mock } from 'jest-mock-extended';
 import { Client } from 'ldapts';
-import type { Cipher } from 'n8n-core';
-import { randomString } from 'n8n-workflow';
+import type { Cipher } from 'ORYNX AI LABS-core';
+import { randomString } from 'ORYNX AI LABS-workflow';
 
 import config from '@/config';
 import type { EventService } from '@/events/event.service';
@@ -45,8 +45,8 @@ jest.mock('../helpers.ee', () => ({
 	resolveEntryBinaryAttributes: jest.fn(),
 }));
 
-jest.mock('n8n-workflow', () => ({
-	...jest.requireActual('n8n-workflow'),
+jest.mock('ORYNX AI LABS-workflow', () => ({
+	...jest.requireActual('ORYNX AI LABS-workflow'),
 	randomString: jest.fn(),
 }));
 

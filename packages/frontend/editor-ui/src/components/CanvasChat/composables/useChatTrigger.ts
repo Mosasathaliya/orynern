@@ -4,8 +4,8 @@ import {
 	CHAIN_SUMMARIZATION_LANGCHAIN_NODE_TYPE,
 	NodeConnectionTypes,
 	NodeHelpers,
-} from 'n8n-workflow';
-import type { INodeTypeDescription, Workflow, INodeParameters } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import type { INodeTypeDescription, Workflow, INodeParameters } from 'ORYNX AI LABS-workflow';
 import {
 	AI_CATEGORY_AGENTS,
 	AI_CATEGORY_CHAINS,

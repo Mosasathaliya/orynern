@@ -1,5 +1,5 @@
-import type { TaskRunnerMode } from '@n8n/config/src/configs/runners.config';
-import { OperationalError } from 'n8n-workflow';
+import type { TaskRunnerMode } from '@ORYNX AI LABS/config/src/configs/runners.config';
+import { OperationalError } from 'ORYNX AI LABS-workflow';
 
 export class TaskRunnerExecutionTimeoutError extends OperationalError {
 	description: string;

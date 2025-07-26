@@ -30,10 +30,10 @@ import { listenForModalChanges, useUIStore } from '@/stores/ui.store';
 import { useUsersStore } from '@/stores/users.store';
 import type { Project } from '@/types/projects.types';
 import { isCredentialsResource } from '@/utils/typeGuards';
-import { N8nCheckbox } from '@n8n/design-system';
+import { N8nCheckbox } from '@ORYNX AI LABS/design-system';
 import { pickBy } from 'lodash-es';
-import type { ICredentialType, ICredentialsDecrypted } from 'n8n-workflow';
-import { CREDENTIAL_EMPTY_VALUE } from 'n8n-workflow';
+import type { ICredentialType, ICredentialsDecrypted } from 'ORYNX AI LABS-workflow';
+import { CREDENTIAL_EMPTY_VALUE } from 'ORYNX AI LABS-workflow';
 import { computed, onMounted, ref, watch } from 'vue';
 import { useRoute, useRouter, type LocationQueryRaw } from 'vue-router';
 
@@ -318,7 +318,7 @@ onMounted(() => {
 				:personal-project="personalProject"
 				resource-type="credentials"
 			/>
-			<n8n-action-box
+			<ORYNX AI LABS-action-box
 				v-else
 				data-test-id="empty-resources-list"
 				emoji="👋"
@@ -346,7 +346,7 @@ onMounted(() => {
 							: i18n.baseText('credentials.empty.button.disabled.tooltip')
 					}}
 				</template>
-			</n8n-action-box>
+			</ORYNX AI LABS-action-box>
 		</template>
 	</ResourcesListLayout>
 </template>

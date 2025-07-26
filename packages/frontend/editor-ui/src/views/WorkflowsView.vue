@@ -59,11 +59,11 @@ import {
 	N8nOption,
 	N8nSelect,
 	N8nText,
-} from '@n8n/design-system';
-import type { PathItem } from '@n8n/design-system/components/N8nBreadcrumbs/Breadcrumbs.vue';
-import { createEventBus } from '@n8n/utils/event-bus';
+} from '@ORYNX AI LABS/design-system';
+import type { PathItem } from '@ORYNX AI LABS/design-system/components/N8nBreadcrumbs/Breadcrumbs.vue';
+import { createEventBus } from '@ORYNX AI LABS/utils/event-bus';
 import { debounce } from 'lodash-es';
-import { PROJECT_ROOT } from 'n8n-workflow';
+import { PROJECT_ROOT } from 'ORYNX AI LABS-workflow';
 import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue';
 import { type LocationQueryRaw, useRoute, useRouter } from 'vue-router';
 
@@ -1452,14 +1452,14 @@ const onNameSubmit = async ({
 				{{ i18n.baseText('workflows.list.easyAI') }}
 				<template #trailingContent>
 					<div :class="$style['callout-trailing-content']">
-						<n8n-button
+						<ORYNX AI LABS-button
 							data-test-id="easy-ai-button"
 							size="small"
 							type="secondary"
 							@click="openAIWorkflow('callout')"
 						>
 							{{ i18n.baseText('generic.tryNow') }}
-						</n8n-button>
+						</ORYNX AI LABS-button>
 						<N8nIcon
 							size="small"
 							icon="times"
@@ -1473,7 +1473,7 @@ const onNameSubmit = async ({
 		</template>
 		<template #breadcrumbs>
 			<div v-if="breadcrumbsLoading" :class="$style['breadcrumbs-loading']">
-				<n8n-loading :loading="breadcrumbsLoading" :rows="1" variant="p" />
+				<ORYNX AI LABS-loading :loading="breadcrumbsLoading" :rows="1" variant="p" />
 			</div>
 			<div
 				v-else-if="showFolders && currentFolder"
@@ -1706,7 +1706,7 @@ const onNameSubmit = async ({
 					:personal-project="personalProject"
 					resource-type="workflows"
 				/>
-				<n8n-action-box
+				<ORYNX AI LABS-action-box
 					v-else-if="currentFolder"
 					data-test-id="empty-folder-action-box"
 					:heading="
@@ -1725,7 +1725,7 @@ const onNameSubmit = async ({
 								? i18n.baseText('readOnlyEnv.cantAdd.workflow')
 								: i18n.baseText('generic.missing.permissions')
 						}}
-					</template></n8n-action-box
+					</template></ORYNX AI LABS-action-box
 				>
 			</div>
 		</template>

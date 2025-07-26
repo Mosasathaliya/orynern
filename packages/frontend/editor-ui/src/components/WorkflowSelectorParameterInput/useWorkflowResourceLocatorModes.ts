@@ -5,7 +5,7 @@ import type {
 	INodeParameterResourceLocator,
 	INodePropertyMode,
 	ResourceLocatorModes,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import type { Router } from 'vue-router';
 import { useWorkflowResourcesLocator } from './useWorkflowResourcesLocator';
 

@@ -1,5 +1,5 @@
 {
-  "name": "@n8n/config",
+  "name": "@ORYNX AI LABS/config",
   "version": "1.39.0",
   "scripts": {
     "clean": "rimraf dist .turbo",
@@ -21,11 +21,11 @@
     "dist/**/*"
   ],
   "dependencies": {
-    "@n8n/di": "workspace:*",
+    "@ORYNX AI LABS/di": "workspace:*",
     "reflect-metadata": "catalog:",
     "zod": "catalog:"
   },
   "devDependencies": {
-    "@n8n/typescript-config": "workspace:*"
+    "@ORYNX AI LABS/typescript-config": "workspace:*"
   }
 }

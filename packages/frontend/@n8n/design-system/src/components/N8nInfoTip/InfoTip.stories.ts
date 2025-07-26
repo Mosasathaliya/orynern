@@ -14,7 +14,7 @@ const Template: StoryFn = (args, { argTypes }) => ({
 		N8nInfoTip,
 	},
 	template:
-		'<n8n-info-tip v-bind="args">Need help doing something? <a href="/docs" target="_blank">Open docs</a></n8n-info-tip>',
+		'<ORYNX AI LABS-info-tip v-bind="args">Need help doing something? <a href="/docs" target="_blank">Open docs</a></ORYNX AI LABS-info-tip>',
 });
 
 export const Note = Template.bind({});

@@ -11,7 +11,7 @@
 				"responseMode": "responseNode",
 				"options": {}
 			},
-			"type": "n8n-nodes-base.webhook",
+			"type": "ORYNX AI LABS-nodes-base.webhook",
 			"typeVersion": 2,
 			"position": [40, 0],
 			"id": "5babc228-2b89-48cb-8337-28416e867874",
@@ -20,7 +20,7 @@
 		},
 		{
 			"parameters": { "respondWith": "allIncomingItems", "options": {} },
-			"type": "n8n-nodes-base.respondToWebhook",
+			"type": "ORYNX AI LABS-nodes-base.respondToWebhook",
 			"typeVersion": 1.1,
 			"position": [640, 0],
 			"id": "4146a3fb-403c-4cfc-9d38-8af4d16a8440",
@@ -70,7 +70,7 @@
 				},
 				"options": {}
 			},
-			"type": "n8n-nodes-base.set",
+			"type": "ORYNX AI LABS-nodes-base.set",
 			"typeVersion": 3.4,
 			"position": [360, 0],
 			"id": "0cb5e82d-f61e-4d91-8fa9-365e382a4d75",

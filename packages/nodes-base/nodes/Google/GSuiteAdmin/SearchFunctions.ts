@@ -3,7 +3,7 @@ import type {
 	IDataObject,
 	INodeListSearchResult,
 	INodeListSearchItems,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import { googleApiRequest, googleApiRequestAllItems } from './GenericFunctions';
 

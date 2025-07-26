@@ -6,9 +6,9 @@ import type {
 	Iso8601DateTimeString,
 	IUserManagementSettings,
 	IVersionNotificationSettings,
-} from '@n8n/api-types';
-import type { Scope } from '@n8n/permissions';
-import type { NodeCreatorTag } from '@n8n/design-system';
+} from '@ORYNX AI LABS/api-types';
+import type { Scope } from '@ORYNX AI LABS/permissions';
+import type { NodeCreatorTag } from '@ORYNX AI LABS/design-system';
 import type {
 	GenericValue,
 	IConnections,
@@ -44,7 +44,7 @@ import type {
 	AnnotationVote,
 	ITaskData,
 	ISourceData,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import type {
 	AI_NODE_CREATOR_VIEW,
@@ -59,9 +59,9 @@ import type {
 import type { BulkCommand, Undoable } from '@/models/history';
 
 import type { ProjectSharingData } from '@/types/projects.types';
-import type { PathItem } from '@n8n/design-system/components/N8nBreadcrumbs/Breadcrumbs.vue';
+import type { PathItem } from '@ORYNX AI LABS/design-system/components/N8nBreadcrumbs/Breadcrumbs.vue';
 
-export * from '@n8n/design-system/types';
+export * from '@ORYNX AI LABS/design-system/types';
 
 declare global {
 	interface Window {
@@ -235,7 +235,7 @@ export interface ITableData {
 	};
 }
 
-// Simple version of n8n-workflow.Workflow
+// Simple version of ORYNX AI LABS-workflow.Workflow
 export interface IWorkflowData {
 	id?: string;
 	name?: string;
@@ -1451,7 +1451,7 @@ export type CloudUpdateLinkSourceType =
 	| 'custom-data-filter'
 	| 'workflow_sharing'
 	| 'credential_sharing'
-	| 'settings-n8n-api'
+	| 'settings-ORYNX AI LABS-api'
 	| 'audit-logs'
 	| 'ldap'
 	| 'log-streaming'

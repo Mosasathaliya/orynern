@@ -1,8 +1,8 @@
-import { Container } from '@n8n/di';
-import type { EntitySubscriberInterface, UpdateEvent } from '@n8n/typeorm';
-import { EventSubscriber } from '@n8n/typeorm';
-import { ErrorReporter, Logger } from 'n8n-core';
-import { UnexpectedError } from 'n8n-workflow';
+import { Container } from '@ORYNX AI LABS/di';
+import type { EntitySubscriberInterface, UpdateEvent } from '@ORYNX AI LABS/typeorm';
+import { EventSubscriber } from '@ORYNX AI LABS/typeorm';
+import { ErrorReporter, Logger } from 'ORYNX AI LABS-core';
+import { UnexpectedError } from 'ORYNX AI LABS-workflow';
 
 import { Project, User } from '../entities';
 import { UserRepository } from '../repositories/user.repository';

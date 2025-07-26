@@ -1,17 +1,17 @@
 {
-	"node": "n8n-nodes-base.affinityTrigger",
+	"node": "ORYNX AI LABS-nodes-base.affinityTrigger",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Sales"],
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/credentials/affinity/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/credentials/affinity/"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/trigger-nodes/n8n-nodes-base.affinitytrigger/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/trigger-nodes/ORYNX AI LABS-nodes-base.affinitytrigger/"
 			}
 		]
 	}

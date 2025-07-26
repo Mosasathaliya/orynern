@@ -1,7 +1,7 @@
 import { isEqual, lt, pick } from 'lodash';
 import get from 'lodash/get';
-import { NodeOperationError } from 'n8n-workflow';
-import type { IExecuteFunctions, INode, INodeExecutionData } from 'n8n-workflow';
+import { NodeOperationError } from 'ORYNX AI LABS-workflow';
+import type { IExecuteFunctions, INode, INodeExecutionData } from 'ORYNX AI LABS-workflow';
 
 import { compareItems, flattenKeys } from '@utils/utilities';
 

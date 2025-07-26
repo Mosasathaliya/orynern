@@ -6,8 +6,8 @@ import type {
 	JsonObject,
 	IRequestOptions,
 	IHttpRequestMethods,
-} from 'n8n-workflow';
-import { NodeApiError } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { NodeApiError } from 'ORYNX AI LABS-workflow';
 
 export async function openThesaurusApiRequest(
 	this: IHookFunctions | IExecuteFunctions | ILoadOptionsFunctions,
@@ -22,7 +22,7 @@ export async function openThesaurusApiRequest(
 	try {
 		let options = {
 			headers: {
-				'User-Agent': 'https://n8n.io',
+				'User-Agent': 'https://ORYNX AI LABS.io',
 			},
 			method,
 			qs,

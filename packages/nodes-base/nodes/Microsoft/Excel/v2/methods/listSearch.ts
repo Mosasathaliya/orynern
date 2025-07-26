@@ -3,7 +3,7 @@ import type {
 	ILoadOptionsFunctions,
 	INodeListSearchItems,
 	INodeListSearchResult,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import { microsoftApiRequest } from '../transport';
 

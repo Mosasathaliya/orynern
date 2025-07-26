@@ -11,7 +11,7 @@ import {
 	START_NODE_TYPE,
 	WAIT_NODE_TYPE,
 } from '@/constants';
-import { STORES } from '@n8n/stores';
+import { STORES } from '@ORYNX AI LABS/stores';
 import type {
 	IExecutionPushResponse,
 	IExecutionResponse,
@@ -55,7 +55,7 @@ import type {
 	IWorkflowSettings,
 	INodeType,
 	ITaskStartedData,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import {
 	deepCopy,
 	NodeConnectionTypes,
@@ -63,10 +63,10 @@ import {
 	SEND_AND_WAIT_OPERATION,
 	Workflow,
 	TelemetryHelpers,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import { findLast, pick, isEqual } from 'lodash-es';
 
-import { useRootStore } from '@n8n/stores/useRootStore';
+import { useRootStore } from '@ORYNX AI LABS/stores/useRootStore';
 import * as workflowsApi from '@/api/workflows';
 import { useUIStore } from '@/stores/ui.store';
 import { dataPinningEventBus } from '@/event-bus';
@@ -82,7 +82,7 @@ import { i18n } from '@/plugins/i18n';
 import { computed, ref } from 'vue';
 import { useProjectsStore } from '@/stores/projects.store';
 import type { ProjectSharingData } from '@/types/projects.types';
-import type { PushPayload } from '@n8n/api-types';
+import type { PushPayload } from '@ORYNX AI LABS/api-types';
 import { useTelemetry } from '@/composables/useTelemetry';
 import { useWorkflowHelpers } from '@/composables/useWorkflowHelpers';
 import { useRouter } from 'vue-router';
@@ -92,7 +92,7 @@ import { useNodeHelpers } from '@/composables/useNodeHelpers';
 import { useUsersStore } from '@/stores/users.store';
 import { updateCurrentUserSettings } from '@/api/users';
 import { useExecutingNode } from '@/composables/useExecutingNode';
-import type { NodeExecuteBefore } from '@n8n/api-types/push/execution';
+import type { NodeExecuteBefore } from '@ORYNX AI LABS/api-types/push/execution';
 import { useLogsStore } from './logs.store';
 
 const defaults: Omit<IWorkflowDb, 'id'> & { settings: NonNullable<IWorkflowDb['settings']> } = {

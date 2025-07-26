@@ -1,4 +1,4 @@
-import type { FrontendSettings } from '@n8n/api-types';
+import type { FrontendSettings } from '@ORYNX AI LABS/api-types';
 import { createPinia, setActivePinia } from 'pinia';
 import { mock } from 'vitest-mock-extended';
 import { useSettingsStore } from './settings.store';
@@ -21,7 +21,7 @@ vi.mock('@/api/events', () => ({
 	sessionStarted,
 }));
 
-vi.mock('@n8n/stores/useRootStore', () => ({
+vi.mock('@ORYNX AI LABS/stores/useRootStore', () => ({
 	useRootStore: vi.fn(() => ({
 		restApiContext: {},
 		setUrlBaseWebhook: vi.fn(),

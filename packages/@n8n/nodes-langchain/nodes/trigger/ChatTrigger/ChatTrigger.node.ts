@@ -1,6 +1,6 @@
 import type { BaseChatMemory } from '@langchain/community/memory/chat_memory';
 import { pick } from 'lodash';
-import { Node, NodeConnectionTypes } from 'n8n-workflow';
+import { Node, NodeConnectionTypes } from 'ORYNX AI LABS-workflow';
 import type {
 	IDataObject,
 	IWebhookFunctions,
@@ -10,7 +10,7 @@ import type {
 	INodeExecutionData,
 	IBinaryData,
 	INodeProperties,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import { cssVariables } from './constants';
 import { validateAuth } from './GenericFunctions';
@@ -43,7 +43,7 @@ export class ChatTrigger extends Node {
 		iconColor: 'black',
 		group: ['trigger'],
 		version: [1, 1.1],
-		description: 'Runs the workflow when an n8n generated webchat is submitted',
+		description: 'Runs the workflow when an ORYNX AI LABS generated webchat is submitted',
 		defaults: {
 			name: 'When chat message received',
 		},
@@ -52,7 +52,7 @@ export class ChatTrigger extends Node {
 			resources: {
 				primaryDocumentation: [
 					{
-						url: 'https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-langchain.chattrigger/',
+						url: 'https://docs.ORYNX AI LABS.io/integrations/builtin/core-nodes/ORYNX AI LABS-nodes-langchain.chattrigger/',
 					},
 				],
 			},
@@ -78,7 +78,7 @@ export class ChatTrigger extends Node {
 		outputs: [NodeConnectionTypes.Main],
 		credentials: [
 			{
-				// eslint-disable-next-line n8n-nodes-base/node-class-description-credentials-name-unsuffixed
+				// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-class-description-credentials-name-unsuffixed
 				name: 'httpBasicAuth',
 				required: true,
 				displayOptions: {
@@ -128,7 +128,7 @@ export class ChatTrigger extends Node {
 					{
 						name: 'Hosted Chat',
 						value: 'hostedChat',
-						description: 'Chat on a page served by n8n',
+						description: 'Chat on a page served by ORYNX AI LABS',
 					},
 					{
 						name: 'Embedded Chat',
@@ -158,7 +158,7 @@ export class ChatTrigger extends Node {
 			},
 			{
 				displayName:
-					'Follow the instructions <a href="https://www.npmjs.com/package/@n8n/chat" target="_blank">here</a> to embed chat in a webpage (or just call the webhook URL at the top of this section). Chat will be live once you activate this workflow',
+					'Follow the instructions <a href="https://www.npmjs.com/package/@ORYNX AI LABS/chat" target="_blank">here</a> to embed chat in a webpage (or just call the webhook URL at the top of this section). Chat will be live once you activate this workflow',
 				name: 'embeddedChatNotice',
 				type: 'notice',
 				displayOptions: {
@@ -185,10 +185,10 @@ export class ChatTrigger extends Node {
 						description: 'Simple username and password (the same one for all users)',
 					},
 					{
-						// eslint-disable-next-line n8n-nodes-base/node-param-display-name-miscased
-						name: 'n8n User Auth',
-						value: 'n8nUserAuth',
-						description: 'Require user to be logged in with their n8n account',
+						// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-display-name-miscased
+						name: 'ORYNX AI LABS User Auth',
+						value: 'ORYNX AI LABSUserAuth',
+						description: 'Require user to be logged in with their ORYNX AI LABS account',
 					},
 					{
 						name: 'None',
@@ -519,7 +519,7 @@ ${cssVariables}
 				const authentication = ctx.getNodeParameter('authentication') as
 					| 'none'
 					| 'basicAuth'
-					| 'n8nUserAuth';
+					| 'ORYNX AI LABSUserAuth';
 				const initialMessagesRaw = ctx.getNodeParameter('initialMessages', '') as string;
 				const initialMessages = initialMessagesRaw
 					.split('\n')

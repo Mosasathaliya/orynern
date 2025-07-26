@@ -1,4 +1,4 @@
-import { jsonParse } from 'n8n-workflow';
+import { jsonParse } from 'ORYNX AI LABS-workflow';
 import { z } from 'zod';
 import { Z } from 'zod-class';
 

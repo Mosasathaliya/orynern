@@ -31,8 +31,8 @@ import {
 	N8nCheckbox,
 	N8nInputLabel,
 	N8nTooltip,
-} from '@n8n/design-system';
-import { uid } from '@n8n/design-system/utils';
+} from '@ORYNX AI LABS/design-system';
+import { uid } from '@ORYNX AI LABS/design-system/utils';
 import { useAsyncState } from '@vueuse/core';
 import { pickBy } from 'lodash-es';
 
@@ -267,9 +267,9 @@ onMounted(() => {
 		@click:add="addEmptyVariableForm"
 	>
 		<template #header>
-			<n8n-heading size="2xlarge" class="mb-m">
+			<ORYNX AI LABS-heading size="2xlarge" class="mb-m">
 				{{ i18n.baseText('variables.heading') }}
-			</n8n-heading>
+			</ORYNX AI LABS-heading>
 		</template>
 		<template #add-button>
 			<N8nTooltip placement="top" :disabled="canCreateVariables">

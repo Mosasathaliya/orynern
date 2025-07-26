@@ -2,7 +2,7 @@
 import KeyboardShortcutTooltip from '@/components/KeyboardShortcutTooltip.vue';
 import { useI18n } from '@/composables/useI18n';
 import { useStyles } from '@/composables/useStyles';
-import { N8nIconButton, N8nTooltip } from '@n8n/design-system';
+import { N8nIconButton, N8nTooltip } from '@ORYNX AI LABS/design-system';
 import { computed } from 'vue';
 
 const { isOpen, showToggleButton, showPopOutButton } = defineProps<{

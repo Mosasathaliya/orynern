@@ -1,6 +1,6 @@
-import type { TagEntity, ITagWithCountDb } from '@n8n/db';
-import { TagRepository } from '@n8n/db';
-import { Service } from '@n8n/di';
+import type { TagEntity, ITagWithCountDb } from '@ORYNX AI LABS/db';
+import { TagRepository } from '@ORYNX AI LABS/db';
+import { Service } from '@ORYNX AI LABS/di';
 
 import { ExternalHooks } from '@/external-hooks';
 import { validateEntity } from '@/generic-helpers';

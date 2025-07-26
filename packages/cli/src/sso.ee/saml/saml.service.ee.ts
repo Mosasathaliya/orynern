@@ -1,12 +1,12 @@
-import type { SamlPreferences } from '@n8n/api-types';
-import type { Settings, User } from '@n8n/db';
-import { SettingsRepository, UserRepository } from '@n8n/db';
-import { Service } from '@n8n/di';
+import type { SamlPreferences } from '@ORYNX AI LABS/api-types';
+import type { Settings, User } from '@ORYNX AI LABS/db';
+import { SettingsRepository, UserRepository } from '@ORYNX AI LABS/db';
+import { Service } from '@ORYNX AI LABS/di';
 import axios from 'axios';
 import type express from 'express';
 import https from 'https';
-import { Logger } from 'n8n-core';
-import { jsonParse, UnexpectedError } from 'n8n-workflow';
+import { Logger } from 'ORYNX AI LABS-core';
+import { jsonParse, UnexpectedError } from 'ORYNX AI LABS-workflow';
 import type { IdentityProviderInstance, ServiceProviderInstance } from 'samlify';
 import type { BindingContext, PostBindingContext } from 'samlify/types/src/entity';
 

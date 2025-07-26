@@ -8,7 +8,7 @@ import { useRoute, useRouter } from 'vue-router';
 import { VIEWS } from '@/constants';
 import type { UserAction } from '@/Interface';
 import { ResourceType } from '@/utils/projects.utils';
-import type { PathItem } from '@n8n/design-system/components/N8nBreadcrumbs/Breadcrumbs.vue';
+import type { PathItem } from '@ORYNX AI LABS/design-system/components/N8nBreadcrumbs/Breadcrumbs.vue';
 import { useFoldersStore } from '@/stores/folders.store';
 
 type Props = {
@@ -122,9 +122,9 @@ const onBreadcrumbItemClick = async (item: PathItem) => {
 <template>
 	<div data-test-id="folder-card">
 		<router-link :to="cardUrl" @click="() => emit('folderOpened', { folder: props.data })">
-			<n8n-card :class="$style.card">
+			<ORYNX AI LABS-card :class="$style.card">
 				<template #prepend>
-					<n8n-icon
+					<ORYNX AI LABS-icon
 						data-test-id="folder-card-icon"
 						:class="$style['folder-icon']"
 						icon="folder"
@@ -133,9 +133,9 @@ const onBreadcrumbItemClick = async (item: PathItem) => {
 				</template>
 				<template #header>
 					<div :class="$style['card-header']">
-						<n8n-heading tag="h2" bold size="small" data-test-id="folder-card-name">
+						<ORYNX AI LABS-heading tag="h2" bold size="small" data-test-id="folder-card-name">
 							{{ data.name }}
-						</n8n-heading>
+						</ORYNX AI LABS-heading>
 						<N8nBadge v-if="readOnly" class="ml-3xs" theme="tertiary" bold>
 							{{ i18n.baseText('workflows.item.readonly') }}
 						</N8nBadge>
@@ -143,7 +143,7 @@ const onBreadcrumbItemClick = async (item: PathItem) => {
 				</template>
 				<template #footer>
 					<div :class="$style['card-footer']">
-						<n8n-text
+						<ORYNX AI LABS-text
 							v-if="data.workflowCount > 0"
 							size="small"
 							color="text-light"
@@ -153,8 +153,8 @@ const onBreadcrumbItemClick = async (item: PathItem) => {
 							{{
 								i18n.baseText('generic.workflow', { interpolate: { count: data.workflowCount } })
 							}}
-						</n8n-text>
-						<n8n-text
+						</ORYNX AI LABS-text>
+						<ORYNX AI LABS-text
 							v-if="data.subFolderCount > 0"
 							size="small"
 							color="text-light"
@@ -166,8 +166,8 @@ const onBreadcrumbItemClick = async (item: PathItem) => {
 									interpolate: { count: data.subFolderCount },
 								})
 							}}
-						</n8n-text>
-						<n8n-text
+						</ORYNX AI LABS-text>
+						<ORYNX AI LABS-text
 							size="small"
 							color="text-light"
 							:class="[$style['info-cell'], $style['info-cell--updated']]"
@@ -175,8 +175,8 @@ const onBreadcrumbItemClick = async (item: PathItem) => {
 						>
 							{{ i18n.baseText('workerList.item.lastUpdated') }}
 							<TimeAgo :date="String(data.updatedAt)" />
-						</n8n-text>
-						<n8n-text
+						</ORYNX AI LABS-text>
+						<ORYNX AI LABS-text
 							size="small"
 							color="text-light"
 							:class="[$style['info-cell'], $style['info-cell--created']]"
@@ -184,7 +184,7 @@ const onBreadcrumbItemClick = async (item: PathItem) => {
 						>
 							{{ i18n.baseText('workflows.item.created') }}
 							<TimeAgo :date="String(data.createdAt)" />
-						</n8n-text>
+						</ORYNX AI LABS-text>
 					</div>
 				</template>
 				<template #append>
@@ -202,7 +202,7 @@ const onBreadcrumbItemClick = async (item: PathItem) => {
 								:show-badge-border="false"
 							>
 								<div v-if="showCardBreadcrumbs" :class="$style.breadcrumbs">
-									<n8n-breadcrumbs
+									<ORYNX AI LABS-breadcrumbs
 										:items="cardBreadcrumbs"
 										:hidden-items="
 											data.parentFolder?.parentFolderId !== null
@@ -218,11 +218,11 @@ const onBreadcrumbItemClick = async (item: PathItem) => {
 										@item-selected="onBreadcrumbItemClick"
 									>
 										<template #prepend></template>
-									</n8n-breadcrumbs>
+									</ORYNX AI LABS-breadcrumbs>
 								</div>
 							</ProjectCardBadge>
 						</div>
-						<n8n-action-toggle
+						<ORYNX AI LABS-action-toggle
 							v-if="actions.length"
 							:actions="actions"
 							theme="dark"
@@ -231,7 +231,7 @@ const onBreadcrumbItemClick = async (item: PathItem) => {
 						/>
 					</div>
 				</template>
-			</n8n-card>
+			</ORYNX AI LABS-card>
 		</router-link>
 	</div>
 </template>
@@ -277,10 +277,10 @@ const onBreadcrumbItemClick = async (item: PathItem) => {
 }
 
 .cardBadge.with-breadcrumbs {
-	:global(.n8n-badge) {
+	:global(.ORYNX AI LABS-badge) {
 		padding-right: 0;
 	}
-	:global(.n8n-breadcrumbs) {
+	:global(.ORYNX AI LABS-breadcrumbs) {
 		padding-left: var(--spacing-5xs);
 	}
 }
@@ -294,7 +294,7 @@ const onBreadcrumbItemClick = async (item: PathItem) => {
 	.card {
 		flex-wrap: wrap;
 
-		:global(.n8n-card-append) {
+		:global(.ORYNX AI LABS-card-append) {
 			width: 100%;
 			margin-top: var(--spacing-3xs);
 			padding-left: 40px;

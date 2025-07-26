@@ -1,7 +1,7 @@
-import { GlobalConfig } from '@n8n/config';
-import { Service } from '@n8n/di';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
+import { Service } from '@ORYNX AI LABS/di';
 import { pick } from 'lodash';
-import { ErrorReporter, Logger } from 'n8n-core';
+import { ErrorReporter, Logger } from 'ORYNX AI LABS-core';
 import path from 'node:path';
 import type { Transporter } from 'nodemailer';
 import { createTransport } from 'nodemailer';
@@ -54,9 +54,9 @@ export class NodeMailer {
 				html: mailData.body,
 				attachments: [
 					{
-						cid: 'n8n-logo',
-						filename: 'n8n-logo.png',
-						path: path.resolve(__dirname, 'templates/n8n-logo.png'),
+						cid: 'ORYNX AI LABS-logo',
+						filename: 'ORYNX AI LABS-logo.png',
+						path: path.resolve(__dirname, 'templates/ORYNX AI LABS-logo.png'),
 						contentDisposition: 'inline',
 					},
 				],

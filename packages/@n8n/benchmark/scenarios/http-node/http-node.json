@@ -12,7 +12,7 @@
 				"responseMode": "responseNode",
 				"options": {}
 			},
-			"type": "n8n-nodes-base.webhook",
+			"type": "ORYNX AI LABS-nodes-base.webhook",
 			"typeVersion": 2,
 			"position": [-60, 20],
 			"id": "f11378b4-5f28-4a6c-9332-5878342cd3cf",
@@ -24,7 +24,7 @@
 				"respondWith": "allIncomingItems",
 				"options": {}
 			},
-			"type": "n8n-nodes-base.respondToWebhook",
+			"type": "ORYNX AI LABS-nodes-base.respondToWebhook",
 			"typeVersion": 1.1,
 			"position": [1060, 20],
 			"id": "f42552c7-9c6e-4616-b9d5-ac79445ef4ed",
@@ -41,7 +41,7 @@
 					}
 				}
 			},
-			"type": "n8n-nodes-base.httpRequest",
+			"type": "ORYNX AI LABS-nodes-base.httpRequest",
 			"typeVersion": 4.2,
 			"position": [300, -180],
 			"id": "20de816e-0fbe-4e28-bc53-f508a2dda117",
@@ -58,7 +58,7 @@
 					}
 				}
 			},
-			"type": "n8n-nodes-base.httpRequest",
+			"type": "ORYNX AI LABS-nodes-base.httpRequest",
 			"typeVersion": 4.2,
 			"position": [300, 20],
 			"id": "083e02b3-a257-49a8-8f7d-42222cb9194c",
@@ -75,7 +75,7 @@
 					}
 				}
 			},
-			"type": "n8n-nodes-base.httpRequest",
+			"type": "ORYNX AI LABS-nodes-base.httpRequest",
 			"typeVersion": 4.2,
 			"position": [300, 220],
 			"id": "f4c3b5d2-0257-4883-a585-ade4c3a1082c",
@@ -85,7 +85,7 @@
 			"parameters": {
 				"numberInputs": 3
 			},
-			"type": "n8n-nodes-base.merge",
+			"type": "ORYNX AI LABS-nodes-base.merge",
 			"typeVersion": 3,
 			"position": [600, 20],
 			"id": "273985b7-b0ae-4cde-bbe9-7b3e4b29fe61",
@@ -107,7 +107,7 @@
 			},
 			"id": "231275a7-44e7-47bb-8ccf-fe62dc48356b",
 			"name": "Select statusCode",
-			"type": "n8n-nodes-base.set",
+			"type": "ORYNX AI LABS-nodes-base.set",
 			"typeVersion": 3.4,
 			"position": [820, 20]
 		}

@@ -5,7 +5,7 @@ import { useNodeHelpers } from '@/composables/useNodeHelpers';
 import { useCanvasNode } from '@/composables/useCanvasNode';
 import { useI18n } from '@/composables/useI18n';
 import { CanvasNodeDirtiness, CanvasNodeRenderType } from '@/types';
-import { N8nTooltip } from '@n8n/design-system';
+import { N8nTooltip } from '@ORYNX AI LABS/design-system';
 
 const nodeHelpers = useNodeHelpers();
 const i18n = useI18n();

@@ -1,5 +1,5 @@
-import type { InstalledPackages } from '@n8n/db';
-import { Delete, Get, Patch, Post, RestController, GlobalScope } from '@n8n/decorators';
+import type { InstalledPackages } from '@ORYNX AI LABS/db';
+import { Delete, Get, Patch, Post, RestController, GlobalScope } from '@ORYNX AI LABS/decorators';
 
 import {
 	RESPONSE_ERROR_MESSAGES,

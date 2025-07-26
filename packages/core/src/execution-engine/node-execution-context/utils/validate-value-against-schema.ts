@@ -7,13 +7,13 @@ import type {
 	INodePropertyOptions,
 	INodeType,
 	ResourceMapperTypeOptions,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import {
 	ExpressionError,
 	isResourceMapperValue,
 	NodeHelpers,
 	validateFieldType,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import type { ExtendedValidationResult } from '@/interfaces';
 

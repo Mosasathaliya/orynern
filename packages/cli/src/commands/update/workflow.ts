@@ -1,5 +1,5 @@
-import { WorkflowRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
+import { WorkflowRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
 import { Flags } from '@oclif/core';
 
 import { BaseCommand } from '../base-command';
@@ -8,8 +8,8 @@ export class UpdateWorkflowCommand extends BaseCommand {
 	static description = 'Update workflows';
 
 	static examples = [
-		'$ n8n update:workflow --all --active=false',
-		'$ n8n update:workflow --id=5 --active=true',
+		'$ ORYNX AI LABS update:workflow --all --active=false',
+		'$ ORYNX AI LABS update:workflow --id=5 --active=true',
 	];
 
 	static flags = {
@@ -65,8 +65,8 @@ export class UpdateWorkflowCommand extends BaseCommand {
 			}
 		}
 
-		this.logger.info('Activation or deactivation will not take effect if n8n is running.');
-		this.logger.info('Please restart n8n for changes to take effect if n8n is currently running.');
+		this.logger.info('Activation or deactivation will not take effect if ORYNX AI LABS is running.');
+		this.logger.info('Please restart ORYNX AI LABS for changes to take effect if ORYNX AI LABS is currently running.');
 	}
 
 	async catch(error: Error) {

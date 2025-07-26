@@ -1,4 +1,4 @@
-import type { Logger } from 'n8n-workflow';
+import type { Logger } from 'ORYNX AI LABS-workflow';
 import { Readable } from 'stream';
 
 import { forwardToLogger } from '../forward-to-logger';

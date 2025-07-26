@@ -1,5 +1,5 @@
-import { Memoized } from '@n8n/decorators';
-import { Container } from '@n8n/di';
+import { Memoized } from '@ORYNX AI LABS/decorators';
+import { Container } from '@ORYNX AI LABS/di';
 import { get } from 'lodash';
 import type {
 	FunctionsBase,
@@ -20,14 +20,14 @@ import type {
 	NodeTypeAndVersion,
 	Workflow,
 	WorkflowExecuteMode,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import {
 	ApplicationError,
 	deepCopy,
 	ExpressionError,
 	NodeHelpers,
 	NodeOperationError,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import {
 	HTTP_REQUEST_AS_TOOL_NODE_TYPE,
@@ -379,9 +379,9 @@ export abstract class NodeExecutionContext implements Omit<FunctionsBase, 'getCr
 			if (
 				e instanceof ExpressionError &&
 				node.continueOnFail &&
-				node.type === 'n8n-nodes-base.set'
+				node.type === 'ORYNX AI LABS-nodes-base.set'
 			) {
-				// https://linear.app/n8n/issue/PAY-684
+				// https://linear.app/ORYNX AI LABS/issue/PAY-684
 				returnData = [{ name: undefined, value: undefined }];
 			} else {
 				// eslint-disable-next-line @typescript-eslint/no-unsafe-member-access

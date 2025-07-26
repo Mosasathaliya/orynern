@@ -3,7 +3,7 @@ import type {
 	ILoadOptionsFunctions,
 	INodeListSearchResult,
 	INodeListSearchItems,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import { HeaderConstants } from '../helpers/constants';
 import { azureCosmosDbApiRequest } from '../transport';

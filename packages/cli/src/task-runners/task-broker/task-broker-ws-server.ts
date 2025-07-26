@@ -1,8 +1,8 @@
-import { TaskRunnersConfig } from '@n8n/config';
-import { Service } from '@n8n/di';
-import type { BrokerMessage, RunnerMessage } from '@n8n/task-runner';
-import { Logger } from 'n8n-core';
-import { jsonStringify, UserError } from 'n8n-workflow';
+import { TaskRunnersConfig } from '@ORYNX AI LABS/config';
+import { Service } from '@ORYNX AI LABS/di';
+import type { BrokerMessage, RunnerMessage } from '@ORYNX AI LABS/task-runner';
+import { Logger } from 'ORYNX AI LABS-core';
+import { jsonStringify, UserError } from 'ORYNX AI LABS-workflow';
 import type WebSocket from 'ws';
 
 import { Time, WsStatusCodes } from '@/constants';

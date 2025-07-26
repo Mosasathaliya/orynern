@@ -1,23 +1,23 @@
-# n8n Chat
-This is an embeddable Chat widget for n8n. It allows the execution of AI-Powered Workflows through a Chat window.
+# ORYNX AI LABS Chat
+This is an embeddable Chat widget for ORYNX AI LABS. It allows the execution of AI-Powered Workflows through a Chat window.
 
 **Windowed Example**
-![n8n Chat Windowed](https://raw.githubusercontent.com/n8n-io/n8n/master/packages/frontend/%40n8n/chat/resources/images/windowed.png)
+![ORYNX AI LABS Chat Windowed](https://raw.githubusercontent.com/ORYNX AI LABS-io/ORYNX AI LABS/master/packages/frontend/%40ORYNX AI LABS/chat/resources/images/windowed.png)
 
 **Fullscreen Example**
-![n8n Chat Fullscreen](https://raw.githubusercontent.com/n8n-io/n8n/master/packages/frontend/%40n8n/chat/resources/images/fullscreen.png)
+![ORYNX AI LABS Chat Fullscreen](https://raw.githubusercontent.com/ORYNX AI LABS-io/ORYNX AI LABS/master/packages/frontend/%40ORYNX AI LABS/chat/resources/images/fullscreen.png)
 
 ## Prerequisites
-Create a n8n workflow which you want to execute via chat. The workflow has to be triggered using a **Chat Trigger** node.
+Create a ORYNX AI LABS workflow which you want to execute via chat. The workflow has to be triggered using a **Chat Trigger** node.
 
 Open the **Chat Trigger** node and add your domain to the **Allowed Origins (CORS)** field. This makes sure that only requests from your domain are accepted.
 
-[See example workflow](https://github.com/n8n-io/n8n/blob/master/packages/%40n8n/chat/resources/workflow.json)
+[See example workflow](https://github.com/ORYNX AI LABS-io/ORYNX AI LABS/blob/master/packages/%40ORYNX AI LABS/chat/resources/workflow.json)
 
 > Make sure the workflow is **Active.**
 
 ### How it works
-Each Chat request is sent to the n8n Webhook endpoint, which then sends back a response.
+Each Chat request is sent to the ORYNX AI LABS Webhook endpoint, which then sends back a response.
 
 Each request is accompanied by an `action` query parameter, where `action` can be one of:
 - `loadPreviousSession` - When the user opens the Chatbot again and the previous chat session should be loaded
@@ -31,9 +31,9 @@ Open the **Webhook** node and replace `YOUR_PRODUCTION_WEBHOOK_URL` with your pr
 Add the following code to your HTML page.
 
 ```html
-<link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" rel="stylesheet" />
+<link href="https://cdn.jsdelivr.net/npm/@ORYNX AI LABS/chat/dist/style.css" rel="stylesheet" />
 <script type="module">
-	import { createChat } from 'https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js';
+	import { createChat } from 'https://cdn.jsdelivr.net/npm/@ORYNX AI LABS/chat/dist/chat.bundle.es.js';
 
 	createChat({
 		webhookUrl: 'YOUR_PRODUCTION_WEBHOOK_URL'
@@ -42,17 +42,17 @@ Add the following code to your HTML page.
 ```
 
 ### b. Import Embed
-Install and save n8n Chat as a production dependency.
+Install and save ORYNX AI LABS Chat as a production dependency.
 
 ```sh
-npm install @n8n/chat
+npm install @ORYNX AI LABS/chat
 ```
 
 Import the CSS and use the `createChat` function to initialize your Chat window.
 
 ```ts
-import '@n8n/chat/style.css';
-import { createChat } from '@n8n/chat';
+import '@ORYNX AI LABS/chat/style.css';
+import { createChat } from '@ORYNX AI LABS/chat';
 
 createChat({
 	webhookUrl: 'YOUR_PRODUCTION_WEBHOOK_URL'
@@ -65,8 +65,8 @@ createChat({
 <script lang="ts" setup>
 // App.vue
 import { onMounted } from 'vue';
-import '@n8n/chat/style.css';
-import { createChat } from '@n8n/chat';
+import '@ORYNX AI LABS/chat/style.css';
+import { createChat } from '@ORYNX AI LABS/chat';
 
 onMounted(() => {
 	createChat({
@@ -84,8 +84,8 @@ onMounted(() => {
 ```tsx
 // App.tsx
 import { useEffect } from 'react';
-import '@n8n/chat/style.css';
-import { createChat } from '@n8n/chat';
+import '@ORYNX AI LABS/chat/style.css';
+import { createChat } from '@ORYNX AI LABS/chat';
 
 export const App = () => {
 	useEffect(() => {
@@ -108,7 +108,7 @@ createChat({
 		method: 'POST',
 		headers: {}
 	},
-	target: '#n8n-chat',
+	target: '#ORYNX AI LABS-chat',
 	mode: 'window',
 	chatInputKey: 'chatInput',
 	chatSessionKey: 'sessionId',
@@ -136,9 +136,9 @@ createChat({
 - **Type**: `string`
 - **Required**: `true`
 - **Examples**:
-	- `https://yourname.app.n8n.cloud/webhook/513107b3-6f3a-4a1e-af21-659f0ed14183`
+	- `https://yourname.app.ORYNX AI LABS.cloud/webhook/513107b3-6f3a-4a1e-af21-659f0ed14183`
 	- `http://localhost:5678/webhook/513107b3-6f3a-4a1e-af21-659f0ed14183`
-- **Description**: The URL of the n8n Webhook endpoint. Should be the production URL.
+- **Description**: The URL of the ORYNX AI LABS Webhook endpoint. Should be the production URL.
 
 ### `webhookConfig`
 - **Type**: `{ method: string, headers: Record<string, string> }`
@@ -147,7 +147,7 @@ createChat({
 
 ### `target`
 - **Type**: `string`
-- **Default**: `'#n8n-chat'`
+- **Default**: `'#ORYNX AI LABS-chat'`
 - **Description**: The CSS selector of the element where the Chat window should be embedded.
 
 ### `mode`
@@ -269,7 +269,7 @@ In fullscreen mode, the Chat window will take up the entire width and height of 
 ```css
 html,
 body,
-#n8n-chat {
+#ORYNX AI LABS-chat {
 	width: 100%;
 	height: 100%;
 }
@@ -277,4 +277,4 @@ body,
 
 ## License
 
-You can find the license information [here](https://github.com/n8n-io/n8n/blob/master/README.md#license)
+You can find the license information [here](https://github.com/ORYNX AI LABS-io/ORYNX AI LABS/blob/master/README.md#license)

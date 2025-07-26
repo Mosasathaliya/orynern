@@ -12,7 +12,7 @@ vi.mock('@/stores/ui.store', () => {
 		})),
 	};
 });
-vi.mock('@n8n/stores/useRootStore', () => {
+vi.mock('@ORYNX AI LABS/stores/useRootStore', () => {
 	return {
 		useRootStore: vi.fn(() => ({
 			webhookUrl: 'http://webhook-base',

@@ -3,7 +3,7 @@ import type {
 	INodeExecutionData,
 	INodeProperties,
 	IExecuteFunctions,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import { updateDisplayOptions, wrapData } from '../../../../../utils/utilities';
 import { webflowApiRequest } from '../../../GenericFunctions';
@@ -19,7 +19,7 @@ const properties: INodeProperties[] = [
 		},
 		default: '',
 		description:
-			'ID of the site containing the collection whose items to operate on. Choose from the list, or specify an ID using an <a href="https://docs.n8n.io/code/expressions/">expression</a>.',
+			'ID of the site containing the collection whose items to operate on. Choose from the list, or specify an ID using an <a href="https://docs.ORYNX AI LABS.io/code/expressions/">expression</a>.',
 	},
 	{
 		displayName: 'Collection Name or ID',
@@ -32,7 +32,7 @@ const properties: INodeProperties[] = [
 		},
 		default: '',
 		description:
-			'ID of the collection whose items to operate on. Choose from the list, or specify an ID using an <a href="https://docs.n8n.io/code/expressions/">expression</a>.',
+			'ID of the collection whose items to operate on. Choose from the list, or specify an ID using an <a href="https://docs.ORYNX AI LABS.io/code/expressions/">expression</a>.',
 	},
 	{
 		displayName: 'Item ID',

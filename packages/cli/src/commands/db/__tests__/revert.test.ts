@@ -1,8 +1,8 @@
-import type { IrreversibleMigration, ReversibleMigration } from '@n8n/db';
-import type { Migration, MigrationExecutor } from '@n8n/typeorm';
-import { type DataSource } from '@n8n/typeorm';
+import type { IrreversibleMigration, ReversibleMigration } from '@ORYNX AI LABS/db';
+import type { Migration, MigrationExecutor } from '@ORYNX AI LABS/typeorm';
+import { type DataSource } from '@ORYNX AI LABS/typeorm';
 import { mock } from 'jest-mock-extended';
-import { Logger } from 'n8n-core';
+import { Logger } from 'ORYNX AI LABS-core';
 
 import { main } from '@/commands/db/revert';
 import { mockInstance } from '@test/mocking';
@@ -128,11 +128,11 @@ test("don't revert the last migration if we cannot find the migration in the cod
 	expect(logger.error).toHaveBeenCalledTimes(2);
 	expect(logger.error).toHaveBeenNthCalledWith(
 		1,
-		'The last migration that was executed is "TestMigration", but I could not find that migration\'s code in the currently installed version of n8n.',
+		'The last migration that was executed is "TestMigration", but I could not find that migration\'s code in the currently installed version of ORYNX AI LABS.',
 	);
 	expect(logger.error).toHaveBeenNthCalledWith(
 		2,
-		'This usually means that you downgraded n8n before running `n8n db:revert`. Please upgrade n8n again and run `n8n db:revert` and then downgrade again.',
+		'This usually means that you downgraded ORYNX AI LABS before running `ORYNX AI LABS db:revert`. Please upgrade ORYNX AI LABS again and run `ORYNX AI LABS db:revert` and then downgrade again.',
 	);
 	expect(dataSource.undoLastMigration).not.toHaveBeenCalled();
 	expect(dataSource.destroy).not.toHaveBeenCalled();

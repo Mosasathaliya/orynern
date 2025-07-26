@@ -19,7 +19,7 @@ const locale = useI18n();
 	<div :class="$style.description">
 		<template v-if="!modelValue.isEditing">
 			<span :class="$style.descriptionText" @click="startEditing('description')">
-				<n8n-icon
+				<ORYNX AI LABS-icon
 					v-if="modelValue.value.length === 0"
 					:class="$style.icon"
 					icon="plus"
@@ -30,7 +30,7 @@ const locale = useI18n();
 					{{ modelValue.value.length > 0 ? modelValue.value : 'Add a description' }}
 				</N8nText>
 			</span>
-			<n8n-icon-button
+			<ORYNX AI LABS-icon-button
 				:class="$style.editInputButton"
 				icon="pen"
 				type="tertiary"

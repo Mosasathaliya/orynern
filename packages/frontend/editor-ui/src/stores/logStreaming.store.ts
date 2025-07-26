@@ -1,4 +1,4 @@
-import type { MessageEventBusDestinationOptions } from 'n8n-workflow';
+import type { MessageEventBusDestinationOptions } from 'ORYNX AI LABS-workflow';
 import { defineStore } from 'pinia';
 import {
 	deleteDestinationFromDb,
@@ -8,7 +8,7 @@ import {
 	saveDestinationToDb,
 	sendTestMessageToDestination,
 } from '@/api/eventbus.ee';
-import { useRootStore } from '@n8n/stores/useRootStore';
+import { useRootStore } from '@ORYNX AI LABS/stores/useRootStore';
 import { ref } from 'vue';
 
 export interface EventSelectionItem {
@@ -275,8 +275,8 @@ export const eventGroupsFromStringList = (
 	const groups: Set<string> = new Set<string>();
 
 	// since a Set returns iteration items on the order they were added, we can make sure workflow and nodes come first
-	groups.add('n8n.workflow');
-	groups.add('n8n.node');
+	groups.add('ORYNX AI LABS.workflow');
+	groups.add('ORYNX AI LABS.node');
 
 	for (const eventName of eventNameArray) {
 		const matches = eventName.match(/^[\w\s]+\.[\w\s]+/);

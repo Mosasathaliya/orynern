@@ -1,8 +1,8 @@
 import { setActivePinia } from 'pinia';
 import { createTestingPinia } from '@pinia/testing';
 import { AI_CATEGORY_AGENTS, AI_CATEGORY_CHAINS, AI_TRANSFORM_NODE_TYPE } from '@/constants';
-import type { INodeTypeDescription } from 'n8n-workflow';
-import { START_NODE_TYPE } from 'n8n-workflow';
+import type { INodeTypeDescription } from 'ORYNX AI LABS-workflow';
+import { START_NODE_TYPE } from 'ORYNX AI LABS-workflow';
 import { useSettingsStore } from '@/stores/settings.store';
 import { AIView } from './viewsData';
 import { mockNodeTypeDescription } from '@/__tests__/mocks';
@@ -63,7 +63,7 @@ describe('viewsData', () => {
 			() => new URLSearchParams({ test: 'value' }),
 		);
 		vi.spyOn(templatesStore, 'constructTemplateRepositoryURL').mockImplementation(
-			(params) => `template-repository-url.n8n.io?${params.toString()}`,
+			(params) => `template-repository-url.ORYNX AI LABS.io?${params.toString()}`,
 		);
 		getNodeType.mockImplementation((nodeName: string) => {
 			if (nodeName === AI_TRANSFORM_NODE_TYPE) {

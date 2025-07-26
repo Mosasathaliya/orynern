@@ -1,16 +1,16 @@
-const sharedOptions = require('@n8n/eslint-config/shared');
+const sharedOptions = require('@ORYNX AI LABS/eslint-config/shared');
 
 /**
  * @type {import('@types/eslint').ESLint.ConfigData}
  */
 module.exports = {
-	extends: ['@n8n/eslint-config/base'],
+	extends: ['@ORYNX AI LABS/eslint-config/base'],
 	...sharedOptions(__dirname),
 	ignorePatterns: [
 		'templates/**', // TODO: remove this
 	],
 	rules: {
 		'@typescript-eslint/ban-ts-comment': ['warn', { 'ts-ignore': true }],
-		'n8n-local-rules/no-plain-errors': 'off',
+		'ORYNX AI LABS-local-rules/no-plain-errors': 'off',
 	},
 };

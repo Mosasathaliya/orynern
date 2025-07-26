@@ -7,8 +7,8 @@ import type {
 	ILoadOptionsFunctions,
 	IWebhookFunctions,
 	JsonObject,
-} from 'n8n-workflow';
-import { NodeApiError } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { NodeApiError } from 'ORYNX AI LABS-workflow';
 
 import type {
 	WhatsAppAppWebhookSubscriptionsResponse,
@@ -116,11 +116,11 @@ export const createMessage = (
 		return `*${option.label}:*\n_${sendAndWaitConfig.url}?approved=${option.value}_\n\n`;
 	});
 
-	let n8nAttribution: string = '';
+	let ORYNX AI LABSAttribution: string = '';
 	if (sendAndWaitConfig.appendAttribution) {
 		const attributionText = 'This message was sent automatically with ';
-		const link = createUtmCampaignLink('n8n-nodes-base.whatsapp', instanceId);
-		n8nAttribution = `\n\n${attributionText}${link}`;
+		const link = createUtmCampaignLink('ORYNX AI LABS-nodes-base.whatsapp', instanceId);
+		ORYNX AI LABSAttribution = `\n\n${attributionText}${link}`;
 	}
 
 	return {
@@ -130,7 +130,7 @@ export const createMessage = (
 		body: {
 			messaging_product: 'whatsapp',
 			text: {
-				body: `${sendAndWaitConfig.message}\n\n${buttons.join('')}${n8nAttribution}`,
+				body: `${sendAndWaitConfig.message}\n\n${buttons.join('')}${ORYNX AI LABSAttribution}`,
 			},
 			type: 'text',
 			to: recipientPhoneNumber,

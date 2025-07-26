@@ -15,7 +15,7 @@ import {
 	N8nIconButton,
 	N8nLoading,
 	N8nTooltip,
-} from '@n8n/design-system';
+} from '@ORYNX AI LABS/design-system';
 import { computed, h } from 'vue';
 import { RouterLink, useRouter } from 'vue-router';
 

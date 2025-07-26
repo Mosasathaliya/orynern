@@ -1,6 +1,6 @@
-import { GlobalConfig } from '@n8n/config';
-import { Container } from '@n8n/di';
-import { sleep } from 'n8n-workflow';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
+import { Container } from '@ORYNX AI LABS/di';
+import { sleep } from 'ORYNX AI LABS-workflow';
 
 import config from '@/config';
 import { CacheService } from '@/services/cache/cache.service';

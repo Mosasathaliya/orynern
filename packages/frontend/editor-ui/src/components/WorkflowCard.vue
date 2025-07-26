@@ -23,11 +23,11 @@ import { useI18n } from '@/composables/useI18n';
 import { useRoute, useRouter } from 'vue-router';
 import { useTelemetry } from '@/composables/useTelemetry';
 import { ResourceType } from '@/utils/projects.utils';
-import type { EventBus } from '@n8n/utils/event-bus';
+import type { EventBus } from '@ORYNX AI LABS/utils/event-bus';
 import type { WorkflowResource } from './layouts/ResourcesListLayout.vue';
-import type { IUser } from 'n8n-workflow';
+import type { IUser } from 'ORYNX AI LABS-workflow';
 import { ProjectTypes } from '@/types/projects.types';
-import type { PathItem } from '@n8n/design-system/components/N8nBreadcrumbs/Breadcrumbs.vue';
+import type { PathItem } from '@ORYNX AI LABS/design-system/components/N8nBreadcrumbs/Breadcrumbs.vue';
 import { useFoldersStore } from '@/stores/folders.store';
 
 const WORKFLOW_LIST_ITEM_ACTIONS = {
@@ -403,7 +403,7 @@ const onBreadcrumbItemClick = async (item: PathItem) => {
 </script>
 
 <template>
-	<n8n-card
+	<ORYNX AI LABS-card
 		:class="{
 			[$style.cardLink]: true,
 			[$style.cardArchived]: data.isArchived,
@@ -412,7 +412,7 @@ const onBreadcrumbItemClick = async (item: PathItem) => {
 		@click="onClick"
 	>
 		<template #header>
-			<n8n-text
+			<ORYNX AI LABS-text
 				tag="h2"
 				bold
 				:class="{
@@ -425,10 +425,10 @@ const onBreadcrumbItemClick = async (item: PathItem) => {
 				<N8nBadge v-if="!workflowPermissions.update" class="ml-3xs" theme="tertiary" bold>
 					{{ locale.baseText('workflows.item.readonly') }}
 				</N8nBadge>
-			</n8n-text>
+			</ORYNX AI LABS-text>
 		</template>
 		<div :class="$style.cardDescription">
-			<n8n-text color="text-light" size="small">
+			<ORYNX AI LABS-text color="text-light" size="small">
 				<span v-show="data"
 					>{{ locale.baseText('workflows.item.updated') }}
 					<TimeAgo :date="String(data.updatedAt)" /> |
@@ -440,7 +440,7 @@ const onBreadcrumbItemClick = async (item: PathItem) => {
 					v-if="settingsStore.areTagsEnabled && data.tags && data.tags.length > 0"
 					v-show="data"
 				>
-					<n8n-tags
+					<ORYNX AI LABS-tags
 						:tags="data.tags"
 						:truncate-at="3"
 						truncate
@@ -449,7 +449,7 @@ const onBreadcrumbItemClick = async (item: PathItem) => {
 						@expand="onExpandTags"
 					/>
 				</span>
-			</n8n-text>
+			</ORYNX AI LABS-text>
 		</div>
 		<template #append>
 			<div :class="$style.cardActions" @click.stop>
@@ -463,7 +463,7 @@ const onBreadcrumbItemClick = async (item: PathItem) => {
 					:show-badge-border="false"
 				>
 					<div v-if="showCardBreadcrumbs" :class="$style.breadcrumbs">
-						<n8n-breadcrumbs
+						<ORYNX AI LABS-breadcrumbs
 							:items="cardBreadcrumbs"
 							:hidden-items="
 								data.parentFolder?.parentFolderId !== null ? hiddenBreadcrumbsItemsAsync : undefined
@@ -477,11 +477,11 @@ const onBreadcrumbItemClick = async (item: PathItem) => {
 							@item-selected="onBreadcrumbItemClick"
 						>
 							<template #prepend></template>
-						</n8n-breadcrumbs>
+						</ORYNX AI LABS-breadcrumbs>
 					</div>
 				</ProjectCardBadge>
 
-				<n8n-text
+				<ORYNX AI LABS-text
 					v-if="data.isArchived"
 					color="text-light"
 					size="small"
@@ -490,7 +490,7 @@ const onBreadcrumbItemClick = async (item: PathItem) => {
 					data-test-id="workflow-card-archived"
 				>
 					{{ locale.baseText('workflows.item.archived') }}
-				</n8n-text>
+				</ORYNX AI LABS-text>
 				<WorkflowActivator
 					v-else
 					class="mr-s"
@@ -502,7 +502,7 @@ const onBreadcrumbItemClick = async (item: PathItem) => {
 					@update:workflow-active="emitWorkflowActiveToggle"
 				/>
 
-				<n8n-action-toggle
+				<ORYNX AI LABS-action-toggle
 					:actions="actions"
 					theme="dark"
 					data-test-id="workflow-card-actions"
@@ -510,7 +510,7 @@ const onBreadcrumbItemClick = async (item: PathItem) => {
 				/>
 			</div>
 		</template>
-	</n8n-card>
+	</ORYNX AI LABS-card>
 </template>
 
 <style lang="scss" module>
@@ -561,10 +561,10 @@ const onBreadcrumbItemClick = async (item: PathItem) => {
 }
 
 .cardBadge.with-breadcrumbs {
-	:global(.n8n-badge) {
+	:global(.ORYNX AI LABS-badge) {
 		padding-right: 0;
 	}
-	:global(.n8n-breadcrumbs) {
+	:global(.ORYNX AI LABS-breadcrumbs) {
 		padding-left: var(--spacing-5xs);
 	}
 }

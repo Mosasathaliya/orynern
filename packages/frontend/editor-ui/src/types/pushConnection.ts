@@ -1,4 +1,4 @@
-import type { PushMessage } from '@n8n/api-types';
+import type { PushMessage } from '@ORYNX AI LABS/api-types';
 
 export type PushMessageQueueItem = {
 	message: PushMessage;

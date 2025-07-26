@@ -1,12 +1,12 @@
 import type { ErrorEvent } from '@sentry/types';
 import { mock } from 'jest-mock-extended';
-import type { ErrorReporter } from 'n8n-core';
+import type { ErrorReporter } from 'ORYNX AI LABS-core';
 
 import { TaskRunnerSentry } from '../task-runner-sentry';
 
 describe('TaskRunnerSentry', () => {
 	const commonConfig = {
-		n8nVersion: '1.0.0',
+		ORYNX AI LABSVersion: '1.0.0',
 		environment: 'local',
 		deploymentName: 'test',
 	};
@@ -132,7 +132,7 @@ describe('TaskRunnerSentry', () => {
 			expect(mockErrorReporter.init).toHaveBeenCalledWith({
 				dsn: 'https://sentry.io/123',
 				beforeSendFilter: sentry.filterOutUserCodeErrors,
-				release: 'n8n@1.0.0',
+				release: 'ORYNX AI LABS@1.0.0',
 				environment: 'local',
 				serverName: 'test',
 				serverType: 'task_runner',

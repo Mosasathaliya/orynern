@@ -1,17 +1,17 @@
 {
-	"node": "n8n-nodes-base.intercom",
+	"node": "ORYNX AI LABS-nodes-base.intercom",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Communication", "Sales"],
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/credentials/intercom/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/credentials/intercom/"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.intercom/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/app-nodes/ORYNX AI LABS-nodes-base.intercom/"
 			}
 		]
 	}

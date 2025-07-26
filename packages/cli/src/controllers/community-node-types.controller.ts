@@ -1,5 +1,5 @@
-import type { CommunityNodeAttributes } from '@n8n/api-types';
-import { Get, RestController } from '@n8n/decorators';
+import type { CommunityNodeAttributes } from '@ORYNX AI LABS/api-types';
+import { Get, RestController } from '@ORYNX AI LABS/decorators';
 import { Request } from 'express';
 
 import { CommunityNodeTypesService } from '@/services/community-node-types.service';

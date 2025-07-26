@@ -1,7 +1,7 @@
-import { InstalledPackages } from '@n8n/db';
-import { InstalledNodesRepository } from '@n8n/db';
-import { InstalledPackagesRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
+import { InstalledPackages } from '@ORYNX AI LABS/db';
+import { InstalledNodesRepository } from '@ORYNX AI LABS/db';
+import { InstalledPackagesRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
 
 import { NODE_PACKAGE_PREFIX } from '@/constants';
 

@@ -1,15 +1,15 @@
-import type { CreateExecutionPayload, IExecutionDb } from '@n8n/db';
-import { ExecutionRepository } from '@n8n/db';
-import { Service } from '@n8n/di';
-import { Logger } from 'n8n-core';
+import type { CreateExecutionPayload, IExecutionDb } from '@ORYNX AI LABS/db';
+import { ExecutionRepository } from '@ORYNX AI LABS/db';
+import { Service } from '@ORYNX AI LABS/di';
+import { Logger } from 'ORYNX AI LABS-core';
 import type {
 	IDeferredPromise,
 	IExecuteResponsePromiseData,
 	IRun,
 	ExecutionStatus,
 	IWorkflowExecutionDataProcess,
-} from 'n8n-workflow';
-import { createDeferredPromise, ExecutionCancelledError, sleep } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { createDeferredPromise, ExecutionCancelledError, sleep } from 'ORYNX AI LABS-workflow';
 import { strict as assert } from 'node:assert';
 import type PCancelable from 'p-cancelable';
 

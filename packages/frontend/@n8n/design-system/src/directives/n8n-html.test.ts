@@ -1,6 +1,6 @@
 import { render } from '@testing-library/vue';
 
-import { n8nHtml } from './n8n-html';
+import { ORYNX AI LABSHtml } from './ORYNX AI LABS-html';
 
 const TestComponent = {
 	props: {
@@ -8,10 +8,10 @@ const TestComponent = {
 			type: String,
 		},
 	},
-	template: '<div v-n8n-html="html"></div>',
+	template: '<div v-ORYNX AI LABS-html="html"></div>',
 };
 
-describe('Directive n8n-html', () => {
+describe('Directive ORYNX AI LABS-html', () => {
 	it('should sanitize html', async () => {
 		const { html } = render(TestComponent, {
 			props: {
@@ -19,7 +19,7 @@ describe('Directive n8n-html', () => {
 			},
 			global: {
 				directives: {
-					n8nHtml,
+					ORYNX AI LABSHtml,
 				},
 			},
 		});
@@ -35,7 +35,7 @@ describe('Directive n8n-html', () => {
 			},
 			global: {
 				directives: {
-					n8nHtml,
+					ORYNX AI LABSHtml,
 				},
 			},
 		});

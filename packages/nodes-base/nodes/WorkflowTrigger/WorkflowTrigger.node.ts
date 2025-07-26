@@ -3,8 +3,8 @@ import type {
 	INodeType,
 	INodeTypeDescription,
 	ITriggerResponse,
-} from 'n8n-workflow';
-import { NodeConnectionTypes } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { NodeConnectionTypes } from 'ORYNX AI LABS-workflow';
 
 type eventType = 'Workflow activated' | 'Workflow updated' | undefined;
 type activationType = 'activate' | 'update';
@@ -31,7 +31,7 @@ export class WorkflowTrigger implements INodeType {
 		properties: [
 			{
 				displayName:
-					"This node is deprecated and would not be updated in the future. Please use 'n8n Trigger' node instead.",
+					"This node is deprecated and would not be updated in the future. Please use 'ORYNX AI LABS Trigger' node instead.",
 				name: 'oldVersionNotice',
 				type: 'notice',
 				default: '',

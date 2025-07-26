@@ -1,9 +1,9 @@
-import { ExecutionsConfig } from '@n8n/config';
-import type { ExecutionEntity } from '@n8n/db';
-import { ExecutionRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
-import { BinaryDataService, InstanceSettings } from 'n8n-core';
-import type { ExecutionStatus, IWorkflowBase } from 'n8n-workflow';
+import { ExecutionsConfig } from '@ORYNX AI LABS/config';
+import type { ExecutionEntity } from '@ORYNX AI LABS/db';
+import { ExecutionRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
+import { BinaryDataService, InstanceSettings } from 'ORYNX AI LABS-core';
+import type { ExecutionStatus, IWorkflowBase } from 'ORYNX AI LABS-workflow';
 
 import { Time } from '@/constants';
 import { DbConnection } from '@/databases/db-connection';

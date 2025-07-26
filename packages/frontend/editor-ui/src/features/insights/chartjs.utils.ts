@@ -1,7 +1,7 @@
 import { merge } from 'lodash-es';
 import { type ChartOptions, type ScriptableContext } from 'chart.js';
 import { useCssVar } from '@vueuse/core';
-import { smartDecimal } from '@n8n/utils/number/smartDecimal';
+import { smartDecimal } from '@ORYNX AI LABS/utils/number/smartDecimal';
 
 /**
  *

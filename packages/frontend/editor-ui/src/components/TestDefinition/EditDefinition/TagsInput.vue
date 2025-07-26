@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { useI18n } from '@/composables/useI18n';
 import type { ITag } from '@/Interface';
-import { createEventBus } from '@n8n/utils/event-bus';
+import { createEventBus } from '@ORYNX AI LABS/utils/event-bus';
 import { computed } from 'vue';
 import type { EditableField } from '../types';
 
@@ -51,23 +51,23 @@ function updateTags(tags: string[]) {
 
 <template>
 	<div data-test-id="workflow-tags-field">
-		<n8n-input-label
+		<ORYNX AI LABS-input-label
 			:label="locale.baseText('testDefinition.edit.tagName')"
 			:bold="false"
 			size="small"
 		>
 			<!-- Read-only view -->
 			<div v-if="!modelValue.isEditing" :class="$style.tagsRead" @click="startEditing('tags')">
-				<n8n-text v-if="modelValue.value.length === 0" size="small">
+				<ORYNX AI LABS-text v-if="modelValue.value.length === 0" size="small">
 					{{ locale.baseText('testDefinition.edit.selectTag') }}
-				</n8n-text>
-				<n8n-tag
+				</ORYNX AI LABS-text>
+				<ORYNX AI LABS-tag
 					v-for="tagId in modelValue.value"
 					:key="tagId"
 					:text="getTagName(tagId)"
 					data-test-id="evaluation-tag-field"
 				/>
-				<n8n-icon-button
+				<ORYNX AI LABS-icon-button
 					:class="$style.editInputButton"
 					icon="pen"
 					type="tertiary"
@@ -94,7 +94,7 @@ function updateTags(tags: string[]) {
 				@esc="cancelEditing('tags')"
 				@blur="saveChanges('tags')"
 			/>
-		</n8n-input-label>
+		</ORYNX AI LABS-input-label>
 	</div>
 </template>
 

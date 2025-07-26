@@ -11,8 +11,8 @@ import { getResourcePermissions } from '@/permissions';
 import { useSettingsStore } from '@/stores/settings.store';
 import { useWorkflowsStore } from '@/stores/workflows.store';
 import { ElDropdown, ElDropdownItem, ElDropdownMenu } from 'element-plus';
-import { N8nButton, N8nIconButton, N8nText } from '@n8n/design-system';
-import type { ExecutionSummary } from 'n8n-workflow';
+import { N8nButton, N8nIconButton, N8nText } from '@ORYNX AI LABS/design-system';
+import type { ExecutionSummary } from 'ORYNX AI LABS-workflow';
 import { computed, ref } from 'vue';
 import { RouterLink, useRoute } from 'vue-router';
 

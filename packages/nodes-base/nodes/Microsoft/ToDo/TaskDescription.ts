@@ -1,4 +1,4 @@
-import type { INodeProperties } from 'n8n-workflow';
+import type { INodeProperties } from 'ORYNX AI LABS-workflow';
 
 export const taskOperations: INodeProperties[] = [
 	{
@@ -62,7 +62,7 @@ export const taskFields: INodeProperties[] = [
 		required: true,
 		default: '',
 		description:
-			'The identifier of the list, unique in the user\'s mailbox. Choose from the list, or specify an ID using an <a href="https://docs.n8n.io/code/expressions/">expression</a>.',
+			'The identifier of the list, unique in the user\'s mailbox. Choose from the list, or specify an ID using an <a href="https://docs.ORYNX AI LABS.io/code/expressions/">expression</a>.',
 	},
 	{
 		displayName: 'Subject',
@@ -137,7 +137,7 @@ export const taskFields: INodeProperties[] = [
 				displayName: 'Status',
 				name: 'status',
 				type: 'options',
-				// eslint-disable-next-line n8n-nodes-base/node-param-options-type-unsorted-items
+				// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-options-type-unsorted-items
 				options: [
 					{
 						name: 'Not Started',
@@ -185,7 +185,7 @@ export const taskFields: INodeProperties[] = [
 		required: true,
 		default: '',
 		description:
-			'The identifier of the list, unique in the user\'s mailbox. Choose from the list, or specify an ID using an <a href="https://docs.n8n.io/code/expressions/">expression</a>.',
+			'The identifier of the list, unique in the user\'s mailbox. Choose from the list, or specify an ID using an <a href="https://docs.ORYNX AI LABS.io/code/expressions/">expression</a>.',
 	},
 	{
 		displayName: 'Task ID',
@@ -298,7 +298,7 @@ export const taskFields: INodeProperties[] = [
 				displayName: 'Status',
 				name: 'status',
 				type: 'options',
-				// eslint-disable-next-line n8n-nodes-base/node-param-options-type-unsorted-items
+				// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-options-type-unsorted-items
 				options: [
 					{
 						name: 'Not Started',

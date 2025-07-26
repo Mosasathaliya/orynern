@@ -1,5 +1,5 @@
 {
-  "name": "@n8n/db",
+  "name": "@ORYNX AI LABS/db",
   "version": "0.4.0",
   "scripts": {
     "clean": "rimraf dist .turbo",
@@ -21,17 +21,17 @@
     "dist/**/*"
   ],
   "dependencies": {
-    "@n8n/backend-common": "workspace:^",
-    "@n8n/config": "workspace:^",
-    "@n8n/constants": "workspace:^",
-    "@n8n/di": "workspace:^",
-    "@n8n/permissions": "workspace:^",
-    "@n8n/typeorm": "catalog:",
+    "@ORYNX AI LABS/backend-common": "workspace:^",
+    "@ORYNX AI LABS/config": "workspace:^",
+    "@ORYNX AI LABS/constants": "workspace:^",
+    "@ORYNX AI LABS/di": "workspace:^",
+    "@ORYNX AI LABS/permissions": "workspace:^",
+    "@ORYNX AI LABS/typeorm": "catalog:",
     "class-validator": "0.14.0",
     "flatted": "catalog:",
     "lodash": "catalog:",
-    "n8n-core": "workspace:^",
-    "n8n-workflow": "workspace:^",
+    "ORYNX AI LABS-core": "workspace:^",
+    "ORYNX AI LABS-workflow": "workspace:^",
     "nanoid": "catalog:",
     "p-lazy": "3.1.0",
     "reflect-metadata": "catalog:",
@@ -39,7 +39,7 @@
     "xss": "catalog:"
   },
   "devDependencies": {
-    "@n8n/typescript-config": "workspace:*",
+    "@ORYNX AI LABS/typescript-config": "workspace:*",
     "@types/lodash": "catalog:"
   }
 }

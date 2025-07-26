@@ -1,24 +1,24 @@
 {
-	"node": "n8n-nodes-base.zohoCrm",
+	"node": "ORYNX AI LABS-nodes-base.zohoCrm",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Communication", "Sales"],
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/credentials/zoho/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/credentials/zoho/"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.zohocrm/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/app-nodes/ORYNX AI LABS-nodes-base.zohocrm/"
 			}
 		],
 		"generic": [
 			{
 				"label": "6 e-commerce workflows to power up your Shopify s",
 				"icon": "store",
-				"url": "https://n8n.io/blog/no-code-ecommerce-workflow-automations/"
+				"url": "https://ORYNX AI LABS.io/blog/no-code-ecommerce-workflow-automations/"
 			}
 		]
 	}

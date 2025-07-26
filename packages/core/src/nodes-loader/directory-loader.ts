@@ -1,4 +1,4 @@
-import { Container } from '@n8n/di';
+import { Container } from '@ORYNX AI LABS/di';
 import uniqBy from 'lodash/uniqBy';
 import type {
 	CodexData,
@@ -14,8 +14,8 @@ import type {
 	INodeTypeNameVersion,
 	IVersionedNodeType,
 	KnownNodesAndCredentials,
-} from 'n8n-workflow';
-import { ApplicationError, isSubNodeType } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { ApplicationError, isSubNodeType } from 'ORYNX AI LABS-workflow';
 import * as path from 'path';
 
 import { UnrecognizedCredentialTypeError } from '@/errors/unrecognized-credential-type.error';
@@ -53,7 +53,7 @@ export type Types = {
 };
 
 /**
- * Base class for loading n8n nodes and credentials from a directory.
+ * Base class for loading ORYNX AI LABS nodes and credentials from a directory.
  * Handles the common functionality for resolving paths, loading classes, and managing node and credential types.
  */
 export abstract class DirectoryLoader {

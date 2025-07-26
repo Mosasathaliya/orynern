@@ -20,8 +20,8 @@ withDefaults(
 
 const messages = [
 	'Analyzing the error...',
-	'Searching the n8n documentation...',
-	'Checking the n8n community for answers..',
+	'Searching the ORYNX AI LABS documentation...',
+	'Checking the ORYNX AI LABS community for answers..',
 ];
 const currentIndex = ref(0);
 

@@ -15,7 +15,7 @@
         },
         "options": {}
       },
-      "type": "n8n-nodes-base.set",
+      "type": "ORYNX AI LABS-nodes-base.set",
       "typeVersion": 3.4,
       "position": [
         -220,
@@ -38,7 +38,7 @@
         },
         "options": {}
       },
-      "type": "n8n-nodes-base.set",
+      "type": "ORYNX AI LABS-nodes-base.set",
       "typeVersion": 3.4,
       "position": [
         -220,
@@ -61,7 +61,7 @@
         },
         "options": {}
       },
-      "type": "n8n-nodes-base.set",
+      "type": "ORYNX AI LABS-nodes-base.set",
       "typeVersion": 3.4,
       "position": [
         -220,
@@ -72,7 +72,7 @@
     },
     {
       "parameters": {},
-      "type": "n8n-nodes-base.manualTrigger",
+      "type": "ORYNX AI LABS-nodes-base.manualTrigger",
       "typeVersion": 1,
       "position": [
         -560,
@@ -95,7 +95,7 @@
         },
         "options": {}
       },
-      "type": "n8n-nodes-base.set",
+      "type": "ORYNX AI LABS-nodes-base.set",
       "typeVersion": 3.4,
       "position": [
         420,
@@ -108,7 +108,7 @@
       "parameters": {
         "numberInputs": 3
       },
-      "type": "n8n-nodes-base.merge",
+      "type": "ORYNX AI LABS-nodes-base.merge",
       "typeVersion": 3,
       "position": [
         200,

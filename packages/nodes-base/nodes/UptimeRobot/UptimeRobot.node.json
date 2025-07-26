@@ -1,17 +1,17 @@
 {
-	"node": "n8n-nodes-base.uptimeRobot",
+	"node": "ORYNX AI LABS-nodes-base.uptimeRobot",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Development"],
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/credentials/uptimeRobot/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/credentials/uptimeRobot/"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.uptimerobot/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/app-nodes/ORYNX AI LABS-nodes-base.uptimerobot/"
 			}
 		]
 	}

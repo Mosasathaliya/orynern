@@ -4,8 +4,8 @@ import type {
 	IExecuteFunctions,
 	INodeExecutionData,
 	ITriggerFunctions,
-} from 'n8n-workflow';
-import { jsonParse, sleep } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { jsonParse, sleep } from 'ORYNX AI LABS-workflow';
 
 import { formatPrivateKey } from '@utils/utilities';
 

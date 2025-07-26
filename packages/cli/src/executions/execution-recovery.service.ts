@@ -1,10 +1,10 @@
-import type { IExecutionResponse } from '@n8n/db';
-import { ExecutionRepository } from '@n8n/db';
-import { Service } from '@n8n/di';
+import type { IExecutionResponse } from '@ORYNX AI LABS/db';
+import { ExecutionRepository } from '@ORYNX AI LABS/db';
+import { Service } from '@ORYNX AI LABS/di';
 import type { DateTime } from 'luxon';
-import { InstanceSettings, Logger } from 'n8n-core';
-import { sleep } from 'n8n-workflow';
-import type { IRun, ITaskData } from 'n8n-workflow';
+import { InstanceSettings, Logger } from 'ORYNX AI LABS-core';
+import { sleep } from 'ORYNX AI LABS-workflow';
+import type { IRun, ITaskData } from 'ORYNX AI LABS-workflow';
 
 import { ARTIFICIAL_TASK_DATA } from '@/constants';
 import { NodeCrashedError } from '@/errors/node-crashed.error';
@@ -79,7 +79,7 @@ export class ExecutionRecoveryService {
 
 		for (const node of execution.workflowData.nodes) {
 			const nodeStartedMessage = nodeMessages.find(
-				(m) => m.payload.nodeName === node.name && m.eventName === 'n8n.node.started',
+				(m) => m.payload.nodeName === node.name && m.eventName === 'ORYNX AI LABS.node.started',
 			);
 
 			if (!nodeStartedMessage) continue;
@@ -89,7 +89,7 @@ export class ExecutionRecoveryService {
 			if (nodeHasRunData) continue; // when saving execution progress
 
 			const nodeFinishedMessage = nodeMessages.find(
-				(m) => m.payload.nodeName === node.name && m.eventName === 'n8n.node.finished',
+				(m) => m.payload.nodeName === node.name && m.eventName === 'ORYNX AI LABS.node.finished',
 			);
 
 			const taskData: ITaskData = {
@@ -145,9 +145,9 @@ export class ExecutionRecoveryService {
 			workflowMessages: EventMessageTypes[];
 		}>(
 			(acc, cur) => {
-				if (cur.eventName.startsWith('n8n.node.')) {
+				if (cur.eventName.startsWith('ORYNX AI LABS.node.')) {
 					acc.nodeMessages.push(cur);
-				} else if (cur.eventName.startsWith('n8n.workflow.')) {
+				} else if (cur.eventName.startsWith('ORYNX AI LABS.workflow.')) {
 					acc.workflowMessages.push(cur);
 				}
 
@@ -161,14 +161,14 @@ export class ExecutionRecoveryService {
 		if (timestamp) return timestamp.toJSDate();
 
 		const WORKFLOW_END_EVENTS = new Set([
-			'n8n.workflow.success',
-			'n8n.workflow.crashed',
-			'n8n.workflow.failed',
+			'ORYNX AI LABS.workflow.success',
+			'ORYNX AI LABS.workflow.crashed',
+			'ORYNX AI LABS.workflow.failed',
 		]);
 
 		return (
 			messages.find((m) => WORKFLOW_END_EVENTS.has(m.eventName)) ??
-			messages.find((m) => m.eventName === 'n8n.workflow.started')
+			messages.find((m) => m.eventName === 'ORYNX AI LABS.workflow.started')
 		)?.ts.toJSDate();
 	}
 

@@ -1,10 +1,10 @@
-import { inTest } from '@n8n/backend-common';
-import { GlobalConfig } from '@n8n/config';
-import { Service } from '@n8n/di';
+import { inTest } from '@ORYNX AI LABS/backend-common';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
+import { Service } from '@ORYNX AI LABS/di';
 import compression from 'compression';
 import express from 'express';
 import { rateLimit as expressRateLimit } from 'express-rate-limit';
-import { Logger } from 'n8n-core';
+import { Logger } from 'ORYNX AI LABS-core';
 import * as a from 'node:assert/strict';
 import { randomBytes } from 'node:crypto';
 import { ServerResponse, type Server, createServer as createHttpServer } from 'node:http';
@@ -100,7 +100,7 @@ export class TaskBrokerServer {
 		this.server.on('error', (error: Error & { code: string }) => {
 			if (error.code === 'EADDRINUSE') {
 				this.logger.info(
-					`n8n Task Broker's port ${port} is already in use. Do you have another instance of n8n running already?`,
+					`ORYNX AI LABS Task Broker's port ${port} is already in use. Do you have another instance of ORYNX AI LABS running already?`,
 				);
 				process.exit(1);
 			}
@@ -111,7 +111,7 @@ export class TaskBrokerServer {
 			this.server.listen(port, address, () => resolve());
 		});
 
-		this.logger.info(`n8n Task Broker ready on ${address}, port ${port}`);
+		this.logger.info(`ORYNX AI LABS Task Broker ready on ${address}, port ${port}`);
 	}
 
 	/** Creates WebSocket server for handling upgrade requests */

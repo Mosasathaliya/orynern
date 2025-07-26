@@ -55,7 +55,7 @@ const Template: StoryFn = (args, { argTypes }) => ({
 		N8nIcon,
 	},
 	template:
-		'<n8n-select v-bind="args" v-model="val" @update:modelValue="onUpdateModelValue" @change="onChange"><n8n-option value="1">op1</n8n-option><n8n-option value="2">op2</n8n-option></n8n-select>',
+		'<ORYNX AI LABS-select v-bind="args" v-model="val" @update:modelValue="onUpdateModelValue" @change="onChange"><ORYNX AI LABS-option value="1">op1</ORYNX AI LABS-option><ORYNX AI LABS-option value="2">op2</ORYNX AI LABS-option></ORYNX AI LABS-select>',
 	data() {
 		return {
 			val: '',
@@ -75,7 +75,7 @@ Filterable.args = {
 const selects = ['large', 'medium', 'small', 'mini']
 	.map(
 		(size) =>
-			`<n8n-select v-bind="args" v-model="val" @update:modelValue="onUpdateModelValue" @change="onChange" size="${size}"><n8n-option value="1">op1</n8n-option><n8n-option value="2">op2</n8n-option></n8n-select>`,
+			`<ORYNX AI LABS-select v-bind="args" v-model="val" @update:modelValue="onUpdateModelValue" @change="onChange" size="${size}"><ORYNX AI LABS-option value="1">op1</ORYNX AI LABS-option><ORYNX AI LABS-option value="2">op2</ORYNX AI LABS-option></ORYNX AI LABS-select>`,
 	)
 	.join('');
 
@@ -106,7 +106,7 @@ Sizes.args = {
 const selectsWithIcon = ['xlarge', 'large', 'medium', 'small', 'mini']
 	.map(
 		(size) =>
-			`<n8n-select v-bind="args" v-model="val" @update:modelValue="onUpdateModelValue" size="${size}"><n8n-icon icon="search" slot="prefix" /><n8n-option value="1">op1</n8n-option><n8n-option value="2">op2</n8n-option></n8n-select>`,
+			`<ORYNX AI LABS-select v-bind="args" v-model="val" @update:modelValue="onUpdateModelValue" size="${size}"><ORYNX AI LABS-icon icon="search" slot="prefix" /><ORYNX AI LABS-option value="1">op1</ORYNX AI LABS-option><ORYNX AI LABS-option value="2">op2</ORYNX AI LABS-option></ORYNX AI LABS-select>`,
 	)
 	.join('');
 
@@ -143,7 +143,7 @@ const LimitedWidthTemplate: StoryFn = (args, { argTypes }) => ({
 		N8nIcon,
 	},
 	template:
-		'<div style="width:100px;"><n8n-select v-bind="args" v-model="val" @update:modelValue="onUpdateModelValue" @change="onChange"><n8n-option value="1" label="opt1 11 1111" /><n8n-option value="2" label="opt2 test very long ipsum"/></n8n-select></div>',
+		'<div style="width:100px;"><ORYNX AI LABS-select v-bind="args" v-model="val" @update:modelValue="onUpdateModelValue" @change="onChange"><ORYNX AI LABS-option value="1" label="opt1 11 1111" /><ORYNX AI LABS-option value="2" label="opt2 test very long ipsum"/></ORYNX AI LABS-select></div>',
 	data() {
 		return {
 			val: '',

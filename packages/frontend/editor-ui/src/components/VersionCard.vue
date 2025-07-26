@@ -31,7 +31,7 @@ const nodeName = (node: IVersionNode): string => {
 					{{ `${i18n.baseText('versionCard.version')} ${version.name}` }}
 				</div>
 				<WarningTooltip v-if="version.hasSecurityIssue">
-					<span v-n8n-html="i18n.baseText('versionCard.thisVersionHasASecurityIssue')"></span>
+					<span v-ORYNX AI LABS-html="i18n.baseText('versionCard.thisVersionHasASecurityIssue')"></span>
 				</WarningTooltip>
 				<Badge
 					v-if="version.hasSecurityFix"
@@ -55,7 +55,7 @@ const nodeName = (node: IVersionNode): string => {
 		<div>
 			<div
 				v-if="version.description"
-				v-n8n-html="version.description"
+				v-ORYNX AI LABS-html="version.description"
 				:class="$style.description"
 			></div>
 			<div v-if="version.nodes && version.nodes.length > 0" :class="$style.nodes">

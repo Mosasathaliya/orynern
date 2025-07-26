@@ -1,8 +1,8 @@
-import { GlobalConfig } from '@n8n/config';
-import type { Project } from '@n8n/db';
-import { Service } from '@n8n/di';
-import { Logger } from 'n8n-core';
-import { type Workflow, type INode, type WorkflowSettings } from 'n8n-workflow';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
+import type { Project } from '@ORYNX AI LABS/db';
+import { Service } from '@ORYNX AI LABS/di';
+import { Logger } from 'ORYNX AI LABS-core';
+import { type Workflow, type INode, type WorkflowSettings } from 'ORYNX AI LABS-workflow';
 
 import { SubworkflowPolicyDenialError } from '@/errors/subworkflow-policy-denial.error';
 import { AccessService } from '@/services/access.service';

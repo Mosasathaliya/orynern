@@ -1,6 +1,6 @@
-import type { ExecutionRepository } from '@n8n/db';
+import type { ExecutionRepository } from '@ORYNX AI LABS/db';
 import { mock } from 'jest-mock-extended';
-import type { WorkflowExecuteMode as ExecutionMode } from 'n8n-workflow';
+import type { WorkflowExecuteMode as ExecutionMode } from 'ORYNX AI LABS-workflow';
 
 import type { ConcurrencyQueueType } from '@/concurrency/concurrency-control.service';
 import {

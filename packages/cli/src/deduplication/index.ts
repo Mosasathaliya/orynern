@@ -1,4 +1,4 @@
-import { type IDataDeduplicator } from 'n8n-workflow';
+import { type IDataDeduplicator } from 'ORYNX AI LABS-workflow';
 
 import { DeduplicationHelper } from './deduplication-helper';
 

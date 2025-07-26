@@ -1,8 +1,8 @@
-import type { WorkflowEntity } from '@n8n/db';
-import { generateNanoId } from '@n8n/db';
-import { WorkflowRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
-import { InstanceSettings } from 'n8n-core';
+import type { WorkflowEntity } from '@ORYNX AI LABS/db';
+import { generateNanoId } from '@ORYNX AI LABS/db';
+import { WorkflowRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
+import { InstanceSettings } from 'ORYNX AI LABS-core';
 
 import { ActiveWorkflowManager } from '@/active-workflow-manager';
 import { MultiMainSetup } from '@/scaling/multi-main-setup.ee';

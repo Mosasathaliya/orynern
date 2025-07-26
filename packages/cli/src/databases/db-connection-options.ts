@@ -1,18 +1,18 @@
-import { DatabaseConfig, InstanceSettingsConfig } from '@n8n/config';
+import { DatabaseConfig, InstanceSettingsConfig } from '@ORYNX AI LABS/config';
 import {
 	entities,
 	subscribers,
 	mysqlMigrations,
 	postgresMigrations,
 	sqliteMigrations,
-} from '@n8n/db';
-import { Service } from '@n8n/di';
-import type { DataSourceOptions, LoggerOptions } from '@n8n/typeorm';
-import type { MysqlConnectionOptions } from '@n8n/typeorm/driver/mysql/MysqlConnectionOptions';
-import type { PostgresConnectionOptions } from '@n8n/typeorm/driver/postgres/PostgresConnectionOptions';
-import type { SqliteConnectionOptions } from '@n8n/typeorm/driver/sqlite/SqliteConnectionOptions';
-import type { SqlitePooledConnectionOptions } from '@n8n/typeorm/driver/sqlite-pooled/SqlitePooledConnectionOptions';
-import { UserError } from 'n8n-workflow';
+} from '@ORYNX AI LABS/db';
+import { Service } from '@ORYNX AI LABS/di';
+import type { DataSourceOptions, LoggerOptions } from '@ORYNX AI LABS/typeorm';
+import type { MysqlConnectionOptions } from '@ORYNX AI LABS/typeorm/driver/mysql/MysqlConnectionOptions';
+import type { PostgresConnectionOptions } from '@ORYNX AI LABS/typeorm/driver/postgres/PostgresConnectionOptions';
+import type { SqliteConnectionOptions } from '@ORYNX AI LABS/typeorm/driver/sqlite/SqliteConnectionOptions';
+import type { SqlitePooledConnectionOptions } from '@ORYNX AI LABS/typeorm/driver/sqlite-pooled/SqlitePooledConnectionOptions';
+import { UserError } from 'ORYNX AI LABS-workflow';
 import path from 'path';
 import type { TlsOptions } from 'tls';
 
@@ -80,11 +80,11 @@ export class DbConnectionOptions {
 
 	private getSqliteConnectionOptions(): SqliteConnectionOptions | SqlitePooledConnectionOptions {
 		const { sqlite: sqliteConfig } = this.config;
-		const { n8nFolder } = this.instanceSettingsConfig;
+		const { ORYNX AI LABSFolder } = this.instanceSettingsConfig;
 
 		const commonOptions = {
 			...this.getCommonOptions(),
-			database: path.resolve(n8nFolder, sqliteConfig.database),
+			database: path.resolve(ORYNX AI LABSFolder, sqliteConfig.database),
 			migrations: sqliteMigrations,
 		};
 

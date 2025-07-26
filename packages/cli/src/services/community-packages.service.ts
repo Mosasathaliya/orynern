@@ -1,14 +1,14 @@
-import { GlobalConfig } from '@n8n/config';
-import { LICENSE_FEATURES } from '@n8n/constants';
-import type { InstalledPackages } from '@n8n/db';
-import { InstalledPackagesRepository } from '@n8n/db';
-import { Service } from '@n8n/di';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
+import { LICENSE_FEATURES } from '@ORYNX AI LABS/constants';
+import type { InstalledPackages } from '@ORYNX AI LABS/db';
+import { InstalledPackagesRepository } from '@ORYNX AI LABS/db';
+import { Service } from '@ORYNX AI LABS/di';
 import axios from 'axios';
 import { exec } from 'child_process';
 import { mkdir, readFile, writeFile } from 'fs/promises';
-import type { PackageDirectoryLoader } from 'n8n-core';
-import { InstanceSettings, Logger } from 'n8n-core';
-import { UnexpectedError, UserError, type PublicInstalledPackage } from 'n8n-workflow';
+import type { PackageDirectoryLoader } from 'ORYNX AI LABS-core';
+import { InstanceSettings, Logger } from 'ORYNX AI LABS-core';
+import { UnexpectedError, UserError, type PublicInstalledPackage } from 'ORYNX AI LABS-workflow';
 import { promisify } from 'util';
 
 import {
@@ -167,8 +167,8 @@ export class CommunityPackagesService {
 				[NPM_DISK_INSUFFICIENT_SPACE]: DISK_IS_FULL,
 			};
 
-			Object.entries(map).forEach(([npmMessage, n8nMessage]) => {
-				if (errorMessage.includes(npmMessage)) throw new UnexpectedError(n8nMessage);
+			Object.entries(map).forEach(([npmMessage, ORYNX AI LABSMessage]) => {
+				if (errorMessage.includes(npmMessage)) throw new UnexpectedError(ORYNX AI LABSMessage);
 			});
 
 			this.logger.warn('npm command failed', { errorMessage });
@@ -225,7 +225,7 @@ export class CommunityPackagesService {
 	}
 
 	async checkNpmPackageStatus(packageName: string) {
-		const N8N_BACKEND_SERVICE_URL = 'https://api.n8n.io/api/package';
+		const N8N_BACKEND_SERVICE_URL = 'https://api.ORYNX AI LABS.io/api/package';
 
 		try {
 			const response = await axios.post<CommunityPackages.PackageStatusCheck>(
@@ -297,11 +297,11 @@ export class CommunityPackagesService {
 				this.logger.info('Packages reinstalled successfully. Resuming regular initialization.');
 				await this.loadNodesAndCredentials.postProcessLoaders();
 			} catch (error) {
-				this.logger.error('n8n was unable to install the missing packages.');
+				this.logger.error('ORYNX AI LABS was unable to install the missing packages.');
 			}
 		} else {
 			this.logger.warn(
-				'n8n detected that some packages are missing. For more information, visit https://docs.n8n.io/integrations/community-nodes/troubleshooting/',
+				'ORYNX AI LABS detected that some packages are missing. For more information, visit https://docs.ORYNX AI LABS.io/integrations/community-nodes/troubleshooting/',
 			);
 		}
 

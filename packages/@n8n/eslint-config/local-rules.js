@@ -4,7 +4,7 @@ const path = require('path');
 
 /**
  * This file contains any locally defined ESLint rules. They are picked up by
- * eslint-plugin-n8n-local-rules and exposed as 'n8n-local-rules/<rule-name>'.
+ * eslint-plugin-ORYNX AI LABS-local-rules and exposed as 'ORYNX AI LABS-local-rules/<rule-name>'.
  */
 module.exports = {
 	/**
@@ -21,7 +21,7 @@ module.exports = {
 	 * ```
 	 *
 	 * The pattern where an object is cloned with JSON.parse(JSON.stringify()) is allowed
-	 * (abundant in the n8n codebase):
+	 * (abundant in the ORYNX AI LABS codebase):
 	 *
 	 * Valid:
 	 * ```js
@@ -33,13 +33,13 @@ module.exports = {
 			type: 'problem',
 			docs: {
 				description:
-					'Calls to `JSON.parse()` must be replaced with `jsonParse()` from `n8n-workflow` or surrounded with a try/catch block.',
+					'Calls to `JSON.parse()` must be replaced with `jsonParse()` from `ORYNX AI LABS-workflow` or surrounded with a try/catch block.',
 				recommended: 'error',
 			},
 			schema: [],
 			messages: {
 				noUncaughtJsonParse:
-					'Use `jsonParse()` from `n8n-workflow` or surround the `JSON.parse()` call with a try/catch block.',
+					'Use `jsonParse()` from `ORYNX AI LABS-workflow` or surround the `JSON.parse()` call with a try/catch block.',
 			},
 		},
 		defaultOptions: [],
@@ -73,7 +73,7 @@ module.exports = {
 			type: 'problem',
 			docs: {
 				description:
-					'Calls to `JSON.parse(JSON.stringify(arg))` must be replaced with `deepCopy(arg)` from `n8n-workflow`.',
+					'Calls to `JSON.parse(JSON.stringify(arg))` must be replaced with `deepCopy(arg)` from `ORYNX AI LABS-workflow`.',
 				recommended: 'error',
 			},
 			messages: {
@@ -480,12 +480,12 @@ module.exports = {
 		},
 	},
 
-	'misplaced-n8n-typeorm-import': {
+	'misplaced-ORYNX AI LABS-typeorm-import': {
 		meta: {
 			type: 'error',
 			docs: {
 				description:
-					'Ensure `@n8n/typeorm` is imported only from within the `packages/cli/src/databases` directory.',
+					'Ensure `@ORYNX AI LABS/typeorm` is imported only from within the `packages/cli/src/databases` directory.',
 				recommended: 'error',
 			},
 			messages: {
@@ -496,7 +496,7 @@ module.exports = {
 			return {
 				ImportDeclaration(node) {
 					if (
-						node.source.value === '@n8n/typeorm' &&
+						node.source.value === '@ORYNX AI LABS/typeorm' &&
 						!context.getFilename().includes('packages/cli/src/databases/')
 					) {
 						context.report({ node, messageId: 'moveImport' });
@@ -545,7 +545,7 @@ module.exports = {
 			},
 			messages: {
 				noUntypedConfigClassField:
-					'Class field must have an explicit type annotation, e.g. `field: type = value`. See: https://github.com/n8n-io/n8n/pull/10433',
+					'Class field must have an explicit type annotation, e.g. `field: type = value`. See: https://github.com/ORYNX AI LABS-io/ORYNX AI LABS/pull/10433',
 			},
 		},
 		create(context) {

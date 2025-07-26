@@ -108,7 +108,7 @@ onMounted(() => {
 					:key="input.name"
 					:class="{ [`mt-${verticalSpacing}`]: verticalSpacing && index > 0 }"
 				>
-					<n8n-text
+					<ORYNX AI LABS-text
 						v-if="input.properties.type === 'info'"
 						color="text-base"
 						tag="div"
@@ -117,7 +117,7 @@ onMounted(() => {
 						class="form-text"
 					>
 						{{ input.properties.label }}
-					</n8n-text>
+					</ORYNX AI LABS-text>
 					<N8nFormInput
 						v-else
 						v-bind="input.properties"

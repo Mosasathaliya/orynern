@@ -3,10 +3,10 @@ import type {
 	OptionsRequestDto,
 	ResourceLocatorRequestDto,
 	ResourceMapperFieldsRequestDto,
-} from '@n8n/api-types';
+} from '@ORYNX AI LABS/api-types';
 import { makeRestApiRequest } from '@/utils/apiUtils';
 import type { INodeTranslationHeaders, IRestApiContext } from '@/Interface';
-import type { CommunityNodeAttributes } from '@n8n/api-types';
+import type { CommunityNodeAttributes } from '@ORYNX AI LABS/api-types';
 import {
 	type INodeListSearchResult,
 	type INodePropertyOptions,
@@ -15,7 +15,7 @@ import {
 	type NodeParameterValueType,
 	type ResourceMapperFields,
 	sleep,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import axios from 'axios';
 
 async function fetchNodeTypesJsonWithRetry(url: string, retries = 5, delay = 500) {

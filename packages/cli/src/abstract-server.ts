@@ -1,14 +1,14 @@
-import { inTest, inDevelopment } from '@n8n/backend-common';
-import { GlobalConfig } from '@n8n/config';
-import { OnShutdown } from '@n8n/decorators';
-import { Container, Service } from '@n8n/di';
+import { inTest, inDevelopment } from '@ORYNX AI LABS/backend-common';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
+import { OnShutdown } from '@ORYNX AI LABS/decorators';
+import { Container, Service } from '@ORYNX AI LABS/di';
 import compression from 'compression';
 import express from 'express';
 import { engine as expressHandlebars } from 'express-handlebars';
 import { readFile } from 'fs/promises';
 import type { Server } from 'http';
 import isbot from 'isbot';
-import { Logger } from 'n8n-core';
+import { Logger } from 'ORYNX AI LABS-core';
 
 import config from '@/config';
 import { N8N_VERSION, TEMPLATES_DIR } from '@/constants';
@@ -142,7 +142,7 @@ export abstract class AbstractServer {
 		this.app.use((_req, res, next) => {
 			if (connectionState.connected) {
 				if (connectionState.migrated) next();
-				else res.send('n8n is starting up. Please wait');
+				else res.send('ORYNX AI LABS is starting up. Please wait');
 			} else sendErrorResponse(res, new ServiceUnavailableError('Database is not ready!'));
 		});
 	}
@@ -170,7 +170,7 @@ export abstract class AbstractServer {
 		this.server.on('error', (error: Error & { code: string }) => {
 			if (error.code === 'EADDRINUSE') {
 				this.logger.info(
-					`n8n's port ${port} is already in use. Do you have another instance of n8n running already?`,
+					`ORYNX AI LABS's port ${port} is already in use. Do you have another instance of ORYNX AI LABS running already?`,
 				);
 				process.exit(1);
 			}
@@ -182,7 +182,7 @@ export abstract class AbstractServer {
 
 		await this.setupHealthCheck();
 
-		this.logger.info(`n8n ready on ${address}, port ${port}`);
+		this.logger.info(`ORYNX AI LABS ready on ${address}, port ${port}`);
 	}
 
 	async start(): Promise<void> {
@@ -266,7 +266,7 @@ export abstract class AbstractServer {
 				this.logger.info(`Locale: ${defaultLocale}`);
 			}
 
-			await this.externalHooks.run('n8n.ready', [this, config]);
+			await this.externalHooks.run('ORYNX AI LABS.ready', [this, config]);
 		}
 	}
 

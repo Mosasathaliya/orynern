@@ -1,6 +1,6 @@
-import type { SourceControlledFile } from '@n8n/api-types';
-import type { User } from '@n8n/db';
-import { Container } from '@n8n/di';
+import type { SourceControlledFile } from '@ORYNX AI LABS/api-types';
+import type { User } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
 
 import { SourceControlPreferencesService } from '@/environments.ee/source-control/source-control-preferences.service.ee';
 import { SourceControlService } from '@/environments.ee/source-control/source-control.service.ee';
@@ -53,7 +53,7 @@ describe('GET /sourceControl/preferences', () => {
 					status: 'modified',
 					location: 'local',
 					conflict: true,
-					file: '/Users/michael/.n8n/git/workflows/haQetoXq9GxHSkft.json',
+					file: '/Users/michael/.ORYNX AI LABS/git/workflows/haQetoXq9GxHSkft.json',
 					updatedAt: '2023-07-14T11:24:41.000Z',
 				},
 			] as SourceControlledFile[];

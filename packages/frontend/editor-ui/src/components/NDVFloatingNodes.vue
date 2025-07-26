@@ -4,7 +4,7 @@ import { useNodeTypesStore } from '@/stores/nodeTypes.store';
 import { useWorkflowsStore } from '@/stores/workflows.store';
 import { computed, onMounted, onBeforeUnmount } from 'vue';
 import NodeIcon from '@/components/NodeIcon.vue';
-import { NodeConnectionTypes, type INodeTypeDescription } from 'n8n-workflow';
+import { NodeConnectionTypes, type INodeTypeDescription } from 'ORYNX AI LABS-workflow';
 
 interface Props {
 	rootNode: INodeUi;
@@ -111,7 +111,7 @@ defineExpose({
 			:class="[$style.nodesList, $style[connectionGroup]]"
 		>
 			<template v-for="{ node, nodeType } in connectedNodes[connectionGroup]">
-				<n8n-tooltip
+				<ORYNX AI LABS-tooltip
 					v-if="node && nodeType"
 					:key="node.name"
 					:placement="tooltipPositionMapper[connectionGroup]"
@@ -135,7 +135,7 @@ defineExpose({
 							circle
 						/>
 					</li>
-				</n8n-tooltip>
+				</ORYNX AI LABS-tooltip>
 			</template>
 		</ul>
 	</aside>

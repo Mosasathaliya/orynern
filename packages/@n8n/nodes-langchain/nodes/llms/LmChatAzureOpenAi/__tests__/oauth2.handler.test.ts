@@ -1,7 +1,7 @@
 /* eslint-disable @typescript-eslint/unbound-method */
-import { createMockExecuteFunction } from 'n8n-nodes-base/test/nodes/Helpers';
-import type { INode, ISupplyDataFunctions } from 'n8n-workflow';
-import { NodeOperationError } from 'n8n-workflow';
+import { createMockExecuteFunction } from 'ORYNX AI LABS-nodes-base/test/nodes/Helpers';
+import type { INode, ISupplyDataFunctions } from 'ORYNX AI LABS-workflow';
+import { NodeOperationError } from 'ORYNX AI LABS-workflow';
 
 import { setupOAuth2Authentication } from '../credentials/oauth2';
 import type { AzureEntraCognitiveServicesOAuth2ApiCredential } from '../types';
@@ -25,7 +25,7 @@ const mockNode: INode = {
 	id: '1',
 	name: 'Mock node',
 	typeVersion: 2,
-	type: 'n8n-nodes-base.mock',
+	type: 'ORYNX AI LABS-nodes-base.mock',
 	position: [0, 0],
 	parameters: {},
 };

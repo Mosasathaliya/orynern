@@ -1,15 +1,15 @@
-const sharedOptions = require('@n8n/eslint-config/shared');
+const sharedOptions = require('@ORYNX AI LABS/eslint-config/shared');
 
 /**
  * @type {import('@types/eslint').ESLint.ConfigData}
  */
 module.exports = {
-	extends: ['@n8n/eslint-config/frontend'],
+	extends: ['@ORYNX AI LABS/eslint-config/frontend'],
 
 	...sharedOptions(__dirname, 'frontend'),
 
 	rules: {
-		'n8n-local-rules/dangerously-use-html-string-missing': 'error',
+		'ORYNX AI LABS-local-rules/dangerously-use-html-string-missing': 'error',
 
 		// TODO: Remove these
 		'id-denylist': 'warn',

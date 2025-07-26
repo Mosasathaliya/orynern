@@ -9,9 +9,9 @@ import {
 	PrimaryColumn,
 	Relation,
 	DeleteDateColumn,
-} from '@n8n/typeorm';
-import type { SimpleColumnType } from '@n8n/typeorm/driver/types/ColumnTypes';
-import { ExecutionStatus, WorkflowExecuteMode } from 'n8n-workflow';
+} from '@ORYNX AI LABS/typeorm';
+import type { SimpleColumnType } from '@ORYNX AI LABS/typeorm/driver/types/ColumnTypes';
+import { ExecutionStatus, WorkflowExecuteMode } from 'ORYNX AI LABS-workflow';
 
 import { DateTimeColumn, datetimeColumnType } from './abstract-entity';
 import type { ExecutionAnnotation } from './execution-annotation.ee';

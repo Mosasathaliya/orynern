@@ -1,5 +1,5 @@
-import type { SamlPreferences } from '@n8n/api-types';
-import { Container } from '@n8n/di';
+import type { SamlPreferences } from '@ORYNX AI LABS/api-types';
+import { Container } from '@ORYNX AI LABS/di';
 import type { ServiceProviderInstance } from 'samlify';
 
 import { UrlService } from '@/services/url.service';

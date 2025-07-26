@@ -1,4 +1,4 @@
-import type { ImportWorkflowFromUrlDto } from '@n8n/api-types/src/dto/workflows/import-workflow-from-url.dto';
+import type { ImportWorkflowFromUrlDto } from '@ORYNX AI LABS/api-types/src/dto/workflows/import-workflow-from-url.dto';
 import axios from 'axios';
 import type { Response } from 'express';
 import { mock } from 'jest-mock-extended';
@@ -44,7 +44,7 @@ describe('WorkflowsController', () => {
 				expect(axiosMock).toHaveBeenCalledWith(query.url);
 			});
 
-			it('when the data is not a valid n8n workflow JSON', async () => {
+			it('when the data is not a valid ORYNX AI LABS workflow JSON', async () => {
 				const invalidWorkflowData = {
 					nodes: 'not an array',
 					connections: 'not an object',

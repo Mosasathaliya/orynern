@@ -1,6 +1,6 @@
-import { CommaSeparatedStringArray, Config, Env } from '@n8n/config';
-import type { InstanceSettings } from 'n8n-core';
-import { UnexpectedError } from 'n8n-workflow';
+import { CommaSeparatedStringArray, Config, Env } from '@ORYNX AI LABS/config';
+import type { InstanceSettings } from 'ORYNX AI LABS-core';
+import { UnexpectedError } from 'ORYNX AI LABS-workflow';
 
 export type ModulePreInitContext = {
 	instance: InstanceSettings;

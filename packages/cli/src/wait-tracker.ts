@@ -1,8 +1,8 @@
-import { ExecutionRepository } from '@n8n/db';
-import { OnLeaderStepdown, OnLeaderTakeover } from '@n8n/decorators';
-import { Service } from '@n8n/di';
-import { InstanceSettings, Logger } from 'n8n-core';
-import { UnexpectedError, type IWorkflowExecutionDataProcess } from 'n8n-workflow';
+import { ExecutionRepository } from '@ORYNX AI LABS/db';
+import { OnLeaderStepdown, OnLeaderTakeover } from '@ORYNX AI LABS/decorators';
+import { Service } from '@ORYNX AI LABS/di';
+import { InstanceSettings, Logger } from 'ORYNX AI LABS-core';
+import { UnexpectedError, type IWorkflowExecutionDataProcess } from 'ORYNX AI LABS-workflow';
 
 import { ActiveExecutions } from '@/active-executions';
 import { OwnershipService } from '@/services/ownership.service';

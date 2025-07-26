@@ -2,14 +2,14 @@ import { createTestWorkflowObject, defaultNodeDescriptions } from '@/__tests__/m
 import { createComponentRenderer } from '@/__tests__/render';
 import { SETTINGS_STORE_DEFAULT_STATE } from '@/__tests__/utils';
 import RunData from '@/components/RunData.vue';
-import { STORES } from '@n8n/stores';
+import { STORES } from '@ORYNX AI LABS/stores';
 import { SET_NODE_TYPE } from '@/constants';
 import type { INodeUi, IRunDataDisplayMode, NodePanelType } from '@/Interface';
 import { useWorkflowsStore } from '@/stores/workflows.store';
 import { createTestingPinia } from '@pinia/testing';
 import userEvent from '@testing-library/user-event';
 import { waitFor } from '@testing-library/vue';
-import type { INodeExecutionData, ITaskData, ITaskMetadata } from 'n8n-workflow';
+import type { INodeExecutionData, ITaskData, ITaskMetadata } from 'ORYNX AI LABS-workflow';
 import { setActivePinia } from 'pinia';
 import { useNodeTypesStore } from '../stores/nodeTypes.store';
 
@@ -477,7 +477,7 @@ describe('RunData', () => {
 			{
 				id: '1',
 				name: 'When clicking ‘Execute workflow’',
-				type: 'n8n-nodes-base.manualTrigger',
+				type: 'ORYNX AI LABS-nodes-base.manualTrigger',
 				typeVersion: 1,
 				position: [80, -180],
 				disabled: false,
@@ -486,7 +486,7 @@ describe('RunData', () => {
 			{
 				id: '2',
 				name: 'Edit Fields',
-				type: 'n8n-nodes-base.set',
+				type: 'ORYNX AI LABS-nodes-base.set',
 				parameters: {
 					mode: 'manual',
 					duplicateItem: false,
@@ -502,7 +502,7 @@ describe('RunData', () => {
 			{
 				id: '3',
 				name: 'Test Node',
-				type: 'n8n-nodes-base.code',
+				type: 'ORYNX AI LABS-nodes-base.code',
 				parameters: {
 					mode: 'runOnceForAllItems',
 					language: 'javaScript',
@@ -543,7 +543,7 @@ describe('RunData', () => {
 						description: null,
 						lineNumber: 1,
 						node: {
-							type: 'n8n-nodes-base.code',
+							type: 'ORYNX AI LABS-nodes-base.code',
 							typeVersion: 2,
 							position: [300, -180],
 							id: 'e41f12e0-d178-4294-8748-da5a6a531be6',
@@ -556,7 +556,7 @@ describe('RunData', () => {
 							},
 						},
 						message: 'yo [line 1]',
-						stack: 'Error: yo\n n8n/packages/core/src/execution-engine/workflow-execute.ts:2066:11',
+						stack: 'Error: yo\n ORYNX AI LABS/packages/core/src/execution-engine/workflow-execute.ts:2066:11',
 					},
 				},
 			],
@@ -578,7 +578,7 @@ describe('RunData', () => {
 						node: {
 							id: 'e41f12e0-d178-4294-8748-da5a6a531be6',
 							name: 'Test Node',
-							type: 'n8n-nodes-base.code',
+							type: 'ORYNX AI LABS-nodes-base.code',
 							typeVersion: 2,
 							position: [300, -180],
 							parameters: {
@@ -589,7 +589,7 @@ describe('RunData', () => {
 							},
 						},
 						message: 'yo [line 1]',
-						stack: 'Error: yo\n n8n/packages/core/src/execution-engine/workflow-execute.ts:2066:11',
+						stack: 'Error: yo\n ORYNX AI LABS/packages/core/src/execution-engine/workflow-execute.ts:2066:11',
 					},
 				},
 			],

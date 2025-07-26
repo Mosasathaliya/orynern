@@ -2,12 +2,12 @@ import {
 	type InsightsSummary,
 	type InsightsDateRange,
 	INSIGHTS_DATE_RANGE_KEYS,
-} from '@n8n/api-types';
-import { LicenseState } from '@n8n/backend-common';
-import { OnShutdown } from '@n8n/decorators';
-import { Service } from '@n8n/di';
-import { Logger } from 'n8n-core';
-import { UserError } from 'n8n-workflow';
+} from '@ORYNX AI LABS/api-types';
+import { LicenseState } from '@ORYNX AI LABS/backend-common';
+import { OnShutdown } from '@ORYNX AI LABS/decorators';
+import { Service } from '@ORYNX AI LABS/di';
+import { Logger } from 'ORYNX AI LABS-core';
+import { UserError } from 'ORYNX AI LABS-workflow';
 
 import type { PeriodUnit, TypeUnit } from './database/entities/insights-shared';
 import { NumberToType } from './database/entities/insights-shared';

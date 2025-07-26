@@ -1,5 +1,5 @@
 <script setup lang="ts" generic="T">
-import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import N8nTooltip from '@ORYNX AI LABS/design-system/components/N8nTooltip';
 import type { BaseTextKey } from '@/plugins/i18n';
 import type { TestTableColumn } from '@/components/TestDefinition/shared/TestTableBase.vue';
 import { useI18n } from '@/composables/useI18n';
@@ -91,7 +91,7 @@ function getErrorTooltipUrl(column: TestTableColumn<T>, row: T): string | undefi
 		:disabled="getErrorTooltip(column, row) === undefined"
 	>
 		<template #content>
-			<div v-n8n-html="getErrorTooltip(column, row)" />
+			<div v-ORYNX AI LABS-html="getErrorTooltip(column, row)" />
 		</template>
 		<N8nBadge :theme="statusThemeMap[row.status]" class="mr-4xs">
 			{{ statusLabelMap[row.status] }}

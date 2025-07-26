@@ -1,10 +1,10 @@
 <script lang="ts" setup>
 import { ref, watch } from 'vue';
 
-import Message from '@n8n/chat/components/Message.vue';
-import MessageTyping from '@n8n/chat/components/MessageTyping.vue';
-import { useChat } from '@n8n/chat/composables';
-import type { ChatMessage } from '@n8n/chat/types';
+import Message from '@ORYNX AI LABS/chat/components/Message.vue';
+import MessageTyping from '@ORYNX AI LABS/chat/components/MessageTyping.vue';
+import { useChat } from '@ORYNX AI LABS/chat/composables';
+import type { ChatMessage } from '@ORYNX AI LABS/chat/types';
 
 defineProps<{
 	messages: ChatMessage[];

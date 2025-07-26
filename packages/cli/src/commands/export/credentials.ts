@@ -1,10 +1,10 @@
-import type { ICredentialsDb } from '@n8n/db';
-import { CredentialsRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
+import type { ICredentialsDb } from '@ORYNX AI LABS/db';
+import { CredentialsRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
 import { Flags } from '@oclif/core';
 import fs from 'fs';
-import { Credentials } from 'n8n-core';
-import { UserError } from 'n8n-workflow';
+import { Credentials } from 'ORYNX AI LABS-core';
+import { UserError } from 'ORYNX AI LABS-workflow';
 import path from 'path';
 
 import type { ICredentialsDecryptedDb } from '@/interfaces';
@@ -15,11 +15,11 @@ export class ExportCredentialsCommand extends BaseCommand {
 	static description = 'Export credentials';
 
 	static examples = [
-		'$ n8n export:credentials --all',
-		'$ n8n export:credentials --id=5 --output=file.json',
-		'$ n8n export:credentials --all --output=backups/latest.json',
-		'$ n8n export:credentials --backup --output=backups/latest/',
-		'$ n8n export:credentials --all --decrypted --output=backups/decrypted.json',
+		'$ ORYNX AI LABS export:credentials --all',
+		'$ ORYNX AI LABS export:credentials --id=5 --output=file.json',
+		'$ ORYNX AI LABS export:credentials --all --output=backups/latest.json',
+		'$ ORYNX AI LABS export:credentials --backup --output=backups/latest/',
+		'$ ORYNX AI LABS export:credentials --all --decrypted --output=backups/decrypted.json',
 	];
 
 	static flags = {

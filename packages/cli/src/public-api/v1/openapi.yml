@@ -1,18 +1,18 @@
 ---
 openapi: 3.0.0
 info:
-  title: n8n Public API
-  description: n8n Public API
-  termsOfService: https://n8n.io/legal/terms
+  title: ORYNX AI LABS Public API
+  description: ORYNX AI LABS Public API
+  termsOfService: https://ORYNX AI LABS.io/legal/terms
   contact:
-    email: hello@n8n.io
+    email: hello@ORYNX AI LABS.io
   license:
     name: Sustainable Use License
-    url: https://github.com/n8n-io/n8n/blob/master/LICENSE.md
+    url: https://github.com/ORYNX AI LABS-io/ORYNX AI LABS/blob/master/LICENSE.md
   version: 1.1.1
 externalDocs:
-  description: n8n API documentation
-  url: https://docs.n8n.io/api/
+  description: ORYNX AI LABS API documentation
+  url: https://docs.ORYNX AI LABS.io/api/
 servers:
   - url: /api/v1
 tags:

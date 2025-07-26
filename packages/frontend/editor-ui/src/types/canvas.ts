@@ -1,5 +1,5 @@
 /* eslint-disable @typescript-eslint/no-redundant-type-constituents */
-import type { ExecutionStatus, INodeConnections, NodeConnectionType } from 'n8n-workflow';
+import type { ExecutionStatus, INodeConnections, NodeConnectionType } from 'ORYNX AI LABS-workflow';
 import type {
 	DefaultEdge,
 	Node,
@@ -10,7 +10,7 @@ import type {
 } from '@vue-flow/core';
 import type { IExecutionResponse, INodeUi } from '@/Interface';
 import type { ComputedRef, Ref } from 'vue';
-import type { EventBus } from '@n8n/utils/event-bus';
+import type { EventBus } from '@ORYNX AI LABS/utils/event-bus';
 import type { CanvasLayoutSource } from '@/composables/useCanvasLayout';
 import type { NodeIconSource } from '../utils/nodeIcon';
 
@@ -43,9 +43,9 @@ export interface CanvasElementPortWithRenderData extends CanvasConnectionPort {
 
 export const enum CanvasNodeRenderType {
 	Default = 'default',
-	StickyNote = 'n8n-nodes-base.stickyNote',
-	AddNodes = 'n8n-nodes-internal.addNodes',
-	AIPrompt = 'n8n-nodes-base.aiPrompt',
+	StickyNote = 'ORYNX AI LABS-nodes-base.stickyNote',
+	AddNodes = 'ORYNX AI LABS-nodes-internal.addNodes',
+	AIPrompt = 'ORYNX AI LABS-nodes-base.aiPrompt',
 }
 
 export type CanvasNodeDefaultRenderLabelSize = 'small' | 'medium' | 'large';

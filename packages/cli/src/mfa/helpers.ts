@@ -1,5 +1,5 @@
-import { UserRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
+import { UserRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
 
 import config from '@/config';
 

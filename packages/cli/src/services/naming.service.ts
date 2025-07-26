@@ -1,5 +1,5 @@
-import { CredentialsRepository, WorkflowRepository } from '@n8n/db';
-import { Service } from '@n8n/di';
+import { CredentialsRepository, WorkflowRepository } from '@ORYNX AI LABS/db';
+import { Service } from '@ORYNX AI LABS/di';
 
 @Service()
 export class NamingService {

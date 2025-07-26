@@ -1,6 +1,6 @@
 import { mock } from 'jest-mock-extended';
 import { DateTime } from 'luxon';
-import type { IExecuteFunctions, INode } from 'n8n-workflow';
+import type { IExecuteFunctions, INode } from 'ORYNX AI LABS-workflow';
 
 import { parseRawEmail, prepareTimestamp } from '../../GenericFunctions';
 
@@ -8,7 +8,7 @@ const node: INode = {
 	id: '1',
 	name: 'Gmail node',
 	typeVersion: 2,
-	type: 'n8n-nodes-base.gmail',
+	type: 'ORYNX AI LABS-nodes-base.gmail',
 	position: [50, 50],
 	parameters: {
 		operation: 'getAll',

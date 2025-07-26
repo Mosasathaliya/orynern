@@ -1,6 +1,6 @@
 import { renderComponent } from '@/__tests__/render';
 import * as workflowHelpers from '@/composables/useWorkflowHelpers';
-import { n8nLang } from '@/plugins/codemirror/n8nLang';
+import { ORYNX AI LABSLang } from '@/plugins/codemirror/ORYNX AI LABSLang';
 import { EditorSelection } from '@codemirror/state';
 import { EditorView } from '@codemirror/view';
 import { createTestingPinia } from '@pinia/testing';
@@ -18,7 +18,7 @@ vi.mock('@/composables/useAutocompleteTelemetry', () => ({
 
 vi.mock('@/stores/ndv.store', () => ({
 	useNDVStore: vi.fn(() => ({
-		activeNode: { type: 'n8n-nodes-base.test' },
+		activeNode: { type: 'ORYNX AI LABS-nodes-base.test' },
 	})),
 }));
 
@@ -74,7 +74,7 @@ describe('useExpressionEditor', () => {
 			expressionEditor: { segments },
 		} = await renderExpressionEditor({
 			editorValue: 'before {{ $json.test.length }} after',
-			extensions: [n8nLang()],
+			extensions: [ORYNX AI LABSLang()],
 		});
 
 		await waitFor(() => {
@@ -138,7 +138,7 @@ describe('useExpressionEditor', () => {
 			expressionEditor: { segments },
 		} = await renderExpressionEditor({
 			editorValue: "{{ '' }}",
-			extensions: [n8nLang()],
+			extensions: [ORYNX AI LABSLang()],
 		});
 
 		await waitFor(() => {
@@ -177,7 +177,7 @@ describe('useExpressionEditor', () => {
 			expressionEditor: { segments },
 		} = await renderExpressionEditor({
 			editorValue: "before {{ '' }} after",
-			extensions: [n8nLang()],
+			extensions: [ORYNX AI LABSLang()],
 		});
 
 		await waitFor(() => {
@@ -241,7 +241,7 @@ describe('useExpressionEditor', () => {
 				expressionEditor: { readEditorValue },
 			} = await renderExpressionEditor({
 				editorValue: 'before {{ $json.test.length }} after',
-				extensions: [n8nLang()],
+				extensions: [ORYNX AI LABSLang()],
 			});
 
 			expect(readEditorValue()).toEqual('before {{ $json.test.length }} after');
@@ -281,7 +281,7 @@ describe('useExpressionEditor', () => {
 				expressionEditor: { editor, setCursorPosition },
 			} = await renderExpressionEditor({
 				editorValue,
-				extensions: [n8nLang()],
+				extensions: [ORYNX AI LABSLang()],
 			});
 
 			setCursorPosition('lastExpression');

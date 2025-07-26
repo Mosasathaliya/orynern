@@ -44,7 +44,7 @@ jobs:
           DOCKER_BUILD_SUMMARY: false
         with:
           context: .
-          file: ./docker/images/n8n-base/Dockerfile
+          file: ./docker/images/ORYNX AI LABS-base/Dockerfile
           build-args: |
             NODE_VERSION=${{github.event.inputs.node_version}}
           platforms: linux/amd64,linux/arm64

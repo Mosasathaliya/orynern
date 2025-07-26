@@ -1,4 +1,4 @@
-import type { MockedNodeItem } from '@n8n/db';
+import type { MockedNodeItem } from '@ORYNX AI LABS/db';
 import assert from 'assert';
 import { mapValues, pick } from 'lodash';
 import type {
@@ -8,7 +8,7 @@ import type {
 	IRunData,
 	ITaskData,
 	INode,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import { TestCaseExecutionError } from '@/evaluation.ee/test-runner/errors.ee';
 import type { TestCaseRunMetadata } from '@/evaluation.ee/test-runner/test-runner.service.ee';

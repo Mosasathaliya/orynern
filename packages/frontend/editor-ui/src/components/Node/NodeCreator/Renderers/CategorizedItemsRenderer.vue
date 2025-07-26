@@ -112,12 +112,12 @@ registerKeyHook(`CategoryLeft_${props.category}`, {
 			@click="toggleExpanded"
 		>
 			<span v-if="mouseOverTooltip" :class="$style.mouseOverTooltip">
-				<n8n-tooltip placement="top" :popper-class="$style.tooltipPopper">
-					<n8n-icon icon="question-circle" size="small" />
+				<ORYNX AI LABS-tooltip placement="top" :popper-class="$style.tooltipPopper">
+					<ORYNX AI LABS-icon icon="question-circle" size="small" />
 					<template #content>
-						<div v-n8n-html="mouseOverTooltip" />
+						<div v-ORYNX AI LABS-html="mouseOverTooltip" />
 					</template>
-				</n8n-tooltip>
+				</ORYNX AI LABS-tooltip>
 			</span>
 		</CategoryItem>
 		<div v-if="expanded && actionCount > 0 && $slots.default" :class="$style.contentSlot">

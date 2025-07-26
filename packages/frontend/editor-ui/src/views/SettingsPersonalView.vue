@@ -13,7 +13,7 @@ import {
 import { useUIStore } from '@/stores/ui.store';
 import { useUsersStore } from '@/stores/users.store';
 import { useSettingsStore } from '@/stores/settings.store';
-import { createFormEventBus } from '@n8n/design-system/utils';
+import { createFormEventBus } from '@ORYNX AI LABS/design-system/utils';
 import type { MfaModalEvents } from '@/event-bus/mfa';
 import { promptMfaCodeBus } from '@/event-bus/mfa';
 import type { BaseTextKey } from '@/plugins/i18n';
@@ -255,14 +255,14 @@ onBeforeUnmount(() => {
 <template>
 	<div :class="$style.container" data-test-id="personal-settings-container">
 		<div :class="$style.header">
-			<n8n-heading size="2xlarge">{{
+			<ORYNX AI LABS-heading size="2xlarge">{{
 				i18n.baseText('settings.personal.personalSettings')
-			}}</n8n-heading>
+			}}</ORYNX AI LABS-heading>
 			<div v-if="currentUser" :class="$style.user">
 				<span :class="$style.username" data-test-id="current-user-name">
-					<n8n-text color="text-light">{{ currentUser.fullName }}</n8n-text>
+					<ORYNX AI LABS-text color="text-light">{{ currentUser.fullName }}</ORYNX AI LABS-text>
 				</span>
-				<n8n-avatar
+				<ORYNX AI LABS-avatar
 					:first-name="currentUser.firstName"
 					:last-name="currentUser.lastName"
 					size="large"
@@ -271,12 +271,12 @@ onBeforeUnmount(() => {
 		</div>
 		<div>
 			<div class="mb-s">
-				<n8n-heading size="large">{{
+				<ORYNX AI LABS-heading size="large">{{
 					i18n.baseText('settings.personal.basicInformation')
-				}}</n8n-heading>
+				}}</ORYNX AI LABS-heading>
 			</div>
 			<div data-test-id="personal-data-form">
-				<n8n-form-inputs
+				<ORYNX AI LABS-form-inputs
 					v-if="formInputs"
 					:inputs="formInputs"
 					:event-bus="formBus"
@@ -288,30 +288,30 @@ onBeforeUnmount(() => {
 		</div>
 		<div v-if="isPersonalSecurityEnabled">
 			<div class="mb-s">
-				<n8n-heading size="large">{{ i18n.baseText('settings.personal.security') }}</n8n-heading>
+				<ORYNX AI LABS-heading size="large">{{ i18n.baseText('settings.personal.security') }}</ORYNX AI LABS-heading>
 			</div>
 			<div class="mb-s">
-				<n8n-input-label :label="i18n.baseText('auth.password')">
-					<n8n-link data-test-id="change-password-link" @click="openPasswordModal">{{
+				<ORYNX AI LABS-input-label :label="i18n.baseText('auth.password')">
+					<ORYNX AI LABS-link data-test-id="change-password-link" @click="openPasswordModal">{{
 						i18n.baseText('auth.changePassword')
-					}}</n8n-link>
-				</n8n-input-label>
+					}}</ORYNX AI LABS-link>
+				</ORYNX AI LABS-input-label>
 			</div>
 			<div v-if="isMfaFeatureEnabled" data-test-id="mfa-section">
 				<div class="mb-xs">
-					<n8n-input-label :label="i18n.baseText('settings.personal.mfa.section.title')" />
-					<n8n-text :bold="false" :class="$style.infoText">
+					<ORYNX AI LABS-input-label :label="i18n.baseText('settings.personal.mfa.section.title')" />
+					<ORYNX AI LABS-text :bold="false" :class="$style.infoText">
 						{{
 							mfaDisabled
 								? i18n.baseText('settings.personal.mfa.button.disabled.infobox')
 								: i18n.baseText('settings.personal.mfa.button.enabled.infobox')
 						}}
-						<n8n-link :to="MFA_DOCS_URL" size="small" :bold="true">
+						<ORYNX AI LABS-link :to="MFA_DOCS_URL" size="small" :bold="true">
 							{{ i18n.baseText('generic.learnMore') }}
-						</n8n-link>
-					</n8n-text>
+						</ORYNX AI LABS-link>
+					</ORYNX AI LABS-text>
 				</div>
-				<n8n-button
+				<ORYNX AI LABS-button
 					v-if="mfaDisabled"
 					:class="$style.button"
 					type="tertiary"
@@ -319,7 +319,7 @@ onBeforeUnmount(() => {
 					data-test-id="enable-mfa-button"
 					@click="onMfaEnableClick"
 				/>
-				<n8n-button
+				<ORYNX AI LABS-button
 					v-else
 					:class="$style.disableMfaButton"
 					type="tertiary"
@@ -331,32 +331,32 @@ onBeforeUnmount(() => {
 		</div>
 		<div>
 			<div class="mb-s">
-				<n8n-heading size="large">{{
+				<ORYNX AI LABS-heading size="large">{{
 					i18n.baseText('settings.personal.personalisation')
-				}}</n8n-heading>
+				}}</ORYNX AI LABS-heading>
 			</div>
 			<div>
-				<n8n-input-label :label="i18n.baseText('settings.personal.theme')">
-					<n8n-select
+				<ORYNX AI LABS-input-label :label="i18n.baseText('settings.personal.theme')">
+					<ORYNX AI LABS-select
 						v-model="currentSelectedTheme"
 						:class="$style.themeSelect"
 						data-test-id="theme-select"
 						size="small"
 						filterable
 					>
-						<n8n-option
+						<ORYNX AI LABS-option
 							v-for="item in themeOptions"
 							:key="item.name"
 							:label="i18n.baseText(item.label)"
 							:value="item.name"
 						>
-						</n8n-option>
-					</n8n-select>
-				</n8n-input-label>
+						</ORYNX AI LABS-option>
+					</ORYNX AI LABS-select>
+				</ORYNX AI LABS-input-label>
 			</div>
 		</div>
 		<div>
-			<n8n-button
+			<ORYNX AI LABS-button
 				float="right"
 				:label="i18n.baseText('settings.personal.save')"
 				size="large"

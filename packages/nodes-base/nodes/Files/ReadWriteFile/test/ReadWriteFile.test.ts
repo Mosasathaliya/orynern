@@ -1,5 +1,5 @@
 import { NodeTestHarness } from '@nodes-testing/node-test-harness';
-import type { WorkflowTestData } from 'n8n-workflow';
+import type { WorkflowTestData } from 'ORYNX AI LABS-workflow';
 
 describe('Test ReadWriteFile Node', () => {
 	const directory = __dirname.replace(/\\/gi, '/');

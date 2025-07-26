@@ -1,4 +1,4 @@
-import { randomString, setGlobalState } from 'n8n-workflow';
+import { randomString, setGlobalState } from 'ORYNX AI LABS-workflow';
 import { defineStore } from 'pinia';
 import { computed, ref } from 'vue';
 
@@ -23,7 +23,7 @@ export type RootStoreState = {
 	maxExecutionTimeout: number;
 	versionCli: string;
 	oauthCallbackUrls: object;
-	n8nMetadata: {
+	ORYNX AI LABSMetadata: {
 		[key: string]: string | number | undefined;
 	};
 	pushRef: string;
@@ -54,7 +54,7 @@ export const useRootStore = defineStore(STORES.ROOT, () => {
 		maxExecutionTimeout: Number.MAX_SAFE_INTEGER,
 		versionCli: '0.0.0',
 		oauthCallbackUrls: {},
-		n8nMetadata: {},
+		ORYNX AI LABSMetadata: {},
 		pushRef: randomString(10).toLowerCase(),
 		urlBaseWebhook: 'http://localhost:5678/',
 		urlBaseEditor: 'http://localhost:5678',
@@ -182,8 +182,8 @@ export const useRootStore = defineStore(STORES.ROOT, () => {
 		state.value.oauthCallbackUrls = value;
 	};
 
-	const setN8nMetadata = (value: RootStoreState['n8nMetadata']) => {
-		state.value.n8nMetadata = value;
+	const setN8nMetadata = (value: RootStoreState['ORYNX AI LABSMetadata']) => {
+		state.value.ORYNX AI LABSMetadata = value;
 	};
 
 	const setDefaultLocale = (value: string) => {

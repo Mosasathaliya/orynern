@@ -1,6 +1,6 @@
-import { WorkflowRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
-import { Workflow } from 'n8n-workflow';
+import { WorkflowRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
+import { Workflow } from 'ORYNX AI LABS-workflow';
 
 import { NodeTypes } from '@/node-types';
 import { WorkflowStaticDataService } from '@/workflows/workflow-static-data.service';

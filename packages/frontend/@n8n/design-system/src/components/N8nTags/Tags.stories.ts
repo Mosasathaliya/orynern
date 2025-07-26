@@ -14,7 +14,7 @@ const Template: StoryFn = (args, { argTypes }) => ({
 	components: {
 		N8nTags,
 	},
-	template: '<n8n-tags v-bind="args"></n8n-tags>',
+	template: '<ORYNX AI LABS-tags v-bind="args"></ORYNX AI LABS-tags>',
 });
 
 export const Tags = Template.bind({});

@@ -13,7 +13,7 @@ import {
 	type INodeTypeDescription,
 	type ITaskDataConnections,
 	NodeConnectionTypes,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import { ref } from 'vue';
 
 export function useDataSchema() {

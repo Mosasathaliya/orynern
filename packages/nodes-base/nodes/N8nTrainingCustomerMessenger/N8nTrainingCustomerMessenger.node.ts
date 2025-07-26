@@ -4,21 +4,21 @@ import {
 	type INodeExecutionData,
 	type INodeType,
 	type INodeTypeDescription,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 export class N8nTrainingCustomerMessenger implements INodeType {
 	description: INodeTypeDescription = {
-		displayName: 'Customer Messenger (n8n training)',
-		name: 'n8nTrainingCustomerMessenger',
+		displayName: 'Customer Messenger (ORYNX AI LABS training)',
+		name: 'ORYNX AI LABSTrainingCustomerMessenger',
 		icon: {
-			light: 'file:n8nTrainingCustomerMessenger.svg',
-			dark: 'file:n8nTrainingCustomerMessenger.dark.svg',
+			light: 'file:ORYNX AI LABSTrainingCustomerMessenger.svg',
+			dark: 'file:ORYNX AI LABSTrainingCustomerMessenger.dark.svg',
 		},
 		group: ['transform'],
 		version: 1,
-		description: 'Dummy node used for n8n training',
+		description: 'Dummy node used for ORYNX AI LABS training',
 		defaults: {
-			name: 'Customer Messenger (n8n training)',
+			name: 'Customer Messenger (ORYNX AI LABS training)',
 		},
 		inputs: [NodeConnectionTypes.Main],
 		outputs: [NodeConnectionTypes.Main],

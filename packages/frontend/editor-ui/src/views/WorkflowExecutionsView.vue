@@ -10,7 +10,7 @@ import { NO_NETWORK_ERROR_CODE } from '@/utils/apiUtils';
 import { useToast } from '@/composables/useToast';
 import { NEW_WORKFLOW_ID, PLACEHOLDER_EMPTY_WORKFLOW_ID, VIEWS } from '@/constants';
 import { useRoute, useRouter } from 'vue-router';
-import type { ExecutionSummary } from 'n8n-workflow';
+import type { ExecutionSummary } from 'ORYNX AI LABS-workflow';
 import { useDebounce } from '@/composables/useDebounce';
 import { useTelemetry } from '@/composables/useTelemetry';
 import { useCanvasOperations } from '@/composables/useCanvasOperations';

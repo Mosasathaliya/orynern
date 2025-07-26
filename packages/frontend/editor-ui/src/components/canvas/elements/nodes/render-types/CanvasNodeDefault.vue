@@ -220,7 +220,7 @@ function onActivate(event: MouseEvent) {
 
 		justify-content: flex-start;
 
-		:global(.n8n-node-icon) {
+		:global(.ORYNX AI LABS-node-icon) {
 			margin-left: var(--configurable-node--icon-offset);
 		}
 

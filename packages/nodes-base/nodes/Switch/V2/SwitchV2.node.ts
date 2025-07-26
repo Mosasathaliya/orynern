@@ -8,8 +8,8 @@ import type {
 	INodeTypeBaseDescription,
 	INodeTypeDescription,
 	NodeParameterValue,
-} from 'n8n-workflow';
-import { NodeConnectionTypes, NodeOperationError } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { NodeConnectionTypes, NodeOperationError } from 'ORYNX AI LABS-workflow';
 
 export class SwitchV2 implements INodeType {
 	description: INodeTypeDescription;
@@ -142,7 +142,7 @@ export class SwitchV2 implements INodeType {
 						},
 					},
 					default: false,
-					// eslint-disable-next-line n8n-nodes-base/node-param-description-boolean-without-whether
+					// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-description-boolean-without-whether
 					description: 'The value to compare with the first one',
 				},
 				{
@@ -166,7 +166,7 @@ export class SwitchV2 implements INodeType {
 							name: 'rules',
 							displayName: 'Boolean',
 							values: [
-								// eslint-disable-next-line n8n-nodes-base/node-param-operation-without-no-data-expression
+								// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-operation-without-no-data-expression
 								{
 									displayName: 'Operation',
 									name: 'operation',
@@ -189,7 +189,7 @@ export class SwitchV2 implements INodeType {
 									name: 'value2',
 									type: 'boolean',
 									default: false,
-									// eslint-disable-next-line n8n-nodes-base/node-param-description-boolean-without-whether
+									// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-description-boolean-without-whether
 									description: 'The value to compare with the first one',
 								},
 								{
@@ -241,7 +241,7 @@ export class SwitchV2 implements INodeType {
 							name: 'rules',
 							displayName: 'Dates',
 							values: [
-								// eslint-disable-next-line n8n-nodes-base/node-param-operation-without-no-data-expression
+								// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-operation-without-no-data-expression
 								{
 									displayName: 'Operation',
 									name: 'operation',
@@ -315,12 +315,12 @@ export class SwitchV2 implements INodeType {
 							name: 'rules',
 							displayName: 'Numbers',
 							values: [
-								// eslint-disable-next-line n8n-nodes-base/node-param-operation-without-no-data-expression
+								// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-operation-without-no-data-expression
 								{
 									displayName: 'Operation',
 									name: 'operation',
 									type: 'options',
-									// eslint-disable-next-line n8n-nodes-base/node-param-options-type-unsorted-items
+									// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-options-type-unsorted-items
 									options: [
 										{
 											name: 'Smaller',
@@ -406,12 +406,12 @@ export class SwitchV2 implements INodeType {
 							name: 'rules',
 							displayName: 'Strings',
 							values: [
-								// eslint-disable-next-line n8n-nodes-base/node-param-operation-without-no-data-expression
+								// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-operation-without-no-data-expression
 								{
 									displayName: 'Operation',
 									name: 'operation',
 									type: 'options',
-									// eslint-disable-next-line n8n-nodes-base/node-param-options-type-unsorted-items
+									// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-options-type-unsorted-items
 									options: [
 										{
 											name: 'Contains',
@@ -510,7 +510,7 @@ export class SwitchV2 implements INodeType {
 					},
 					default: -1,
 					description:
-						'The output to which to route all items which do not match any of the rules. Choose from the list, or specify an ID using an <a href="https://docs.n8n.io/code/expressions/">expression</a>.',
+						'The output to which to route all items which do not match any of the rules. Choose from the list, or specify an ID using an <a href="https://docs.ORYNX AI LABS.io/code/expressions/">expression</a>.',
 				},
 			],
 		};

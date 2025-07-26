@@ -1,6 +1,6 @@
 <script lang="ts" setup>
 import { useUIStore } from '@/stores/ui.store';
-import type { PublicInstalledPackage } from 'n8n-workflow';
+import type { PublicInstalledPackage } from 'ORYNX AI LABS-workflow';
 import { NPM_PACKAGE_DOCS_BASE_URL, COMMUNITY_PACKAGE_MANAGE_ACTIONS } from '@/constants';
 import { useI18n } from '@/composables/useI18n';
 import { useTelemetry } from '@/composables/useTelemetry';
@@ -61,43 +61,43 @@ function onUpdateClick() {
 <template>
 	<div :class="$style.cardContainer" data-test-id="community-package-card">
 		<div v-if="loading" :class="$style.cardSkeleton">
-			<n8n-loading :class="$style.loader" variant="p" :rows="1" />
-			<n8n-loading :class="$style.loader" variant="p" :rows="1" />
+			<ORYNX AI LABS-loading :class="$style.loader" variant="p" :rows="1" />
+			<ORYNX AI LABS-loading :class="$style.loader" variant="p" :rows="1" />
 		</div>
 		<div v-else-if="communityPackage" :class="$style.packageCard">
 			<div :class="$style.cardInfoContainer">
 				<div :class="$style.cardTitle">
-					<n8n-text :bold="true" size="large">{{ communityPackage.packageName }}</n8n-text>
+					<ORYNX AI LABS-text :bold="true" size="large">{{ communityPackage.packageName }}</ORYNX AI LABS-text>
 				</div>
 				<div :class="$style.cardSubtitle">
-					<n8n-text :bold="true" size="small" color="text-light">
+					<ORYNX AI LABS-text :bold="true" size="small" color="text-light">
 						{{
 							i18n.baseText('settings.communityNodes.packageNodes.label', {
 								adjustToNumber: communityPackage.installedNodes.length,
 							})
 						}}:&nbsp;
-					</n8n-text>
-					<n8n-text size="small" color="text-light">
+					</ORYNX AI LABS-text>
+					<ORYNX AI LABS-text size="small" color="text-light">
 						<span v-for="(node, index) in communityPackage.installedNodes" :key="node.name">
 							{{ node.name
 							}}<span v-if="index != communityPackage.installedNodes.length - 1">,</span>
 						</span>
-					</n8n-text>
+					</ORYNX AI LABS-text>
 				</div>
 			</div>
 			<div :class="$style.cardControlsContainer">
-				<n8n-text :bold="true" size="large" color="text-light">
+				<ORYNX AI LABS-text :bold="true" size="large" color="text-light">
 					v{{ communityPackage.installedVersion }}
-				</n8n-text>
-				<n8n-tooltip v-if="communityPackage.failedLoading === true" placement="top">
+				</ORYNX AI LABS-text>
+				<ORYNX AI LABS-tooltip v-if="communityPackage.failedLoading === true" placement="top">
 					<template #content>
 						<div>
 							{{ i18n.baseText('settings.communityNodes.failedToLoad.tooltip') }}
 						</div>
 					</template>
-					<n8n-icon icon="exclamation-triangle" color="danger" size="large" />
-				</n8n-tooltip>
-				<n8n-tooltip
+					<ORYNX AI LABS-icon icon="exclamation-triangle" color="danger" size="large" />
+				</ORYNX AI LABS-tooltip>
+				<ORYNX AI LABS-tooltip
 					v-else-if="settingsStore.isUnverifiedPackagesEnabled && communityPackage.updateAvailable"
 					placement="top"
 				>
@@ -106,18 +106,18 @@ function onUpdateClick() {
 							{{ i18n.baseText('settings.communityNodes.updateAvailable.tooltip') }}
 						</div>
 					</template>
-					<n8n-button outline label="Update" @click="onUpdateClick" />
-				</n8n-tooltip>
-				<n8n-tooltip v-else placement="top">
+					<ORYNX AI LABS-button outline label="Update" @click="onUpdateClick" />
+				</ORYNX AI LABS-tooltip>
+				<ORYNX AI LABS-tooltip v-else placement="top">
 					<template #content>
 						<div>
 							{{ i18n.baseText('settings.communityNodes.upToDate.tooltip') }}
 						</div>
 					</template>
-					<n8n-icon icon="check-circle" color="text-light" size="large" />
-				</n8n-tooltip>
+					<ORYNX AI LABS-icon icon="check-circle" color="text-light" size="large" />
+				</ORYNX AI LABS-tooltip>
 				<div :class="$style.cardActions">
-					<n8n-action-toggle :actions="packageActions" @action="onAction"></n8n-action-toggle>
+					<ORYNX AI LABS-action-toggle :actions="packageActions" @action="onAction"></ORYNX AI LABS-action-toggle>
 				</div>
 			</div>
 		</div>

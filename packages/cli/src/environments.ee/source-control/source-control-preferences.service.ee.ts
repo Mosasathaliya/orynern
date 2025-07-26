@@ -1,10 +1,10 @@
-import { SettingsRepository } from '@n8n/db';
-import { Service } from '@n8n/di';
+import { SettingsRepository } from '@ORYNX AI LABS/db';
+import { Service } from '@ORYNX AI LABS/di';
 import type { ValidationError } from 'class-validator';
 import { validate } from 'class-validator';
 import { rm as fsRm } from 'fs/promises';
-import { Cipher, InstanceSettings, Logger } from 'n8n-core';
-import { jsonParse, UnexpectedError } from 'n8n-workflow';
+import { Cipher, InstanceSettings, Logger } from 'ORYNX AI LABS-core';
+import { jsonParse, UnexpectedError } from 'ORYNX AI LABS-workflow';
 import { writeFile, chmod, readFile } from 'node:fs/promises';
 import path from 'path';
 
@@ -36,8 +36,8 @@ export class SourceControlPreferencesService {
 		private readonly settingsRepository: SettingsRepository,
 		private readonly sourceControlConfig: SourceControlConfig,
 	) {
-		this.sshFolder = path.join(instanceSettings.n8nFolder, SOURCE_CONTROL_SSH_FOLDER);
-		this.gitFolder = path.join(instanceSettings.n8nFolder, SOURCE_CONTROL_GIT_FOLDER);
+		this.sshFolder = path.join(instanceSettings.ORYNX AI LABSFolder, SOURCE_CONTROL_SSH_FOLDER);
+		this.gitFolder = path.join(instanceSettings.ORYNX AI LABSFolder, SOURCE_CONTROL_GIT_FOLDER);
 		this.sshKeyName = path.join(this.sshFolder, SOURCE_CONTROL_SSH_KEY_NAME);
 	}
 
@@ -93,7 +93,7 @@ export class SourceControlPreferencesService {
 	async getPrivateKeyPath() {
 		const dbPrivateKey = await this.getPrivateKeyFromDatabase();
 
-		const tempFilePath = path.join(this.instanceSettings.n8nFolder, 'ssh_private_key_temp');
+		const tempFilePath = path.join(this.instanceSettings.ORYNX AI LABSFolder, 'ssh_private_key_temp');
 
 		await writeFile(tempFilePath, dbPrivateKey);
 

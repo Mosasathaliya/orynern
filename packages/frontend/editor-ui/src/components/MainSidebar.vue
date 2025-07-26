@@ -3,7 +3,7 @@ import { computed, onBeforeUnmount, onMounted, ref, nextTick, type Ref } from 'v
 import { useRoute, useRouter } from 'vue-router';
 import { useBecomeTemplateCreatorStore } from '@/components/BecomeTemplateCreatorCta/becomeTemplateCreatorStore';
 import { useCloudPlanStore } from '@/stores/cloudPlan.store';
-import { useRootStore } from '@n8n/stores/useRootStore';
+import { useRootStore } from '@ORYNX AI LABS/stores/useRootStore';
 import { useSettingsStore } from '@/stores/settings.store';
 import { useTemplatesStore } from '@/stores/templates.store';
 import { useUIStore } from '@/stores/ui.store';
@@ -24,7 +24,7 @@ import { useBugReporting } from '@/composables/useBugReporting';
 import { usePageRedirectionHelper } from '@/composables/usePageRedirectionHelper';
 
 import { useGlobalEntityCreation } from '@/composables/useGlobalEntityCreation';
-import { N8nNavigationDropdown, N8nTooltip, N8nLink, N8nIconButton } from '@n8n/design-system';
+import { N8nNavigationDropdown, N8nTooltip, N8nLink, N8nIconButton } from '@ORYNX AI LABS/design-system';
 import { onClickOutside, type VueInstance } from '@vueuse/core';
 import Logo from './Logo/Logo.vue';
 
@@ -135,7 +135,7 @@ const mainMenuItems = computed(() => [
 				icon: 'book',
 				label: i18n.baseText('mainSidebar.helpMenuItems.documentation'),
 				link: {
-					href: 'https://docs.n8n.io?utm_source=n8n_app&utm_medium=app_sidebar',
+					href: 'https://docs.ORYNX AI LABS.io?utm_source=ORYNX AI LABS_app&utm_medium=app_sidebar',
 					target: '_blank',
 				},
 			},
@@ -144,7 +144,7 @@ const mainMenuItems = computed(() => [
 				icon: 'users',
 				label: i18n.baseText('mainSidebar.helpMenuItems.forum'),
 				link: {
-					href: 'https://community.n8n.io?utm_source=n8n_app&utm_medium=app_sidebar',
+					href: 'https://community.ORYNX AI LABS.io?utm_source=ORYNX AI LABS_app&utm_medium=app_sidebar',
 					target: '_blank',
 				},
 			},
@@ -153,7 +153,7 @@ const mainMenuItems = computed(() => [
 				icon: 'graduation-cap',
 				label: i18n.baseText('mainSidebar.helpMenuItems.course'),
 				link: {
-					href: 'https://docs.n8n.io/courses/',
+					href: 'https://docs.ORYNX AI LABS.io/courses/',
 					target: '_blank',
 				},
 			},
@@ -345,7 +345,7 @@ onClickOutside(createBtn as Ref<VueInstance>, () => {
 						<i18n-t keypath="readOnlyEnv.tooltip">
 							<template #link>
 								<N8nLink
-									to="https://docs.n8n.io/source-control-environments/setup/#step-4-connect-n8n-and-configure-your-instance"
+									to="https://docs.ORYNX AI LABS.io/source-control-environments/setup/#step-4-connect-ORYNX AI LABS-and-configure-your-instance"
 									size="small"
 								>
 									{{ i18n.baseText('readOnlyEnv.tooltip.link') }}

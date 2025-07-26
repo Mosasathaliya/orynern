@@ -1,19 +1,19 @@
 import { createTestingPinia, type TestingPinia } from '@pinia/testing';
-import type { ICredentialType, INodeTypeDescription } from 'n8n-workflow';
+import type { ICredentialType, INodeTypeDescription } from 'ORYNX AI LABS-workflow';
 import { mock } from 'vitest-mock-extended';
 
 import CredentialIcon from '@/components/CredentialIcon.vue';
 
 import { createComponentRenderer } from '@/__tests__/render';
 import { useCredentialsStore } from '@/stores/credentials.store';
-import { useRootStore } from '@n8n/stores/useRootStore';
+import { useRootStore } from '@ORYNX AI LABS/stores/useRootStore';
 import { useNodeTypesStore } from '../stores/nodeTypes.store';
 
 describe('CredentialIcon', () => {
 	const renderComponent = createComponentRenderer(CredentialIcon, {
 		pinia: createTestingPinia(),
 		global: {
-			stubs: ['n8n-tooltip'],
+			stubs: ['ORYNX AI LABS-tooltip'],
 		},
 	});
 	let pinia: TestingPinia;
@@ -23,7 +23,7 @@ describe('CredentialIcon', () => {
 	});
 
 	it('shows correct icon when iconUrl is set on credential', () => {
-		const testIconUrl = 'icons/n8n-nodes-base/dist/nodes/Test/test.svg';
+		const testIconUrl = 'icons/ORYNX AI LABS-nodes-base/dist/nodes/Test/test.svg';
 		useCredentialsStore().setCredentialTypes([
 			mock<ICredentialType>({
 				name: 'test',
@@ -63,11 +63,11 @@ describe('CredentialIcon', () => {
 	});
 
 	it('shows correct icon when credential has an icon with node: prefix', () => {
-		const testIconUrl = 'icons/n8n-nodes-base/dist/nodes/Test/test.svg';
+		const testIconUrl = 'icons/ORYNX AI LABS-nodes-base/dist/nodes/Test/test.svg';
 		useCredentialsStore().setCredentialTypes([
 			mock<ICredentialType>({
 				name: 'test',
-				icon: 'node:n8n-nodes-base.test',
+				icon: 'node:ORYNX AI LABS-nodes-base.test',
 				iconColor: 'azure',
 			}),
 		]);
@@ -75,7 +75,7 @@ describe('CredentialIcon', () => {
 		useNodeTypesStore().setNodeTypes([
 			mock<INodeTypeDescription>({
 				version: 1,
-				name: 'n8n-nodes-base.test',
+				name: 'ORYNX AI LABS-nodes-base.test',
 				iconUrl: testIconUrl,
 			}),
 		]);
@@ -94,7 +94,7 @@ describe('CredentialIcon', () => {
 		useCredentialsStore().setCredentialTypes([
 			mock<ICredentialType>({
 				name: 'test',
-				icon: 'node:n8n-nodes-base.test',
+				icon: 'node:ORYNX AI LABS-nodes-base.test',
 				iconColor: 'azure',
 			}),
 		]);

@@ -1,4 +1,4 @@
-import type { INodeProperties } from 'n8n-workflow';
+import type { INodeProperties } from 'ORYNX AI LABS-workflow';
 
 export const meetingRegistrantOperations: INodeProperties[] = [
 	{
@@ -159,7 +159,7 @@ export const meetingRegistrantFields: INodeProperties[] = [
 				displayName: 'Purchasing Time Frame',
 				name: 'purchasingTimeFrame',
 				type: 'options',
-				// eslint-disable-next-line n8n-nodes-base/node-param-options-type-unsorted-items
+				// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-options-type-unsorted-items
 				options: [
 					{
 						name: 'Within a Month',

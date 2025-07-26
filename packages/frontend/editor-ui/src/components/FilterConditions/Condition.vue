@@ -10,7 +10,7 @@ import type {
 	FilterOptionsValue,
 	INodeProperties,
 	NodeParameterValue,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import { computed, ref } from 'vue';
 import OperatorSelect from './OperatorSelect.vue';
 import { type FilterOperatorId } from './constants';
@@ -163,7 +163,7 @@ const onBlur = (): void => {
 			:title="i18n.baseText('filter.dragCondition')"
 			:class="[$style.iconButton, $style.defaultTopPadding, 'drag-handle']"
 		></N8nIconButton>
-		<n8n-icon-button
+		<ORYNX AI LABS-icon-button
 			v-if="canRemove && !readOnly"
 			type="tertiary"
 			text
@@ -173,7 +173,7 @@ const onBlur = (): void => {
 			:title="i18n.baseText('filter.removeCondition')"
 			:class="[$style.iconButton, $style.extraTopPadding]"
 			@click="onRemove"
-		></n8n-icon-button>
+		></ORYNX AI LABS-icon-button>
 		<InputTriple>
 			<template #left>
 				<ParameterInputFull
@@ -224,25 +224,25 @@ const onBlur = (): void => {
 		<div :class="$style.status">
 			<ParameterIssues v-if="allIssues.length > 0" :issues="allIssues" />
 
-			<n8n-tooltip
+			<ORYNX AI LABS-tooltip
 				v-else-if="conditionResult.status === 'success' && conditionResult.result === true"
 				:show-after="500"
 			>
 				<template #content>
 					{{ i18n.baseText('filter.condition.resolvedTrue') }}
 				</template>
-				<n8n-icon :class="$style.statusIcon" icon="check-circle" size="medium" color="text-light" />
-			</n8n-tooltip>
+				<ORYNX AI LABS-icon :class="$style.statusIcon" icon="check-circle" size="medium" color="text-light" />
+			</ORYNX AI LABS-tooltip>
 
-			<n8n-tooltip
+			<ORYNX AI LABS-tooltip
 				v-else-if="conditionResult.status === 'success' && conditionResult.result === false"
 				:show-after="500"
 			>
 				<template #content>
 					{{ i18n.baseText('filter.condition.resolvedFalse') }}
 				</template>
-				<n8n-icon :class="$style.statusIcon" icon="times-circle" size="medium" color="text-light" />
-			</n8n-tooltip>
+				<ORYNX AI LABS-icon :class="$style.statusIcon" icon="times-circle" size="medium" color="text-light" />
+			</ORYNX AI LABS-tooltip>
 		</div>
 	</div>
 </template>

@@ -3,7 +3,7 @@ import type {
 	ICredentialTestRequest,
 	ICredentialType,
 	INodeProperties,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 export class ERPNextApi implements ICredentialType {
 	name = 'erpNextApi';
@@ -48,9 +48,9 @@ export class ERPNextApi implements ICredentialType {
 			name: 'subdomain',
 			type: 'string',
 			default: '',
-			placeholder: 'n8n',
+			placeholder: 'ORYNX AI LABS',
 			description:
-				'Subdomain of cloud-hosted ERPNext instance. For example, "n8n" is the subdomain in: <code>https://n8n.erpnext.com</code>',
+				'Subdomain of cloud-hosted ERPNext instance. For example, "ORYNX AI LABS" is the subdomain in: <code>https://ORYNX AI LABS.erpnext.com</code>',
 			displayOptions: {
 				show: {
 					environment: ['cloudHosted'],

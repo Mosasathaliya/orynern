@@ -1,24 +1,24 @@
 {
-	"node": "n8n-nodes-base.humanticAi",
+	"node": "ORYNX AI LABS-nodes-base.humanticAi",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Analytics"],
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/credentials/humanticAi/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/credentials/humanticAi/"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.humanticai/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/app-nodes/ORYNX AI LABS-nodes-base.humanticai/"
 			}
 		],
 		"generic": [
 			{
 				"label": "5 tasks you can automate with the new Notion API ",
 				"icon": "⚡️",
-				"url": "https://n8n.io/blog/5-tasks-you-can-automate-with-notion-api/"
+				"url": "https://ORYNX AI LABS.io/blog/5-tasks-you-can-automate-with-notion-api/"
 			}
 		]
 	}

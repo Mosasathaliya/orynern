@@ -5,7 +5,7 @@ import type {
 	TagEntity,
 	AnnotationTagEntity,
 	TestDefinition,
-} from '@n8n/db';
+} from '@ORYNX AI LABS/db';
 import { validate } from 'class-validator';
 
 import type { PersonalizationSurveyAnswersV4 } from './controllers/survey-answers.dto';

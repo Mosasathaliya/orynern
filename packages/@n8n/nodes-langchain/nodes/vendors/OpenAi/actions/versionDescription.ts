@@ -1,6 +1,6 @@
-/* eslint-disable n8n-nodes-base/node-filename-against-convention */
-import type { INodeInputConfiguration, INodeTypeDescription } from 'n8n-workflow';
-import { NodeConnectionTypes } from 'n8n-workflow';
+/* eslint-disable ORYNX AI LABS-nodes-base/node-filename-against-convention */
+import type { INodeInputConfiguration, INodeTypeDescription } from 'ORYNX AI LABS-workflow';
+import { NodeConnectionTypes } from 'ORYNX AI LABS-workflow';
 
 import * as assistant from './assistant';
 import * as audio from './audio';
@@ -68,7 +68,7 @@ const configureNodeInputs = (
 	return ['main'];
 };
 
-// eslint-disable-next-line n8n-nodes-base/node-class-description-missing-subtitle
+// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-class-description-missing-subtitle
 export const versionDescription: INodeTypeDescription = {
 	displayName: 'OpenAI',
 	name: 'openAi',
@@ -89,7 +89,7 @@ export const versionDescription: INodeTypeDescription = {
 		resources: {
 			primaryDocumentation: [
 				{
-					url: 'https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-langchain.openai/',
+					url: 'https://docs.ORYNX AI LABS.io/integrations/builtin/app-nodes/ORYNX AI LABS-nodes-langchain.openai/',
 				},
 			],
 		},
@@ -108,7 +108,7 @@ export const versionDescription: INodeTypeDescription = {
 			name: 'resource',
 			type: 'options',
 			noDataExpression: true,
-			// eslint-disable-next-line n8n-nodes-base/node-param-options-type-unsorted-items
+			// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-options-type-unsorted-items
 			options: [
 				{
 					name: 'Assistant',

@@ -17,8 +17,8 @@ import type {
 	ISupplyDataFunctions,
 	ITaskMetadata,
 	NodeConnectionType,
-} from 'n8n-workflow';
-import { NodeOperationError, NodeConnectionTypes, parseErrorMetadata } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { NodeOperationError, NodeConnectionTypes, parseErrorMetadata } from 'ORYNX AI LABS-workflow';
 
 import { logAiEvent, isToolsInstance, isBaseChatMemory, isBaseChatMessageHistory } from './helpers';
 import { N8nBinaryLoader } from './N8nBinaryLoader';

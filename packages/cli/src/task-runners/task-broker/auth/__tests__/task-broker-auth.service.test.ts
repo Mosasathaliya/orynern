@@ -1,5 +1,5 @@
-import { GlobalConfig } from '@n8n/config';
-import { sleep } from 'n8n-workflow';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
+import { sleep } from 'ORYNX AI LABS-workflow';
 
 import config from '@/config';
 import { CacheService } from '@/services/cache/cache.service';

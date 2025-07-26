@@ -18,8 +18,8 @@ import type {
 	IRunExecutionData,
 	ITaskDataConnections,
 	IWorkflowExecuteAdditionalData,
-} from 'n8n-workflow';
-import { Workflow } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { Workflow } from 'ORYNX AI LABS-workflow';
 
 import * as executionContexts from '@/execution-engine/node-execution-context';
 import { DirectoryLoader } from '@/nodes-loader';
@@ -392,7 +392,7 @@ describe('RoutingNode', () => {
 								type: 'string',
 								routing: {
 									send: {
-										// eslint-disable-next-line n8n-local-rules/no-interpolation-in-regular-string
+										// eslint-disable-next-line ORYNX AI LABS-local-rules/no-interpolation-in-regular-string
 										property: '={{ `value${5+1}A` }}',
 										type: 'query',
 										value: '={{$value.toUpperCase()}}',
@@ -406,7 +406,7 @@ describe('RoutingNode', () => {
 								type: 'string',
 								routing: {
 									send: {
-										// eslint-disable-next-line n8n-local-rules/no-interpolation-in-regular-string
+										// eslint-disable-next-line ORYNX AI LABS-local-rules/no-interpolation-in-regular-string
 										property: '={{ `value${6+1}B` }}',
 										type: 'body',
 										value: "={{$value.split(',')}}",
@@ -1973,7 +1973,7 @@ describe('RoutingNode', () => {
 					}
 				}
 
-				const workflowPackage = await import('n8n-workflow');
+				const workflowPackage = await import('ORYNX AI LABS-workflow');
 				const spy = jest.spyOn(workflowPackage, 'sleep').mockReturnValue(
 					new Promise((resolve) => {
 						resolve();

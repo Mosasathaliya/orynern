@@ -1,4 +1,4 @@
-import { NodeApiError } from 'n8n-workflow';
+import { NodeApiError } from 'ORYNX AI LABS-workflow';
 
 import { createMockExecuteFunction } from './node/helpers';
 import { ERROR_MESSAGES } from '../constants';
@@ -347,7 +347,7 @@ describe('Test Airtop utils', () => {
 		const mockNode = {
 			id: '1',
 			name: 'Airtop node',
-			type: 'n8n-nodes-base.airtop',
+			type: 'ORYNX AI LABS-nodes-base.airtop',
 			typeVersion: 1,
 			position: [0, 0] as [number, number],
 			parameters: {},

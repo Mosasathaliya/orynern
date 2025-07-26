@@ -35,7 +35,7 @@ const onSearchChange = (search: string) => {
 <template>
 	<el-row class="tags-header">
 		<el-col :span="10">
-			<n8n-input
+			<ORYNX AI LABS-input
 				:placeholder="i18n.baseText('tagsTableHeader.searchTags')"
 				:model-value="search"
 				:disabled="disabled"
@@ -46,10 +46,10 @@ const onSearchChange = (search: string) => {
 				<template #prefix>
 					<font-awesome-icon icon="search" />
 				</template>
-			</n8n-input>
+			</ORYNX AI LABS-input>
 		</el-col>
 		<el-col :span="14">
-			<n8n-button
+			<ORYNX AI LABS-button
 				:disabled="disabled"
 				icon="plus"
 				:label="i18n.baseText('tagsTableHeader.addNew')"

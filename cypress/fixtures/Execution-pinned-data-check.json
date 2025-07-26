@@ -7,7 +7,7 @@
       },
       "id": "eaa428a8-eb9d-478a-b997-aed6ed298507",
       "name": "Edit Fields",
-      "type": "n8n-nodes-base.set",
+      "type": "ORYNX AI LABS-nodes-base.set",
       "typeVersion": 3.4,
       "position": [
         920,
@@ -20,7 +20,7 @@
       },
       "id": "6b285c91-e7ea-4943-8ba3-59ce01a35d20",
       "name": "Edit Fields1",
-      "type": "n8n-nodes-base.set",
+      "type": "ORYNX AI LABS-nodes-base.set",
       "typeVersion": 3.4,
       "position": [
         920,
@@ -33,7 +33,7 @@
       },
       "id": "70e682aa-dfef-4db7-a158-971ec7976d49",
       "name": "Code",
-      "type": "n8n-nodes-base.code",
+      "type": "ORYNX AI LABS-nodes-base.code",
       "typeVersion": 2,
       "position": [
         700,
@@ -46,7 +46,7 @@
       },
       "id": "d5ee979e-9f53-4e62-8eb2-cdb92be8ea6e",
       "name": "Code1",
-      "type": "n8n-nodes-base.code",
+      "type": "ORYNX AI LABS-nodes-base.code",
       "typeVersion": 2,
       "position": [
         700,
@@ -60,7 +60,7 @@
       },
       "id": "20c33c8a-ab2f-4dd4-990f-6390feeb840c",
       "name": "Webhook",
-      "type": "n8n-nodes-base.webhook",
+      "type": "ORYNX AI LABS-nodes-base.webhook",
       "typeVersion": 2,
       "position": [
         480,

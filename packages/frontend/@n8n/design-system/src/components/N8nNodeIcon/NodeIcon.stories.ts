@@ -13,7 +13,7 @@ const DefaultTemplate: StoryFn = (args, { argTypes }) => ({
 	components: {
 		N8nNodeIcon,
 	},
-	template: '<n8n-node-icon v-bind="args"></n8n-node-icon>',
+	template: '<ORYNX AI LABS-node-icon v-bind="args"></ORYNX AI LABS-node-icon>',
 });
 
 export const FileIcon = DefaultTemplate.bind({});
@@ -36,7 +36,7 @@ Hoverable.args = {
 	name: 'heart',
 	color: 'red',
 	size: 200,
-	nodeTypeName: 'We ❤️ n8n',
+	nodeTypeName: 'We ❤️ ORYNX AI LABS',
 	showTooltip: true,
 };
 

@@ -1,4 +1,4 @@
-import type { INodeProperties, INodeTypeDescription } from 'n8n-workflow';
+import type { INodeProperties, INodeTypeDescription } from 'ORYNX AI LABS-workflow';
 
 export const ollamaDescription: Partial<INodeTypeDescription> = {
 	credentials: [

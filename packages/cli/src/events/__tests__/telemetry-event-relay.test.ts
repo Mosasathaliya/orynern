@@ -1,15 +1,15 @@
-import type { GlobalConfig } from '@n8n/config';
-import type { CredentialsEntity } from '@n8n/db';
-import type { WorkflowEntity } from '@n8n/db';
-import type { IWorkflowDb } from '@n8n/db';
-import type { CredentialsRepository } from '@n8n/db';
-import type { ProjectRelationRepository } from '@n8n/db';
-import type { SharedWorkflowRepository } from '@n8n/db';
-import type { WorkflowRepository } from '@n8n/db';
+import type { GlobalConfig } from '@ORYNX AI LABS/config';
+import type { CredentialsEntity } from '@ORYNX AI LABS/db';
+import type { WorkflowEntity } from '@ORYNX AI LABS/db';
+import type { IWorkflowDb } from '@ORYNX AI LABS/db';
+import type { CredentialsRepository } from '@ORYNX AI LABS/db';
+import type { ProjectRelationRepository } from '@ORYNX AI LABS/db';
+import type { SharedWorkflowRepository } from '@ORYNX AI LABS/db';
+import type { WorkflowRepository } from '@ORYNX AI LABS/db';
 import { mock } from 'jest-mock-extended';
-import { type BinaryDataConfig, InstanceSettings } from 'n8n-core';
-import type { INode, INodesGraphResult } from 'n8n-workflow';
-import { NodeApiError, TelemetryHelpers, type IRun, type IWorkflowBase } from 'n8n-workflow';
+import { type BinaryDataConfig, InstanceSettings } from 'ORYNX AI LABS-core';
+import type { INode, INodesGraphResult } from 'ORYNX AI LABS-workflow';
+import { NodeApiError, TelemetryHelpers, type IRun, type IWorkflowBase } from 'ORYNX AI LABS-workflow';
 
 import { N8N_VERSION } from '@/constants';
 import { EventService } from '@/events/event.service';
@@ -53,7 +53,7 @@ describe('TelemetryEventRelay', () => {
 		mode: 'default',
 		availableModes: ['default', 'filesystem', 's3'],
 	});
-	const instanceSettings = mockInstance(InstanceSettings, { isDocker: false, n8nFolder: '/test' });
+	const instanceSettings = mockInstance(InstanceSettings, { isDocker: false, ORYNX AI LABSFolder: '/test' });
 	const workflowRepository = mock<WorkflowRepository>();
 	const nodeTypes = mock<NodeTypes>();
 	const sharedWorkflowRepository = mock<SharedWorkflowRepository>();
@@ -414,8 +414,8 @@ describe('TelemetryEventRelay', () => {
 					lastName: 'Doe',
 					role: 'global:owner',
 				},
-				inputString: 'n8n-nodes-package',
-				packageName: 'n8n-nodes-package',
+				inputString: 'ORYNX AI LABS-nodes-package',
+				packageName: 'ORYNX AI LABS-nodes-package',
 				success: true,
 				packageVersion: '1.0.0',
 				packageNodeNames: ['CustomNode1', 'CustomNode2'],
@@ -427,8 +427,8 @@ describe('TelemetryEventRelay', () => {
 
 			expect(telemetry.track).toHaveBeenCalledWith('cnr package install finished', {
 				user_id: 'user123',
-				input_string: 'n8n-nodes-package',
-				package_name: 'n8n-nodes-package',
+				input_string: 'ORYNX AI LABS-nodes-package',
+				package_name: 'ORYNX AI LABS-nodes-package',
 				success: true,
 				package_version: '1.0.0',
 				package_node_names: ['CustomNode1', 'CustomNode2'],
@@ -447,7 +447,7 @@ describe('TelemetryEventRelay', () => {
 					lastName: 'Doe',
 					role: 'global:owner',
 				},
-				packageName: 'n8n-nodes-package',
+				packageName: 'ORYNX AI LABS-nodes-package',
 				packageVersionCurrent: '1.0.0',
 				packageVersionNew: '1.1.0',
 				packageNodeNames: ['CustomNode1', 'CustomNode2'],
@@ -459,7 +459,7 @@ describe('TelemetryEventRelay', () => {
 
 			expect(telemetry.track).toHaveBeenCalledWith('cnr package updated', {
 				user_id: 'user123',
-				package_name: 'n8n-nodes-package',
+				package_name: 'ORYNX AI LABS-nodes-package',
 				package_version_current: '1.0.0',
 				package_version_new: '1.1.0',
 				package_node_names: ['CustomNode1', 'CustomNode2'],
@@ -477,7 +477,7 @@ describe('TelemetryEventRelay', () => {
 					lastName: 'Doe',
 					role: 'global:owner',
 				},
-				packageName: 'n8n-nodes-package',
+				packageName: 'ORYNX AI LABS-nodes-package',
 				packageVersion: '1.0.0',
 				packageNodeNames: ['CustomNode1', 'CustomNode2'],
 				packageAuthor: 'John Smith',
@@ -488,7 +488,7 @@ describe('TelemetryEventRelay', () => {
 
 			expect(telemetry.track).toHaveBeenCalledWith('cnr package deleted', {
 				user_id: 'user123',
-				package_name: 'n8n-nodes-package',
+				package_name: 'ORYNX AI LABS-nodes-package',
 				package_version: '1.0.0',
 				package_node_names: ['CustomNode1', 'CustomNode2'],
 				package_author: 'John Smith',
@@ -939,7 +939,7 @@ describe('TelemetryEventRelay', () => {
 				userId: 'user123',
 				answers: {
 					version: 'v4',
-					personalization_survey_n8n_version: '1.0.0',
+					personalization_survey_ORYNX AI LABS_version: '1.0.0',
 					personalization_survey_submitted_at: '2021-10-01T00:00:00.000Z',
 					companySize: '1-10',
 				},
@@ -950,7 +950,7 @@ describe('TelemetryEventRelay', () => {
 			expect(telemetry.track).toHaveBeenCalledWith('User responded to personalization questions', {
 				user_id: 'user123',
 				version: 'v4',
-				personalization_survey_n8n_version: '1.0.0',
+				personalization_survey_ORYNX AI LABS_version: '1.0.0',
 				personalization_survey_submitted_at: '2021-10-01T00:00:00.000Z',
 				company_size: '1-10',
 			});
@@ -1023,8 +1023,8 @@ describe('TelemetryEventRelay', () => {
 						metrics_category_routes: false,
 						metrics_enabled: true,
 					},
-					n8n_binary_data_mode: 'default',
-					n8n_deployment_type: 'default',
+					ORYNX AI LABS_binary_data_mode: 'default',
+					ORYNX AI LABS_deployment_type: 'default',
 					saml_enabled: false,
 					smtp_set_up: true,
 					system_info: {
@@ -1187,7 +1187,7 @@ describe('TelemetryEventRelay', () => {
 				{
 					id: 'node1',
 					name: 'Start',
-					type: 'n8n-nodes-base.start',
+					type: 'ORYNX AI LABS-nodes-base.start',
 					parameters: {},
 					typeVersion: 1,
 					position: [100, 200],
@@ -1264,7 +1264,7 @@ describe('TelemetryEventRelay', () => {
 								id: '1',
 								typeVersion: 1,
 								name: 'Jira',
-								type: 'n8n-nodes-base.jira',
+								type: 'ORYNX AI LABS-nodes-base.jira',
 								parameters: {},
 								position: [100, 200],
 							},
@@ -1298,7 +1298,7 @@ describe('TelemetryEventRelay', () => {
 			jest
 				.spyOn(TelemetryHelpers, 'getNodeTypeForName')
 				.mockImplementation(
-					() => ({ type: 'n8n-nodes-base.jira', version: 1, name: 'Jira' }) as unknown as INode,
+					() => ({ type: 'ORYNX AI LABS-nodes-base.jira', version: 1, name: 'Jira' }) as unknown as INode,
 				);
 
 			const event: RelayEventMap['workflow-post-execute'] = {
@@ -1322,10 +1322,10 @@ describe('TelemetryEventRelay', () => {
 					executionStatus: 'error',
 					sharing_role: 'sharee',
 					error_message: 'Error message',
-					error_node_type: 'n8n-nodes-base.jira',
+					error_node_type: 'ORYNX AI LABS-nodes-base.jira',
 					error_node_id: '1',
 					node_id: '1',
-					node_type: 'n8n-nodes-base.jira',
+					node_type: 'ORYNX AI LABS-nodes-base.jira',
 					is_managed: false,
 					credential_type: null,
 					node_graph_string: JSON.stringify(nodeGraph.nodeGraph),
@@ -1340,7 +1340,7 @@ describe('TelemetryEventRelay', () => {
 					execution_mode: 'manual',
 					version_cli: N8N_VERSION,
 					error_message: 'Error message',
-					error_node_type: 'n8n-nodes-base.jira',
+					error_node_type: 'ORYNX AI LABS-nodes-base.jira',
 					node_graph_string: JSON.stringify(nodeGraph.nodeGraph),
 					error_node_id: '1',
 				}),
@@ -1366,7 +1366,7 @@ describe('TelemetryEventRelay', () => {
 								id: '1',
 								typeVersion: 1,
 								name: 'Jira',
-								type: 'n8n-nodes-base.jira',
+								type: 'ORYNX AI LABS-nodes-base.jira',
 								parameters: {},
 								position: [100, 200],
 							},
@@ -1400,7 +1400,7 @@ describe('TelemetryEventRelay', () => {
 			jest
 				.spyOn(TelemetryHelpers, 'getNodeTypeForName')
 				.mockImplementation(
-					() => ({ type: 'n8n-nodes-base.jira', version: 1, name: 'Jira' }) as unknown as INode,
+					() => ({ type: 'ORYNX AI LABS-nodes-base.jira', version: 1, name: 'Jira' }) as unknown as INode,
 				);
 
 			const event: RelayEventMap['workflow-post-execute'] = {
@@ -1424,10 +1424,10 @@ describe('TelemetryEventRelay', () => {
 					executionStatus: 'canceled',
 					sharing_role: 'owner',
 					error_message: 'Error message canceled',
-					error_node_type: 'n8n-nodes-base.jira',
+					error_node_type: 'ORYNX AI LABS-nodes-base.jira',
 					error_node_id: '1',
 					node_id: '1',
-					node_type: 'n8n-nodes-base.jira',
+					node_type: 'ORYNX AI LABS-nodes-base.jira',
 					node_graph_string: JSON.stringify(nodeGraph.nodeGraph),
 				}),
 			);
@@ -1440,7 +1440,7 @@ describe('TelemetryEventRelay', () => {
 					execution_mode: 'manual',
 					version_cli: N8N_VERSION,
 					error_message: 'Error message canceled',
-					error_node_type: 'n8n-nodes-base.jira',
+					error_node_type: 'ORYNX AI LABS-nodes-base.jira',
 					node_graph_string: JSON.stringify(nodeGraph.nodeGraph),
 					error_node_id: '1',
 				}),
@@ -1471,7 +1471,7 @@ describe('TelemetryEventRelay', () => {
 								id: '1',
 								typeVersion: 1,
 								name: 'Jira',
-								type: 'n8n-nodes-base.jira',
+								type: 'ORYNX AI LABS-nodes-base.jira',
 								parameters: {},
 								position: [100, 200],
 							},
@@ -1506,7 +1506,7 @@ describe('TelemetryEventRelay', () => {
 			jest
 				.spyOn(TelemetryHelpers, 'getNodeTypeForName')
 				.mockImplementation(
-					() => ({ type: 'n8n-nodes-base.jira', version: 1, name: 'Jira' }) as unknown as INode,
+					() => ({ type: 'ORYNX AI LABS-nodes-base.jira', version: 1, name: 'Jira' }) as unknown as INode,
 				);
 
 			const event: RelayEventMap['workflow-post-execute'] = {
@@ -1530,7 +1530,7 @@ describe('TelemetryEventRelay', () => {
 					executionStatus: 'error',
 					sharing_role: 'owner',
 					error_message: 'Error message',
-					error_node_type: 'n8n-nodes-base.jira',
+					error_node_type: 'ORYNX AI LABS-nodes-base.jira',
 					error_node_id: '1',
 					node_graph_string: JSON.stringify(nodeGraph.nodeGraph),
 				}),
@@ -1544,7 +1544,7 @@ describe('TelemetryEventRelay', () => {
 					execution_mode: 'manual',
 					version_cli: N8N_VERSION,
 					error_message: 'Error message',
-					error_node_type: 'n8n-nodes-base.jira',
+					error_node_type: 'ORYNX AI LABS-nodes-base.jira',
 					node_graph_string: JSON.stringify(nodeGraph.nodeGraph),
 					error_node_id: '1',
 				}),
@@ -1576,7 +1576,7 @@ describe('TelemetryEventRelay', () => {
 								id: '1',
 								typeVersion: 1,
 								name: 'Jira',
-								type: 'n8n-nodes-base.jira',
+								type: 'ORYNX AI LABS-nodes-base.jira',
 								parameters: {},
 								position: [100, 200],
 							},
@@ -1610,7 +1610,7 @@ describe('TelemetryEventRelay', () => {
 			jest
 				.spyOn(TelemetryHelpers, 'getNodeTypeForName')
 				.mockImplementation(
-					() => ({ type: 'n8n-nodes-base.jira', version: 1, name: 'Jira' }) as unknown as INode,
+					() => ({ type: 'ORYNX AI LABS-nodes-base.jira', version: 1, name: 'Jira' }) as unknown as INode,
 				);
 
 			const event: RelayEventMap['workflow-post-execute'] = {
@@ -1638,10 +1638,10 @@ describe('TelemetryEventRelay', () => {
 					executionStatus: 'error',
 					sharing_role: 'sharee',
 					error_message: 'Error message',
-					error_node_type: 'n8n-nodes-base.jira',
+					error_node_type: 'ORYNX AI LABS-nodes-base.jira',
 					error_node_id: '1',
 					node_id: '1',
-					node_type: 'n8n-nodes-base.jira',
+					node_type: 'ORYNX AI LABS-nodes-base.jira',
 
 					is_managed: true,
 					credential_type: 'openAiApi',
@@ -1657,7 +1657,7 @@ describe('TelemetryEventRelay', () => {
 					execution_mode: 'manual',
 					version_cli: N8N_VERSION,
 					error_message: 'Error message',
-					error_node_type: 'n8n-nodes-base.jira',
+					error_node_type: 'ORYNX AI LABS-nodes-base.jira',
 					node_graph_string: JSON.stringify(nodeGraph.nodeGraph),
 					error_node_id: '1',
 				}),
@@ -1689,7 +1689,7 @@ describe('TelemetryEventRelay', () => {
 								id: '1',
 								typeVersion: 1,
 								name: 'OpenAI',
-								type: 'n8n-nodes-base.openAi',
+								type: 'ORYNX AI LABS-nodes-base.openAi',
 								parameters: {},
 								position: [100, 200],
 							},

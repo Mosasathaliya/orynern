@@ -23,7 +23,7 @@ function toggle(value: boolean) {
 </script>
 
 <template>
-	<n8n-radio-buttons
+	<ORYNX AI LABS-radio-buttons
 		size="small"
 		:model-value="isBuildMode"
 		:options="options"

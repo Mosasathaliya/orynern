@@ -8,7 +8,7 @@ import type {
 	NodePropertyTypes,
 	ResourceMapperField,
 	ResourceMapperValue,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import ParameterInputFull from '@/components/ParameterInputFull.vue';
 import ParameterIssues from '@/components//ParameterIssues.vue';
 import ParameterOptions from '@/components//ParameterOptions.vue';
@@ -28,7 +28,7 @@ import {
 	N8nOption,
 	N8nSelect,
 	N8nTooltip,
-} from '@n8n/design-system';
+} from '@ORYNX AI LABS/design-system';
 import { useI18n } from '@/composables/useI18n';
 
 interface Props {

@@ -1,7 +1,7 @@
-import { Service } from '@n8n/di';
-import type { CredentialSharingRole, ProjectRole } from '@n8n/permissions';
-import type { EntityManager, FindOptionsWhere } from '@n8n/typeorm';
-import { DataSource, In, Not, Repository } from '@n8n/typeorm';
+import { Service } from '@ORYNX AI LABS/di';
+import type { CredentialSharingRole, ProjectRole } from '@ORYNX AI LABS/permissions';
+import type { EntityManager, FindOptionsWhere } from '@ORYNX AI LABS/typeorm';
+import { DataSource, In, Not, Repository } from '@ORYNX AI LABS/typeorm';
 
 import type { Project } from '../entities';
 import { SharedCredentials } from '../entities';

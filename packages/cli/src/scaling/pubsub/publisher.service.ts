@@ -1,7 +1,7 @@
-import { Service } from '@n8n/di';
+import { Service } from '@ORYNX AI LABS/di';
 import type { Redis as SingleNodeClient, Cluster as MultiNodeClient } from 'ioredis';
-import { InstanceSettings, Logger } from 'n8n-core';
-import type { LogMetadata } from 'n8n-workflow';
+import { InstanceSettings, Logger } from 'ORYNX AI LABS-core';
+import type { LogMetadata } from 'ORYNX AI LABS-workflow';
 
 import config from '@/config';
 import { RedisClientService } from '@/services/redis-client.service';
@@ -28,7 +28,7 @@ export class Publisher {
 
 		this.logger = this.logger.scoped(['scaling', 'pubsub']);
 
-		this.client = this.redisClientService.createClient({ type: 'publisher(n8n)' });
+		this.client = this.redisClientService.createClient({ type: 'publisher(ORYNX AI LABS)' });
 	}
 
 	getClient() {
@@ -44,13 +44,13 @@ export class Publisher {
 
 	// #region Publishing
 
-	/** Publish a command into the `n8n.commands` channel. */
+	/** Publish a command into the `ORYNX AI LABS.commands` channel. */
 	async publishCommand(msg: PubSub.Command) {
 		// @TODO: Once this class is only ever used in scaling mode, remove next line.
 		if (config.getEnv('executions.mode') !== 'queue') return;
 
 		await this.client.publish(
-			'n8n.commands',
+			'ORYNX AI LABS.commands',
 			JSON.stringify({
 				...msg,
 				senderId: this.instanceSettings.hostId,
@@ -61,7 +61,7 @@ export class Publisher {
 
 		let msgName = msg.command;
 
-		const metadata: LogMetadata = { msg: msg.command, channel: 'n8n.commands' };
+		const metadata: LogMetadata = { msg: msg.command, channel: 'ORYNX AI LABS.commands' };
 
 		if (msg.command === 'relay-execution-lifecycle-event') {
 			const { data, type } = msg.payload;
@@ -73,9 +73,9 @@ export class Publisher {
 		this.logger.debug(`Published pubsub msg: ${msgName}`, metadata);
 	}
 
-	/** Publish a response to a command into the `n8n.worker-response` channel. */
+	/** Publish a response to a command into the `ORYNX AI LABS.worker-response` channel. */
 	async publishWorkerResponse(msg: PubSub.WorkerResponse) {
-		await this.client.publish('n8n.worker-response', JSON.stringify(msg));
+		await this.client.publish('ORYNX AI LABS.worker-response', JSON.stringify(msg));
 
 		this.logger.debug(`Published ${msg.response} to worker response channel`);
 	}

@@ -19,14 +19,14 @@ import { useNDVStore } from '@/stores/ndv.store';
 import { useNodeTypesStore } from '@/stores/nodeTypes.store';
 import { useWorkflowsStore } from '@/stores/workflows.store';
 import { executionDataToJson } from '@/utils/nodeTypesUtils';
-import { N8nText } from '@n8n/design-system';
+import { N8nText } from '@ORYNX AI LABS/design-system';
 import {
 	createResultError,
 	type NodeConnectionType,
 	NodeConnectionTypes,
 	type IConnectedNode,
 	type IDataObject,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import { computed, ref, watch } from 'vue';
 import {
 	DynamicScroller,
@@ -461,7 +461,7 @@ const onDragEnd = (el: HTMLElement) => {
 
 						<div
 							v-else-if="item.type === 'notice'"
-							v-n8n-html="item.message"
+							v-ORYNX AI LABS-html="item.message"
 							class="notice"
 							:style="{ '--schema-level': item.level }"
 						/>

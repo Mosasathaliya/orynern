@@ -1,8 +1,8 @@
-/* eslint-disable n8n-nodes-base/node-filename-against-convention */
-/* eslint-disable n8n-nodes-base/node-dirname-against-convention */
+/* eslint-disable ORYNX AI LABS-nodes-base/node-filename-against-convention */
+/* eslint-disable ORYNX AI LABS-nodes-base/node-dirname-against-convention */
 import type { Embeddings } from '@langchain/core/embeddings';
 import type { VectorStore } from '@langchain/core/vectorstores';
-import { NodeConnectionTypes, NodeOperationError } from 'n8n-workflow';
+import { NodeConnectionTypes, NodeOperationError } from 'ORYNX AI LABS-workflow';
 import type {
 	IExecuteFunctions,
 	INodeExecutionData,
@@ -10,7 +10,7 @@ import type {
 	SupplyData,
 	ISupplyDataFunctions,
 	INodeType,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import { getConnectionHintNoticeField } from '@utils/sharedFields';
 
@@ -62,7 +62,7 @@ export const createVectorStoreNode = <T extends VectorStore = VectorStore>(
 				},
 			},
 			credentials: args.meta.credentials,
-			// eslint-disable-next-line n8n-nodes-base/node-class-description-inputs-wrong-regular-node
+			// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-class-description-inputs-wrong-regular-node
 			inputs: `={{
 			((parameters) => {
 				const mode = parameters?.mode;

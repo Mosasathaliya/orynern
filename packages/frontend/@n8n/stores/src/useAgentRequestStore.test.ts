@@ -218,7 +218,7 @@ describe('parameterOverrides.store', () => {
 			await nextTick();
 
 			expect(localStorageMock.setItem).toHaveBeenCalledWith(
-				'n8n-agent-requests',
+				'ORYNX AI LABS-agent-requests',
 				JSON.stringify({
 					'workflow-1': {
 						'node-1': { param1: 'value1' },

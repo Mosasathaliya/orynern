@@ -1,6 +1,6 @@
-import { Container } from '@n8n/di';
-import { Cipher, InstanceSettings } from 'n8n-core';
-import { jsonParse } from 'n8n-workflow';
+import { Container } from '@ORYNX AI LABS/di';
+import { Cipher, InstanceSettings } from 'ORYNX AI LABS-core';
+import { jsonParse } from 'ORYNX AI LABS-workflow';
 import { readFile, writeFile, rm } from 'node:fs/promises';
 import path from 'node:path';
 
@@ -8,13 +8,13 @@ import type { MigrationContext, ReversibleMigration } from '../migration-types';
 
 /**
  * Move SSH key pair from file system to database, to enable SSH connections
- * when running n8n in multiple containers - mains, webhooks, workers, etc.
+ * when running ORYNX AI LABS in multiple containers - mains, webhooks, workers, etc.
  */
 export class MoveSshKeysToDatabase1711390882123 implements ReversibleMigration {
 	private readonly settingsKey = 'features.sourceControl.sshKeys';
 
 	private readonly privateKeyPath = path.join(
-		Container.get(InstanceSettings).n8nFolder,
+		Container.get(InstanceSettings).ORYNX AI LABSFolder,
 		'ssh',
 		'key',
 	);

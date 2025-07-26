@@ -1,17 +1,17 @@
 {
-	"node": "n8n-nodes-base.flow",
+	"node": "ORYNX AI LABS-nodes-base.flow",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Productivity"],
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/credentials/flow/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/credentials/flow/"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.flow/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/app-nodes/ORYNX AI LABS-nodes-base.flow/"
 			}
 		]
 	}

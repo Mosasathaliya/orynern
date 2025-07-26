@@ -1,4 +1,4 @@
-import type { INodeProperties } from 'n8n-workflow';
+import type { INodeProperties } from 'ORYNX AI LABS-workflow';
 
 export const webinarOperations: INodeProperties[] = [
 	{
@@ -194,17 +194,17 @@ export const webinarFields: INodeProperties[] = [
 				type: 'options',
 				options: [
 					{
-						// eslint-disable-next-line n8n-nodes-base/node-param-display-name-miscased
+						// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-display-name-miscased
 						name: 'Attendees register once and can attend any of the occurrences',
 						value: 1,
 					},
 					{
-						// eslint-disable-next-line n8n-nodes-base/node-param-display-name-miscased
+						// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-display-name-miscased
 						name: 'Attendees need to register for every occurrence',
 						value: 2,
 					},
 					{
-						// eslint-disable-next-line n8n-nodes-base/node-param-display-name-miscased
+						// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-display-name-miscased
 						name: 'Attendees register once and can choose one or more occurrences to attend',
 						value: 3,
 					},
@@ -229,7 +229,7 @@ export const webinarFields: INodeProperties[] = [
 				},
 				default: '',
 				description:
-					'Time zone used in the response. The default is the time zone of the calendar. Choose from the list, or specify an ID using an <a href="https://docs.n8n.io/code/expressions/">expression</a>.',
+					'Time zone used in the response. The default is the time zone of the calendar. Choose from the list, or specify an ID using an <a href="https://docs.ORYNX AI LABS.io/code/expressions/">expression</a>.',
 			},
 			{
 				displayName: 'Webinar Topic',
@@ -576,7 +576,7 @@ export const webinarFields: INodeProperties[] = [
 				},
 				default: '',
 				description:
-					'Time zone used in the response. The default is the time zone of the calendar. Choose from the list, or specify an ID using an <a href="https://docs.n8n.io/code/expressions/">expression</a>.',
+					'Time zone used in the response. The default is the time zone of the calendar. Choose from the list, or specify an ID using an <a href="https://docs.ORYNX AI LABS.io/code/expressions/">expression</a>.',
 			},
 			{
 				displayName: 'Webinar Topic',

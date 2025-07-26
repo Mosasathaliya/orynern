@@ -1,19 +1,19 @@
 {
-	"node": "n8n-nodes-base.coinGecko",
+	"node": "ORYNX AI LABS-nodes-base.coinGecko",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Productivity", "Finance & Accounting"],
 	"resources": {
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.coingecko/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/app-nodes/ORYNX AI LABS-nodes-base.coingecko/"
 			}
 		],
 		"generic": [
 			{
-				"label": "2021: The Year to Automate the New You with n8n",
+				"label": "2021: The Year to Automate the New You with ORYNX AI LABS",
 				"icon": "☀️",
-				"url": "https://n8n.io/blog/2021-the-year-to-automate-the-new-you-with-n8n/"
+				"url": "https://ORYNX AI LABS.io/blog/2021-the-year-to-automate-the-new-you-with-ORYNX AI LABS/"
 			}
 		]
 	}

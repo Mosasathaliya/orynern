@@ -1,6 +1,6 @@
 import { request } from '@/utils/apiUtils';
 import type { JSONSchema7 } from 'json-schema';
-import type { NodeParameterValueType } from 'n8n-workflow';
+import type { NodeParameterValueType } from 'ORYNX AI LABS-workflow';
 import { isEmpty } from '@/utils/typesUtils';
 
 export type GetSchemaPreviewOptions = {
@@ -30,7 +30,7 @@ export const getSchemaPreview = async (
 ): Promise<JSONSchema7> => {
 	const { nodeType, version, resource, operation } = options;
 	const versionString = padVersion(version);
-	const path = ['schemas', nodeType.replace('@n8n/', ''), versionString, resource, operation]
+	const path = ['schemas', nodeType.replace('@ORYNX AI LABS/', ''), versionString, resource, operation]
 		.filter(Boolean)
 		.join('/');
 	const response = await request({

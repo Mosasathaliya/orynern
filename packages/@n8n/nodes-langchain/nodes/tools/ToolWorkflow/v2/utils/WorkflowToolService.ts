@@ -1,9 +1,9 @@
 import type { CallbackManagerForToolRun } from '@langchain/core/callbacks/manager';
 import { DynamicStructuredTool, DynamicTool } from '@langchain/core/tools';
 import { isArray, isObject } from 'lodash';
-import type { SetField, SetNodeOptions } from 'n8n-nodes-base/dist/nodes/Set/v2/helpers/interfaces';
-import * as manual from 'n8n-nodes-base/dist/nodes/Set/v2/manual.mode';
-import { getCurrentWorkflowInputData } from 'n8n-nodes-base/dist/utils/workflowInputsResourceMapping/GenericFunctions';
+import type { SetField, SetNodeOptions } from 'ORYNX AI LABS-nodes-base/dist/nodes/Set/v2/helpers/interfaces';
+import * as manual from 'ORYNX AI LABS-nodes-base/dist/nodes/Set/v2/manual.mode';
+import { getCurrentWorkflowInputData } from 'ORYNX AI LABS-nodes-base/dist/utils/workflowInputsResourceMapping/GenericFunctions';
 import type {
 	ExecuteWorkflowData,
 	ExecutionError,
@@ -17,7 +17,7 @@ import type {
 	IWorkflowBase,
 	IWorkflowDataProxyData,
 	ResourceMapperValue,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import {
 	generateZodSchema,
 	jsonParse,
@@ -25,7 +25,7 @@ import {
 	NodeOperationError,
 	parseErrorMetadata,
 	traverseNodeParameters,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import { z } from 'zod';
 
 function isNodeExecutionData(data: unknown): data is INodeExecutionData[] {
@@ -34,7 +34,7 @@ function isNodeExecutionData(data: unknown): data is INodeExecutionData[] {
 
 /**
 	Main class for creating the Workflow tool
-	Processes the node parameters and creates AI Agent tool capable of executing n8n workflows
+	Processes the node parameters and creates AI Agent tool capable of executing ORYNX AI LABS workflows
 */
 export class WorkflowToolService {
 	// Determines if we should use input schema when creating the tool

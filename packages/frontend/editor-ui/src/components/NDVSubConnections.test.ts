@@ -3,12 +3,12 @@ import NDVSubConnections from '@/components/NDVSubConnections.vue';
 import { setActivePinia } from 'pinia';
 import { createTestingPinia } from '@pinia/testing';
 import type { INodeUi } from '@/Interface';
-import type { INodeTypeDescription, WorkflowParameters } from 'n8n-workflow';
-import { NodeConnectionTypes, Workflow } from 'n8n-workflow';
+import type { INodeTypeDescription, WorkflowParameters } from 'ORYNX AI LABS-workflow';
+import { NodeConnectionTypes, Workflow } from 'ORYNX AI LABS-workflow';
 
 const nodeType: INodeTypeDescription = {
 	displayName: 'OpenAI',
-	name: '@n8n/n8n-nodes-langchain.openAi',
+	name: '@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.openAi',
 	version: [1],
 	inputs: [
 		{ type: NodeConnectionTypes.Main },
@@ -39,7 +39,7 @@ const node: INodeUi = {
 	},
 	id: 'f30c2cbc-c1b1-4014-87f7-22e6ae7afcc8',
 	name: 'OpenAI',
-	type: '@n8n/n8n-nodes-langchain.openAi',
+	type: '@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.openAi',
 	typeVersion: 1.6,
 	position: [1300, 540],
 };
@@ -97,9 +97,9 @@ describe('NDVSubConnections', () => {
         <div>
           <div class="connectedNodesWrapper" style="--nodes-length: 0;">
             <div class="plusButton">
-              <n8n-tooltip placement="top" teleported="true" offset="10" show-after="300" disabled="false">
-                <n8n-icon-button size="medium" icon="plus" type="tertiary" data-test-id="add-subnode-ai_tool"></n8n-icon-button>
-              </n8n-tooltip>
+              <ORYNX AI LABS-tooltip placement="top" teleported="true" offset="10" show-after="300" disabled="false">
+                <ORYNX AI LABS-icon-button size="medium" icon="plus" type="tertiary" data-test-id="add-subnode-ai_tool"></ORYNX AI LABS-icon-button>
+              </ORYNX AI LABS-tooltip>
             </div>
             <!--v-if-->
           </div>

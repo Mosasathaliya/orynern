@@ -25,7 +25,7 @@
       },
       "id": "ac55ee16-4598-48bf-ace3-a48fed1d4ff3",
       "name": "NotPinnedWithExpressions",
-      "type": "n8n-nodes-base.set",
+      "type": "ORYNX AI LABS-nodes-base.set",
       "typeVersion": 3.3,
       "position": [
         1600,
@@ -54,7 +54,7 @@
       },
       "id": "300a3888-cc2f-4e61-8578-b0adbcf33450",
       "name": "PinnedSet",
-      "type": "n8n-nodes-base.set",
+      "type": "ORYNX AI LABS-nodes-base.set",
       "typeVersion": 3.3,
       "position": [
         1340,
@@ -65,7 +65,7 @@
       "parameters": {},
       "id": "426ff39a-3408-48b4-899f-60db732675f8",
       "name": "Start",
-      "type": "n8n-nodes-base.manualTrigger",
+      "type": "ORYNX AI LABS-nodes-base.manualTrigger",
       "position": [
         1100,
         640

@@ -3,30 +3,30 @@ import type { AIMessageChunk } from '@langchain/core/messages';
 import { SystemMessage } from '@langchain/core/messages';
 import { ChatPromptTemplate, HumanMessagePromptTemplate } from '@langchain/core/prompts';
 import { DynamicStructuredTool } from '@langchain/core/tools';
-import { OperationalError } from 'n8n-workflow';
+import { OperationalError } from 'ORYNX AI LABS-workflow';
 import { z } from 'zod';
 
 export const connectionComposerPrompt = new SystemMessage(
-	`You are an expert in creating n8n workflow connections. Your job is to create a valid n8n workflow by connecting nodes in a logical sequence.
+	`You are an expert in creating ORYNX AI LABS workflow connections. Your job is to create a valid ORYNX AI LABS workflow by connecting nodes in a logical sequence.
 
 ## Your Task
 Create connections between nodes that form a coherent, executable workflow based on the user's request.
 
 ## Input Format
-You will receive a list of n8n nodes with their details in <node> tags:
+You will receive a list of ORYNX AI LABS nodes with their details in <node> tags:
 \`\`\`
 <node>
   {
     "name": "Node display name",
-    "type": "n8n-nodes-base.nodeType",
+    "type": "ORYNX AI LABS-nodes-base.nodeType",
     "parameters": { ... },
     "position": [x, y]
   }
 </node>
 \`\`\`
 
-## n8n Connection Structure
-In n8n workflows:
+## ORYNX AI LABS Connection Structure
+In ORYNX AI LABS workflows:
 1. Data flows from one node to the next through connections
 2. Connections are defined in the "connections" object
 3. Each node's output can connect to one or more nodes' inputs
@@ -107,7 +107,7 @@ const connectionsSchema = z.object({
 									),
 								type: z
 									.literal('main')
-									.describe('The connection type, always use "main" for standard n8n connections'),
+									.describe('The connection type, always use "main" for standard ORYNX AI LABS connections'),
 								index: z
 									.number()
 									.describe(
@@ -125,7 +125,7 @@ const connectionsSchema = z.object({
 const connectionComposerTool = new DynamicStructuredTool({
 	name: 'compose_connections',
 	description:
-		"Create valid connections between n8n nodes to form a coherent, executable workflow that implements the user's request.",
+		"Create valid connections between ORYNX AI LABS nodes to form a coherent, executable workflow that implements the user's request.",
 	schema: connectionsSchema,
 	func: async (input) => {
 		return { connections: input.connections };

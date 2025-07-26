@@ -1,4 +1,4 @@
-import { LDAP_FEATURE_NAME, LDAP_DEFAULT_CONFIGURATION } from '@n8n/constants';
+import { LDAP_FEATURE_NAME, LDAP_DEFAULT_CONFIGURATION } from '@ORYNX AI LABS/constants';
 import {
 	AuthIdentityRepository,
 	AuthProviderSyncHistoryRepository,
@@ -8,12 +8,12 @@ import {
 	SharedCredentialsRepository,
 	SharedWorkflowRepository,
 	UserRepository,
-} from '@n8n/db';
-import { Container } from '@n8n/di';
-// eslint-disable-next-line n8n-local-rules/misplaced-n8n-typeorm-import
-import { In } from '@n8n/typeorm';
+} from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
+// eslint-disable-next-line ORYNX AI LABS-local-rules/misplaced-ORYNX AI LABS-typeorm-import
+import { In } from '@ORYNX AI LABS/typeorm';
 import { Flags } from '@oclif/core';
-import { UserError } from 'n8n-workflow';
+import { UserError } from 'ORYNX AI LABS-workflow';
 
 import { UM_FIX_INSTRUCTION } from '@/constants';
 import { CredentialsService } from '@/credentials/credentials.service';
@@ -29,9 +29,9 @@ export class Reset extends BaseCommand {
 		'\nResets the database to the default ldap state.\n\nTHIS DELETES ALL LDAP MANAGED USERS.';
 
 	static examples = [
-		'$ n8n ldap:reset --userId=1d64c3d2-85fe-4a83-a649-e446b07b3aae',
-		'$ n8n ldap:reset --projectId=Ox8O54VQrmBrb4qL',
-		'$ n8n ldap:reset --deleteWorkflowsAndCredentials',
+		'$ ORYNX AI LABS ldap:reset --userId=1d64c3d2-85fe-4a83-a649-e446b07b3aae',
+		'$ ORYNX AI LABS ldap:reset --projectId=Ox8O54VQrmBrb4qL',
+		'$ ORYNX AI LABS ldap:reset --deleteWorkflowsAndCredentials',
 	];
 
 	static flags = {

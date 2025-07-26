@@ -1,5 +1,5 @@
-import type { INodeProperties } from 'n8n-workflow';
-import { cronNodeOptions } from 'n8n-workflow';
+import type { INodeProperties } from 'ORYNX AI LABS-workflow';
+import { cronNodeOptions } from 'ORYNX AI LABS-workflow';
 
 export const CUSTOM_NODES_CATEGORY = 'Custom Nodes';
 

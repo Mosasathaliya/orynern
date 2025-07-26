@@ -1,6 +1,6 @@
 import type { StoryFn } from '@storybook/vue3';
 
-import type { UserAction } from '@n8n/design-system/types';
+import type { UserAction } from '@ORYNX AI LABS/design-system/types';
 
 import AsyncLoadingCacheDemo from './AsyncLoadingCacheDemo.vue';
 import Breadcrumbs from './Breadcrumbs.vue';
@@ -141,14 +141,14 @@ const withSlotsTemplate: StoryFn = (args, { argTypes }) => ({
 	template: `<Breadcrumbs v-bind="args">
     <template #prepend>
       <div style="display: flex; align-items: center; gap: 8px;">
-        <n8n-icon icon="layer-group"/>
-        <n8n-text>My Project</n8n-text>
+        <ORYNX AI LABS-icon icon="layer-group"/>
+        <ORYNX AI LABS-text>My Project</ORYNX AI LABS-text>
       </div>
     </template>
     <template #append>
       <div style="display: flex; align-items: center;">
-				<n8n-tags :tags="testTags" />
-        <n8n-action-toggle size="small" :actions="testActions" theme="dark"/>
+				<ORYNX AI LABS-tags :tags="testTags" />
+        <ORYNX AI LABS-action-toggle size="small" :actions="testActions" theme="dark"/>
       </div>
     </template>
   </Breadcrumbs>`,
@@ -182,8 +182,8 @@ const smallWithSlotsTemplate: StoryFn = (args, { argTypes }) => ({
 	template: `<Breadcrumbs v-bind="args">
 	<template #prepend>
 		<div style="display: flex; align-items: center; gap: 4px; font-size: 10px">
-			<n8n-icon icon="user"/>
-			<n8n-text>Personal</n8n-text>
+			<ORYNX AI LABS-icon icon="user"/>
+			<ORYNX AI LABS-text>Personal</ORYNX AI LABS-text>
 		</div>
 	</template>
 </Breadcrumbs>`,

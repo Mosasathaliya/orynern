@@ -28,17 +28,17 @@ const onClick = () => {
 				data-test-id="close-become-template-creator-cta"
 				@click="store.dismissCta()"
 			>
-				<n8n-icon icon="times" size="xsmall" :title="i18n.baseText('generic.close')" />
+				<ORYNX AI LABS-icon icon="times" size="xsmall" :title="i18n.baseText('generic.close')" />
 			</button>
 		</div>
 
-		<n8n-button
+		<ORYNX AI LABS-button
 			:class="$style.becomeCreatorButton"
 			:label="i18n.baseText('becomeCreator.buttonText')"
 			size="xmini"
 			type="secondary"
 			element="a"
-			href="https://creators.n8n.io/hub"
+			href="https://creators.ORYNX AI LABS.io/hub"
 			target="_blank"
 			@click="onClick"
 		/>

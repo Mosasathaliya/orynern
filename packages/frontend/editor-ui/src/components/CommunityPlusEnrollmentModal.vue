@@ -1,8 +1,8 @@
 <script lang="ts" setup="">
 import { ref } from 'vue';
-import { createEventBus } from '@n8n/utils/event-bus';
-import type { Validatable, IValidator } from '@n8n/design-system';
-import { N8nFormInput } from '@n8n/design-system';
+import { createEventBus } from '@ORYNX AI LABS/utils/event-bus';
+import type { Validatable, IValidator } from '@ORYNX AI LABS/design-system';
+import { N8nFormInput } from '@ORYNX AI LABS/design-system';
 import { VALID_EMAIL_REGEX, COMMUNITY_PLUS_DOCS_URL } from '@/constants';
 import Modal from '@/components/Modal.vue';
 import { useI18n } from '@/composables/useI18n';

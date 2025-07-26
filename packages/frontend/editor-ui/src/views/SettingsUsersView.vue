@@ -241,14 +241,14 @@ async function onRoleChange(user: IUser, newRoleName: UpdateGlobalRolePayload['n
 <template>
 	<div :class="$style.container">
 		<div>
-			<n8n-heading size="2xlarge">{{ i18n.baseText('settings.users') }}</n8n-heading>
+			<ORYNX AI LABS-heading size="2xlarge">{{ i18n.baseText('settings.users') }}</ORYNX AI LABS-heading>
 			<div v-if="!showUMSetupWarning" :class="$style.buttonContainer">
-				<n8n-tooltip :disabled="!ssoStore.isSamlLoginEnabled">
+				<ORYNX AI LABS-tooltip :disabled="!ssoStore.isSamlLoginEnabled">
 					<template #content>
 						<span> {{ i18n.baseText('settings.users.invite.tooltip') }} </span>
 					</template>
 					<div>
-						<n8n-button
+						<ORYNX AI LABS-button
 							:disabled="ssoStore.isSamlLoginEnabled || !settingsStore.isBelowUserQuota"
 							:label="i18n.baseText('settings.users.invite')"
 							size="large"
@@ -256,11 +256,11 @@ async function onRoleChange(user: IUser, newRoleName: UpdateGlobalRolePayload['n
 							@click="onInvite"
 						/>
 					</div>
-				</n8n-tooltip>
+				</ORYNX AI LABS-tooltip>
 			</div>
 		</div>
 		<div v-if="!settingsStore.isBelowUserQuota" :class="$style.setupInfoContainer">
-			<n8n-action-box
+			<ORYNX AI LABS-action-box
 				:heading="
 					i18n.baseText(uiStore.contextBasedTranslationKeys.users.settings.unavailable.title)
 				"
@@ -273,22 +273,22 @@ async function onRoleChange(user: IUser, newRoleName: UpdateGlobalRolePayload['n
 				@click:button="goToUpgrade"
 			/>
 		</div>
-		<n8n-notice v-if="!isAdvancedPermissionsEnabled">
+		<ORYNX AI LABS-notice v-if="!isAdvancedPermissionsEnabled">
 			<i18n-t keypath="settings.users.advancedPermissions.warning">
 				<template #link>
-					<n8n-link size="small" @click="goToUpgradeAdvancedPermissions">
+					<ORYNX AI LABS-link size="small" @click="goToUpgradeAdvancedPermissions">
 						{{ i18n.baseText('settings.users.advancedPermissions.warning.link') }}
-					</n8n-link>
+					</ORYNX AI LABS-link>
 				</template>
 			</i18n-t>
-		</n8n-notice>
+		</ORYNX AI LABS-notice>
 		<!-- If there's more than 1 user it means the account quota was more than 1 in the past. So we need to allow instance owner to be able to delete users and transfer workflows.
 		-->
 		<div
 			v-if="settingsStore.isBelowUserQuota || usersStore.allUsers.length > 1"
 			:class="$style.usersContainer"
 		>
-			<n8n-users-list
+			<ORYNX AI LABS-users-list
 				:actions="usersListActions"
 				:users="usersStore.allUsers"
 				:current-user-id="usersStore.currentUserId"
@@ -296,23 +296,23 @@ async function onRoleChange(user: IUser, newRoleName: UpdateGlobalRolePayload['n
 				@action="onUsersListAction"
 			>
 				<template #actions="{ user }">
-					<n8n-select
+					<ORYNX AI LABS-select
 						v-if="user.id !== usersStore.currentUserId"
 						:model-value="user?.role || 'global:member'"
 						:disabled="!canUpdateRole"
 						data-test-id="user-role-select"
 						@update:model-value="onRoleChange(user, $event)"
 					>
-						<n8n-option
+						<ORYNX AI LABS-option
 							v-for="role in userRoles"
 							:key="role.value"
 							:value="role.value"
 							:label="role.label"
 							:disabled="role.disabled"
 						/>
-					</n8n-select>
+					</ORYNX AI LABS-select>
 				</template>
-			</n8n-users-list>
+			</ORYNX AI LABS-users-list>
 		</div>
 	</div>
 </template>

@@ -1,6 +1,6 @@
 import { defineStore } from 'pinia';
 import { TEMPLATES_URLS } from '@/constants';
-import { STORES } from '@n8n/stores';
+import { STORES } from '@ORYNX AI LABS/stores';
 import type {
 	INodeUi,
 	ITemplatesCategory,
@@ -14,7 +14,7 @@ import type {
 import { useSettingsStore } from './settings.store';
 import * as templatesApi from '@/api/templates';
 import { getNodesWithNormalizedPosition } from '@/utils/nodeViewUtils';
-import { useRootStore } from '@n8n/stores/useRootStore';
+import { useRootStore } from '@ORYNX AI LABS/stores/useRootStore';
 import { useUsersStore } from './users.store';
 import { useWorkflowsStore } from './workflows.store';
 import { computed, ref } from 'vue';
@@ -145,7 +145,7 @@ export const useTemplatesStore = defineStore(STORES.TEMPLATES, () => {
 		const defaultParameters: Record<string, string> = {
 			...TEMPLATES_URLS.UTM_QUERY,
 			utm_instance: currentN8nPath.value,
-			utm_n8n_version: rootStore.versionCli,
+			utm_ORYNX AI LABS_version: rootStore.versionCli,
 			utm_awc: String(workflowsStore.activeWorkflows.length),
 		};
 		const userRole: string | null | undefined =
@@ -275,7 +275,7 @@ export const useTemplatesStore = defineStore(STORES.TEMPLATES, () => {
 		const apiEndpoint: string = settingsStore.templatesHost;
 		const versionCli: string = rootStore.versionCli;
 		const response = await templatesApi.getTemplateById(apiEndpoint, templateId, {
-			'n8n-version': versionCli,
+			'ORYNX AI LABS-version': versionCli,
 		});
 
 		const template: ITemplatesWorkflowFull = {
@@ -293,7 +293,7 @@ export const useTemplatesStore = defineStore(STORES.TEMPLATES, () => {
 		const apiEndpoint: string = settingsStore.templatesHost;
 		const versionCli: string = rootStore.versionCli;
 		const response = await templatesApi.getCollectionById(apiEndpoint, collectionId, {
-			'n8n-version': versionCli,
+			'ORYNX AI LABS-version': versionCli,
 		});
 		const collection: ITemplatesCollectionFull = {
 			...response.collection,
@@ -313,7 +313,7 @@ export const useTemplatesStore = defineStore(STORES.TEMPLATES, () => {
 		const apiEndpoint: string = settingsStore.templatesHost;
 		const versionCli: string = rootStore.versionCli;
 		const response = await templatesApi.getCategories(apiEndpoint, {
-			'n8n-version': versionCli,
+			'ORYNX AI LABS-version': versionCli,
 		});
 		const categories = response.categories;
 
@@ -330,7 +330,7 @@ export const useTemplatesStore = defineStore(STORES.TEMPLATES, () => {
 		const apiEndpoint: string = settingsStore.templatesHost;
 		const versionCli: string = rootStore.versionCli;
 		const response = await templatesApi.getCollections(apiEndpoint, query, {
-			'n8n-version': versionCli,
+			'ORYNX AI LABS-version': versionCli,
 		});
 		const collections = response.collections;
 
@@ -353,7 +353,7 @@ export const useTemplatesStore = defineStore(STORES.TEMPLATES, () => {
 		const payload = await templatesApi.getWorkflows(
 			apiEndpoint,
 			{ ...query, page: 1, limit: TEMPLATES_PAGE_SIZE },
-			{ 'n8n-version': versionCli },
+			{ 'ORYNX AI LABS-version': versionCli },
 		);
 
 		addWorkflows(payload.workflows);
@@ -391,7 +391,7 @@ export const useTemplatesStore = defineStore(STORES.TEMPLATES, () => {
 		const apiEndpoint: string = settingsStore.templatesHost;
 		const versionCli: string = rootStore.versionCli;
 		return await templatesApi.getWorkflowTemplate(apiEndpoint, templateId, {
-			'n8n-version': versionCli,
+			'ORYNX AI LABS-version': versionCli,
 		});
 	};
 

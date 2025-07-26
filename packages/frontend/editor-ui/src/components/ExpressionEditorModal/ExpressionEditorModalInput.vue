@@ -4,7 +4,7 @@ import { Prec } from '@codemirror/state';
 import { dropCursor, EditorView, keymap } from '@codemirror/view';
 import { computed, onMounted, ref, watch } from 'vue';
 
-import { n8nAutocompletion, n8nLang } from '@/plugins/codemirror/n8nLang';
+import { ORYNX AI LABSAutocompletion, ORYNX AI LABSLang } from '@/plugins/codemirror/ORYNX AI LABSLang';
 import { forceParse } from '@/utils/forceParse';
 import { inputTheme } from './theme';
 
@@ -36,8 +36,8 @@ const root = ref<HTMLElement>();
 const extensions = computed(() => [
 	inputTheme(props.isReadOnly),
 	Prec.highest(keymap.of(editorKeymap)),
-	n8nLang(),
-	n8nAutocompletion(),
+	ORYNX AI LABSLang(),
+	ORYNX AI LABSAutocompletion(),
 	mappingDropCursor(),
 	dropCursor(),
 	history(),

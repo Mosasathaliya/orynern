@@ -35,13 +35,13 @@ const i18n = useI18n();
 				:class="$style.action"
 			>
 				{{ i18n.baseText('nodeCreator.noResults.dontWorryYouCanProbablyDoItWithThe') }}
-				<n8n-link v-if="rootView === REGULAR_NODE_CREATOR_VIEW" @click="$emit('addHttpNode')">
+				<ORYNX AI LABS-link v-if="rootView === REGULAR_NODE_CREATOR_VIEW" @click="$emit('addHttpNode')">
 					{{ i18n.baseText('nodeCreator.noResults.httpRequest') }}
-				</n8n-link>
+				</ORYNX AI LABS-link>
 
-				<n8n-link v-if="rootView === TRIGGER_NODE_CREATOR_VIEW" @click="$emit('addWebhookNode')">
+				<ORYNX AI LABS-link v-if="rootView === TRIGGER_NODE_CREATOR_VIEW" @click="$emit('addWebhookNode')">
 					{{ i18n.baseText('nodeCreator.noResults.webhook') }}
-				</n8n-link>
+				</ORYNX AI LABS-link>
 				{{ i18n.baseText('nodeCreator.noResults.node') }}
 			</div>
 		</div>
@@ -49,7 +49,7 @@ const i18n = useI18n();
 		<div v-if="showRequest" :class="$style.request">
 			<p v-text="i18n.baseText('nodeCreator.noResults.wantUsToMakeItFaster')" />
 			<div>
-				<n8n-link :to="REQUEST_NODE_FORM_URL">
+				<ORYNX AI LABS-link :to="REQUEST_NODE_FORM_URL">
 					<span>{{ i18n.baseText('nodeCreator.noResults.requestTheNode') }}</span
 					>&nbsp;
 					<span>
@@ -59,7 +59,7 @@ const i18n = useI18n();
 							:title="i18n.baseText('nodeCreator.noResults.requestTheNode')"
 						/>
 					</span>
-				</n8n-link>
+				</ORYNX AI LABS-link>
 			</div>
 		</div>
 	</div>

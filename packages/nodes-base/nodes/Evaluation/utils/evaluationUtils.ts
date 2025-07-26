@@ -1,4 +1,4 @@
-import { NodeOperationError, UserError } from 'n8n-workflow';
+import { NodeOperationError, UserError } from 'ORYNX AI LABS-workflow';
 import type {
 	FieldType,
 	INodeParameters,
@@ -6,7 +6,7 @@ import type {
 	IDataObject,
 	IExecuteFunctions,
 	INodeExecutionData,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import { getGoogleSheet, getSheet } from './evaluationTriggerUtils';
 import { composeReturnItem, validateEntry } from '../../Set/v2/helpers/utils';
@@ -15,7 +15,7 @@ export async function setOutput(this: IExecuteFunctions): Promise<INodeExecution
 	const evaluationNode = this.getNode();
 	const parentNodes = this.getParentNodes(evaluationNode.name);
 
-	const evalTrigger = parentNodes.find((node) => node.type === 'n8n-nodes-base.evaluationTrigger');
+	const evalTrigger = parentNodes.find((node) => node.type === 'ORYNX AI LABS-nodes-base.evaluationTrigger');
 	const evalTriggerOutput = evalTrigger
 		? this.evaluateExpression(`{{ $('${evalTrigger?.name}').isExecuted }}`, 0)
 		: undefined;
@@ -158,7 +158,7 @@ export async function checkIfEvaluating(this: IExecuteFunctions): Promise<INodeE
 	const evaluationNode = this.getNode();
 	const parentNodes = this.getParentNodes(evaluationNode.name);
 
-	const evalTrigger = parentNodes.find((node) => node.type === 'n8n-nodes-base.evaluationTrigger');
+	const evalTrigger = parentNodes.find((node) => node.type === 'ORYNX AI LABS-nodes-base.evaluationTrigger');
 	const evalTriggerOutput = evalTrigger
 		? this.evaluateExpression(`{{ $('${evalTrigger?.name}').isExecuted }}`, 0)
 		: undefined;

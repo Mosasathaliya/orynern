@@ -1,4 +1,4 @@
-import type { INodeExecutionData, IExecuteFunctions, IDataObject } from 'n8n-workflow';
+import type { INodeExecutionData, IExecuteFunctions, IDataObject } from 'ORYNX AI LABS-workflow';
 
 import {
 	validateSessionAndWindowId,

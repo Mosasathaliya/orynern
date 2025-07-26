@@ -1,11 +1,11 @@
-import type { BooleanLicenseFeature, NumericLicenseFeature } from '@n8n/constants';
-import type { CredentialsEntity } from '@n8n/db';
-import type { Project } from '@n8n/db';
-import type { User } from '@n8n/db';
-import type { ICredentialsDb } from '@n8n/db';
+import type { BooleanLicenseFeature, NumericLicenseFeature } from '@ORYNX AI LABS/constants';
+import type { CredentialsEntity } from '@ORYNX AI LABS/db';
+import type { Project } from '@ORYNX AI LABS/db';
+import type { User } from '@ORYNX AI LABS/db';
+import type { ICredentialsDb } from '@ORYNX AI LABS/db';
 import type { Application } from 'express';
 import type { Server } from 'http';
-import type { ICredentialDataDecryptedObject } from 'n8n-workflow';
+import type { ICredentialDataDecryptedObject } from 'ORYNX AI LABS-workflow';
 import type TestAgent from 'supertest/lib/agent';
 
 import type { LicenseMocker } from './license';

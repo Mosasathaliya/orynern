@@ -5,8 +5,8 @@ import { Config, Env } from '../decorators';
 @Config
 export class InstanceSettingsConfig {
 	/**
-	 * Whether to enforce that n8n settings file doesn't have overly wide permissions.
-	 * If set to true, n8n will check the permissions of the settings file and
+	 * Whether to enforce that ORYNX AI LABS settings file doesn't have overly wide permissions.
+	 * If set to true, ORYNX AI LABS will check the permissions of the settings file and
 	 * attempt change them to 0600 (only owner has rw access) if they are too wide.
 	 */
 	@Env('N8N_ENFORCE_SETTINGS_FILE_PERMISSIONS')
@@ -18,12 +18,12 @@ export class InstanceSettingsConfig {
 	 */
 	readonly userHome: string;
 
-	readonly n8nFolder: string;
+	readonly ORYNX AI LABSFolder: string;
 
 	constructor() {
 		const homeVarName = process.platform === 'win32' ? 'USERPROFILE' : 'HOME';
 		this.userHome = process.env.N8N_USER_FOLDER ?? process.env[homeVarName] ?? process.cwd();
 
-		this.n8nFolder = path.join(this.userHome, '.n8n');
+		this.ORYNX AI LABSFolder = path.join(this.userHome, '.ORYNX AI LABS');
 	}
 }

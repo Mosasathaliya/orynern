@@ -35,7 +35,7 @@ function setupOwnerAndCloudDeployment() {
 	setUser(ROLE.Owner);
 	settingsStore.setSettings(
 		merge({}, defaultSettings, {
-			n8nMetadata: {
+			ORYNX AI LABSMetadata: {
 				userId: '1',
 			},
 			deployment: { type: 'cloud' },
@@ -60,7 +60,7 @@ describe('UI store', () => {
 
 		global.window = Object.create(window);
 
-		const url = 'https://test.app.n8n.cloud';
+		const url = 'https://test.app.ORYNX AI LABS.cloud';
 
 		Object.defineProperty(window, 'location', {
 			value: {

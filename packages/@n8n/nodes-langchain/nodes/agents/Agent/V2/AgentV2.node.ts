@@ -1,4 +1,4 @@
-import { NodeConnectionTypes } from 'n8n-workflow';
+import { NodeConnectionTypes } from 'ORYNX AI LABS-workflow';
 import type {
 	INodeInputConfiguration,
 	INodeInputFilter,
@@ -8,7 +8,7 @@ import type {
 	INodeTypeDescription,
 	NodeConnectionType,
 	INodeTypeBaseDescription,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import { promptTypeOptions, textFromPreviousNode, textInput } from '@utils/descriptions';
 
@@ -64,18 +64,18 @@ function getInputs(hasOutputParser?: boolean): Array<NodeConnectionType | INodeI
 			type: 'ai_languageModel',
 			filter: {
 				nodes: [
-					'@n8n/n8n-nodes-langchain.lmChatAnthropic',
-					'@n8n/n8n-nodes-langchain.lmChatAzureOpenAi',
-					'@n8n/n8n-nodes-langchain.lmChatAwsBedrock',
-					'@n8n/n8n-nodes-langchain.lmChatMistralCloud',
-					'@n8n/n8n-nodes-langchain.lmChatOllama',
-					'@n8n/n8n-nodes-langchain.lmChatOpenAi',
-					'@n8n/n8n-nodes-langchain.lmChatGroq',
-					'@n8n/n8n-nodes-langchain.lmChatGoogleVertex',
-					'@n8n/n8n-nodes-langchain.lmChatGoogleGemini',
-					'@n8n/n8n-nodes-langchain.lmChatDeepSeek',
-					'@n8n/n8n-nodes-langchain.lmChatOpenRouter',
-					'@n8n/n8n-nodes-langchain.lmChatXAiGrok',
+					'@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.lmChatAnthropic',
+					'@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.lmChatAzureOpenAi',
+					'@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.lmChatAwsBedrock',
+					'@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.lmChatMistralCloud',
+					'@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.lmChatOllama',
+					'@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.lmChatOpenAi',
+					'@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.lmChatGroq',
+					'@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.lmChatGoogleVertex',
+					'@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.lmChatGoogleGemini',
+					'@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.lmChatDeepSeek',
+					'@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.lmChatOpenRouter',
+					'@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.lmChatXAiGrok',
 				],
 			},
 		},
@@ -118,7 +118,7 @@ export class AgentV2 implements INodeType {
 			properties: [
 				{
 					displayName:
-						'Tip: Get a feel for agents with our quick <a href="https://docs.n8n.io/advanced-ai/intro-tutorial/" target="_blank">tutorial</a> or see an <a href="/templates/1954" target="_blank">example</a> of how this node works',
+						'Tip: Get a feel for agents with our quick <a href="https://docs.ORYNX AI LABS.io/advanced-ai/intro-tutorial/" target="_blank">tutorial</a> or see an <a href="/templates/1954" target="_blank">example</a> of how this node works',
 					name: 'notice_tip',
 					type: 'notice',
 					default: '',

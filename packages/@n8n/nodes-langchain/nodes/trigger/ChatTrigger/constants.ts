@@ -1,4 +1,4 @@
-// CSS Variables are defined in `@n8n/chat/src/css/_tokens.scss`
+// CSS Variables are defined in `@ORYNX AI LABS/chat/src/css/_tokens.scss`
 export const cssVariables = `
 :root {
   /* Colors */

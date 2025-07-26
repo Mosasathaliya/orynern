@@ -18,7 +18,7 @@ const goToUpgrade = () => {
 		v-if="settingsStore.isQueueModeEnabled && settingsStore.isWorkerViewAvailable"
 		data-test-id="worker-view-licensed"
 	/>
-	<n8n-action-box
+	<ORYNX AI LABS-action-box
 		v-else
 		data-test-id="worker-view-unlicensed"
 		:class="$style.actionBox"
@@ -35,7 +35,7 @@ const goToUpgrade = () => {
 				{{ i18n.baseText('workerList.actionBox.description.link') }}
 			</a>
 		</template>
-	</n8n-action-box>
+	</ORYNX AI LABS-action-box>
 </template>
 
 <style module lang="scss">

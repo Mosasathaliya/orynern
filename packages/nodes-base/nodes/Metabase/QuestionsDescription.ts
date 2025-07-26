@@ -1,5 +1,5 @@
-import type { IDataObject, INodeProperties } from 'n8n-workflow';
-import { jsonParse } from 'n8n-workflow';
+import type { IDataObject, INodeProperties } from 'ORYNX AI LABS-workflow';
+import { jsonParse } from 'ORYNX AI LABS-workflow';
 
 export const questionsOperations: INodeProperties[] = [
 	{

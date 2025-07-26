@@ -1,8 +1,8 @@
-import { SharedCredentials } from '@n8n/db';
-import type { CredentialsEntity } from '@n8n/db';
-import type { User } from '@n8n/db';
-import { Container } from '@n8n/di';
-import { In } from '@n8n/typeorm';
+import { SharedCredentials } from '@ORYNX AI LABS/db';
+import type { CredentialsEntity } from '@ORYNX AI LABS/db';
+import type { User } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
+import { In } from '@ORYNX AI LABS/typeorm';
 import { mock } from 'jest-mock-extended';
 
 import { CredentialsFinderService } from '@/credentials/credentials-finder.service';

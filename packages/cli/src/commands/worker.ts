@@ -1,5 +1,5 @@
-import { inTest } from '@n8n/backend-common';
-import { Container } from '@n8n/di';
+import { inTest } from '@ORYNX AI LABS/backend-common';
+import { Container } from '@ORYNX AI LABS/di';
 import { Flags, type Config } from '@oclif/core';
 
 import config from '@/config';
@@ -16,9 +16,9 @@ import type { WorkerServerEndpointsConfig } from '@/scaling/worker-server';
 import { BaseCommand } from './base-command';
 
 export class Worker extends BaseCommand {
-	static description = '\nStarts a n8n worker';
+	static description = '\nStarts a ORYNX AI LABS worker';
 
-	static examples = ['$ n8n worker --concurrency=5'];
+	static examples = ['$ ORYNX AI LABS worker --concurrency=5'];
 
 	static flags = {
 		help: Flags.help({ char: 'h' }),
@@ -43,7 +43,7 @@ export class Worker extends BaseCommand {
 	override needsTaskRunner = true;
 
 	/**
-	 * Stop n8n in a graceful way.
+	 * Stop ORYNX AI LABS in a graceful way.
 	 * Make for example sure that all the webhooks from third party services
 	 * get removed.
 	 */
@@ -51,7 +51,7 @@ export class Worker extends BaseCommand {
 		this.logger.info('Stopping worker...');
 
 		try {
-			await this.externalHooks?.run('n8n.stop');
+			await this.externalHooks?.run('ORYNX AI LABS.stop');
 		} catch (error) {
 			await this.exitWithCrash('Error shutting down worker', error);
 		}
@@ -80,7 +80,7 @@ export class Worker extends BaseCommand {
 		}
 		await this.initCrashJournal();
 
-		this.logger.debug('Starting n8n worker...');
+		this.logger.debug('Starting ORYNX AI LABS worker...');
 		this.logger.debug(`Host ID: ${this.instanceSettings.hostId}`);
 
 		await this.setConcurrency();
@@ -104,7 +104,7 @@ export class Worker extends BaseCommand {
 
 		await Container.get(MessageEventBus).send(
 			new EventMessageGeneric({
-				eventName: 'n8n.worker.started',
+				eventName: 'ORYNX AI LABS.worker.started',
 				payload: {
 					workerId: this.instanceSettings.hostId,
 				},
@@ -131,7 +131,7 @@ export class Worker extends BaseCommand {
 		Container.get(Publisher);
 
 		Container.get(PubSubHandler).init();
-		await Container.get(Subscriber).subscribe('n8n.commands');
+		await Container.get(Subscriber).subscribe('ORYNX AI LABS.commands');
 	}
 
 	async setConcurrency() {
@@ -158,7 +158,7 @@ export class Worker extends BaseCommand {
 	}
 
 	async run() {
-		this.logger.info('\nn8n worker is now ready');
+		this.logger.info('\nORYNX AI LABS worker is now ready');
 		this.logger.info(` * Version: ${N8N_VERSION}`);
 		this.logger.info(` * Concurrency: ${this.concurrency}`);
 		this.logger.info('');

@@ -1,5 +1,5 @@
 {
-  "name": "n8n-monorepo",
+  "name": "ORYNX AI LABS-monorepo",
   "version": "1.93.0",
   "private": true,
   "engines": {
@@ -15,11 +15,11 @@
     "build:frontend": "turbo run build:frontend",
     "build:nodes": "turbo run build:nodes",
     "typecheck": "turbo typecheck",
-    "dev": "turbo run dev --parallel --env-mode=loose --filter=!@n8n/design-system --filter=!@n8n/chat --filter=!@n8n/task-runner",
-    "dev:be": "turbo run dev --parallel --env-mode=loose --filter=!@n8n/design-system --filter=!@n8n/chat --filter=!@n8n/task-runner --filter=!n8n-editor-ui",
-    "dev:ai": "turbo run dev --parallel --env-mode=loose --filter=@n8n/nodes-langchain --filter=n8n --filter=n8n-core",
-    "dev:fe": "run-p start \"dev:fe:editor --filter=@n8n/design-system\"",
-    "dev:fe:editor": "turbo run dev --parallel --env-mode=loose --filter=n8n-editor-ui",
+    "dev": "turbo run dev --parallel --env-mode=loose --filter=!@ORYNX AI LABS/design-system --filter=!@ORYNX AI LABS/chat --filter=!@ORYNX AI LABS/task-runner",
+    "dev:be": "turbo run dev --parallel --env-mode=loose --filter=!@ORYNX AI LABS/design-system --filter=!@ORYNX AI LABS/chat --filter=!@ORYNX AI LABS/task-runner --filter=!ORYNX AI LABS-editor-ui",
+    "dev:ai": "turbo run dev --parallel --env-mode=loose --filter=@ORYNX AI LABS/nodes-langchain --filter=ORYNX AI LABS --filter=ORYNX AI LABS-core",
+    "dev:fe": "run-p start \"dev:fe:editor --filter=@ORYNX AI LABS/design-system\"",
+    "dev:fe:editor": "turbo run dev --parallel --env-mode=loose --filter=ORYNX AI LABS-editor-ui",
     "dev:e2e": "cd cypress && pnpm run test:e2e:dev",
     "dev:e2e:v1": "cd cypress && pnpm run test:e2e:dev:v1",
     "debug:flaky:e2e": "cd cypress && pnpm run test:flaky",
@@ -35,20 +35,20 @@
     "lint:frontend": "turbo run lint:frontend",
     "optimize-svg": "find ./packages -name '*.svg' ! -name 'pipedrive.svg' -print0 | xargs -0 -P16 -L20 npx svgo",
     "start": "run-script-os",
-    "start:default": "cd packages/cli/bin && ./n8n",
-    "start:tunnel": "./packages/cli/bin/n8n start --tunnel",
-    "start:windows": "cd packages/cli/bin && n8n",
+    "start:default": "cd packages/cli/bin && ./ORYNX AI LABS",
+    "start:tunnel": "./packages/cli/bin/ORYNX AI LABS start --tunnel",
+    "start:windows": "cd packages/cli/bin && ORYNX AI LABS",
     "test": "JEST_JUNIT_CLASSNAME={filepath} turbo run test",
     "test:backend": "turbo run test:backend --concurrency=1",
     "test:frontend": "turbo run test:frontend --concurrency=1",
     "test:nodes": "turbo run test:nodes --concurrency=1",
     "watch": "turbo run watch --parallel",
-    "webhook": "./packages/cli/bin/n8n webhook",
-    "worker": "./packages/cli/bin/n8n worker"
+    "webhook": "./packages/cli/bin/ORYNX AI LABS webhook",
+    "worker": "./packages/cli/bin/ORYNX AI LABS worker"
   },
   "devDependencies": {
     "@biomejs/biome": "^1.9.0",
-    "@n8n/eslint-config": "workspace:*",
+    "@ORYNX AI LABS/eslint-config": "workspace:*",
     "@types/jest": "^29.5.3",
     "@types/node": "*",
     "@types/supertest": "^6.0.3",
@@ -97,7 +97,7 @@
       "@types/ws@8.5.4": "patches/@types__ws@8.5.4.patch",
       "@types/uuencode@0.0.3": "patches/@types__uuencode@0.0.3.patch",
       "vue-tsc@2.2.8": "patches/vue-tsc@2.2.8.patch",
-      "eslint-plugin-n8n-local-rules": "patches/eslint-plugin-n8n-local-rules.patch",
+      "eslint-plugin-ORYNX AI LABS-local-rules": "patches/eslint-plugin-ORYNX AI LABS-local-rules.patch",
       "element-plus@2.4.3": "patches/element-plus@2.4.3.patch"
     }
   }

@@ -1,8 +1,8 @@
-import type { TagEntity } from '@n8n/db';
-import { TagRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
-// eslint-disable-next-line n8n-local-rules/misplaced-n8n-typeorm-import
-import type { FindManyOptions } from '@n8n/typeorm';
+import type { TagEntity } from '@ORYNX AI LABS/db';
+import { TagRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
+// eslint-disable-next-line ORYNX AI LABS-local-rules/misplaced-ORYNX AI LABS-typeorm-import
+import type { FindManyOptions } from '@ORYNX AI LABS/typeorm';
 import type express from 'express';
 
 import { TagService } from '@/services/tag.service';

@@ -1,4 +1,4 @@
-import { Container } from '@n8n/di';
+import { Container } from '@ORYNX AI LABS/di';
 
 import { N8nModule } from '../module';
 import { ModuleMetadata } from '../module-metadata';

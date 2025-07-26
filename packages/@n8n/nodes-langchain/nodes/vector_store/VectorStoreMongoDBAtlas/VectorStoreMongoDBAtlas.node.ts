@@ -1,6 +1,6 @@
 import { MongoDBAtlasVectorSearch } from '@langchain/mongodb';
 import { MongoClient } from 'mongodb';
-import { type ILoadOptionsFunctions, NodeOperationError, type INodeProperties } from 'n8n-workflow';
+import { type ILoadOptionsFunctions, NodeOperationError, type INodeProperties } from 'ORYNX AI LABS-workflow';
 
 import { metadataFilterField } from '@utils/sharedFields';
 
@@ -109,7 +109,7 @@ async function getMongoClient(context: any) {
 	if (!mongoClient) {
 		const credentials = await context.getCredentials('mongoDb');
 		mongoClient = new MongoClient(credentials.connectionString as string, {
-			appName: 'devrel.integration.n8n_vector_integ',
+			appName: 'devrel.integration.ORYNX AI LABS_vector_integ',
 		});
 		await mongoClient.connect();
 	}
@@ -144,7 +144,7 @@ export class VectorStoreMongoDBAtlas extends createVectorStoreNode({
 		description: 'Work with your data in MongoDB Atlas Vector Store',
 		icon: { light: 'file:mongodb.svg', dark: 'file:mongodb.dark.svg' },
 		docsUrl:
-			'https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.vectorstoremongodbatlas/',
+			'https://docs.ORYNX AI LABS.io/integrations/builtin/cluster-nodes/root-nodes/ORYNX AI LABS-nodes-langchain.vectorstoremongodbatlas/',
 		credentials: [
 			{
 				name: 'mongoDb',

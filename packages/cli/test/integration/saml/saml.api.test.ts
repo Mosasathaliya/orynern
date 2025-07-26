@@ -1,4 +1,4 @@
-import type { User } from '@n8n/db';
+import type { User } from '@ORYNX AI LABS/db';
 
 import { setSamlLoginEnabled } from '@/sso.ee/saml/saml-helpers';
 import {

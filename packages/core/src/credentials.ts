@@ -1,7 +1,7 @@
-import { isObjectLiteral } from '@n8n/backend-common';
-import { Container } from '@n8n/di';
-import type { ICredentialDataDecryptedObject, ICredentialsEncrypted } from 'n8n-workflow';
-import { ApplicationError, ICredentials, jsonParse } from 'n8n-workflow';
+import { isObjectLiteral } from '@ORYNX AI LABS/backend-common';
+import { Container } from '@ORYNX AI LABS/di';
+import type { ICredentialDataDecryptedObject, ICredentialsEncrypted } from 'ORYNX AI LABS-workflow';
+import { ApplicationError, ICredentials, jsonParse } from 'ORYNX AI LABS-workflow';
 import * as a from 'node:assert';
 
 import { CREDENTIAL_ERRORS } from '@/constants';

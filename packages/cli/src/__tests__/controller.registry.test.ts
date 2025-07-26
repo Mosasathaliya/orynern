@@ -1,15 +1,15 @@
-jest.mock('@n8n/backend-common', () => {
+jest.mock('@ORYNX AI LABS/backend-common', () => {
 	return {
-		...jest.requireActual('@n8n/backend-common'),
+		...jest.requireActual('@ORYNX AI LABS/backend-common'),
 		inProduction: true,
 	};
 });
 
-import type { GlobalConfig } from '@n8n/config';
-import { ControllerRegistryMetadata } from '@n8n/decorators';
-import { Param } from '@n8n/decorators';
-import { Get, Licensed, RestController } from '@n8n/decorators';
-import { Container } from '@n8n/di';
+import type { GlobalConfig } from '@ORYNX AI LABS/config';
+import { ControllerRegistryMetadata } from '@ORYNX AI LABS/decorators';
+import { Param } from '@ORYNX AI LABS/decorators';
+import { Get, Licensed, RestController } from '@ORYNX AI LABS/decorators';
+import { Container } from '@ORYNX AI LABS/di';
 import express from 'express';
 import { mock } from 'jest-mock-extended';
 import { agent as testAgent } from 'supertest';

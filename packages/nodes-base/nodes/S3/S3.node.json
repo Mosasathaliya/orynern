@@ -1,17 +1,17 @@
 {
-	"node": "n8n-nodes-base.s3",
+	"node": "ORYNX AI LABS-nodes-base.s3",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Development", "Data & Storage"],
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/credentials/s3/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/credentials/s3/"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.s3/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/app-nodes/ORYNX AI LABS-nodes-base.s3/"
 			}
 		]
 	}

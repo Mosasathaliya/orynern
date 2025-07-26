@@ -2,8 +2,8 @@ import type {
 	AiAskRequestDto,
 	AiApplySuggestionRequestDto,
 	AiChatRequestDto,
-} from '@n8n/api-types';
-import type { AiAssistantSDK } from '@n8n_io/ai-assistant-sdk';
+} from '@ORYNX AI LABS/api-types';
+import type { AiAssistantSDK } from '@ORYNX AI LABS_io/ai-assistant-sdk';
 import { mock } from 'jest-mock-extended';
 
 import { InternalServerError } from '@/errors/response-errors/internal-server.error';

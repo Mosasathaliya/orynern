@@ -5,7 +5,7 @@
       "parameters": {},
       "id": "6666-9999-77777",
       "name": "When clicking \"Execute Workflow\"",
-      "type": "n8n-nodes-base.manualTrigger",
+      "type": "ORYNX AI LABS-nodes-base.manualTrigger",
       "typeVersion": 1,
       "position": [
         880,
@@ -27,7 +27,7 @@
       },
       "id": "6666-5555-77777",
       "name": "Microsoft Teams",
-      "type": "n8n-nodes-base.microsoftTeams",
+      "type": "ORYNX AI LABS-nodes-base.microsoftTeams",
       "typeVersion": 2,
       "position": [
         1100,
@@ -44,7 +44,7 @@
       "parameters": {},
       "id": "9d1a2e59-c71c-486c-b3ac-dec6adbc26b3",
       "name": "No Operation, do nothing",
-      "type": "n8n-nodes-base.noOp",
+      "type": "ORYNX AI LABS-nodes-base.noOp",
       "typeVersion": 1,
       "position": [
         1400,
@@ -86,7 +86,7 @@
           },
           "body": {
             "contentType": "html",
-            "content": "Hello!<br>\n<br>\n<em> Powered by <a href=\"http://localhost:5678/workflow/i3NYGF0LXV4qDFV9?utm_source=n8n-internal&amp;utm_medium=powered_by&amp;utm_campaign=n8n-nodes-base.microsoftTeams_b888bd11cd1ddbb95450babf3e199556799d999b896f650de768b8370ee50363\">this n8n workflow</a> </em>"
+            "content": "Hello!<br>\n<br>\n<em> Powered by <a href=\"http://localhost:5678/workflow/i3NYGF0LXV4qDFV9?utm_source=ORYNX AI LABS-internal&amp;utm_medium=powered_by&amp;utm_campaign=ORYNX AI LABS-nodes-base.microsoftTeams_b888bd11cd1ddbb95450babf3e199556799d999b896f650de768b8370ee50363\">this ORYNX AI LABS workflow</a> </em>"
           },
           "attachments": [],
           "mentions": [],
@@ -125,7 +125,7 @@
           },
           "body": {
             "contentType": "html",
-            "content": "tada<br>\n<br>\n<em> Powered by <a href=\"http://localhost:5678/workflow/5sTm8tp3j3niFewr?utm_source=n8n-internal&amp;utm_medium=powered_by&amp;utm_campaign=n8n-nodes-base.microsoftTeams_b888bd11cd1ddbb95450babf3e199556799d999b896f650de768b8370ee50363\">this n8n workflow</a> </em>"
+            "content": "tada<br>\n<br>\n<em> Powered by <a href=\"http://localhost:5678/workflow/5sTm8tp3j3niFewr?utm_source=ORYNX AI LABS-internal&amp;utm_medium=powered_by&amp;utm_campaign=ORYNX AI LABS-nodes-base.microsoftTeams_b888bd11cd1ddbb95450babf3e199556799d999b896f650de768b8370ee50363\">this ORYNX AI LABS workflow</a> </em>"
           },
           "attachments": [],
           "mentions": [],

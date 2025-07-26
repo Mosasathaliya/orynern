@@ -1,5 +1,5 @@
-import { WorkflowRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
+import { WorkflowRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
 import { mock } from 'jest-mock-extended';
 import { v4 as uuid } from 'uuid';
 

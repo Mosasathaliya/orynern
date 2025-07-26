@@ -1,11 +1,11 @@
-import type { DataRequestResponse, BrokerMessage } from '@n8n/task-runner';
+import type { DataRequestResponse, BrokerMessage } from '@ORYNX AI LABS/task-runner';
 import type {
 	EnvProviderState,
 	IPinData,
 	IRunData,
 	IRunExecutionData,
 	ITaskDataConnections,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import * as a from 'node:assert/strict';
 
 /**

@@ -1,7 +1,7 @@
-import type { CommunityNodeData } from '@n8n/api-types';
-import { Container } from '@n8n/di';
+import type { CommunityNodeData } from '@ORYNX AI LABS/api-types';
+import { Container } from '@ORYNX AI LABS/di';
 import axios from 'axios';
-import { ErrorReporter, Logger } from 'n8n-core';
+import { ErrorReporter, Logger } from 'ORYNX AI LABS-core';
 
 interface ResponseData {
 	data: CommunityNodeData[];

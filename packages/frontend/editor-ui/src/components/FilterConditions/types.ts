@@ -1,5 +1,5 @@
 import type { BaseTextKey } from '@/plugins/i18n';
-import type { FilterConditionValue, FilterOperatorValue } from 'n8n-workflow';
+import type { FilterConditionValue, FilterOperatorValue } from 'ORYNX AI LABS-workflow';
 
 export interface FilterOperator extends FilterOperatorValue {
 	name: BaseTextKey;

@@ -7,10 +7,10 @@ import { computed, ref, watch } from 'vue';
 import { useExpressionEditor } from '@/composables/useExpressionEditor';
 import { mappingDropCursor } from '@/plugins/codemirror/dragAndDrop';
 import { editorKeymap } from '@/plugins/codemirror/keymap';
-import { n8nAutocompletion, n8nLang } from '@/plugins/codemirror/n8nLang';
+import { ORYNX AI LABSAutocompletion, ORYNX AI LABSLang } from '@/plugins/codemirror/ORYNX AI LABSLang';
 import { infoBoxTooltips } from '@/plugins/codemirror/tooltips/InfoBoxTooltip';
 import type { Segment } from '@/types/expressions';
-import type { IDataObject } from 'n8n-workflow';
+import type { IDataObject } from 'ORYNX AI LABS-workflow';
 import { inputTheme } from './theme';
 import { onKeyStroke } from '@vueuse/core';
 import { expressionCloseBrackets } from '@/plugins/codemirror/expressionCloseBrackets';
@@ -38,8 +38,8 @@ const emit = defineEmits<{
 const root = ref<HTMLElement>();
 const extensions = computed(() => [
 	Prec.highest(keymap.of(editorKeymap)),
-	n8nLang(),
-	n8nAutocompletion(),
+	ORYNX AI LABSLang(),
+	ORYNX AI LABSAutocompletion(),
 	inputTheme({ isReadOnly: props.isReadOnly, rows: props.rows }),
 	history(),
 	mappingDropCursor(),

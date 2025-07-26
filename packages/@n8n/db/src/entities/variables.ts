@@ -1,4 +1,4 @@
-import { Column, Entity } from '@n8n/typeorm';
+import { Column, Entity } from '@ORYNX AI LABS/typeorm';
 
 import { WithStringId } from './abstract-entity';
 

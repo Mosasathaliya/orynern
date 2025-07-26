@@ -6,8 +6,8 @@ import type {
 	INodeTypeDescription,
 	IDataObject,
 	INodeInputConfiguration,
-} from 'n8n-workflow';
-import { NodeConnectionTypes, sleep } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { NodeConnectionTypes, sleep } from 'ORYNX AI LABS-workflow';
 
 import { getBatchingOptionFields, getTemplateNoticeField } from '@utils/sharedFields';
 
@@ -60,7 +60,7 @@ export class ChainSummarizationV2 implements INodeType {
 				name: 'Summarization Chain',
 				color: '#909298',
 			},
-			// eslint-disable-next-line n8n-nodes-base/node-class-description-inputs-wrong-regular-node
+			// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-class-description-inputs-wrong-regular-node
 			inputs: `={{ ((parameter) => { ${getInputs.toString()}; return getInputs(parameter) })($parameter) }}`,
 			outputs: [NodeConnectionTypes.Main],
 			credentials: [],

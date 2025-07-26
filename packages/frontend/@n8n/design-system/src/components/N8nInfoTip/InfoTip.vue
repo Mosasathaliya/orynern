@@ -2,7 +2,7 @@
 import type { Placement } from 'element-plus';
 import { computed } from 'vue';
 
-import type { IconColor } from '@n8n/design-system/types/icon';
+import type { IconColor } from '@ORYNX AI LABS/design-system/types/icon';
 
 import N8nIcon from '../N8nIcon';
 import N8nTooltip from '../N8nTooltip';
@@ -62,7 +62,7 @@ const iconData = computed<{ icon: IconMap[keyof IconMap]; color: IconColor }>(()
 <template>
 	<div
 		:class="{
-			'n8n-info-tip': true,
+			'ORYNX AI LABS-info-tip': true,
 			[$style.infoTip]: true,
 			[$style[theme]]: true,
 			[$style[type]]: true,

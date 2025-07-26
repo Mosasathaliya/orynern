@@ -1,11 +1,11 @@
-import { LDAP_DEFAULT_CONFIGURATION } from '@n8n/constants';
-import type { User } from '@n8n/db';
-import { AuthProviderSyncHistoryRepository } from '@n8n/db';
-import { UserRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
-import { Not } from '@n8n/typeorm';
+import { LDAP_DEFAULT_CONFIGURATION } from '@ORYNX AI LABS/constants';
+import type { User } from '@ORYNX AI LABS/db';
+import { AuthProviderSyncHistoryRepository } from '@ORYNX AI LABS/db';
+import { UserRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
+import { Not } from '@ORYNX AI LABS/typeorm';
 import type { Entry as LdapUser } from 'ldapts';
-import { Cipher } from 'n8n-core';
+import { Cipher } from 'ORYNX AI LABS-core';
 
 import config from '@/config';
 import { saveLdapSynchronization } from '@/ldap.ee/helpers.ee';
@@ -474,7 +474,7 @@ describe('POST /login', () => {
 
 		expect(response.statusCode).toBe(200);
 		expect(response.headers['set-cookie']).toBeDefined();
-		expect(response.headers['set-cookie'][0]).toContain('n8n-auth=');
+		expect(response.headers['set-cookie'][0]).toContain('ORYNX AI LABS-auth=');
 
 		// Make sure the changes in the "LDAP server" were persisted in the database
 		const localLdapIdentities = await getLdapIdentities();

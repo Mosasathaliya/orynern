@@ -1,7 +1,7 @@
-import { Container } from '@n8n/di';
-import { DataSource, EntityManager, type EntityMetadata } from '@n8n/typeorm';
+import { Container } from '@ORYNX AI LABS/di';
+import { DataSource, EntityManager, type EntityMetadata } from '@ORYNX AI LABS/typeorm';
 import { mock } from 'jest-mock-extended';
-import type { Cipher, Class, Logger } from 'n8n-core';
+import type { Cipher, Class, Logger } from 'ORYNX AI LABS-core';
 import type { DeepPartial } from 'ts-essentials';
 
 export const mockInstance = <T>(

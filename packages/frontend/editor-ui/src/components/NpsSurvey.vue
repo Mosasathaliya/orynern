@@ -1,11 +1,11 @@
 <script lang="ts" setup>
 import { VALID_EMAIL_REGEX, NPS_SURVEY_MODAL_KEY } from '@/constants';
-import { useRootStore } from '@n8n/stores/useRootStore';
+import { useRootStore } from '@ORYNX AI LABS/stores/useRootStore';
 import ModalDrawer from '@/components/ModalDrawer.vue';
 import { useToast } from '@/composables/useToast';
 import { useI18n } from '@/composables/useI18n';
 import { ref, computed, watch } from 'vue';
-import { createEventBus } from '@n8n/utils/event-bus';
+import { createEventBus } from '@ORYNX AI LABS/utils/event-bus';
 import { useTelemetry } from '@/composables/useTelemetry';
 import { useNpsSurveyStore } from '@/stores/npsSurvey.store';
 import { useStyles } from '@/composables/useStyles';
@@ -136,7 +136,7 @@ watch(
 	>
 		<template #header>
 			<div :class="$style.title">
-				<n8n-heading tag="h2" size="medium" color="text-xlight">{{ modalTitle }}</n8n-heading>
+				<ORYNX AI LABS-heading tag="h2" size="medium" color="text-xlight">{{ modalTitle }}</ORYNX AI LABS-heading>
 			</div>
 		</template>
 		<template #content>
@@ -144,7 +144,7 @@ watch(
 				<div v-if="showButtons" :class="$style.wrapper">
 					<div :class="$style.buttons" data-test-id="nps-survey-ratings">
 						<div v-for="value in 11" :key="value - 1" :class="$style.container">
-							<n8n-button
+							<ORYNX AI LABS-button
 								type="tertiary"
 								:label="(value - 1).toString()"
 								square
@@ -153,25 +153,25 @@ watch(
 						</div>
 					</div>
 					<div :class="$style.text">
-						<n8n-text size="small" color="text-xlight">{{ NOT_LIKELY_OPTION }}</n8n-text>
-						<n8n-text size="small" color="text-xlight">{{ VERY_LIKELY_OPTION }}</n8n-text>
+						<ORYNX AI LABS-text size="small" color="text-xlight">{{ NOT_LIKELY_OPTION }}</ORYNX AI LABS-text>
+						<ORYNX AI LABS-text size="small" color="text-xlight">{{ VERY_LIKELY_OPTION }}</ORYNX AI LABS-text>
 					</div>
 				</div>
 				<div v-else :class="$style.email">
 					<div :class="$style.input" data-test-id="nps-survey-email" @keyup.enter="send">
-						<n8n-input
+						<ORYNX AI LABS-input
 							v-model="form.email"
 							:placeholder="YOUR_EMAIL_ADDRESS"
 							@update:model-value="onInputChange"
 						/>
 						<div :class="$style.button">
-							<n8n-button :label="SEND" float="right" :disabled="!isEmailValid" @click="send" />
+							<ORYNX AI LABS-button :label="SEND" float="right" :disabled="!isEmailValid" @click="send" />
 						</div>
 					</div>
 					<div :class="$style.disclaimer">
-						<n8n-text size="small" color="text-dark">
+						<ORYNX AI LABS-text size="small" color="text-dark">
 							{{ PRODUCT_TEAM_MESSAGE }}
-						</n8n-text>
+						</ORYNX AI LABS-text>
 					</div>
 				</div>
 			</section>

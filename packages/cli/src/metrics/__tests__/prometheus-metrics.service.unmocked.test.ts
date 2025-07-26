@@ -1,8 +1,8 @@
-import { GlobalConfig } from '@n8n/config';
-import type { WorkflowRepository } from '@n8n/db';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
+import type { WorkflowRepository } from '@ORYNX AI LABS/db';
 import type express from 'express';
 import { mock } from 'jest-mock-extended';
-import type { InstanceSettings } from 'n8n-core';
+import type { InstanceSettings } from 'ORYNX AI LABS-core';
 import promClient from 'prom-client';
 
 import { EventMessageWorkflow } from '@/eventbus/event-message-classes/event-message-workflow';
@@ -59,7 +59,7 @@ describe('workflow_success_total', () => {
 
 		// ACT
 		const event = new EventMessageWorkflow({
-			eventName: 'n8n.workflow.success',
+			eventName: 'ORYNX AI LABS.workflow.success',
 			payload: { workflowId: '1234' },
 		});
 
@@ -70,7 +70,7 @@ describe('workflow_success_total', () => {
 			await promClient.register.getSingleMetricAsString('workflow_success_total');
 
 		expect(workflowSuccessCounter).toMatchInlineSnapshot(`
-"# HELP workflow_success_total Total number of n8n.workflow.success events.
+"# HELP workflow_success_total Total number of ORYNX AI LABS.workflow.success events.
 # TYPE workflow_success_total counter
 workflow_success_total{workflow_id="1234"} 1"
 `);
@@ -99,7 +99,7 @@ workflow_success_total{workflow_id="1234"} 1"
 
 		// ACT
 		const event = new EventMessageWorkflow({
-			eventName: 'n8n.workflow.success',
+			eventName: 'ORYNX AI LABS.workflow.success',
 			payload: { workflowId: '1234' },
 		});
 

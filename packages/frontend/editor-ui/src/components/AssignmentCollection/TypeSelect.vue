@@ -27,7 +27,7 @@ const onTypeChange = (type: string): void => {
 </script>
 
 <template>
-	<n8n-select
+	<ORYNX AI LABS-select
 		data-test-id="assignment-type-select"
 		size="small"
 		:model-value="modelValue"
@@ -35,23 +35,23 @@ const onTypeChange = (type: string): void => {
 		@update:model-value="onTypeChange"
 	>
 		<template #prefix>
-			<n8n-icon :class="$style.icon" :icon="icon" color="text-light" size="small" />
+			<ORYNX AI LABS-icon :class="$style.icon" :icon="icon" color="text-light" size="small" />
 		</template>
-		<n8n-option
+		<ORYNX AI LABS-option
 			v-for="option in types"
 			:key="option.type"
 			:value="option.type"
 			:label="i18n.baseText(`type.${option.type}` as BaseTextKey)"
 			:class="$style.option"
 		>
-			<n8n-icon
+			<ORYNX AI LABS-icon
 				:icon="option.icon"
 				:color="modelValue === option.type ? 'primary' : 'text-light'"
 				size="small"
 			/>
 			<span>{{ i18n.baseText(`type.${option.type}` as BaseTextKey) }}</span>
-		</n8n-option>
-	</n8n-select>
+		</ORYNX AI LABS-option>
+	</ORYNX AI LABS-select>
 </template>
 
 <style lang="scss" module>

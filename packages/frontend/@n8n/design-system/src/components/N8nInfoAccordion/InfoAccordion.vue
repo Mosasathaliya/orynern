@@ -1,8 +1,8 @@
 <script lang="ts" setup>
-import { createEventBus, type EventBus } from '@n8n/utils/event-bus';
+import { createEventBus, type EventBus } from '@ORYNX AI LABS/utils/event-bus';
 import { onMounted, ref } from 'vue';
 
-import type { IconColor } from '@n8n/design-system/types/icon';
+import type { IconColor } from '@ORYNX AI LABS/design-system/types/icon';
 
 import N8nIcon from '../N8nIcon';
 import N8nText from '../N8nText';
@@ -69,17 +69,17 @@ const onTooltipClick = (item: string, event: MouseEvent) => emit('tooltipClick',
 			<!-- Info accordion can display list of items with icons or just a HTML description -->
 			<div v-if="items.length > 0" :class="$style.accordionItems">
 				<div v-for="item in items" :key="item.id" :class="$style.accordionItem">
-					<n8n-tooltip :disabled="!item.tooltip">
+					<ORYNX AI LABS-tooltip :disabled="!item.tooltip">
 						<template #content>
-							<div v-n8n-html="item.tooltip" @click="onTooltipClick(item.id, $event)"></div>
+							<div v-ORYNX AI LABS-html="item.tooltip" @click="onTooltipClick(item.id, $event)"></div>
 						</template>
 						<N8nIcon :icon="item.icon" :color="item.iconColor" size="small" class="mr-2xs" />
-					</n8n-tooltip>
+					</ORYNX AI LABS-tooltip>
 					<N8nText size="small" color="text-base">{{ item.label }}</N8nText>
 				</div>
 			</div>
 			<N8nText color="text-base" size="small" align="left">
-				<span v-n8n-html="description"></span>
+				<span v-ORYNX AI LABS-html="description"></span>
 			</N8nText>
 			<slot name="customContent"></slot>
 		</div>

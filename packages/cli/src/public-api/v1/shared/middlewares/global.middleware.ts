@@ -1,7 +1,7 @@
 /* eslint-disable @typescript-eslint/no-invalid-void-type */
-import type { BooleanLicenseFeature } from '@n8n/constants';
-import { Container } from '@n8n/di';
-import type { ApiKeyScope, Scope } from '@n8n/permissions';
+import type { BooleanLicenseFeature } from '@ORYNX AI LABS/constants';
+import { Container } from '@ORYNX AI LABS/di';
+import type { ApiKeyScope, Scope } from '@ORYNX AI LABS/permissions';
 import type express from 'express';
 import type { NextFunction } from 'express';
 
@@ -105,7 +105,7 @@ export const validLicenseWithUserQuota = (
 	const license = Container.get(License);
 	if (license.getUsersLimit() !== UNLIMITED_USERS_QUOTA) {
 		return res.status(403).json({
-			message: '/users path can only be used with a valid license. See https://n8n.io/pricing/',
+			message: '/users path can only be used with a valid license. See https://ORYNX AI LABS.io/pricing/',
 		});
 	}
 

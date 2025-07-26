@@ -1,8 +1,8 @@
 import { mock } from 'jest-mock-extended';
-import type { ISupplyDataFunctions } from 'n8n-workflow';
-import { ApplicationError, NodeApiError } from 'n8n-workflow';
+import type { ISupplyDataFunctions } from 'ORYNX AI LABS-workflow';
+import { ApplicationError, NodeApiError } from 'ORYNX AI LABS-workflow';
 
-import { makeN8nLlmFailedAttemptHandler } from './n8nLlmFailedAttemptHandler';
+import { makeN8nLlmFailedAttemptHandler } from './ORYNX AI LABSLlmFailedAttemptHandler';
 
 describe('makeN8nLlmFailedAttemptHandler', () => {
 	const ctx = mock<ISupplyDataFunctions>({

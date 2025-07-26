@@ -8,7 +8,7 @@ module.exports = {
 	globalSetup: '<rootDir>/test/globalSetup.ts',
 	setupFilesAfterEnv: [
 		'jest-expect-message',
-		'n8n-workflow/test/setup.ts',
+		'ORYNX AI LABS-workflow/test/setup.ts',
 		'<rootDir>/test/setup.ts',
 	],
 };

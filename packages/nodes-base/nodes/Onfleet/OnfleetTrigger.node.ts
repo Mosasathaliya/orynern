@@ -6,8 +6,8 @@ import type {
 	INodeTypeDescription,
 	IWebhookResponseData,
 	JsonObject,
-} from 'n8n-workflow';
-import { NodeApiError, NodeConnectionTypes, NodeOperationError } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { NodeApiError, NodeConnectionTypes, NodeOperationError } from 'ORYNX AI LABS-workflow';
 
 import { eventDisplay, eventNameField } from './descriptions/OnfleetWebhookDescription';
 import { onfleetApiRequest } from './GenericFunctions';
@@ -79,14 +79,14 @@ export class OnfleetTrigger implements INodeType {
 				if (webhookUrl.includes('//localhost')) {
 					throw new NodeOperationError(
 						this.getNode(),
-						'The Webhook can not work on "localhost". Please, either setup n8n on a custom domain or start with "--tunnel"!',
+						'The Webhook can not work on "localhost". Please, either setup ORYNX AI LABS on a custom domain or start with "--tunnel"!',
 					);
 				}
 				// Webhook name according to the field
-				let newWebhookName = `n8n-webhook:${webhookUrl}`;
+				let newWebhookName = `ORYNX AI LABS-webhook:${webhookUrl}`;
 
 				if (name) {
-					newWebhookName = `n8n-webhook:${name}`;
+					newWebhookName = `ORYNX AI LABS-webhook:${name}`;
 				}
 
 				const path = '/webhooks';

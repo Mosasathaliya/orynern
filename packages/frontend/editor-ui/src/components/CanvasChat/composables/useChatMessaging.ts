@@ -1,7 +1,7 @@
 import type { ComputedRef, Ref } from 'vue';
 import { computed, ref } from 'vue';
 import { v4 as uuid } from 'uuid';
-import type { ChatMessage } from '@n8n/chat/types';
+import type { ChatMessage } from '@ORYNX AI LABS/chat/types';
 import type {
 	ITaskData,
 	INodeExecutionData,
@@ -10,7 +10,7 @@ import type {
 	IBinaryData,
 	BinaryFileType,
 	IRunExecutionData,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import { useToast } from '@/composables/useToast';
 import { useMessage } from '@/composables/useMessage';
 import { usePinnedData } from '@/composables/usePinnedData';

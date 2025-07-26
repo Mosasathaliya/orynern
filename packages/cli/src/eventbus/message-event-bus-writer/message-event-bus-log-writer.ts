@@ -1,13 +1,13 @@
 /* eslint-disable @typescript-eslint/no-unsafe-member-access */
 
-import { inTest } from '@n8n/backend-common';
-import { GlobalConfig } from '@n8n/config';
-import { Container } from '@n8n/di';
+import { inTest } from '@ORYNX AI LABS/backend-common';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
+import { Container } from '@ORYNX AI LABS/di';
 import { once as eventOnce } from 'events';
 import { createReadStream, existsSync, rmSync } from 'fs';
 import remove from 'lodash/remove';
-import { InstanceSettings, Logger } from 'n8n-core';
-import { EventMessageTypeNames, jsonParse } from 'n8n-workflow';
+import { InstanceSettings, Logger } from 'ORYNX AI LABS-core';
+import { EventMessageTypeNames, jsonParse } from 'ORYNX AI LABS-workflow';
 import path, { parse } from 'path';
 import readline from 'readline';
 import { Worker } from 'worker_threads';
@@ -85,7 +85,7 @@ export class MessageEventBusLogWriter {
 			MessageEventBusLogWriter.instance = new MessageEventBusLogWriter();
 			MessageEventBusLogWriter.options = {
 				logFullBasePath: path.join(
-					options?.logBasePath ?? Container.get(InstanceSettings).n8nFolder,
+					options?.logBasePath ?? Container.get(InstanceSettings).ORYNX AI LABSFolder,
 					options?.logBaseName ?? Container.get(GlobalConfig).eventBus.logWriter.logBaseName,
 				),
 				keepNumberOfFiles:
@@ -218,20 +218,20 @@ export class MessageEventBusLogWriter {
 							if (msg?.eventName && msg.payload?.executionId) {
 								const executionId = msg.payload.executionId as string;
 								switch (msg.eventName) {
-									case 'n8n.workflow.started':
+									case 'ORYNX AI LABS.workflow.started':
 										if (!Object.keys(results.unfinishedExecutions).includes(executionId)) {
 											results.unfinishedExecutions[executionId] = [];
 										}
 										results.unfinishedExecutions[executionId] = [msg];
 										break;
-									case 'n8n.workflow.success':
-									case 'n8n.workflow.failed':
-									case 'n8n.execution.throttled':
-									case 'n8n.execution.started-during-bootup':
+									case 'ORYNX AI LABS.workflow.success':
+									case 'ORYNX AI LABS.workflow.failed':
+									case 'ORYNX AI LABS.execution.throttled':
+									case 'ORYNX AI LABS.execution.started-during-bootup':
 										delete results.unfinishedExecutions[executionId];
 										break;
-									case 'n8n.node.started':
-									case 'n8n.node.finished':
+									case 'ORYNX AI LABS.node.started':
+									case 'ORYNX AI LABS.node.finished':
 										if (!Object.keys(results.unfinishedExecutions).includes(executionId)) {
 											results.unfinishedExecutions[executionId] = [];
 										}

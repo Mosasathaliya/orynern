@@ -1,11 +1,11 @@
-import type { Project, User, ListQueryDb } from '@n8n/db';
+import type { Project, User, ListQueryDb } from '@ORYNX AI LABS/db';
 import {
 	ProjectRelationRepository,
 	ProjectRepository,
 	SharedWorkflowRepository,
 	UserRepository,
-} from '@n8n/db';
-import { Service } from '@n8n/di';
+} from '@ORYNX AI LABS/db';
+import { Service } from '@ORYNX AI LABS/di';
 
 import { CacheService } from '@/services/cache/cache.service';
 

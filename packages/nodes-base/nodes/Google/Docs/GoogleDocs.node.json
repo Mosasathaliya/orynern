@@ -1,17 +1,17 @@
 {
-	"node": "n8n-nodes-base.googleDocs",
+	"node": "ORYNX AI LABS-nodes-base.googleDocs",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Miscellaneous"],
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/credentials/google/oauth-single-service/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/credentials/google/oauth-single-service/"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.googledocs/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/app-nodes/ORYNX AI LABS-nodes-base.googledocs/"
 			}
 		]
 	}

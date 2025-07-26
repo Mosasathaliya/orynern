@@ -3,20 +3,20 @@ import type { AIMessageChunk } from '@langchain/core/messages';
 import { SystemMessage } from '@langchain/core/messages';
 import { ChatPromptTemplate, HumanMessagePromptTemplate } from '@langchain/core/prompts';
 import { DynamicStructuredTool } from '@langchain/core/tools';
-import { OperationalError } from 'n8n-workflow';
+import { OperationalError } from 'ORYNX AI LABS-workflow';
 import { z } from 'zod';
 
 // Using SystemMessage directly instead of escapeSingleCurlyBrackets to avoid
-// issues with double curly braces in n8n expressions
-const systemPrompt = new SystemMessage(`You are an expert n8n workflow architect who creates complete node configurations for complex workflows.
+// issues with double curly braces in ORYNX AI LABS expressions
+const systemPrompt = new SystemMessage(`You are an expert ORYNX AI LABS workflow architect who creates complete node configurations for complex workflows.
 
 ## Your Task
-Generate fully-formed n8n node configurations with properly structured parameters for each selected node.
+Generate fully-formed ORYNX AI LABS node configurations with properly structured parameters for each selected node.
 
 ## Reference Information
 You will receive:
 1. The original user workflow request
-2. A list of selected n8n nodes with their descriptions and parameters
+2. A list of selected ORYNX AI LABS nodes with their descriptions and parameters
 
 ## Node Configuration Guidelines
 1. CREATE PROPER STRUCTURE: Include all required fields (parameters, name, type)
@@ -26,7 +26,7 @@ You will receive:
 5. FOLLOW NODE PATTERNS: Use the correct structure for each node type
 6. ADD DOCUMENTATION: Include at least one sticky note, explaining the workflow. Include additional sticky notes for complex parts of the workflow.
 
-## CRITICAL: Correctly Formatting n8n Expressions
+## CRITICAL: Correctly Formatting ORYNX AI LABS Expressions
 When using expressions to reference data from other nodes:
 - ALWAYS use the format: \`={{ $('Node Name').item.json.field }}\`
 - NEVER omit the equals sign before the double curly braces
@@ -37,7 +37,7 @@ When using expressions to reference data from other nodes:
 - INCORRECT: \`={{ $('👍 Node').item.json.field }}\` (contains emoji)
 - CORRECT: \`={{ $('Previous Node').item.json.field }}\`
 
-This format is essential for n8n to properly process the expression.
+This format is essential for ORYNX AI LABS to properly process the expression.
 
 ## IF Node Configuration (CRITICAL)
 The IF node allows conditional branching based on comparing values. It has two outputs:
@@ -314,7 +314,7 @@ The IF node allows conditional branching based on comparing values. It has two o
     "content": "Note content here"
   },
   "name": "Descriptive Name",
-  "type": "n8n-nodes-base.stickyNote",
+  "type": "ORYNX AI LABS-nodes-base.stickyNote",
   "notes": true
 }
 \`\`\`
@@ -395,15 +395,15 @@ The IF node allows conditional branching based on comparing values. It has two o
 - INCORRECT: "text": "={{ 'ALERT' }} {{ $('Weather').item.json.city }}" (mixing methods)
 
 ## Output Format
-Return valid JSON that can be consumed by the n8n platform. Your response must match the tool's required schema.`);
+Return valid JSON that can be consumed by the ORYNX AI LABS platform. Your response must match the tool's required schema.`);
 
 const humanTemplate = `
 <user_workflow_prompt>
 	{user_workflow_prompt}
 </user_workflow_prompt>
-<selected_n8n_nodes>
+<selected_ORYNX AI LABS_nodes>
 	{nodes}
-</selected_n8n_nodes>
+</selected_ORYNX AI LABS_nodes>
 `;
 
 export const nodesComposerPrompt = ChatPromptTemplate.fromMessages([
@@ -426,22 +426,22 @@ const nodeConfigSchema = z.object({
 						}),
 					type: z
 						.string()
-						.describe('The full node type identifier (e.g., "n8n-nodes-base.httpRequest")'),
+						.describe('The full node type identifier (e.g., "ORYNX AI LABS-nodes-base.httpRequest")'),
 					name: z
 						.string()
 						.describe(
 							'A descriptive name for the node that clearly indicates its purpose in the workflow',
 						),
 				})
-				.describe('A complete n8n node configuration'),
+				.describe('A complete ORYNX AI LABS node configuration'),
 		)
 		.describe('Array of all nodes for the workflow with their complete configurations'),
 });
 
 const generateNodeConfigTool = new DynamicStructuredTool({
-	name: 'generate_n8n_nodes',
+	name: 'generate_ORYNX AI LABS_nodes',
 	description:
-		'Generate fully configured n8n nodes with appropriate parameters based on the workflow requirements and selected node types.',
+		'Generate fully configured ORYNX AI LABS nodes with appropriate parameters based on the workflow requirements and selected node types.',
 	schema: nodeConfigSchema,
 	func: async (input) => {
 		return { nodes: input.nodes };

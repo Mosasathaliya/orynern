@@ -1,4 +1,4 @@
-import type { INodeExecutionData, IExecuteFunctions, INodeProperties } from 'n8n-workflow';
+import type { INodeExecutionData, IExecuteFunctions, INodeProperties } from 'ORYNX AI LABS-workflow';
 
 import { updateDisplayOptions, wrapData } from '@utils/utilities';
 
@@ -12,7 +12,7 @@ const properties: INodeProperties[] = [
 		name: 'status',
 		type: 'options',
 		description:
-			'Choose from the list, or specify an ID using an <a href="https://docs.n8n.io/code/expressions/">expression</a>',
+			'Choose from the list, or specify an ID using an <a href="https://docs.ORYNX AI LABS.io/code/expressions/">expression</a>',
 		default: '',
 		required: true,
 		typeOptions: {

@@ -4,12 +4,12 @@ import type {
 	INodePropertyTypeOptions,
 	ResourceMapperField,
 	ResourceMapperFields,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import { computed, reactive, watch } from 'vue';
 import { i18n as locale } from '@/plugins/i18n';
 import { useNodeSpecificationValues } from '@/composables/useNodeSpecificationValues';
 import ParameterOptions from '@/components/ParameterOptions.vue';
-import { N8nInputLabel, N8nNotice, N8nSelect } from '@n8n/design-system';
+import { N8nInputLabel, N8nNotice, N8nSelect } from '@ORYNX AI LABS/design-system';
 
 interface Props {
 	parameter: INodeProperties;
@@ -199,14 +199,14 @@ defineExpose({
 				:teleported="teleported"
 				@update:model-value="onSelectionChange"
 			>
-				<n8n-option
+				<ORYNX AI LABS-option
 					v-for="field in availableMatchingFields"
 					:key="field.id"
 					:value="field.id"
 					:data-test-id="`matching-column-option-${field.id}`"
 				>
 					{{ field.displayName }}
-				</n8n-option>
+				</ORYNX AI LABS-option>
 			</N8nSelect>
 			<N8nText size="small">
 				{{ fieldDescription }}

@@ -161,9 +161,9 @@ const projectLocation = computed(() => {
 			>
 				<ProjectIcon :icon="badgeIcon" :border-less="true" size="mini" />
 				<router-link v-if="projectLocation" :to="projectLocation">
-					<span v-n8n-truncate:20="badgeText" />
+					<span v-ORYNX AI LABS-truncate:20="badgeText" />
 				</router-link>
-				<span v-else v-n8n-truncate:20="badgeText" />
+				<span v-else v-ORYNX AI LABS-truncate:20="badgeText" />
 			</N8nBadge>
 			<template #content>
 				{{ badgeTooltip }}
@@ -206,7 +206,7 @@ const projectLocation = computed(() => {
 	z-index: 1;
 	position: relative;
 	height: 23px;
-	:global(.n8n-text),
+	:global(.ORYNX AI LABS-text),
 	a {
 		color: var(--color-text-base);
 	}

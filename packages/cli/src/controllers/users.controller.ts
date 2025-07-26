@@ -1,5 +1,5 @@
-import { RoleChangeRequestDto, SettingsUpdateRequestDto } from '@n8n/api-types';
-import type { PublicUser } from '@n8n/db';
+import { RoleChangeRequestDto, SettingsUpdateRequestDto } from '@ORYNX AI LABS/api-types';
+import type { PublicUser } from '@ORYNX AI LABS/db';
 import {
 	Project,
 	User,
@@ -8,7 +8,7 @@ import {
 	SharedCredentialsRepository,
 	SharedWorkflowRepository,
 	UserRepository,
-} from '@n8n/db';
+} from '@ORYNX AI LABS/db';
 import {
 	GlobalScope,
 	Delete,
@@ -18,9 +18,9 @@ import {
 	Licensed,
 	Body,
 	Param,
-} from '@n8n/decorators';
+} from '@ORYNX AI LABS/decorators';
 import { Response } from 'express';
-import { Logger } from 'n8n-core';
+import { Logger } from 'ORYNX AI LABS-core';
 
 import { AuthService } from '@/auth/auth.service';
 import { CredentialsService } from '@/credentials/credentials.service';

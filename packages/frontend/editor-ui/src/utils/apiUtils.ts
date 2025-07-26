@@ -1,8 +1,8 @@
 import type { AxiosRequestConfig, Method, RawAxiosRequestHeaders } from 'axios';
 import axios from 'axios';
-import { ApplicationError, jsonParse, type GenericValue, type IDataObject } from 'n8n-workflow';
+import { ApplicationError, jsonParse, type GenericValue, type IDataObject } from 'ORYNX AI LABS-workflow';
 import { parse } from 'flatted';
-import { assert } from '@n8n/utils/assert';
+import { assert } from '@ORYNX AI LABS/utils/assert';
 
 import { BROWSER_ID_STORAGE_KEY } from '@/constants';
 import type { IExecutionFlattedResponse, IExecutionResponse, IRestApiContext } from '@/Interface';
@@ -91,8 +91,8 @@ export async function request(config: {
 	}
 	if (
 		import.meta.env.NODE_ENV !== 'production' &&
-		!baseURL.includes('api.n8n.io') &&
-		!baseURL.includes('n8n.cloud')
+		!baseURL.includes('api.ORYNX AI LABS.io') &&
+		!baseURL.includes('ORYNX AI LABS.cloud')
 	) {
 		options.withCredentials = options.withCredentials ?? true;
 	}
@@ -108,7 +108,7 @@ export async function request(config: {
 		return response.data;
 	} catch (error) {
 		if (error.message === 'Network Error') {
-			throw new ResponseError("Can't connect to n8n.", {
+			throw new ResponseError("Can't connect to ORYNX AI LABS.", {
 				errorCode: NO_NETWORK_ERROR_CODE,
 			});
 		}

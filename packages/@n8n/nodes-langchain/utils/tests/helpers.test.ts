@@ -1,8 +1,8 @@
 import { DynamicTool, type Tool } from '@langchain/core/tools';
 import { Toolkit } from 'langchain/agents';
-import { createMockExecuteFunction } from 'n8n-nodes-base/test/nodes/Helpers';
-import { NodeOperationError } from 'n8n-workflow';
-import type { ISupplyDataFunctions, IExecuteFunctions, INode } from 'n8n-workflow';
+import { createMockExecuteFunction } from 'ORYNX AI LABS-nodes-base/test/nodes/Helpers';
+import { NodeOperationError } from 'ORYNX AI LABS-workflow';
+import type { ISupplyDataFunctions, IExecuteFunctions, INode } from 'ORYNX AI LABS-workflow';
 import { z } from 'zod';
 
 import {

@@ -8,8 +8,8 @@ import {
 	TIME_RANGE_LABELS,
 } from '@/features/insights/insights.constants';
 import type { InsightsSummaryDisplay } from '@/features/insights/insights.types';
-import type { InsightsDateRange, InsightsSummary } from '@n8n/api-types';
-import { smartDecimal } from '@n8n/utils/number/smartDecimal';
+import type { InsightsDateRange, InsightsSummary } from '@ORYNX AI LABS/api-types';
+import { smartDecimal } from '@ORYNX AI LABS/utils/number/smartDecimal';
 import { computed, useCssModule } from 'vue';
 import { useRoute } from 'vue-router';
 

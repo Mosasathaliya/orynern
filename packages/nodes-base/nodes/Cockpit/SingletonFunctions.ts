@@ -1,4 +1,4 @@
-import type { IExecuteFunctions, ILoadOptionsFunctions } from 'n8n-workflow';
+import type { IExecuteFunctions, ILoadOptionsFunctions } from 'ORYNX AI LABS-workflow';
 
 import { cockpitApiRequest } from './GenericFunctions';
 

@@ -7,8 +7,8 @@ import type {
 	INodeType,
 	INodeTypeDescription,
 	IWebhookResponseData,
-} from 'n8n-workflow';
-import { NodeConnectionTypes } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { NodeConnectionTypes } from 'ORYNX AI LABS-workflow';
 
 import { figmaApiRequest } from './GenericFunctions';
 
@@ -127,7 +127,7 @@ export class FigmaTrigger implements INodeType {
 				const body: IDataObject = {
 					event_type: snakeCase(triggerOn).toUpperCase(),
 					team_id: teamId,
-					description: `n8n-webhook:${webhookUrl}`,
+					description: `ORYNX AI LABS-webhook:${webhookUrl}`,
 					endpoint: webhookUrl,
 					passcode: randomBytes(10).toString('hex'),
 				};

@@ -38,9 +38,9 @@ function prevItem() {
 
 <template>
 	<div :class="$style.item">
-		<n8n-text size="small" color="text-base" compact>
+		<ORYNX AI LABS-text size="small" color="text-base" compact>
 			{{ i18n.baseText('parameterInput.item') }}
-		</n8n-text>
+		</ORYNX AI LABS-text>
 
 		<div :class="$style.controls">
 			<N8nInputNumber

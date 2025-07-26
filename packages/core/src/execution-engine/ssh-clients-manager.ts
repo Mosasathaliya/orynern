@@ -1,6 +1,6 @@
-import { Config, Env } from '@n8n/config';
-import { Service } from '@n8n/di';
-import type { SSHCredentials } from 'n8n-workflow';
+import { Config, Env } from '@ORYNX AI LABS/config';
+import { Service } from '@ORYNX AI LABS/di';
+import type { SSHCredentials } from 'ORYNX AI LABS-workflow';
 import { createHash } from 'node:crypto';
 import { Client, type ConnectConfig } from 'ssh2';
 

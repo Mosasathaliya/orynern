@@ -6,8 +6,8 @@ import type {
 	Workflow,
 	INodeConnections,
 	WorkflowExecuteMode,
-} from 'n8n-workflow';
-import { NodeConnectionTypes, NodeHelpers } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { NodeConnectionTypes, NodeHelpers } from 'ORYNX AI LABS-workflow';
 import { useCanvasOperations } from '@/composables/useCanvasOperations';
 import type { CanvasConnection, CanvasNode } from '@/types';
 import { CanvasConnectionMode } from '@/types';
@@ -45,7 +45,7 @@ import {
 	STICKY_NODE_TYPE,
 	WEBHOOK_NODE_TYPE,
 } from '@/constants';
-import { STORES } from '@n8n/stores';
+import { STORES } from '@ORYNX AI LABS/stores';
 import type { Connection } from '@vue-flow/core';
 import { useClipboard } from '@/composables/useClipboard';
 import { createCanvasConnectionHandleString } from '@/utils/canvasUtils';
@@ -63,7 +63,7 @@ vi.mock('vue-router', async (importOriginal) => {
 	};
 });
 
-vi.mock('n8n-workflow', async (importOriginal) => {
+vi.mock('ORYNX AI LABS-workflow', async (importOriginal) => {
 	const actual = await importOriginal<{}>();
 	return {
 		...actual,

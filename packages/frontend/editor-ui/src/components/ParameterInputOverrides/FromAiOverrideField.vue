@@ -17,7 +17,7 @@ const emit = defineEmits<{
 		</div>
 		<div :class="$style.overrideInput">
 			<N8nText
-				v-n8n-html="i18n.baseText('parameterOverride.overridePanelText')"
+				v-ORYNX AI LABS-html="i18n.baseText('parameterOverride.overridePanelText')"
 				color="text-dark"
 				size="small"
 			/>
@@ -25,7 +25,7 @@ const emit = defineEmits<{
 		<N8nIconButton
 			v-if="!isReadOnly"
 			type="tertiary"
-			:class="['n8n-input', $style.overrideCloseButton]"
+			:class="['ORYNX AI LABS-input', $style.overrideCloseButton]"
 			outline="false"
 			icon="xmark"
 			size="xsmall"

@@ -2,7 +2,7 @@
 import { ref, computed } from 'vue';
 import { useToast } from '@/composables/useToast';
 import Modal from '@/components/Modal.vue';
-import { createEventBus, type EventBus } from '@n8n/utils/event-bus';
+import { createEventBus, type EventBus } from '@ORYNX AI LABS/utils/event-bus';
 import { useI18n } from '@/composables/useI18n';
 import { useFoldersStore } from '@/stores/folders.store';
 import { useRoute } from 'vue-router';
@@ -151,13 +151,13 @@ const onFolderSelected = (payload: { id: string; name: string; type: 'folder' | 
 		<template #content>
 			<div>
 				<div v-if="isPending">
-					<n8n-text color="text-base">{{
+					<ORYNX AI LABS-text color="text-base">{{
 						i18n.baseText('folders.delete.confirm.message')
-					}}</n8n-text>
+					}}</ORYNX AI LABS-text>
 				</div>
 				<div v-else :class="$style.content">
 					<div>
-						<n8n-text color="text-base">{{ folderContentWarningMessage }}</n8n-text>
+						<ORYNX AI LABS-text color="text-base">{{ folderContentWarningMessage }}</ORYNX AI LABS-text>
 					</div>
 					<el-radio
 						v-model="operation"
@@ -165,19 +165,19 @@ const onFolderSelected = (payload: { id: string; name: string; type: 'folder' | 
 						label="transfer"
 						@update:model-value="operation = 'transfer'"
 					>
-						<n8n-text v-if="currentProjectName">{{
+						<ORYNX AI LABS-text v-if="currentProjectName">{{
 							i18n.baseText('folders.transfer.action', {
 								interpolate: { projectName: currentProjectName },
 							})
-						}}</n8n-text>
-						<n8n-text v-else color="text-dark">{{
+						}}</ORYNX AI LABS-text>
+						<ORYNX AI LABS-text v-else color="text-dark">{{
 							i18n.baseText('folders.transfer.action.noProject')
-						}}</n8n-text>
+						}}</ORYNX AI LABS-text>
 					</el-radio>
 					<div v-if="operation === 'transfer'" :class="$style.optionInput">
-						<n8n-text color="text-dark">{{
+						<ORYNX AI LABS-text color="text-dark">{{
 							i18n.baseText('folders.transfer.selectFolder')
-						}}</n8n-text>
+						}}</ORYNX AI LABS-text>
 						<MoveToFolderDropdown
 							v-if="projectsStore.currentProject"
 							:current-folder-id="props.activeId"
@@ -192,21 +192,21 @@ const onFolderSelected = (payload: { id: string; name: string; type: 'folder' | 
 						label="delete"
 						@update:model-value="operation = 'delete'"
 					>
-						<n8n-text color="text-dark">{{ i18n.baseText('folders.delete.action') }}</n8n-text>
+						<ORYNX AI LABS-text color="text-dark">{{ i18n.baseText('folders.delete.action') }}</ORYNX AI LABS-text>
 					</el-radio>
 					<div
 						v-if="operation === 'delete'"
 						:class="$style.optionInput"
 						data-test-id="delete-data-input"
 					>
-						<n8n-input-label
+						<ORYNX AI LABS-input-label
 							:label="
 								i18n.baseText('folders.delete.confirmation.message', {
 									interpolate: { folderName: folderToDelete?.name ?? '' },
 								})
 							"
 						>
-							<n8n-input
+							<ORYNX AI LABS-input
 								v-model="deleteConfirmText"
 								data-test-id="delete-data-input"
 								:placeholder="
@@ -215,13 +215,13 @@ const onFolderSelected = (payload: { id: string; name: string; type: 'folder' | 
 									})
 								"
 							/>
-						</n8n-input-label>
+						</ORYNX AI LABS-input-label>
 					</div>
 				</div>
 			</div>
 		</template>
 		<template #footer>
-			<n8n-button
+			<ORYNX AI LABS-button
 				:loading="loading"
 				:disabled="!enabled"
 				:label="i18n.baseText('generic.delete')"

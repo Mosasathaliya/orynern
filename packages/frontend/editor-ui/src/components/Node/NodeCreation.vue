@@ -113,7 +113,7 @@ onBeforeUnmount(() => {
 				:shortcut="{ keys: ['Tab'] }"
 				placement="left"
 			>
-				<n8n-icon-button
+				<ORYNX AI LABS-icon-button
 					size="large"
 					icon="plus"
 					type="tertiary"
@@ -131,7 +131,7 @@ onBeforeUnmount(() => {
 					:shortcut="{ keys: ['s'], shiftKey: true }"
 					placement="left"
 				>
-					<n8n-icon-button type="tertiary" :icon="['far', 'note-sticky']" />
+					<ORYNX AI LABS-icon-button type="tertiary" :icon="['far', 'note-sticky']" />
 				</KeyboardShortcutTooltip>
 			</div>
 		</div>

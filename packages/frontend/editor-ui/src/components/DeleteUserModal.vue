@@ -5,7 +5,7 @@ import Modal from '@/components/Modal.vue';
 import ProjectSharing from '@/components/Projects/ProjectSharing.vue';
 import { useUsersStore } from '@/stores/users.store';
 import { useProjectsStore } from '@/stores/projects.store';
-import { createEventBus } from '@n8n/utils/event-bus';
+import { createEventBus } from '@ORYNX AI LABS/utils/event-bus';
 import type { ProjectSharingData } from '@/types/projects.types';
 import { useI18n } from '@/composables/useI18n';
 
@@ -125,29 +125,29 @@ async function onSubmit() {
 		<template #content>
 			<div>
 				<div v-if="isPending">
-					<n8n-text color="text-base">{{
+					<ORYNX AI LABS-text color="text-base">{{
 						i18n.baseText('settings.users.confirmUserDeletion')
-					}}</n8n-text>
+					}}</ORYNX AI LABS-text>
 				</div>
 				<div v-else :class="$style.content">
 					<div>
-						<n8n-text color="text-base">{{
+						<ORYNX AI LABS-text color="text-base">{{
 							i18n.baseText('settings.users.confirmDataHandlingAfterDeletion')
-						}}</n8n-text>
+						}}</ORYNX AI LABS-text>
 					</div>
 					<el-radio
 						v-model="operation"
 						label="transfer"
 						@update:model-value="operation = 'transfer'"
 					>
-						<n8n-text color="text-dark">{{
+						<ORYNX AI LABS-text color="text-dark">{{
 							i18n.baseText('settings.users.transferWorkflowsAndCredentials')
-						}}</n8n-text>
+						}}</ORYNX AI LABS-text>
 					</el-radio>
 					<div v-if="operation === 'transfer'" :class="$style.optionInput">
-						<n8n-text color="text-dark">{{
+						<ORYNX AI LABS-text color="text-dark">{{
 							i18n.baseText('settings.users.transferWorkflowsAndCredentials.user')
-						}}</n8n-text>
+						}}</ORYNX AI LABS-text>
 						<ProjectSharing
 							v-model="selectedProject"
 							class="pt-2xs"
@@ -158,27 +158,27 @@ async function onSubmit() {
 						/>
 					</div>
 					<el-radio v-model="operation" label="delete" @update:model-value="operation = 'delete'">
-						<n8n-text color="text-dark">{{
+						<ORYNX AI LABS-text color="text-dark">{{
 							i18n.baseText('settings.users.deleteWorkflowsAndCredentials')
-						}}</n8n-text>
+						}}</ORYNX AI LABS-text>
 					</el-radio>
 					<div
 						v-if="operation === 'delete'"
 						:class="$style.optionInput"
 						data-test-id="delete-data-input"
 					>
-						<n8n-input-label :label="i18n.baseText('settings.users.deleteConfirmationMessage')">
-							<n8n-input
+						<ORYNX AI LABS-input-label :label="i18n.baseText('settings.users.deleteConfirmationMessage')">
+							<ORYNX AI LABS-input
 								v-model="deleteConfirmText"
 								:placeholder="i18n.baseText('settings.users.deleteConfirmationText')"
 							/>
-						</n8n-input-label>
+						</ORYNX AI LABS-input-label>
 					</div>
 				</div>
 			</div>
 		</template>
 		<template #footer>
-			<n8n-button
+			<ORYNX AI LABS-button
 				:loading="loading"
 				:disabled="!enabled"
 				:label="i18n.baseText('settings.users.delete')"

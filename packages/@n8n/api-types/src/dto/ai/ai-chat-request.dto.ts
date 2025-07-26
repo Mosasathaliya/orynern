@@ -1,4 +1,4 @@
-import type { AiAssistantSDK } from '@n8n_io/ai-assistant-sdk';
+import type { AiAssistantSDK } from '@ORYNX AI LABS_io/ai-assistant-sdk';
 import { z } from 'zod';
 import { Z } from 'zod-class';
 

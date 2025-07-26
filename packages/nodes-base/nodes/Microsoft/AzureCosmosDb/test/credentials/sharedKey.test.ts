@@ -1,5 +1,5 @@
-import { OperationalError } from 'n8n-workflow';
-import type { IHttpRequestOptions, IRequestOptions } from 'n8n-workflow';
+import { OperationalError } from 'ORYNX AI LABS-workflow';
+import type { IHttpRequestOptions, IRequestOptions } from 'ORYNX AI LABS-workflow';
 
 import { MicrosoftAzureCosmosDbSharedKeyApi } from '@credentials/MicrosoftAzureCosmosDbSharedKeyApi.credentials';
 

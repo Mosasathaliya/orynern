@@ -9,13 +9,13 @@ import type {
 	IWebhookFunctions,
 	IWebhookResponseData,
 	JsonObject,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import {
 	NodeApiError,
 	NodeConnectionTypes,
 	NodeOperationError,
 	WAIT_INDEFINITELY,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import {
 	getFileSha,
@@ -513,7 +513,7 @@ export class Github implements INodeType {
 						displayName: 'Link',
 						name: 'url',
 						type: 'string',
-						placeholder: 'e.g. https://github.com/n8n-io',
+						placeholder: 'e.g. https://github.com/ORYNX AI LABS-io',
 						extractValue: {
 							type: 'regex',
 							regex: 'https:\\/\\/github.com\\/([-_0-9a-zA-Z]+)',
@@ -532,7 +532,7 @@ export class Github implements INodeType {
 						displayName: 'By Name',
 						name: 'name',
 						type: 'string',
-						placeholder: 'e.g. n8n-io',
+						placeholder: 'e.g. ORYNX AI LABS-io',
 						validation: [
 							{
 								type: 'regex',
@@ -575,7 +575,7 @@ export class Github implements INodeType {
 						displayName: 'Link',
 						name: 'url',
 						type: 'string',
-						placeholder: 'e.g. https://github.com/n8n-io/n8n',
+						placeholder: 'e.g. https://github.com/ORYNX AI LABS-io/ORYNX AI LABS',
 						extractValue: {
 							type: 'regex',
 							regex: 'https:\\/\\/github.com\\/(?:[-_0-9a-zA-Z]+)\\/([-_.0-9a-zA-Z]+)',
@@ -594,7 +594,7 @@ export class Github implements INodeType {
 						displayName: 'By Name',
 						name: 'name',
 						type: 'string',
-						placeholder: 'e.g. n8n',
+						placeholder: 'e.g. ORYNX AI LABS',
 						validation: [
 							{
 								type: 'regex',
@@ -2285,7 +2285,7 @@ export class Github implements INodeType {
 						body.message = this.getNodeParameter('commitMessage', i) as string;
 
 						if (this.getNodeParameter('binaryData', i)) {
-							// Currently internally n8n uses base64 and also Github expects it base64 encoded.
+							// Currently internally ORYNX AI LABS uses base64 and also Github expects it base64 encoded.
 							// If that ever changes the data has to get converted here.
 							const binaryPropertyName = this.getNodeParameter('binaryPropertyName', i);
 							const binaryData = this.helpers.assertBinaryData(i, binaryPropertyName);

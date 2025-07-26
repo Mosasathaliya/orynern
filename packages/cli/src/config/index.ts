@@ -1,12 +1,12 @@
-import { inTest } from '@n8n/backend-common';
-import { GlobalConfig } from '@n8n/config';
-import { Container } from '@n8n/di';
+import { inTest } from '@ORYNX AI LABS/backend-common';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
+import { Container } from '@ORYNX AI LABS/di';
 import convict from 'convict';
 import { flatten } from 'flat';
 import { readFileSync } from 'fs';
 import merge from 'lodash/merge';
-import { Logger } from 'n8n-core';
-import { setGlobalState, UserError } from 'n8n-workflow';
+import { Logger } from 'ORYNX AI LABS-core';
+import { setGlobalState, UserError } from 'ORYNX AI LABS-workflow';
 import assert from 'node:assert';
 
 import { inE2ETests } from '@/constants';

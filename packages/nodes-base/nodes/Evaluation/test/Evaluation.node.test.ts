@@ -4,7 +4,7 @@ import {
 	type AssignmentCollectionValue,
 	type IExecuteFunctions,
 	type INodeTypes,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import { GoogleSheet } from '../../Google/Sheet/v2/helpers/GoogleSheet';
 import { Evaluation } from '../Evaluation/Evaluation.node.ee';
@@ -19,7 +19,7 @@ describe('Test Evaluation', () => {
 		(mockExecuteFunctions.getInputData as jest.Mock).mockReturnValue([{ json: {} }]);
 		(mockExecuteFunctions.getNode as jest.Mock).mockReturnValue({ typeVersion: 4.6 });
 		(mockExecuteFunctions.getParentNodes as jest.Mock).mockReturnValue([
-			{ type: 'n8n-nodes-base.evaluationTrigger', name: 'Evaluation' },
+			{ type: 'ORYNX AI LABS-nodes-base.evaluationTrigger', name: 'Evaluation' },
 		]);
 		(mockExecuteFunctions.evaluateExpression as jest.Mock).mockReturnValue({
 			row_number: 23,
@@ -309,7 +309,7 @@ describe('Test Evaluation', () => {
 
 		test('should return output in evaluation branch if evaluation execution', async () => {
 			(mockExecuteFunctions.getParentNodes as jest.Mock).mockReturnValue([
-				{ type: 'n8n-nodes-base.evaluationTrigger', name: 'Evaluation' },
+				{ type: 'ORYNX AI LABS-nodes-base.evaluationTrigger', name: 'Evaluation' },
 			]);
 
 			const result = await new Evaluation().execute.call(mockExecuteFunctions);

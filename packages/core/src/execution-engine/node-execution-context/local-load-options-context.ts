@@ -1,5 +1,5 @@
 import lodash from 'lodash';
-import { ApplicationError, Workflow } from 'n8n-workflow';
+import { ApplicationError, Workflow } from 'ORYNX AI LABS-workflow';
 import type {
 	INodeParameterResourceLocator,
 	IWorkflowExecuteAdditionalData,
@@ -8,7 +8,7 @@ import type {
 	IWorkflowLoader,
 	IWorkflowNodeContext,
 	INodeTypes,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import { LoadWorkflowNodeContext } from './workflow-node-context';
 

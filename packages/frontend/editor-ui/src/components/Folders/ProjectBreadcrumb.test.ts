@@ -14,7 +14,7 @@ vi.mock('@/composables/useI18n', () => ({
 }));
 
 const mockComponents = {
-	'n8n-link': {
+	'ORYNX AI LABS-link': {
 		template: '<a :href="to"><slot /></a>',
 		props: ['to'],
 	},
@@ -24,7 +24,7 @@ const mockComponents = {
 		props: ['icon', 'borderLess', 'size', 'title'],
 	},
 	N8nText: {
-		template: '<span class="n8n-text" data-test-id="project-label"><slot /></span>',
+		template: '<span class="ORYNX AI LABS-text" data-test-id="project-label"><slot /></span>',
 		props: ['size', 'color'],
 	},
 };

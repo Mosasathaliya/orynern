@@ -74,13 +74,13 @@ onClickOutside(nameInput, disableNameEdit);
 		>
 			<div v-if="!isNameEdit">
 				<span>
-					<n8n-text v-if="!modelValue" size="small" color="text-base">{{ placeholder }}</n8n-text>
+					<ORYNX AI LABS-text v-if="!modelValue" size="small" color="text-base">{{ placeholder }}</ORYNX AI LABS-text>
 					<slot v-else>{{ modelValue }}</slot>
 				</span>
 				<i><font-awesome-icon icon="pen" /></i>
 			</div>
 			<div v-else :class="{ [$style.nameInput]: props.inputType !== 'textarea' }">
-				<n8n-input
+				<ORYNX AI LABS-input
 					ref="nameInput"
 					:model-value="modelValue"
 					size="large"

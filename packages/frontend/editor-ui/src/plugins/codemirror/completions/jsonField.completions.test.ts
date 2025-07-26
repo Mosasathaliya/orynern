@@ -8,7 +8,7 @@ import { extensions, natives } from '@/plugins/codemirror/completions/datatype.c
 import type { CompletionSource, CompletionResult } from '@codemirror/autocomplete';
 import { CompletionContext } from '@codemirror/autocomplete';
 import { EditorState } from '@codemirror/state';
-import { n8nLang } from '@/plugins/codemirror/n8nLang';
+import { ORYNX AI LABSLang } from '@/plugins/codemirror/ORYNX AI LABSLang';
 
 beforeEach(async () => {
 	setActivePinia(createTestingPinia());
@@ -25,7 +25,7 @@ export function completions(docWithCursor: string, explicit = false) {
 	const state = EditorState.create({
 		doc,
 		selection: { anchor: cursorPosition },
-		extensions: [n8nLang()],
+		extensions: [ORYNX AI LABSLang()],
 	});
 
 	const context = new CompletionContext(state, cursorPosition, explicit);

@@ -1,13 +1,13 @@
 /* eslint-disable @typescript-eslint/no-loop-func */
-import type { User } from '@n8n/db';
-import { WorkflowRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
+import type { User } from '@ORYNX AI LABS/db';
+import { WorkflowRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
 import { Flags } from '@oclif/core';
 import fs from 'fs';
 import { diff } from 'json-diff';
 import pick from 'lodash/pick';
-import type { IRun, ITaskData, IWorkflowBase, IWorkflowExecutionDataProcess } from 'n8n-workflow';
-import { jsonParse, UnexpectedError } from 'n8n-workflow';
+import type { IRun, ITaskData, IWorkflowBase, IWorkflowExecutionDataProcess } from 'ORYNX AI LABS-workflow';
+import { jsonParse, UnexpectedError } from 'ORYNX AI LABS-workflow';
 import os from 'os';
 import { sep } from 'path';
 
@@ -52,12 +52,12 @@ export class ExecuteBatch extends BaseCommand {
 	static instanceOwner: User;
 
 	static examples = [
-		'$ n8n executeBatch',
-		'$ n8n executeBatch --concurrency=10 --skipList=/data/skipList.txt',
-		'$ n8n executeBatch --debug --output=/data/output.json',
-		'$ n8n executeBatch --ids=10,13,15 --shortOutput',
-		'$ n8n executeBatch --snapshot=/data/snapshots --shallow',
-		'$ n8n executeBatch --compare=/data/previousExecutionData --retries=2',
+		'$ ORYNX AI LABS executeBatch',
+		'$ ORYNX AI LABS executeBatch --concurrency=10 --skipList=/data/skipList.txt',
+		'$ ORYNX AI LABS executeBatch --debug --output=/data/output.json',
+		'$ ORYNX AI LABS executeBatch --ids=10,13,15 --shortOutput',
+		'$ ORYNX AI LABS executeBatch --snapshot=/data/snapshots --shallow',
+		'$ ORYNX AI LABS executeBatch --compare=/data/previousExecutionData --retries=2',
 	];
 
 	static flags = {
@@ -553,7 +553,7 @@ export class ExecuteBatch extends BaseCommand {
 
 	initializeLogs() {
 		process.stdout.write('**********************************************\n');
-		process.stdout.write('              n8n test workflows\n');
+		process.stdout.write('              ORYNX AI LABS test workflows\n');
 		process.stdout.write('**********************************************\n');
 		process.stdout.write('\n');
 		process.stdout.write('Batch number:\n');

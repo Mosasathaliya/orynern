@@ -1,6 +1,6 @@
-import { UNLIMITED_LICENSE_QUOTA, type BooleanLicenseFeature } from '@n8n/constants';
-import { Service } from '@n8n/di';
-import { UnexpectedError } from 'n8n-workflow';
+import { UNLIMITED_LICENSE_QUOTA, type BooleanLicenseFeature } from '@ORYNX AI LABS/constants';
+import { Service } from '@ORYNX AI LABS/di';
+import { UnexpectedError } from 'ORYNX AI LABS-workflow';
 
 import type { FeatureReturnType, LicenseProvider } from './types';
 

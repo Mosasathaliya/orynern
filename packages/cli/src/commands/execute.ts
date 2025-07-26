@@ -1,8 +1,8 @@
-import { WorkflowRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
+import { WorkflowRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
 import { Flags } from '@oclif/core';
-import type { IWorkflowBase, IWorkflowExecutionDataProcess } from 'n8n-workflow';
-import { ExecutionBaseError, UnexpectedError, UserError } from 'n8n-workflow';
+import type { IWorkflowBase, IWorkflowExecutionDataProcess } from 'ORYNX AI LABS-workflow';
+import { ExecutionBaseError, UnexpectedError, UserError } from 'ORYNX AI LABS-workflow';
 
 import { ActiveExecutions } from '@/active-executions';
 import { OwnershipService } from '@/services/ownership.service';
@@ -15,7 +15,7 @@ import config from '../config';
 export class Execute extends BaseCommand {
 	static description = '\nExecutes a given workflow';
 
-	static examples = ['$ n8n execute --id=5'];
+	static examples = ['$ ORYNX AI LABS execute --id=5'];
 
 	static flags = {
 		help: Flags.help({ char: 'h' }),

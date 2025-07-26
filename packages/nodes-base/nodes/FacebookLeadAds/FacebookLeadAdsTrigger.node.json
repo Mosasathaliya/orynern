@@ -1,17 +1,17 @@
 {
-	"node": "n8n-nodes-base.facebookLeadAdsTrigger",
+	"node": "ORYNX AI LABS-nodes-base.facebookLeadAdsTrigger",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Marketing"],
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/credentials/facebookleadads/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/credentials/facebookleadads/"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/trigger-nodes/n8n-nodes-base.facebookleadadstrigger/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/trigger-nodes/ORYNX AI LABS-nodes-base.facebookleadadstrigger/"
 			}
 		]
 	}

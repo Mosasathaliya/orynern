@@ -48,7 +48,7 @@ describe('ResourceMapper::Workflow Inputs', () => {
 		createTestingPinia();
 		nodeTypesStore = mockedStore(useNodeTypesStore);
 		nodeTypesStore.nodeTypes = {
-			'n8n-nodes-base.executeWorkflow': {
+			'ORYNX AI LABS-nodes-base.executeWorkflow': {
 				1.2: EXECUTE_WORKFLOW_NODE_TYPE_TEST,
 			},
 		};

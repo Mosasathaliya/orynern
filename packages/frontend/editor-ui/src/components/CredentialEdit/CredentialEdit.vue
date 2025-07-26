@@ -16,8 +16,8 @@ import type {
 	INodeParameters,
 	INodeProperties,
 	ITelemetryTrackProperties,
-} from 'n8n-workflow';
-import { NodeHelpers } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { NodeHelpers } from 'ORYNX AI LABS-workflow';
 
 import CredentialConfig from '@/components/CredentialEdit/CredentialConfig.vue';
 import CredentialInfo from '@/components/CredentialEdit/CredentialInfo.vue';
@@ -37,9 +37,9 @@ import { useSettingsStore } from '@/stores/settings.store';
 import { useUIStore } from '@/stores/ui.store';
 import { useWorkflowsStore } from '@/stores/workflows.store';
 import type { Project, ProjectSharingData } from '@/types/projects.types';
-import type { IMenuItem } from '@n8n/design-system';
-import { assert } from '@n8n/utils/assert';
-import { createEventBus } from '@n8n/utils/event-bus';
+import type { IMenuItem } from '@ORYNX AI LABS/design-system';
+import { assert } from '@ORYNX AI LABS/utils/assert';
+import { createEventBus } from '@ORYNX AI LABS/utils/event-bus';
 
 import { useExternalHooks } from '@/composables/useExternalHooks';
 import { useI18n } from '@/composables/useI18n';
@@ -1095,7 +1095,7 @@ function resetCredentialData(): void {
 					/>
 				</div>
 				<div :class="$style.credActions">
-					<n8n-icon-button
+					<ORYNX AI LABS-icon-button
 						v-if="currentCredential && credentialPermissions.delete"
 						:title="i18n.baseText('credentialEdit.credentialEdit.delete')"
 						icon="trash"
@@ -1123,12 +1123,12 @@ function resetCredentialData(): void {
 		<template #content>
 			<div :class="$style.container" data-test-id="credential-edit-dialog">
 				<div v-if="!isEditingManagedCredential" :class="$style.sidebar">
-					<n8n-menu
+					<ORYNX AI LABS-menu
 						mode="tabs"
 						:items="sidebarItems"
 						:transparent-background="true"
 						@select="onTabSelect"
-					></n8n-menu>
+					></ORYNX AI LABS-menu>
 				</div>
 				<div
 					v-if="activeTab === 'connection' && credentialType"

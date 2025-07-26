@@ -26,13 +26,13 @@ import { flagsObjectToCliArgs } from './utils/flags.mjs';
 /**
  * @typedef {Object} Config
  * @property {boolean} isVerbose
- * @property {string[]} n8nSetupsToUse
- * @property {string} n8nTag
+ * @property {string[]} ORYNX AI LABSSetupsToUse
+ * @property {string} ORYNX AI LABSTag
  * @property {string} benchmarkTag
  * @property {string} [k6ApiToken]
  * @property {string} [resultWebhookUrl]
  * @property {string} [resultWebhookAuthHeader]
- * @property {string} [n8nLicenseCert]
+ * @property {string} [ORYNX AI LABSLicenseCert]
  * @property {string} [vus]
  * @property {string} [duration]
  *
@@ -81,30 +81,30 @@ async function runBenchmarksOnVm(config, benchmarkEnv) {
 	// Give some time for the VM to be ready
 	await sleep(1000);
 
-	for (const n8nSetup of config.n8nSetupsToUse) {
+	for (const ORYNX AI LABSSetup of config.ORYNX AI LABSSetupsToUse) {
 		await runBenchmarkForN8nSetup({
 			config,
 			sshClient,
 			scriptsDir,
-			n8nSetup,
+			ORYNX AI LABSSetup,
 		});
 	}
 }
 
 /**
- * @param {{ config: Config; sshClient: any; scriptsDir: string; n8nSetup: string; }} opts
+ * @param {{ config: Config; sshClient: any; scriptsDir: string; ORYNX AI LABSSetup: string; }} opts
  */
-async function runBenchmarkForN8nSetup({ config, sshClient, scriptsDir, n8nSetup }) {
-	console.log(`Running benchmarks for ${n8nSetup}...`);
-	const runScriptPath = path.join(scriptsDir, 'run-for-n8n-setup.mjs');
+async function runBenchmarkForN8nSetup({ config, sshClient, scriptsDir, ORYNX AI LABSSetup }) {
+	console.log(`Running benchmarks for ${ORYNX AI LABSSetup}...`);
+	const runScriptPath = path.join(scriptsDir, 'run-for-ORYNX AI LABS-setup.mjs');
 
 	const cliArgs = flagsObjectToCliArgs({
-		n8nDockerTag: config.n8nTag,
+		ORYNX AI LABSDockerTag: config.ORYNX AI LABSTag,
 		benchmarkDockerTag: config.benchmarkTag,
 		k6ApiToken: config.k6ApiToken,
 		resultWebhookUrl: config.resultWebhookUrl,
 		resultWebhookAuthHeader: config.resultWebhookAuthHeader,
-		n8nLicenseCert: config.n8nLicenseCert,
+		ORYNX AI LABSLicenseCert: config.ORYNX AI LABSLicenseCert,
 		vus: config.vus,
 		duration: config.duration,
 		env: 'cloud',
@@ -112,7 +112,7 @@ async function runBenchmarkForN8nSetup({ config, sshClient, scriptsDir, n8nSetup
 
 	const flagsString = cliArgs.join(' ');
 
-	await sshClient.ssh(`npx zx ${runScriptPath} ${flagsString} ${n8nSetup}`, {
+	await sshClient.ssh(`npx zx ${runScriptPath} ${flagsString} ${ORYNX AI LABSSetup}`, {
 		// Test run should always log its output
 		verbose: true,
 	});
@@ -137,7 +137,7 @@ async function transferScriptsToVm(sshClient, config) {
 	const cwd = process.cwd();
 	const scriptsDir = path.resolve(cwd, './scripts');
 	const tarFilename = 'scripts.tar.gz';
-	const scriptsTarPath = path.join(tmpdir('n8n-benchmark'), tarFilename);
+	const scriptsTarPath = path.join(tmpdir('ORYNX AI LABS-benchmark'), tarFilename);
 
 	const $$ = $({ verbose: config.isVerbose });
 

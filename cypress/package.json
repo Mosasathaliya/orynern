@@ -1,5 +1,5 @@
 {
-  "name": "n8n-cypress",
+  "name": "ORYNX AI LABS-cypress",
   "private": true,
   "scripts": {
     "typecheck": "tsc --noEmit",
@@ -18,10 +18,10 @@
   },
   "devDependencies": {
     "@cypress/grep": "^4.1.0",
-    "@n8n/api-types": "workspace:*",
+    "@ORYNX AI LABS/api-types": "workspace:*",
     "@types/lodash": "catalog:",
     "eslint-plugin-cypress": "^3.5.0",
-    "n8n-workflow": "workspace:*"
+    "ORYNX AI LABS-workflow": "workspace:*"
   },
   "dependencies": {
     "@ngneat/falso": "^7.2.0",

@@ -24,7 +24,7 @@ vi.mock('@/composables/useTelemetry', () => ({
 	})),
 }));
 
-vi.mock('@n8n/stores/useRootStore', () => ({
+vi.mock('@ORYNX AI LABS/stores/useRootStore', () => ({
 	useRootStore: vi.fn(() => ({
 		instanceId: 'test-instance-id',
 	})),
@@ -70,16 +70,16 @@ describe('users.store', () => {
 
 			inviteUsers.mockResolvedValueOnce([
 				{
-					user: { id: 'random-id', email: 'test@n8n.io', emailSent: true, role: 'global:member' },
+					user: { id: 'random-id', email: 'test@ORYNX AI LABS.io', emailSent: true, role: 'global:member' },
 				},
 			]);
 
-			await usersStore.inviteUsers([{ email: 'test@n8n.io', role: 'global:member' }]);
+			await usersStore.inviteUsers([{ email: 'test@ORYNX AI LABS.io', role: 'global:member' }]);
 
 			expect(usersStore.allUsers[0]).toMatchObject(
 				expect.objectContaining({
 					id: 'random-id',
-					email: 'test@n8n.io',
+					email: 'test@ORYNX AI LABS.io',
 					role: 'global:member',
 					isPending: true,
 					isDefaultUser: false,

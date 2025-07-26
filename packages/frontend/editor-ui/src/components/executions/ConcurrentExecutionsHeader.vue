@@ -48,8 +48,8 @@ const headerText = computed(() => {
 
 <template>
 	<div data-test-id="concurrent-executions-header">
-		<n8n-text>{{ headerText }}</n8n-text>
-		<n8n-tooltip>
+		<ORYNX AI LABS-text>{{ headerText }}</ORYNX AI LABS-text>
+		<ORYNX AI LABS-tooltip>
 			<template #content>
 				<div :class="$style.tooltip">
 					{{ tooltipText }}
@@ -72,7 +72,7 @@ const headerText = computed(() => {
 				</div>
 			</template>
 			<font-awesome-icon icon="info-circle" class="ml-2xs" />
-		</n8n-tooltip>
+		</ORYNX AI LABS-tooltip>
 	</div>
 </template>
 

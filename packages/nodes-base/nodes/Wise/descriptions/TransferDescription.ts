@@ -1,4 +1,4 @@
-import type { INodeProperties } from 'n8n-workflow';
+import type { INodeProperties } from 'ORYNX AI LABS-workflow';
 
 export const transferOperations: INodeProperties[] = [
 	{
@@ -57,7 +57,7 @@ export const transferFields: INodeProperties[] = [
 			loadOptionsDependsOn: ['profileId'],
 		},
 		description:
-			'ID of the user profile to retrieve the balance of. Choose from the list, or specify an ID using an <a href="https://docs.n8n.io/code/expressions/">expression</a>.',
+			'ID of the user profile to retrieve the balance of. Choose from the list, or specify an ID using an <a href="https://docs.ORYNX AI LABS.io/code/expressions/">expression</a>.',
 		displayOptions: {
 			show: {
 				resource: ['transfer'],
@@ -89,7 +89,7 @@ export const transferFields: INodeProperties[] = [
 			loadOptionsMethod: 'getRecipients',
 		},
 		description:
-			'ID of the account that will receive the funds. Choose from the list, or specify an ID using an <a href="https://docs.n8n.io/code/expressions/">expression</a>.',
+			'ID of the account that will receive the funds. Choose from the list, or specify an ID using an <a href="https://docs.ORYNX AI LABS.io/code/expressions/">expression</a>.',
 		displayOptions: {
 			show: {
 				resource: ['transfer'],
@@ -151,7 +151,7 @@ export const transferFields: INodeProperties[] = [
 			loadOptionsMethod: 'getProfiles',
 		},
 		description:
-			'ID of the user profile to execute the transfer under. Choose from the list, or specify an ID using an <a href="https://docs.n8n.io/code/expressions/">expression</a>.',
+			'ID of the user profile to execute the transfer under. Choose from the list, or specify an ID using an <a href="https://docs.ORYNX AI LABS.io/code/expressions/">expression</a>.',
 		displayOptions: {
 			show: {
 				resource: ['transfer'],
@@ -251,7 +251,7 @@ export const transferFields: INodeProperties[] = [
 			loadOptionsMethod: 'getProfiles',
 		},
 		description:
-			'ID of the user profile to retrieve. Choose from the list, or specify an ID using an <a href="https://docs.n8n.io/code/expressions/">expression</a>.',
+			'ID of the user profile to retrieve. Choose from the list, or specify an ID using an <a href="https://docs.ORYNX AI LABS.io/code/expressions/">expression</a>.',
 		displayOptions: {
 			show: {
 				resource: ['transfer'],

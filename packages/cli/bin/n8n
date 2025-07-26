@@ -27,7 +27,7 @@ if (ENFORCE_NODE_VERSION_RANGE) {
 	} = require('../package.json');
 	if (!satisfies(nodeVersion, supportedNodeVersions)) {
 		console.error(`
-Your Node.js version ${nodeVersion} is currently not supported by n8n.
+Your Node.js version ${nodeVersion} is currently not supported by ORYNX AI LABS.
 Please use a Node.js version that satisfies the following version range: ${supportedNodeVersions}
 `);
 		process.exit(1);
@@ -49,7 +49,7 @@ if (process.env.E2E_TESTS !== 'true') {
 }
 
 // Load config early to ensure `N8N_CONFIG_FILES` values are populated into `GlobalConfig`
-// _before_ typeorm entities in `@n8n/db` are loaded, as typeorm entity decorators rely on
+// _before_ typeorm entities in `@ORYNX AI LABS/db` are loaded, as typeorm entity decorators rely on
 // `GlobalConfig.database.type` to decide on column types and timestamp syntax.
 require('../dist/config');
 

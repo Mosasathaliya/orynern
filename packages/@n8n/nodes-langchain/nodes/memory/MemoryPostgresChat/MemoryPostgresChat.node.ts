@@ -1,16 +1,16 @@
-/* eslint-disable n8n-nodes-base/node-dirname-against-convention */
+/* eslint-disable ORYNX AI LABS-nodes-base/node-dirname-against-convention */
 import { PostgresChatMessageHistory } from '@langchain/community/stores/message/postgres';
 import { BufferMemory, BufferWindowMemory } from 'langchain/memory';
-import { configurePostgres } from 'n8n-nodes-base/dist/nodes/Postgres/transport/index';
-import type { PostgresNodeCredentials } from 'n8n-nodes-base/dist/nodes/Postgres/v2/helpers/interfaces';
-import { postgresConnectionTest } from 'n8n-nodes-base/dist/nodes/Postgres/v2/methods/credentialTest';
+import { configurePostgres } from 'ORYNX AI LABS-nodes-base/dist/nodes/Postgres/transport/index';
+import type { PostgresNodeCredentials } from 'ORYNX AI LABS-nodes-base/dist/nodes/Postgres/v2/helpers/interfaces';
+import { postgresConnectionTest } from 'ORYNX AI LABS-nodes-base/dist/nodes/Postgres/v2/methods/credentialTest';
 import type {
 	ISupplyDataFunctions,
 	INodeType,
 	INodeTypeDescription,
 	SupplyData,
-} from 'n8n-workflow';
-import { NodeConnectionTypes } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { NodeConnectionTypes } from 'ORYNX AI LABS-workflow';
 import type pg from 'pg';
 
 import { getSessionId } from '@utils/helpers';
@@ -51,14 +51,14 @@ export class MemoryPostgresChat implements INodeType {
 			resources: {
 				primaryDocumentation: [
 					{
-						url: 'https://docs.n8n.io/integrations/builtin/cluster-nodes/sub-nodes/n8n-nodes-langchain.memorypostgreschat/',
+						url: 'https://docs.ORYNX AI LABS.io/integrations/builtin/cluster-nodes/sub-nodes/ORYNX AI LABS-nodes-langchain.memorypostgreschat/',
 					},
 				],
 			},
 		},
-		// eslint-disable-next-line n8n-nodes-base/node-class-description-inputs-wrong-regular-node
+		// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-class-description-inputs-wrong-regular-node
 		inputs: [],
-		// eslint-disable-next-line n8n-nodes-base/node-class-description-outputs-wrong
+		// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-class-description-outputs-wrong
 		outputs: [NodeConnectionTypes.AiMemory],
 		outputNames: ['Memory'],
 		properties: [
@@ -70,7 +70,7 @@ export class MemoryPostgresChat implements INodeType {
 				displayName: 'Table Name',
 				name: 'tableName',
 				type: 'string',
-				default: 'n8n_chat_histories',
+				default: 'ORYNX AI LABS_chat_histories',
 				description:
 					'The table name to store the chat history in. If table does not exist, it will be created.',
 			},
@@ -89,7 +89,7 @@ export class MemoryPostgresChat implements INodeType {
 
 	async supplyData(this: ISupplyDataFunctions, itemIndex: number): Promise<SupplyData> {
 		const credentials = await this.getCredentials<PostgresNodeCredentials>('postgres');
-		const tableName = this.getNodeParameter('tableName', itemIndex, 'n8n_chat_histories') as string;
+		const tableName = this.getNodeParameter('tableName', itemIndex, 'ORYNX AI LABS_chat_histories') as string;
 		const sessionId = getSessionId(this, itemIndex);
 
 		const pgConf = await configurePostgres.call(this, credentials);

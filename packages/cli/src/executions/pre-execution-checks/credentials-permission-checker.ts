@@ -1,9 +1,9 @@
-import type { Project } from '@n8n/db';
-import { SharedCredentialsRepository } from '@n8n/db';
-import { Service } from '@n8n/di';
-import { hasGlobalScope } from '@n8n/permissions';
-import type { INode } from 'n8n-workflow';
-import { UserError } from 'n8n-workflow';
+import type { Project } from '@ORYNX AI LABS/db';
+import { SharedCredentialsRepository } from '@ORYNX AI LABS/db';
+import { Service } from '@ORYNX AI LABS/di';
+import { hasGlobalScope } from '@ORYNX AI LABS/permissions';
+import type { INode } from 'ORYNX AI LABS-workflow';
+import { UserError } from 'ORYNX AI LABS-workflow';
 
 import { OwnershipService } from '@/services/ownership.service';
 import { ProjectService } from '@/services/project.service.ee';

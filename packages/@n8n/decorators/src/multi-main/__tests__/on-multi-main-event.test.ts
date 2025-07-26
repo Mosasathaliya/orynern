@@ -1,5 +1,5 @@
-import { Container } from '@n8n/di';
-import { Service } from '@n8n/di';
+import { Container } from '@ORYNX AI LABS/di';
+import { Service } from '@ORYNX AI LABS/di';
 import { EventEmitter } from 'node:events';
 
 import { NonMethodError } from '../../errors';

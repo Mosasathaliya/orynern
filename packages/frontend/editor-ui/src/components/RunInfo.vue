@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import type { ITaskData } from 'n8n-workflow';
+import type { ITaskData } from 'ORYNX AI LABS-workflow';
 import { convertToDisplayDateComponents } from '@/utils/formatters/dateFormatter';
 import { computed } from 'vue';
 import { useI18n } from '@/composables/useI18n';
-import { N8nInfoTip } from '@n8n/design-system';
+import { N8nInfoTip } from '@ORYNX AI LABS/design-system';
 
 const i18n = useI18n();
 
@@ -42,7 +42,7 @@ const runMetadata = computed(() => {
 		data-test-id="node-run-info-stale"
 	>
 		<span
-			v-n8n-html="
+			v-ORYNX AI LABS-html="
 				i18n.baseText(
 					hasPinData
 						? 'ndv.output.staleDataWarning.pinData'
@@ -60,20 +60,20 @@ const runMetadata = computed(() => {
 			tooltip-placement="right"
 		>
 			<div>
-				<n8n-text :bold="true" size="small"
+				<ORYNX AI LABS-text :bold="true" size="small"
 					>{{
 						runTaskData?.error
 							? i18n.baseText('runData.executionStatus.failed')
 							: i18n.baseText('runData.executionStatus.success')
-					}} </n8n-text
+					}} </ORYNX AI LABS-text
 				><br />
-				<n8n-text :bold="true" size="small">{{
+				<ORYNX AI LABS-text :bold="true" size="small">{{
 					i18n.baseText('runData.startTime') + ':'
-				}}</n8n-text>
+				}}</ORYNX AI LABS-text>
 				{{ runMetadata.startTime }}<br />
-				<n8n-text :bold="true" size="small">{{
+				<ORYNX AI LABS-text :bold="true" size="small">{{
 					i18n.baseText('runData.executionTime') + ':'
-				}}</n8n-text>
+				}}</ORYNX AI LABS-text>
 				{{ runMetadata.executionTime }} {{ i18n.baseText('runData.ms') }}
 			</div>
 		</N8nInfoTip>

@@ -27,7 +27,7 @@ const Template: StoryFn = (args, { argTypes }) => ({
 	components: {
 		N8nHeading,
 	},
-	template: '<n8n-heading v-bind="args">hello world</n8n-heading>',
+	template: '<ORYNX AI LABS-heading v-bind="args">hello world</ORYNX AI LABS-heading>',
 });
 
 export const Heading = Template.bind({});

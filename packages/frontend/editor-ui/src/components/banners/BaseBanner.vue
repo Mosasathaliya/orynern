@@ -1,7 +1,7 @@
 <script lang="ts" setup>
 import { useUIStore } from '@/stores/ui.store';
 import { computed, useSlots } from 'vue';
-import type { BannerName } from '@n8n/api-types';
+import type { BannerName } from '@ORYNX AI LABS/api-types';
 import { useI18n } from '@/composables/useI18n';
 
 interface Props {
@@ -35,7 +35,7 @@ async function onCloseClick() {
 }
 </script>
 <template>
-	<n8n-callout
+	<ORYNX AI LABS-callout
 		:class="$style.callout"
 		:theme="props.theme"
 		:icon="props.customIcon"
@@ -50,7 +50,7 @@ async function onCloseClick() {
 		<template #trailingContent>
 			<div :class="$style.trailingContent">
 				<slot name="trailingContent" />
-				<n8n-icon
+				<ORYNX AI LABS-icon
 					v-if="dismissible"
 					size="small"
 					icon="times"
@@ -61,7 +61,7 @@ async function onCloseClick() {
 				/>
 			</div>
 		</template>
-	</n8n-callout>
+	</ORYNX AI LABS-callout>
 </template>
 
 <style lang="scss" module>

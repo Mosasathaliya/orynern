@@ -6,8 +6,8 @@ import type {
 	JsonObject,
 	IRequestOptions,
 	IHttpRequestMethods,
-} from 'n8n-workflow';
-import { NodeApiError } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { NodeApiError } from 'ORYNX AI LABS-workflow';
 function resolveHeaderData(fullResponse: any) {
 	if (fullResponse.statusCode === 201) {
 		return { urn: fullResponse.headers['x-restli-id'] };

@@ -24,17 +24,17 @@ while [ ! -e /dev/sdc ]; do
 done
 
 # Then mount it
-if [ -d "/n8n" ]; then
+if [ -d "/ORYNX AI LABS" ]; then
 	echo "Data disk already mounted. Clearing it..."
-	sudo rm -rf /n8n/*
-	sudo rm -rf /n8n/.[!.]*
+	sudo rm -rf /ORYNX AI LABS/*
+	sudo rm -rf /ORYNX AI LABS/.[!.]*
 else
-	sudo mkdir -p /n8n
+	sudo mkdir -p /ORYNX AI LABS
 	sudo parted /dev/sdc --script mklabel gpt mkpart xfspart xfs 0% 100%
 	sudo mkfs.xfs /dev/sdc1
 	sudo partprobe /dev/sdc1
-	sudo mount /dev/sdc1 /n8n
-	sudo chown -R "$CURRENT_USER":"$CURRENT_USER" /n8n
+	sudo mount /dev/sdc1 /ORYNX AI LABS
+	sudo chown -R "$CURRENT_USER":"$CURRENT_USER" /ORYNX AI LABS
 fi
 
 ### Remove unneeded dependencies

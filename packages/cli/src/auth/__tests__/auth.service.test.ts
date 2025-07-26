@@ -1,7 +1,7 @@
-import type { GlobalConfig } from '@n8n/config';
-import type { User } from '@n8n/db';
-import type { InvalidAuthTokenRepository } from '@n8n/db';
-import type { UserRepository } from '@n8n/db';
+import type { GlobalConfig } from '@ORYNX AI LABS/config';
+import type { User } from '@ORYNX AI LABS/db';
+import type { InvalidAuthTokenRepository } from '@ORYNX AI LABS/db';
+import type { UserRepository } from '@ORYNX AI LABS/db';
 import type { NextFunction, Response } from 'express';
 import { mock } from 'jest-mock-extended';
 import jwt from 'jsonwebtoken';
@@ -127,7 +127,7 @@ describe('AuthService', () => {
 			await authService.authMiddleware(req, res, next);
 
 			expect(next).toHaveBeenCalled();
-			expect(res.cookie).toHaveBeenCalledWith('n8n-auth', expect.any(String), {
+			expect(res.cookie).toHaveBeenCalledWith('ORYNX AI LABS-auth', expect.any(String), {
 				httpOnly: true,
 				maxAge: 604800000,
 				sameSite: 'lax',
@@ -141,7 +141,7 @@ describe('AuthService', () => {
 		it('should issue a cookie with the correct options', () => {
 			authService.issueCookie(res, user, browserId);
 
-			expect(res.cookie).toHaveBeenCalledWith('n8n-auth', validToken, {
+			expect(res.cookie).toHaveBeenCalledWith('ORYNX AI LABS-auth', validToken, {
 				httpOnly: true,
 				maxAge: 604800000,
 				sameSite: 'lax',
@@ -154,7 +154,7 @@ describe('AuthService', () => {
 
 			authService.issueCookie(res, user, browserId);
 
-			expect(res.cookie).toHaveBeenCalledWith('n8n-auth', validToken, {
+			expect(res.cookie).toHaveBeenCalledWith('ORYNX AI LABS-auth', validToken, {
 				httpOnly: true,
 				maxAge: 604800000,
 				sameSite: 'none',
@@ -258,7 +258,7 @@ describe('AuthService', () => {
 
 			jest.advanceTimersByTime(6 * Time.days.toMilliseconds); // 6 Days
 			expect(await authService.resolveJwt(validToken, req, res)).toEqual(user);
-			expect(res.cookie).toHaveBeenCalledWith('n8n-auth', expect.any(String), {
+			expect(res.cookie).toHaveBeenCalledWith('ORYNX AI LABS-auth', expect.any(String), {
 				httpOnly: true,
 				maxAge: 604800000,
 				sameSite: 'lax',
@@ -302,10 +302,10 @@ describe('AuthService', () => {
 
 	describe('generatePasswordResetUrl', () => {
 		it('should generate a valid url', () => {
-			urlService.getInstanceBaseUrl.mockReturnValue('https://n8n.instance');
+			urlService.getInstanceBaseUrl.mockReturnValue('https://ORYNX AI LABS.instance');
 			const url = authService.generatePasswordResetUrl(user);
 			expect(url).toEqual(
-				'https://n8n.instance/change-password?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjMiLCJoYXNoIjoibUpBWXg0V2I3ayIsImlhdCI6MTcwNjc1MDYyNSwiZXhwIjoxNzA2NzUxODI1fQ.rg90I7MKjc_KC77mov59XYAeRc-CoW9ka4mt1dCfrnk&mfaEnabled=false',
+				'https://ORYNX AI LABS.instance/change-password?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjMiLCJoYXNoIjoibUpBWXg0V2I3ayIsImlhdCI6MTcwNjc1MDYyNSwiZXhwIjoxNzA2NzUxODI1fQ.rg90I7MKjc_KC77mov59XYAeRc-CoW9ka4mt1dCfrnk&mfaEnabled=false',
 			);
 		});
 	});

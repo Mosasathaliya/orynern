@@ -1,18 +1,18 @@
 import { get } from 'lodash';
-import { constructExecutionMetaData } from 'n8n-core';
+import { constructExecutionMetaData } from 'ORYNX AI LABS-core';
 import type {
 	IDataObject,
 	IExecuteFunctions,
 	IGetNodeParameterOptions,
 	INode,
 	INodeExecutionData,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 export const node: INode = {
 	id: '1',
 	name: 'Airtop node',
 	typeVersion: 1,
-	type: 'n8n-nodes-base.airtop',
+	type: 'ORYNX AI LABS-nodes-base.airtop',
 	position: [10, 10],
 	parameters: {},
 };

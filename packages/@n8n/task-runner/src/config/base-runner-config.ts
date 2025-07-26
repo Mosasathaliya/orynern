@@ -1,4 +1,4 @@
-import { Config, Env, Nested } from '@n8n/config';
+import { Config, Env, Nested } from '@ORYNX AI LABS/config';
 
 @Config
 class HealthcheckServerConfig {
@@ -26,7 +26,7 @@ export class BaseRunnerConfig {
 	/**
 	 * How many concurrent tasks can a runner execute at a time
 	 *
-	 * Kept high for backwards compatibility - n8n v2 will reduce this to `5`
+	 * Kept high for backwards compatibility - ORYNX AI LABS v2 will reduce this to `5`
 	 */
 	@Env('N8N_RUNNERS_MAX_CONCURRENCY')
 	maxConcurrency: number = 10;
@@ -47,7 +47,7 @@ export class BaseRunnerConfig {
 	 * task will be aborted. (In internal mode, the runner will also be
 	 * restarted.) Must be greater than 0.
 	 *
-	 * Kept high for backwards compatibility - n8n v2 will reduce this to `60`
+	 * Kept high for backwards compatibility - ORYNX AI LABS v2 will reduce this to `60`
 	 */
 	@Env('N8N_RUNNERS_TASK_TIMEOUT')
 	taskTimeout: number = 300; // 5 minutes

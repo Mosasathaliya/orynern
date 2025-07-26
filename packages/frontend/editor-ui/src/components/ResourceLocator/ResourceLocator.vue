@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import type { ResourceLocatorRequestDto } from '@n8n/api-types';
+import type { ResourceLocatorRequestDto } from '@ORYNX AI LABS/api-types';
 import type { IResourceLocatorResultExpanded, IUpdateInformation } from '@/Interface';
 import DraggableTarget from '@/components/DraggableTarget.vue';
 import ExpressionParameterInput from '@/components/ExpressionParameterInput.vue';
@@ -10,7 +10,7 @@ import { useWorkflowHelpers } from '@/composables/useWorkflowHelpers';
 import { ndvEventBus } from '@/event-bus';
 import { useNDVStore } from '@/stores/ndv.store';
 import { useNodeTypesStore } from '@/stores/nodeTypes.store';
-import { useRootStore } from '@n8n/stores/useRootStore';
+import { useRootStore } from '@ORYNX AI LABS/stores/useRootStore';
 import { useUIStore } from '@/stores/ui.store';
 import { useWorkflowsStore } from '@/stores/workflows.store';
 import {
@@ -19,8 +19,8 @@ import {
 	hasOnlyListMode as hasOnlyListModeUtil,
 } from '@/utils/nodeTypesUtils';
 import stringify from 'fast-json-stable-stringify';
-import type { EventBus } from '@n8n/utils/event-bus';
-import { createEventBus } from '@n8n/utils/event-bus';
+import type { EventBus } from '@ORYNX AI LABS/utils/event-bus';
+import { createEventBus } from '@ORYNX AI LABS/utils/event-bus';
 import {
 	isResourceLocatorValue,
 	type INode,
@@ -31,7 +31,7 @@ import {
 	type INodePropertyMode,
 	type INodePropertyModeTypeOptions,
 	type NodeParameterValue,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import {
 	computed,
 	nextTick,
@@ -53,7 +53,7 @@ import {
 	updateFromAIOverrideValues,
 	type FromAIOverride,
 } from '../../utils/fromAIOverrideUtils';
-import { N8nNotice } from '@n8n/design-system';
+import { N8nNotice } from '@ORYNX AI LABS/design-system';
 import { completeExpressionSyntax } from '@/utils/expressions';
 
 /**
@@ -844,23 +844,23 @@ function removeOverride() {
 		>
 			<template #error>
 				<div :class="$style.errorContainer" data-test-id="rlc-error-container">
-					<n8n-text
+					<ORYNX AI LABS-text
 						v-if="credentialsNotSet || currentResponse.errorDetails"
 						color="text-dark"
 						align="center"
 						tag="div"
 					>
 						{{ i18n.baseText('resourceLocator.mode.list.error.title') }}
-					</n8n-text>
+					</ORYNX AI LABS-text>
 					<div v-if="currentResponse.errorDetails" :class="$style.errorDetails">
-						<n8n-text size="small">
+						<ORYNX AI LABS-text size="small">
 							<span v-if="currentResponse.errorDetails.httpCode" data-test-id="rlc-error-code">
 								{{ currentResponse.errorDetails.httpCode }} -
 							</span>
 							<span data-test-id="rlc-error-message">{{
 								currentResponse.errorDetails.message
 							}}</span>
-						</n8n-text>
+						</ORYNX AI LABS-text>
 						<N8nNotice
 							v-if="currentResponse.errorDetails.description"
 							theme="warning"
@@ -900,7 +900,7 @@ function removeOverride() {
 					]"
 				></div>
 				<div v-if="hasMultipleModes" :class="$style.modeSelector">
-					<n8n-select
+					<ORYNX AI LABS-select
 						:model-value="selectedMode"
 						:size="inputSize"
 						:disabled="isReadOnly"
@@ -908,7 +908,7 @@ function removeOverride() {
 						data-test-id="rlc-mode-selector"
 						@update:model-value="onModeSelected"
 					>
-						<n8n-option
+						<ORYNX AI LABS-option
 							v-for="mode in parameter.modes"
 							:key="mode.name"
 							:data-test-id="`mode-${mode.name}`"
@@ -922,8 +922,8 @@ function removeOverride() {
 							"
 						>
 							{{ getModeLabel(mode) }}
-						</n8n-option>
-					</n8n-select>
+						</ORYNX AI LABS-option>
+					</ORYNX AI LABS-select>
 				</div>
 
 				<div :class="$style.inputContainer" data-test-id="rlc-input-container">
@@ -962,7 +962,7 @@ function removeOverride() {
 									@update:model-value="onInputChange"
 									@modal-opener-click="emit('modalOpenerClick')"
 								/>
-								<n8n-input
+								<ORYNX AI LABS-input
 									v-else
 									ref="inputRef"
 									:class="[
@@ -994,7 +994,7 @@ function removeOverride() {
 											}"
 										/>
 									</template>
-								</n8n-input>
+								</ORYNX AI LABS-input>
 								<div v-if="showOverrideButton" :class="$style.overrideButtonInline">
 									<FromAiOverrideButton @click="applyOverride" />
 								</div>
@@ -1007,9 +1007,9 @@ function removeOverride() {
 						:class="$style['parameter-issues']"
 					/>
 					<div v-else-if="urlValue" :class="$style.openResourceLink">
-						<n8n-link theme="text" @click.stop="openResource(urlValue)">
+						<ORYNX AI LABS-link theme="text" @click.stop="openResource(urlValue)">
 							<font-awesome-icon icon="external-link-alt" :title="getLinkAlt(valueToDisplay)" />
-						</n8n-link>
+						</ORYNX AI LABS-link>
 					</div>
 				</div>
 			</div>

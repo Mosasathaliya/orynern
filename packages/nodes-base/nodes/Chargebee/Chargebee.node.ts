@@ -8,8 +8,8 @@ import type {
 	NodeParameterValue,
 	IRequestOptions,
 	IHttpRequestMethods,
-} from 'n8n-workflow';
-import { NodeApiError, NodeConnectionTypes, NodeOperationError } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { NodeApiError, NodeConnectionTypes, NodeOperationError } from 'ORYNX AI LABS-workflow';
 
 interface CustomProperty {
 	name: string;
@@ -28,7 +28,7 @@ export class Chargebee implements INodeType {
 	description: INodeTypeDescription = {
 		displayName: 'Chargebee',
 		name: 'chargebee',
-		// eslint-disable-next-line n8n-nodes-base/node-class-description-icon-not-svg
+		// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-class-description-icon-not-svg
 		icon: 'file:chargebee.png',
 		group: ['input'],
 		version: 1,

@@ -1,11 +1,11 @@
-import type { ICredentialType, INodeProperties } from 'n8n-workflow';
+import type { ICredentialType, INodeProperties } from 'ORYNX AI LABS-workflow';
 
 const defaultScopes = ['openid', 'offline_access'];
 
 export class AzureEntraCognitiveServicesOAuth2Api implements ICredentialType {
 	name = 'azureEntraCognitiveServicesOAuth2Api';
 
-	// eslint-disable-next-line n8n-nodes-base/cred-class-field-display-name-missing-oauth2
+	// eslint-disable-next-line ORYNX AI LABS-nodes-base/cred-class-field-display-name-missing-oauth2
 	displayName = 'Azure Entra ID (Azure Active Directory) API';
 
 	extends = ['oAuth2Api'];

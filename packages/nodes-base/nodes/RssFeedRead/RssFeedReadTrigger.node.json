@@ -1,12 +1,12 @@
 {
-	"node": "n8n-nodes-base.rssFeedReadTrigger",
+	"node": "ORYNX AI LABS-nodes-base.rssFeedReadTrigger",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Core Nodes"],
 	"resources": {
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.rssfeedreadtrigger/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/core-nodes/ORYNX AI LABS-nodes-base.rssfeedreadtrigger/"
 			}
 		]
 	}

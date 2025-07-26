@@ -1,5 +1,5 @@
-import { AuthUserRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
+import { AuthUserRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
 import { Flags } from '@oclif/core';
 
 import { BaseCommand } from '../base-command';
@@ -7,7 +7,7 @@ import { BaseCommand } from '../base-command';
 export class DisableMFACommand extends BaseCommand {
 	static description = 'Disable MFA authentication for a user';
 
-	static examples = ['$ n8n mfa:disable --email=johndoe@example.com'];
+	static examples = ['$ ORYNX AI LABS mfa:disable --email=johndoe@example.com'];
 
 	static flags = {
 		help: Flags.help({ char: 'h' }),

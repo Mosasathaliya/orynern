@@ -1,6 +1,6 @@
 import type { Plugin } from 'vue';
-import type { ITelemetrySettings } from '@n8n/api-types';
-import type { ITelemetryTrackProperties, IDataObject } from 'n8n-workflow';
+import type { ITelemetrySettings } from '@ORYNX AI LABS/api-types';
+import type { ITelemetryTrackProperties, IDataObject } from 'ORYNX AI LABS-workflow';
 import type { RouteLocation } from 'vue-router';
 
 import type { IUpdateInformation } from '@/Interface';
@@ -11,7 +11,7 @@ import {
 	SLACK_NODE_TYPE,
 	TELEGRAM_NODE_TYPE,
 } from '@/constants';
-import { useRootStore } from '@n8n/stores/useRootStore';
+import { useRootStore } from '@ORYNX AI LABS/stores/useRootStore';
 import { useNDVStore } from '@/stores/ndv.store';
 import { usePostHog } from '@/stores/posthog.store';
 import { useSettingsStore } from '@/stores/settings.store';
@@ -61,7 +61,7 @@ export class Telemetry {
 		this.initRudderStack(key, url, {
 			integrations: { All: false },
 			loadIntegration: false,
-			configUrl: 'https://api-rs.n8n.io',
+			configUrl: 'https://api-rs.ORYNX AI LABS.io',
 			...logging,
 		});
 
@@ -79,7 +79,7 @@ export class Telemetry {
 		};
 
 		if (settingsStore.isCloudDeployment) {
-			traits.user_cloud_id = settingsStore.settings?.n8nMetadata?.userId ?? '';
+			traits.user_cloud_id = settingsStore.settings?.ORYNX AI LABSMetadata?.userId ?? '';
 		}
 		if (userId) {
 			this.rudderStack?.identify(
@@ -203,7 +203,7 @@ export class Telemetry {
 			const changeName = changeNameMap[nodeType] || APPEND_ATTRIBUTION_DEFAULT_PATH;
 			if (change.name === changeName) {
 				this.track(
-					'User toggled n8n reference option',
+					'User toggled ORYNX AI LABS reference option',
 					{
 						node: nodeType,
 						toValue: change.value,
@@ -255,7 +255,7 @@ export class Telemetry {
 
 			script.type = 'text/javascript';
 			script.async = !0;
-			script.src = 'https://cdn-rs.n8n.io/v1/ra.min.js';
+			script.src = 'https://cdn-rs.ORYNX AI LABS.io/v1/ra.min.js';
 
 			const element: Element = document.getElementsByTagName('script')[0];
 

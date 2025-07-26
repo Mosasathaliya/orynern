@@ -1,1 +1,1 @@
-# @n8n/n8n-extension-insights
+# @ORYNX AI LABS/ORYNX AI LABS-extension-insights

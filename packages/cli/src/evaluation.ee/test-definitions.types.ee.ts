@@ -1,4 +1,4 @@
-import type { MockedNodeItem } from '@n8n/db';
+import type { MockedNodeItem } from '@ORYNX AI LABS/db';
 
 import type { AuthenticatedRequest, ListQuery } from '@/requests';
 

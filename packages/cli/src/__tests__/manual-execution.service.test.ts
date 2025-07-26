@@ -1,6 +1,6 @@
 import { mock } from 'jest-mock-extended';
-import * as core from 'n8n-core';
-import { DirectedGraph, recreateNodeExecutionStack, WorkflowExecute } from 'n8n-core';
+import * as core from 'ORYNX AI LABS-core';
+import { DirectedGraph, recreateNodeExecutionStack, WorkflowExecute } from 'ORYNX AI LABS-core';
 import type {
 	Workflow,
 	IWorkflowExecutionDataProcess,
@@ -13,12 +13,12 @@ import type {
 	IWaitingForExecution,
 	IWaitingForExecutionSource,
 	INodeExecutionData,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import type PCancelable from 'p-cancelable';
 
 import { ManualExecutionService } from '@/manual-execution.service';
 
-jest.mock('n8n-core');
+jest.mock('ORYNX AI LABS-core');
 
 describe('ManualExecutionService', () => {
 	const manualExecutionService = new ManualExecutionService(mock());
@@ -75,7 +75,7 @@ describe('ManualExecutionService', () => {
 		it('should default to The manual trigger', () => {
 			const data = mock<IWorkflowExecutionDataProcess>();
 			const manualTrigger = mock<INode>({
-				type: 'n8n-nodes-base.manualTrigger',
+				type: 'ORYNX AI LABS-nodes-base.manualTrigger',
 				name: 'When clicking ‘Execute workflow’',
 			});
 
@@ -83,7 +83,7 @@ describe('ManualExecutionService', () => {
 				getTriggerNodes() {
 					return [
 						mock<INode>({
-							type: 'n8n-nodes-base.scheduleTrigger',
+							type: 'ORYNX AI LABS-nodes-base.scheduleTrigger',
 							name: 'Wed 12:00',
 						}),
 						manualTrigger,
@@ -247,7 +247,7 @@ describe('ManualExecutionService', () => {
 			const executionId = 'test-execution-id';
 
 			const mockRun = jest.fn().mockReturnValue('mockRunReturn');
-			require('n8n-core').WorkflowExecute.mockImplementationOnce(() => ({
+			require('ORYNX AI LABS-core').WorkflowExecute.mockImplementationOnce(() => ({
 				run: mockRun,
 				processRunExecutionData: jest.fn(),
 			}));
@@ -280,7 +280,7 @@ describe('ManualExecutionService', () => {
 			jest.spyOn(manualExecutionService, 'getExecutionStartNode').mockReturnValue(startNode);
 
 			const mockRun = jest.fn().mockReturnValue('mockRunReturn');
-			require('n8n-core').WorkflowExecute.mockImplementationOnce(() => ({
+			require('ORYNX AI LABS-core').WorkflowExecute.mockImplementationOnce(() => ({
 				run: mockRun,
 				processRunExecutionData: jest.fn(),
 			}));
@@ -325,7 +325,7 @@ describe('ManualExecutionService', () => {
 			jest.spyOn(manualExecutionService, 'getExecutionStartNode').mockReturnValue(startNode);
 
 			const mockRun = jest.fn().mockReturnValue('mockRunReturn');
-			require('n8n-core').WorkflowExecute.mockImplementationOnce(() => ({
+			require('ORYNX AI LABS-core').WorkflowExecute.mockImplementationOnce(() => ({
 				run: mockRun,
 				processRunExecutionData: jest.fn(),
 			}));
@@ -363,7 +363,7 @@ describe('ManualExecutionService', () => {
 			const executionId = 'test-execution-id';
 
 			const mockRunPartialWorkflow = jest.fn().mockReturnValue('mockPartialReturn');
-			require('n8n-core').WorkflowExecute.mockImplementationOnce(() => ({
+			require('ORYNX AI LABS-core').WorkflowExecute.mockImplementationOnce(() => ({
 				runPartialWorkflow: mockRunPartialWorkflow,
 				processRunExecutionData: jest.fn(),
 			}));
@@ -401,7 +401,7 @@ describe('ManualExecutionService', () => {
 			const pinData: IPinData = { node1: [{ json: { pinned: true } }] };
 
 			const mockRunPartialWorkflow2 = jest.fn().mockReturnValue('mockPartial2Return');
-			require('n8n-core').WorkflowExecute.mockImplementationOnce(() => ({
+			require('ORYNX AI LABS-core').WorkflowExecute.mockImplementationOnce(() => ({
 				runPartialWorkflow2: mockRunPartialWorkflow2,
 				processRunExecutionData: jest.fn(),
 			}));

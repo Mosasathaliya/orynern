@@ -9,7 +9,7 @@ import {
 	type IDataObject,
 	type IExecuteFunctions,
 	type Result,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import { type ZodTypeAny } from 'zod';
 
 import { convertJsonSchemaToZod } from '@utils/schemaParsing';

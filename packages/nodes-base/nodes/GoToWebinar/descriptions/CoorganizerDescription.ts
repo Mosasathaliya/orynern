@@ -1,4 +1,4 @@
-import type { INodeProperties } from 'n8n-workflow';
+import type { INodeProperties } from 'ORYNX AI LABS-workflow';
 
 export const coorganizerOperations: INodeProperties[] = [
 	{
@@ -51,7 +51,7 @@ export const coorganizerFields: INodeProperties[] = [
 		required: true,
 		default: [],
 		description:
-			'Key of the webinar that the co-organizer is hosting. Choose from the list, or specify an ID using an <a href="https://docs.n8n.io/code/expressions/">expression</a>.',
+			'Key of the webinar that the co-organizer is hosting. Choose from the list, or specify an ID using an <a href="https://docs.ORYNX AI LABS.io/code/expressions/">expression</a>.',
 		displayOptions: {
 			show: {
 				resource: ['coorganizer'],
@@ -130,7 +130,7 @@ export const coorganizerFields: INodeProperties[] = [
 		required: true,
 		default: [],
 		description:
-			'Key of the webinar to delete. Choose from the list, or specify an ID using an <a href="https://docs.n8n.io/code/expressions/">expression</a>.',
+			'Key of the webinar to delete. Choose from the list, or specify an ID using an <a href="https://docs.ORYNX AI LABS.io/code/expressions/">expression</a>.',
 		displayOptions: {
 			show: {
 				resource: ['coorganizer'],
@@ -163,7 +163,7 @@ export const coorganizerFields: INodeProperties[] = [
 				operation: ['delete'],
 			},
 		},
-		// eslint-disable-next-line n8n-nodes-base/node-param-description-boolean-without-whether
+		// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-description-boolean-without-whether
 		description:
 			"By default only internal co-organizers (with a GoToWebinar account) can be deleted. If you want to use this call for external co-organizers you have to set this parameter to 'true'.",
 	},
@@ -181,7 +181,7 @@ export const coorganizerFields: INodeProperties[] = [
 		required: true,
 		default: [],
 		description:
-			'Key of the webinar to retrieve all co-organizers from. Choose from the list, or specify an ID using an <a href="https://docs.n8n.io/code/expressions/">expression</a>.',
+			'Key of the webinar to retrieve all co-organizers from. Choose from the list, or specify an ID using an <a href="https://docs.ORYNX AI LABS.io/code/expressions/">expression</a>.',
 		displayOptions: {
 			show: {
 				resource: ['coorganizer'],

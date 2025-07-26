@@ -1,4 +1,4 @@
-import { getParts, type ImapSimple, type Message, type MessagePart } from '@n8n/imap';
+import { getParts, type ImapSimple, type Message, type MessagePart } from '@ORYNX AI LABS/imap';
 import { find } from 'lodash';
 import { simpleParser, type Source as ParserSource } from 'mailparser';
 import {
@@ -8,7 +8,7 @@ import {
 	type ITriggerFunctions,
 	NodeOperationError,
 	type IBinaryKeyData,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 async function parseRawEmail(
 	this: ITriggerFunctions,

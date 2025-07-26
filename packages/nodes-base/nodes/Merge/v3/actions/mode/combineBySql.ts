@@ -1,7 +1,7 @@
-import { Container } from '@n8n/di';
+import { Container } from '@ORYNX AI LABS/di';
 import alasql from 'alasql';
 import type { Database } from 'alasql';
-import { ErrorReporter } from 'n8n-core';
+import { ErrorReporter } from 'ORYNX AI LABS-core';
 import type {
 	IDataObject,
 	IExecuteFunctions,
@@ -9,8 +9,8 @@ import type {
 	INodeExecutionData,
 	INodeProperties,
 	IPairedItemData,
-} from 'n8n-workflow';
-import { NodeOperationError } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { NodeOperationError } from 'ORYNX AI LABS-workflow';
 
 import { getResolvables, updateDisplayOptions } from '@utils/utilities';
 

@@ -6,7 +6,7 @@ import {
 	ManyToMany,
 	ManyToOne,
 	OneToMany,
-} from '@n8n/typeorm';
+} from '@ORYNX AI LABS/typeorm';
 
 import { WithTimestampsAndStringId } from './abstract-entity';
 import { Project } from './project';

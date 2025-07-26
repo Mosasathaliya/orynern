@@ -1,5 +1,5 @@
 {
-  "name": "@n8n/extension-sdk",
+  "name": "@ORYNX AI LABS/extension-sdk",
   "version": "0.3.0",
   "type": "module",
   "files": [
@@ -43,7 +43,7 @@
     "vue-router": "catalog:frontend"
   },
   "devDependencies": {
-    "@n8n/typescript-config": "workspace:*",
+    "@ORYNX AI LABS/typescript-config": "workspace:*",
     "@vitejs/plugin-vue": "catalog:frontend",
     "@vue/tsconfig": "catalog:frontend",
     "rimraf": "catalog:",
@@ -54,7 +54,7 @@
     "zod-to-json-schema": "catalog:",
     "tsx": "catalog:"
   },
-  "license": "https://docs.n8n.io/sustainable-use-license/",
+  "license": "https://docs.ORYNX AI LABS.io/sustainable-use-license/",
   "dependencies": {
     "zod": "catalog:"
   }

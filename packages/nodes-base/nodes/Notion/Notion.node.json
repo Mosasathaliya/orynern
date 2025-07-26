@@ -1,24 +1,24 @@
 {
-	"node": "n8n-nodes-base.notion",
+	"node": "ORYNX AI LABS-nodes-base.notion",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Productivity"],
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/credentials/notion/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/credentials/notion/"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.notion/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/app-nodes/ORYNX AI LABS-nodes-base.notion/"
 			}
 		],
 		"generic": [
 			{
 				"label": "5 tasks you can automate with the new Notion API ",
 				"icon": "⚡️",
-				"url": "https://n8n.io/blog/5-tasks-you-can-automate-with-notion-api/"
+				"url": "https://ORYNX AI LABS.io/blog/5-tasks-you-can-automate-with-notion-api/"
 			}
 		]
 	}

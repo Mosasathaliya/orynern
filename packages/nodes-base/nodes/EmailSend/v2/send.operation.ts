@@ -4,8 +4,8 @@ import type {
 	INodeExecutionData,
 	INodeProperties,
 	JsonObject,
-} from 'n8n-workflow';
-import { NodeApiError } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { NodeApiError } from 'ORYNX AI LABS-workflow';
 
 import { createUtmCampaignLink, updateDisplayOptions } from '@utils/utilities';
 
@@ -119,7 +119,7 @@ const properties: INodeProperties[] = [
 			{
 				...appendAttributionOption,
 				description:
-					'Whether to include the phrase “This email was sent automatically with n8n” to the end of the email',
+					'Whether to include the phrase “This email was sent automatically with ORYNX AI LABS” to the end of the email',
 			},
 			{
 				displayName: 'Attachments',
@@ -218,7 +218,7 @@ export async function execute(this: IExecuteFunctions): Promise<INodeExecutionDa
 
 			if (appendAttribution) {
 				const attributionText = 'This email was sent automatically with ';
-				const link = createUtmCampaignLink('n8n-nodes-base.emailSend', instanceId);
+				const link = createUtmCampaignLink('ORYNX AI LABS-nodes-base.emailSend', instanceId);
 				if (emailFormat === 'html' || (emailFormat === 'both' && mailOptions.html)) {
 					mailOptions.html = `
 					${mailOptions.html}
@@ -226,10 +226,10 @@ export async function execute(this: IExecuteFunctions): Promise<INodeExecutionDa
 					<br>
 					---
 					<br>
-					<em>${attributionText}<a href="${link}" target="_blank">n8n</a></em>
+					<em>${attributionText}<a href="${link}" target="_blank">ORYNX AI LABS</a></em>
 					`;
 				} else {
-					mailOptions.text = `${mailOptions.text}\n\n---\n${attributionText}n8n\n${'https://n8n.io'}`;
+					mailOptions.text = `${mailOptions.text}\n\n---\n${attributionText}ORYNX AI LABS\n${'https://ORYNX AI LABS.io'}`;
 				}
 			}
 

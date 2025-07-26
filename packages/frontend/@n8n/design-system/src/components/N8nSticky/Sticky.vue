@@ -78,7 +78,7 @@ const onInputScroll = (event: WheelEvent) => {
 <template>
 	<div
 		:class="{
-			'n8n-sticky': true,
+			'ORYNX AI LABS-sticky': true,
 			[$style.sticky]: true,
 			[$style.clickable]: !isResizing,
 			[$style[`color-${backgroundColor}`]]: true,
@@ -117,7 +117,7 @@ const onInputScroll = (event: WheelEvent) => {
 		</div>
 		<div v-if="editMode && shouldShowFooter" :class="$style.footer">
 			<N8nText size="xsmall" align="right">
-				<span v-n8n-html="t('sticky.markdownHint')"></span>
+				<span v-ORYNX AI LABS-html="t('sticky.markdownHint')"></span>
 			</N8nText>
 		</div>
 	</div>

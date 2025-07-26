@@ -1,4 +1,4 @@
-import type { IWorkflowSettings } from 'n8n-workflow';
+import type { IWorkflowSettings } from 'ORYNX AI LABS-workflow';
 
 import config from '@/config';
 

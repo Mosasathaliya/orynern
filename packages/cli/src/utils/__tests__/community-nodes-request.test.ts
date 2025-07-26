@@ -1,4 +1,4 @@
-import type { CommunityNodeData } from '@n8n/api-types';
+import type { CommunityNodeData } from '@ORYNX AI LABS/api-types';
 import nock from 'nock';
 
 import { paginatedRequest } from '../community-nodes-request-utils';

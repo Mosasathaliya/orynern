@@ -1,4 +1,4 @@
-import { type ICredentialType } from 'n8n-workflow';
+import { type ICredentialType } from 'ORYNX AI LABS-workflow';
 
 import * as credentialsComposables from '../composables/credentialsComposables';
 import { getCredentialSaveButton, saveCredential } from '../composables/modals/credential-modal';

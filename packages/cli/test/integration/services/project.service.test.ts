@@ -1,7 +1,7 @@
-import { ProjectRelationRepository } from '@n8n/db';
-import { ProjectRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
-import type { ProjectRole, Scope } from '@n8n/permissions';
+import { ProjectRelationRepository } from '@ORYNX AI LABS/db';
+import { ProjectRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
+import type { ProjectRole, Scope } from '@ORYNX AI LABS/permissions';
 
 import { ProjectService } from '@/services/project.service.ee';
 

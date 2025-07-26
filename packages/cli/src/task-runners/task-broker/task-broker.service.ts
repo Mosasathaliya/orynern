@@ -1,13 +1,13 @@
-import { TaskRunnersConfig } from '@n8n/config';
-import { Service } from '@n8n/di';
+import { TaskRunnersConfig } from '@ORYNX AI LABS/config';
+import { Service } from '@ORYNX AI LABS/di';
 import type {
 	BrokerMessage,
 	RequesterMessage,
 	RunnerMessage,
 	TaskResultData,
-} from '@n8n/task-runner';
-import { Logger } from 'n8n-core';
-import { UnexpectedError, UserError } from 'n8n-workflow';
+} from '@ORYNX AI LABS/task-runner';
+import { Logger } from 'ORYNX AI LABS-core';
+import { UnexpectedError, UserError } from 'ORYNX AI LABS-workflow';
 import { nanoid } from 'nanoid';
 
 import config from '@/config';

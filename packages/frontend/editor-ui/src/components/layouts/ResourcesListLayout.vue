@@ -6,14 +6,14 @@ import PageViewLayout from '@/components/layouts/PageViewLayout.vue';
 import PageViewLayoutList from '@/components/layouts/PageViewLayoutList.vue';
 import ResourceFiltersDropdown from '@/components/forms/ResourceFiltersDropdown.vue';
 import { useUsersStore } from '@/stores/users.store';
-import type { DatatableColumn } from '@n8n/design-system';
+import type { DatatableColumn } from '@ORYNX AI LABS/design-system';
 import { useI18n } from '@/composables/useI18n';
 import { useDebounce } from '@/composables/useDebounce';
 import { useTelemetry } from '@/composables/useTelemetry';
 import { useRoute, useRouter } from 'vue-router';
 
 import type { BaseTextKey } from '@/plugins/i18n';
-import type { Scope } from '@n8n/permissions';
+import type { Scope } from '@ORYNX AI LABS/permissions';
 import type { BaseFolderItem, BaseResource, ITag, ResourceParentFolder } from '@/Interface';
 import { isSharedResource, isResourceSortableByDate } from '@/utils/typeGuards';
 import { useN8nLocalStorage } from '@/composables/useN8nLocalStorage';
@@ -76,7 +76,7 @@ const i18n = useI18n();
 const { callDebounced } = useDebounce();
 const usersStore = useUsersStore();
 const telemetry = useTelemetry();
-const n8nLocalStorage = useN8nLocalStorage();
+const ORYNX AI LABSLocalStorage = useN8nLocalStorage();
 
 const props = withDefaults(
 	defineProps<{
@@ -511,7 +511,7 @@ const savePaginationPreferences = async () => {
 		delete currentQuery.sort;
 	}
 
-	n8nLocalStorage.saveProjectPreferencesToLocalStorage(
+	ORYNX AI LABSLocalStorage.saveProjectPreferencesToLocalStorage(
 		(route.params.projectId as string) ?? '',
 		'workflows',
 		{
@@ -537,7 +537,7 @@ const loadPaginationPreferences = async () => {
 	}
 	const query = route.query;
 	// For now, only load workflow list preferences from local storage
-	const localStorageValues = n8nLocalStorage.loadProjectPreferencesFromLocalStorage(
+	const localStorageValues = ORYNX AI LABSLocalStorage.loadProjectPreferencesFromLocalStorage(
 		(route.params.projectId as string) ?? '',
 		'workflows',
 	);
@@ -592,12 +592,12 @@ defineExpose({
 			<slot name="header" />
 		</template>
 		<div v-if="loading" class="resource-list-loading">
-			<n8n-loading :rows="25" :shrink-last="false" />
+			<ORYNX AI LABS-loading :rows="25" :shrink-last="false" />
 		</div>
 		<template v-else>
 			<div v-if="showEmptyState">
 				<slot name="empty">
-					<n8n-action-box
+					<ORYNX AI LABS-action-box
 						data-test-id="empty-resources-list"
 						emoji="👋"
 						:heading="
@@ -619,7 +619,7 @@ defineExpose({
 						<template #disabledButtonTooltip>
 							{{ i18n.baseText(`${resourceKey}.empty.button.disabled.tooltip` as BaseTextKey) }}
 						</template>
-					</n8n-action-box>
+					</ORYNX AI LABS-action-box>
 				</slot>
 			</div>
 			<PageViewLayoutList v-else>
@@ -627,7 +627,7 @@ defineExpose({
 					<div :class="$style['filters-row']">
 						<div :class="$style.filters">
 							<slot name="breadcrumbs"></slot>
-							<n8n-input
+							<ORYNX AI LABS-input
 								ref="search"
 								:model-value="filtersModel.search"
 								:class="$style.search"
@@ -638,24 +638,24 @@ defineExpose({
 								@update:model-value="onSearch"
 							>
 								<template #prefix>
-									<n8n-icon icon="search" />
+									<ORYNX AI LABS-icon icon="search" />
 								</template>
-							</n8n-input>
+							</ORYNX AI LABS-input>
 							<div :class="$style['sort-and-filter']">
-								<n8n-select
+								<ORYNX AI LABS-select
 									v-model="sortBy"
 									size="small"
 									data-test-id="resources-list-sort"
 									@change="setSorting(sortBy)"
 								>
-									<n8n-option
+									<ORYNX AI LABS-option
 										v-for="sortOption in sortOptions"
 										:key="sortOption"
 										data-test-id="resources-list-sort-item"
 										:value="sortOption"
 										:label="i18n.baseText(`${resourceKey}.sort.${sortOption}` as BaseTextKey)"
 									/>
-								</n8n-select>
+								</ORYNX AI LABS-select>
 							</div>
 							<div :class="$style['sort-and-filter']">
 								<ResourceFiltersDropdown
@@ -685,16 +685,16 @@ defineExpose({
 						class="mt-xs"
 						data-test-id="resources-list-filters-applied-info"
 					>
-						<n8n-info-tip :bold="false">
+						<ORYNX AI LABS-info-tip :bold="false">
 							{{
 								hasOnlyFiltersThatShowMoreResults
 									? i18n.baseText(`${resourceKey}.filters.active.shortText` as BaseTextKey)
 									: i18n.baseText(`${resourceKey}.filters.active` as BaseTextKey)
 							}}
-							<n8n-link data-test-id="workflows-filter-reset" size="small" @click="resetFilters">
+							<ORYNX AI LABS-link data-test-id="workflows-filter-reset" size="small" @click="resetFilters">
 								{{ i18n.baseText(`${resourceKey}.filters.active.reset` as BaseTextKey) }}
-							</n8n-link>
-						</n8n-info-tip>
+							</ORYNX AI LABS-link>
+						</ORYNX AI LABS-info-tip>
 					</div>
 
 					<div class="pb-xs" />
@@ -703,7 +703,7 @@ defineExpose({
 				<slot name="preamble" />
 
 				<div v-if="resourcesRefreshing" class="resource-list-loading resource-list-loading-instant">
-					<n8n-loading :rows="rowsPerPage" :shrink-last="false" />
+					<ORYNX AI LABS-loading :rows="rowsPerPage" :shrink-last="false" />
 				</div>
 				<div
 					v-else-if="filteredAndSortedResources.length > 0"
@@ -712,7 +712,7 @@ defineExpose({
 					:class="$style.listWrapper"
 				>
 					<!-- FULL SCROLLING LIST (Shows all resources, filtering and sorting is done in this component) -->
-					<n8n-recycle-scroller
+					<ORYNX AI LABS-recycle-scroller
 						v-if="type === 'list-full'"
 						data-test-id="resources-list"
 						:items="filteredAndSortedResources"
@@ -722,7 +722,7 @@ defineExpose({
 						<template #default="{ item, updateItemSize }">
 							<slot :data="item" :update-item-size="updateItemSize" />
 						</template>
-					</n8n-recycle-scroller>
+					</ORYNX AI LABS-recycle-scroller>
 					<!-- PAGINATED LIST -->
 					<div
 						v-else-if="type === 'list-paginated'"
@@ -751,7 +751,7 @@ defineExpose({
 						</div>
 					</div>
 					<!-- DATATABLE -->
-					<n8n-datatable
+					<ORYNX AI LABS-datatable
 						v-if="type === 'datatable'"
 						data-test-id="resources-table"
 						:class="$style.datatable"
@@ -765,17 +765,17 @@ defineExpose({
 						<template #row="{ columns, row }">
 							<slot :data="row" :columns="columns" />
 						</template>
-					</n8n-datatable>
+					</ORYNX AI LABS-datatable>
 				</div>
 
-				<n8n-text
+				<ORYNX AI LABS-text
 					v-else-if="hasAppliedFilters() || filtersModel.search !== ''"
 					color="text-base"
 					size="medium"
 					data-test-id="resources-list-empty"
 				>
 					{{ i18n.baseText(`${resourceKey}.noResults` as BaseTextKey) }}
-				</n8n-text>
+				</ORYNX AI LABS-text>
 
 				<slot name="postamble" />
 			</PageViewLayoutList>

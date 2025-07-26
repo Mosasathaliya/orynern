@@ -1,4 +1,4 @@
-import { Service } from '@n8n/di';
+import { Service } from '@ORYNX AI LABS/di';
 import type {
 	INode,
 	ITriggerResponse,
@@ -7,14 +7,14 @@ import type {
 	Workflow,
 	WorkflowActivateMode,
 	WorkflowExecuteMode,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import {
 	ApplicationError,
 	toCronExpression,
 	TriggerCloseError,
 	WorkflowActivationError,
 	WorkflowDeactivationError,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import { ErrorReporter } from '@/errors/error-reporter';
 import type { IWorkflowData } from '@/interfaces';

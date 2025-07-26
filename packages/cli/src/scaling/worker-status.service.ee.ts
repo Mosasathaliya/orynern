@@ -1,6 +1,6 @@
-import type { WorkerStatus } from '@n8n/api-types';
-import { Service } from '@n8n/di';
-import { InstanceSettings } from 'n8n-core';
+import type { WorkerStatus } from '@ORYNX AI LABS/api-types';
+import { Service } from '@ORYNX AI LABS/di';
+import { InstanceSettings } from 'ORYNX AI LABS-core';
 import os from 'node:os';
 
 import { N8N_VERSION } from '@/constants';

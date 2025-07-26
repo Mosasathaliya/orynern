@@ -1,6 +1,6 @@
 import type { IRestApiContext, ITag } from '@/Interface';
 import { makeRestApiRequest } from '@/utils/apiUtils';
-import type { CreateOrUpdateTagRequestDto, RetrieveTagQueryDto } from '@n8n/api-types';
+import type { CreateOrUpdateTagRequestDto, RetrieveTagQueryDto } from '@ORYNX AI LABS/api-types';
 
 type TagsApiEndpoint = '/tags' | '/annotation-tags';
 

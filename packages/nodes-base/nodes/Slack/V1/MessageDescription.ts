@@ -1,4 +1,4 @@
-import type { INodeProperties } from 'n8n-workflow';
+import type { INodeProperties } from 'ORYNX AI LABS-workflow';
 
 export const messageOperations: INodeProperties[] = [
 	{
@@ -67,7 +67,7 @@ export const messageFields: INodeProperties[] = [
 			},
 		},
 		description:
-			'Channel containing the message. Choose from the list, or specify an ID using an <a href="https://docs.n8n.io/code/expressions/">expression</a>.',
+			'Channel containing the message. Choose from the list, or specify an ID using an <a href="https://docs.ORYNX AI LABS.io/code/expressions/">expression</a>.',
 	},
 	{
 		displayName: 'Timestamp',
@@ -406,7 +406,7 @@ export const messageFields: INodeProperties[] = [
 			},
 		},
 		description:
-			'Channel containing the message to be updated. Choose from the list, or specify an ID using an <a href="https://docs.n8n.io/code/expressions/">expression</a>.',
+			'Channel containing the message to be updated. Choose from the list, or specify an ID using an <a href="https://docs.ORYNX AI LABS.io/code/expressions/">expression</a>.',
 	},
 	{
 		displayName: 'Text',
@@ -1037,7 +1037,7 @@ export const messageFields: INodeProperties[] = [
 										},
 										type: 'boolean',
 										default: false,
-										// eslint-disable-next-line n8n-nodes-base/node-param-description-boolean-without-whether
+										// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-description-boolean-without-whether
 										description:
 											'When set to false (as is default) URLs will be auto-converted into links, conversation names will be link-ified, and certain mentions will be automatically parsed',
 									},
@@ -1576,7 +1576,7 @@ export const messageFields: INodeProperties[] = [
 			},
 		},
 		description:
-			'Channel containing the message to be deleted. Choose from the list, or specify an ID using an <a href="https://docs.n8n.io/code/expressions/">expression</a>.',
+			'Channel containing the message to be deleted. Choose from the list, or specify an ID using an <a href="https://docs.ORYNX AI LABS.io/code/expressions/">expression</a>.',
 	},
 	{
 		displayName: 'Timestamp',

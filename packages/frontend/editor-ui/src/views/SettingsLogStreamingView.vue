@@ -8,10 +8,10 @@ import { useLogStreamingStore } from '@/stores/logStreaming.store';
 import { useSettingsStore } from '@/stores/settings.store';
 import { useUIStore } from '@/stores/ui.store';
 import { LOG_STREAM_MODAL_KEY, EnterpriseEditionFeature } from '@/constants';
-import type { MessageEventBusDestinationOptions } from 'n8n-workflow';
-import { deepCopy, defaultMessageEventBusDestinationOptions } from 'n8n-workflow';
+import type { MessageEventBusDestinationOptions } from 'ORYNX AI LABS-workflow';
+import { deepCopy, defaultMessageEventBusDestinationOptions } from 'ORYNX AI LABS-workflow';
 import EventDestinationCard from '@/components/SettingsLogStreaming/EventDestinationCard.ee.vue';
-import { createEventBus } from '@n8n/utils/event-bus';
+import { createEventBus } from '@ORYNX AI LABS/utils/event-bus';
 import { useDocumentTitle } from '@/composables/useDocumentTitle';
 import { useI18n } from '@/composables/useI18n';
 import { usePageRedirectionHelper } from '@/composables/usePageRedirectionHelper';
@@ -170,9 +170,9 @@ async function onEdit(destinationId?: string) {
 	<div>
 		<div :class="$style.header">
 			<div class="mb-2xl">
-				<n8n-heading size="2xlarge">
+				<ORYNX AI LABS-heading size="2xlarge">
 					{{ i18n.baseText(`settings.log-streaming.heading`) }}
-				</n8n-heading>
+				</ORYNX AI LABS-heading>
 				<template v-if="environment !== 'production'">
 					<span class="ml-m">Disable License ({{ environment }})&nbsp;</span>
 					<el-switch v-model="disableLicense" size="large" data-test-id="disable-license-toggle" />
@@ -181,9 +181,9 @@ async function onEdit(destinationId?: string) {
 		</div>
 		<template v-if="isLicensed">
 			<div class="mb-l">
-				<n8n-info-tip theme="info" type="note">
-					<span v-n8n-html="i18n.baseText('settings.log-streaming.infoText')"></span>
-				</n8n-info-tip>
+				<ORYNX AI LABS-info-tip theme="info" type="note">
+					<span v-ORYNX AI LABS-html="i18n.baseText('settings.log-streaming.infoText')"></span>
+				</ORYNX AI LABS-info-tip>
 			</div>
 			<template v-if="storeHasItems()">
 				<el-row
@@ -203,38 +203,38 @@ async function onEdit(destinationId?: string) {
 					</el-col>
 				</el-row>
 				<div class="mt-m text-right">
-					<n8n-button v-if="canManageLogStreaming" size="large" @click="addDestination">
+					<ORYNX AI LABS-button v-if="canManageLogStreaming" size="large" @click="addDestination">
 						{{ i18n.baseText(`settings.log-streaming.add`) }}
-					</n8n-button>
+					</ORYNX AI LABS-button>
 				</div>
 			</template>
 			<div v-else data-test-id="action-box-licensed">
-				<n8n-action-box
+				<ORYNX AI LABS-action-box
 					:button-text="i18n.baseText(`settings.log-streaming.add`)"
 					@click:button="addDestination"
 				>
 					<template #heading>
-						<span v-n8n-html="i18n.baseText(`settings.log-streaming.addFirstTitle`)" />
+						<span v-ORYNX AI LABS-html="i18n.baseText(`settings.log-streaming.addFirstTitle`)" />
 					</template>
-				</n8n-action-box>
+				</ORYNX AI LABS-action-box>
 			</div>
 		</template>
 		<template v-else>
 			<div v-if="i18n.baseText('settings.log-streaming.infoText')" class="mb-l">
-				<n8n-info-tip theme="info" type="note">
-					<span v-n8n-html="i18n.baseText('settings.log-streaming.infoText')"></span>
-				</n8n-info-tip>
+				<ORYNX AI LABS-info-tip theme="info" type="note">
+					<span v-ORYNX AI LABS-html="i18n.baseText('settings.log-streaming.infoText')"></span>
+				</ORYNX AI LABS-info-tip>
 			</div>
 			<div data-test-id="action-box-unlicensed">
-				<n8n-action-box
+				<ORYNX AI LABS-action-box
 					:description="i18n.baseText('settings.log-streaming.actionBox.description')"
 					:button-text="i18n.baseText('settings.log-streaming.actionBox.button')"
 					@click:button="goToUpgrade"
 				>
 					<template #heading>
-						<span v-n8n-html="i18n.baseText('settings.log-streaming.actionBox.title')" />
+						<span v-ORYNX AI LABS-html="i18n.baseText('settings.log-streaming.actionBox.title')" />
 					</template>
-				</n8n-action-box>
+				</ORYNX AI LABS-action-box>
 			</div>
 		</template>
 	</div>

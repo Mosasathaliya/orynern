@@ -19,12 +19,12 @@ defineProps({
 
 <template>
 	<div :class="$style.container">
-		<n8n-tooltip :placement="placement">
+		<ORYNX AI LABS-tooltip :placement="placement">
 			<template #content>
 				{{ label }}
 			</template>
-			<n8n-icon :class="$style.icon" :icon="icon" size="xsmall" @click="$attrs.onClick" />
-		</n8n-tooltip>
+			<ORYNX AI LABS-icon :class="$style.icon" :icon="icon" size="xsmall" @click="$attrs.onClick" />
+		</ORYNX AI LABS-tooltip>
 	</div>
 </template>
 

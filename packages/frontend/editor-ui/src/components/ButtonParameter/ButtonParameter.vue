@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { type INodeProperties, type NodePropertyAction } from 'n8n-workflow';
+import { type INodeProperties, type NodePropertyAction } from 'ORYNX AI LABS-workflow';
 import type { INodeUi, IUpdateInformation } from '@/Interface';
 import { ref, computed, onMounted } from 'vue';
-import { N8nButton, N8nInput, N8nTooltip } from '@n8n/design-system/components';
+import { N8nButton, N8nInput, N8nTooltip } from '@ORYNX AI LABS/design-system/components';
 import { useI18n } from '@/composables/useI18n';
 import { useToast } from '@/composables/useToast';
 import { useNDVStore } from '@/stores/ndv.store';
@@ -194,7 +194,7 @@ async function updateCursorPositionOnMouseMove(event: MouseEvent, activeDrop: bo
 
 <template>
 	<div>
-		<n8n-input-label
+		<ORYNX AI LABS-input-label
 			v-if="hasInputField"
 			:label="i18n.nodeText().inputLabelDisplayName(parameter, path)"
 			:tooltip-text="i18n.nodeText().inputLabelDescription(parameter, path)"
@@ -202,7 +202,7 @@ async function updateCursorPositionOnMouseMove(event: MouseEvent, activeDrop: bo
 			size="small"
 			color="text-dark"
 		>
-		</n8n-input-label>
+		</ORYNX AI LABS-input-label>
 		<div
 			:class="[$style.inputContainer, { [$style.disabled]: isReadOnly }]"
 			:hidden="!hasInputField"

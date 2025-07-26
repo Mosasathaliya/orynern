@@ -1,17 +1,17 @@
 {
-	"node": "n8n-nodes-base.clickUpTrigger",
+	"node": "ORYNX AI LABS-nodes-base.clickUpTrigger",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Productivity", "Communication"],
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/credentials/clickUp/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/credentials/clickUp/"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/trigger-nodes/n8n-nodes-base.clickuptrigger/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/trigger-nodes/ORYNX AI LABS-nodes-base.clickuptrigger/"
 			}
 		]
 	}

@@ -2,7 +2,7 @@
 import { computed } from 'vue';
 import { useI18n } from '@/composables/useI18n';
 import type { usePinnedData } from '@/composables/usePinnedData';
-import { N8nIconButton, N8nLink, N8nText, N8nTooltip } from '@n8n/design-system';
+import { N8nIconButton, N8nLink, N8nText, N8nTooltip } from '@ORYNX AI LABS/design-system';
 
 const locale = useI18n();
 

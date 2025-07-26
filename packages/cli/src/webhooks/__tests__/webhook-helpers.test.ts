@@ -1,6 +1,6 @@
 import type express from 'express';
 import { mock, type MockProxy } from 'jest-mock-extended';
-import { BinaryDataService, ErrorReporter, Logger } from 'n8n-core';
+import { BinaryDataService, ErrorReporter, Logger } from 'ORYNX AI LABS-core';
 import type {
 	Workflow,
 	INode,
@@ -11,8 +11,8 @@ import type {
 	IWorkflowBase,
 	IRunExecutionData,
 	IExecuteData,
-} from 'n8n-workflow';
-import { createDeferredPromise, FORM_NODE_TYPE, WAIT_NODE_TYPE } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { createDeferredPromise, FORM_NODE_TYPE, WAIT_NODE_TYPE } from 'ORYNX AI LABS-workflow';
 import type { Readable } from 'stream';
 import { finished } from 'stream/promises';
 

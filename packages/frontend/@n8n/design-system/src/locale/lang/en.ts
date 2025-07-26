@@ -1,5 +1,5 @@
 /* eslint-disable @typescript-eslint/naming-convention */
-import type { N8nLocale } from '@n8n/design-system/types';
+import type { N8nLocale } from '@ORYNX AI LABS/design-system/types';
 
 export default {
 	'generic.retry': 'Retry',
@@ -21,7 +21,7 @@ export default {
 	'formInput.validator.defaultPasswordRequirements':
 		'8+ characters, at least 1 number and 1 capital letter',
 	'sticky.markdownHint':
-		'You can style with <a href="https://docs.n8n.io/workflows/sticky-notes/" target="_blank">Markdown</a>',
+		'You can style with <a href="https://docs.ORYNX AI LABS.io/workflows/sticky-notes/" target="_blank">Markdown</a>',
 	'tags.showMore': (count: number) => `+${count} more`,
 	'datatable.pageSize': 'Page size',
 	'codeDiff.couldNotReplace': 'Could not replace code',
@@ -50,11 +50,11 @@ export default {
 	'assistantChat.aiAssistantName': 'Assistant',
 	'assistantChat.sessionEndMessage.1':
 		'This Assistant session has ended. To start a new session with the Assistant, click an',
-	'assistantChat.sessionEndMessage.2': 'button in n8n',
+	'assistantChat.sessionEndMessage.2': 'button in ORYNX AI LABS',
 	'assistantChat.you': 'You',
 	'assistantChat.quickRepliesTitle': 'Quick reply 👇',
 	'assistantChat.placeholder.1': () =>
-		'I can answer most questions about building workflows in n8n.',
+		'I can answer most questions about building workflows in ORYNX AI LABS.',
 	'assistantChat.placeholder.2': 'For specific tasks, you’ll see the',
 	'assistantChat.placeholder.3': 'button in the UI.',
 	'assistantChat.placeholder.4': 'How can I help?',

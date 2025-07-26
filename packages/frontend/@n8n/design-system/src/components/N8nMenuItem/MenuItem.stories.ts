@@ -18,7 +18,7 @@ const template: StoryFn = (args, { argTypes }) => ({
 	template: `
 		<div style="width: 200px">
 			<el-menu>
-				<n8n-menu-item v-bind="args" />
+				<ORYNX AI LABS-menu-item v-bind="args" />
 			</el-menu>
 		</div>
 	`,
@@ -77,7 +77,7 @@ link.args = {
 		icon: 'globe',
 		label: 'Website',
 		link: {
-			href: 'https://www.n8n.io',
+			href: 'https://www.ORYNX AI LABS.io',
 			target: '_blank',
 		},
 	},
@@ -90,7 +90,7 @@ withChildren.args = {
 		icon: 'question',
 		label: 'Help',
 		children: [
-			{ icon: 'info', label: 'About n8n', id: 'about' },
+			{ icon: 'info', label: 'About ORYNX AI LABS', id: 'about' },
 			{ icon: 'book', label: 'Documentation', id: 'docs' },
 			{
 				id: 'quickstart',

@@ -8,7 +8,7 @@ import {
 	type IWebhookFunctions,
 	type IWebhookResponseData,
 	NodeConnectionTypes,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import { getAutomaticSecret, taigaApiRequest } from './GenericFunctions';
 
@@ -50,7 +50,7 @@ export class TaigaTrigger implements INodeType {
 				name: 'projectId',
 				type: 'options',
 				description:
-					'Choose from the list, or specify an ID using an <a href="https://docs.n8n.io/code/expressions/">expression</a>',
+					'Choose from the list, or specify an ID using an <a href="https://docs.ORYNX AI LABS.io/code/expressions/">expression</a>',
 				typeOptions: {
 					loadOptionsMethod: 'getUserProjects',
 				},
@@ -176,7 +176,7 @@ export class TaigaTrigger implements INodeType {
 				const key = getAutomaticSecret(credentials);
 
 				const body: IDataObject = {
-					name: `n8n-webhook:${webhookUrl}`,
+					name: `ORYNX AI LABS-webhook:${webhookUrl}`,
 					url: webhookUrl,
 					key,
 					project: projectId,

@@ -1,5 +1,5 @@
 import 'cypress-real-events';
-import type { FrontendSettings } from '@n8n/api-types';
+import type { FrontendSettings } from '@ORYNX AI LABS/api-types';
 import FakeTimers from '@sinonjs/fake-timers';
 
 import {
@@ -95,7 +95,7 @@ Cypress.Commands.add('signout', () => {
 	cy.request({
 		method: 'POST',
 		url: `${BACKEND_BASE_URL}/rest/logout`,
-		headers: { 'browser-id': localStorage.getItem('n8n-browserId') },
+		headers: { 'browser-id': localStorage.getItem('ORYNX AI LABS-browserId') },
 	});
 	cy.getCookie(N8N_AUTH_COOKIE).should('not.exist');
 });

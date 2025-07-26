@@ -1,4 +1,4 @@
-import type { IWebhookFunctions } from 'n8n-workflow';
+import type { IWebhookFunctions } from 'ORYNX AI LABS-workflow';
 
 import { Github } from '../../Github.node';
 

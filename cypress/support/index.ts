@@ -1,7 +1,7 @@
 // Load type definitions that come with Cypress module
 /// <reference types="cypress" />
 
-import type { FrontendSettings, PushPayload, PushType } from '@n8n/api-types';
+import type { FrontendSettings, PushPayload, PushType } from '@ORYNX AI LABS/api-types';
 
 Cypress.Keyboard.defaults({
 	keystrokeDelay: 0,

@@ -1,5 +1,5 @@
-import { PullWorkFolderRequestDto } from '@n8n/api-types';
-import { Container } from '@n8n/di';
+import { PullWorkFolderRequestDto } from '@ORYNX AI LABS/api-types';
+import { Container } from '@ORYNX AI LABS/di';
 import type express from 'express';
 import type { StatusResult } from 'simple-git';
 

@@ -1,4 +1,4 @@
-import { NodeConnectionTypes, type INodeProperties, type INodeTypeDescription } from 'n8n-workflow';
+import { NodeConnectionTypes, type INodeProperties, type INodeTypeDescription } from 'ORYNX AI LABS-workflow';
 import { useActionsGenerator } from './composables/useActionsGeneration';
 import { usePostHog } from '@/stores/posthog.store';
 import { createTestingPinia } from '@pinia/testing';
@@ -8,7 +8,7 @@ let posthogStore: ReturnType<typeof usePostHog>;
 
 describe('useActionsGenerator', () => {
 	const { generateMergedNodesAndActions } = useActionsGenerator();
-	const NODE_NAME = 'n8n-nodes-base.test';
+	const NODE_NAME = 'ORYNX AI LABS-nodes-base.test';
 	const baseV2NodeWoProps: INodeTypeDescription = {
 		name: NODE_NAME,
 		displayName: 'Test',
@@ -430,19 +430,19 @@ describe('useActionsGenerator', () => {
 
 			const evalNode: INodeTypeDescription = {
 				...baseV2NodeWoProps,
-				name: 'n8n-nodes-base.evaluation',
+				name: 'ORYNX AI LABS-nodes-base.evaluation',
 			};
 
 			const evalNodeTrigger: INodeTypeDescription = {
 				...baseV2NodeWoProps,
-				name: 'n8n-nodes-base.evaluationTrigger',
+				name: 'ORYNX AI LABS-nodes-base.evaluationTrigger',
 			};
 
 			const { mergedNodes } = generateMergedNodesAndActions([node, evalNode, evalNodeTrigger], []);
 
 			mergedNodes.forEach((mergedNode) => {
-				expect(mergedNode.name).not.toEqual('n8n-nodes-base.evaluation');
-				expect(mergedNode.name).not.toEqual('n8n-nodes-base.evaluationTrigger');
+				expect(mergedNode.name).not.toEqual('ORYNX AI LABS-nodes-base.evaluation');
+				expect(mergedNode.name).not.toEqual('ORYNX AI LABS-nodes-base.evaluationTrigger');
 			});
 		});
 	});

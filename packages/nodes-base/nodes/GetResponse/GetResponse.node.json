@@ -1,17 +1,17 @@
 {
-	"node": "n8n-nodes-base.getResponse",
+	"node": "ORYNX AI LABS-nodes-base.getResponse",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Communication", "Marketing"],
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/credentials/getResponse/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/credentials/getResponse/"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.getresponse/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/app-nodes/ORYNX AI LABS-nodes-base.getresponse/"
 			}
 		]
 	}

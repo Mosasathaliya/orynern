@@ -25,9 +25,9 @@ const config = (module.exports = {
 
 		/*
 		 * Plugin to allow specifying local ESLint rules.
-		 * https://github.com/ivov/eslint-plugin-n8n-local-rules
+		 * https://github.com/ivov/eslint-plugin-ORYNX AI LABS-local-rules
 		 */
-		'eslint-plugin-n8n-local-rules',
+		'eslint-plugin-ORYNX AI LABS-local-rules',
 
 		/** https://github.com/sweepline/eslint-plugin-unused-imports */
 		'unused-imports',
@@ -357,22 +357,22 @@ const config = (module.exports = {
 		],
 
 		// ----------------------------------
-		//   eslint-plugin-n8n-local-rules
+		//   eslint-plugin-ORYNX AI LABS-local-rules
 		// ----------------------------------
 
-		'n8n-local-rules/no-uncaught-json-parse': 'error',
+		'ORYNX AI LABS-local-rules/no-uncaught-json-parse': 'error',
 
-		'n8n-local-rules/no-json-parse-json-stringify': 'error',
+		'ORYNX AI LABS-local-rules/no-json-parse-json-stringify': 'error',
 
-		'n8n-local-rules/no-unneeded-backticks': 'error',
+		'ORYNX AI LABS-local-rules/no-unneeded-backticks': 'error',
 
-		'n8n-local-rules/no-interpolation-in-regular-string': 'error',
+		'ORYNX AI LABS-local-rules/no-interpolation-in-regular-string': 'error',
 
-		'n8n-local-rules/no-unused-param-in-catch-clause': 'error',
+		'ORYNX AI LABS-local-rules/no-unused-param-in-catch-clause': 'error',
 
-		'n8n-local-rules/no-useless-catch-throw': 'error',
+		'ORYNX AI LABS-local-rules/no-useless-catch-throw': 'error',
 
-		'n8n-local-rules/no-plain-errors': 'error',
+		'ORYNX AI LABS-local-rules/no-plain-errors': 'error',
 
 		// ******************************************************************
 		//                    overrides to base ruleset
@@ -459,8 +459,8 @@ const config = (module.exports = {
 		{
 			files: ['test/**/*.ts', '**/__tests__/*.ts', '**/*.cy.ts'],
 			rules: {
-				'n8n-local-rules/no-plain-errors': 'off',
-				'n8n-local-rules/no-skipped-tests':
+				'ORYNX AI LABS-local-rules/no-plain-errors': 'off',
+				'ORYNX AI LABS-local-rules/no-skipped-tests':
 					process.env.NODE_ENV === 'development' ? 'warn' : 'error',
 
 				// TODO: Remove these
@@ -489,7 +489,7 @@ const config = (module.exports = {
 				'import/no-cycle': 'off',
 				'import/no-default-export': 'off',
 				'import/no-extraneous-dependencies': 'off',
-				'n8n-local-rules/no-uncaught-json-parse': 'off',
+				'ORYNX AI LABS-local-rules/no-uncaught-json-parse': 'off',
 				'prefer-const': 'off',
 				'prefer-spread': 'off',
 			},

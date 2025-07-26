@@ -1,6 +1,6 @@
 #!/usr/bin/env zx
 /**
- * This script runs the benchmarks for the given n8n setup.
+ * This script runs the benchmarks for the given ORYNX AI LABS setup.
  */
 // @ts-check
 import path from 'path';
@@ -9,37 +9,37 @@ import { DockerComposeClient } from './clients/docker-compose-client.mjs';
 import { flagsObjectToCliArgs } from './utils/flags.mjs';
 
 const paths = {
-	n8nSetupsDir: path.join(__dirname, 'n8n-setups'),
+	ORYNX AI LABSSetupsDir: path.join(__dirname, 'ORYNX AI LABS-setups'),
 	mockApiDataPath: path.join(__dirname, 'mock-api'),
 };
 
 const N8N_ENCRYPTION_KEY = 'very-secret-encryption-key';
 
 async function main() {
-	const [n8nSetupToUse] = argv._;
-	validateN8nSetup(n8nSetupToUse);
+	const [ORYNX AI LABSSetupToUse] = argv._;
+	validateN8nSetup(ORYNX AI LABSSetupToUse);
 
-	const composeFilePath = path.join(paths.n8nSetupsDir, n8nSetupToUse);
-	const setupScriptPath = path.join(paths.n8nSetupsDir, n8nSetupToUse, 'setup.mjs');
-	const n8nTag = argv.n8nDockerTag || process.env.N8N_DOCKER_TAG || 'latest';
+	const composeFilePath = path.join(paths.ORYNX AI LABSSetupsDir, ORYNX AI LABSSetupToUse);
+	const setupScriptPath = path.join(paths.ORYNX AI LABSSetupsDir, ORYNX AI LABSSetupToUse, 'setup.mjs');
+	const ORYNX AI LABSTag = argv.ORYNX AI LABSDockerTag || process.env.N8N_DOCKER_TAG || 'latest';
 	const benchmarkTag = argv.benchmarkDockerTag || process.env.BENCHMARK_DOCKER_TAG || 'latest';
 	const k6ApiToken = argv.k6ApiToken || process.env.K6_API_TOKEN || undefined;
 	const resultWebhookUrl =
 		argv.resultWebhookUrl || process.env.BENCHMARK_RESULT_WEBHOOK_URL || undefined;
 	const resultWebhookAuthHeader =
 		argv.resultWebhookAuthHeader || process.env.BENCHMARK_RESULT_WEBHOOK_AUTH_HEADER || undefined;
-	const baseRunDir = argv.runDir || process.env.RUN_DIR || '/n8n';
-	const n8nLicenseCert = argv.n8nLicenseCert || process.env.N8N_LICENSE_CERT || undefined;
-	const n8nLicenseActivationKey = process.env.N8N_LICENSE_ACTIVATION_KEY || undefined;
-	const n8nLicenseTenantId = argv.n8nLicenseTenantId || process.env.N8N_LICENSE_TENANT_ID || '1';
+	const baseRunDir = argv.runDir || process.env.RUN_DIR || '/ORYNX AI LABS';
+	const ORYNX AI LABSLicenseCert = argv.ORYNX AI LABSLicenseCert || process.env.N8N_LICENSE_CERT || undefined;
+	const ORYNX AI LABSLicenseActivationKey = process.env.N8N_LICENSE_ACTIVATION_KEY || undefined;
+	const ORYNX AI LABSLicenseTenantId = argv.ORYNX AI LABSLicenseTenantId || process.env.N8N_LICENSE_TENANT_ID || '1';
 	const envTag = argv.env || 'local';
 	const vus = argv.vus;
 	const duration = argv.duration;
 
-	const hasN8nLicense = !!n8nLicenseCert || !!n8nLicenseActivationKey;
-	if (n8nSetupToUse === 'scaling-multi-main' && !hasN8nLicense) {
+	const hasN8nLicense = !!ORYNX AI LABSLicenseCert || !!ORYNX AI LABSLicenseActivationKey;
+	if (ORYNX AI LABSSetupToUse === 'scaling-multi-main' && !hasN8nLicense) {
 		console.error(
-			'n8n license is required to run the multi-main scaling setup. Please provide N8N_LICENSE_CERT or N8N_LICENSE_ACTIVATION_KEY (and N8N_LICENSE_TENANT_ID if needed)',
+			'ORYNX AI LABS license is required to run the multi-main scaling setup. Please provide N8N_LICENSE_CERT or N8N_LICENSE_ACTIVATION_KEY (and N8N_LICENSE_TENANT_ID if needed)',
 		);
 		process.exit(1);
 	}
@@ -51,7 +51,7 @@ async function main() {
 		process.exit(1);
 	}
 
-	const runDir = path.join(baseRunDir, n8nSetupToUse);
+	const runDir = path.join(baseRunDir, ORYNX AI LABSSetupToUse);
 	fs.emptyDirSync(runDir);
 
 	const dockerComposeClient = new DockerComposeClient({
@@ -60,10 +60,10 @@ async function main() {
 			verbose: true,
 			env: {
 				PATH: process.env.PATH,
-				N8N_VERSION: n8nTag,
-				N8N_LICENSE_CERT: n8nLicenseCert,
-				N8N_LICENSE_ACTIVATION_KEY: n8nLicenseActivationKey,
-				N8N_LICENSE_TENANT_ID: n8nLicenseTenantId,
+				N8N_VERSION: ORYNX AI LABSTag,
+				N8N_LICENSE_CERT: ORYNX AI LABSLicenseCert,
+				N8N_LICENSE_ACTIVATION_KEY: ORYNX AI LABSLicenseActivationKey,
+				N8N_LICENSE_TENANT_ID: ORYNX AI LABSLicenseTenantId,
 				N8N_ENCRYPTION_KEY,
 				BENCHMARK_VERSION: benchmarkTag,
 				K6_API_TOKEN: k6ApiToken,
@@ -82,18 +82,18 @@ async function main() {
 	}
 
 	try {
-		await dockerComposeClient.$('up', '-d', '--remove-orphans', 'n8n');
+		await dockerComposeClient.$('up', '-d', '--remove-orphans', 'ORYNX AI LABS');
 
 		const tags = Object.entries({
 			Env: envTag,
-			N8nVersion: n8nTag,
-			N8nSetup: n8nSetupToUse,
+			N8nVersion: ORYNX AI LABSTag,
+			N8nSetup: ORYNX AI LABSSetupToUse,
 		})
 			.map(([key, value]) => `${key}=${value}`)
 			.join(',');
 
 		const cliArgs = flagsObjectToCliArgs({
-			scenarioNamePrefix: n8nSetupToUse,
+			scenarioNamePrefix: ORYNX AI LABSSetupToUse,
 			vus,
 			duration,
 			tags,
@@ -123,14 +123,14 @@ async function dumpLogs(dockerComposeClient) {
 
 function printUsage() {
 	const availableSetups = getAllN8nSetups();
-	console.log('Usage: zx runForN8nSetup.mjs --runDir /path/for/n8n/data <n8n setup to use>');
-	console.log(`   eg: zx runForN8nSetup.mjs --runDir /path/for/n8n/data ${availableSetups[0]}`);
+	console.log('Usage: zx runForN8nSetup.mjs --runDir /path/for/ORYNX AI LABS/data <ORYNX AI LABS setup to use>');
+	console.log(`   eg: zx runForN8nSetup.mjs --runDir /path/for/ORYNX AI LABS/data ${availableSetups[0]}`);
 	console.log('');
 	console.log('Flags:');
 	console.log(
-		'  --runDir <path>             Directory to share with the n8n container for storing data. Default is /n8n',
+		'  --runDir <path>             Directory to share with the ORYNX AI LABS container for storing data. Default is /ORYNX AI LABS',
 	);
-	console.log('  --n8nDockerTag <tag>        Docker tag for n8n image. Default is latest');
+	console.log('  --ORYNX AI LABSDockerTag <tag>        Docker tag for ORYNX AI LABS image. Default is latest');
 	console.log(
 		'  --benchmarkDockerTag <tag>  Docker tag for benchmark cli image. Default is latest',
 	);
@@ -144,7 +144,7 @@ function printUsage() {
  * @returns {string[]}
  */
 function getAllN8nSetups() {
-	return fs.readdirSync(paths.n8nSetupsDir);
+	return fs.readdirSync(paths.ORYNX AI LABSSetupsDir);
 }
 
 function validateN8nSetup(givenSetup) {

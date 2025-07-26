@@ -1,11 +1,11 @@
-![n8n.io - Workflow Automation](https://user-images.githubusercontent.com/65276001/173571060-9f2f6d7b-bac0-43b6-bdb2-001da9694058.png)
+![ORYNX AI LABS.io - Workflow Automation](https://user-images.githubusercontent.com/65276001/173571060-9f2f6d7b-bac0-43b6-bdb2-001da9694058.png)
 
-# n8n-editor-ui
+# ORYNX AI LABS-editor-ui
 
-The UI to create and update n8n workflows
+The UI to create and update ORYNX AI LABS workflows
 
 ```
-npm install n8n -g
+npm install ORYNX AI LABS -g
 ```
 
 ## Project setup
@@ -56,4 +56,4 @@ See [Configuration Reference](https://cli.vuejs.org/config/).
 
 ## License
 
-You can find the license information [here](https://github.com/n8n-io/n8n/blob/master/README.md#license)
+You can find the license information [here](https://github.com/ORYNX AI LABS-io/ORYNX AI LABS/blob/master/README.md#license)

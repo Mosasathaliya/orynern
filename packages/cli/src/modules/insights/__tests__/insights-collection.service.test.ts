@@ -1,10 +1,10 @@
-import type { Project } from '@n8n/db';
-import type { WorkflowEntity } from '@n8n/db';
-import type { IWorkflowDb } from '@n8n/db';
-import type { SharedWorkflowRepository } from '@n8n/db';
-import type { WorkflowExecuteAfterContext } from '@n8n/decorators';
-import { Container } from '@n8n/di';
-import { In } from '@n8n/typeorm';
+import type { Project } from '@ORYNX AI LABS/db';
+import type { WorkflowEntity } from '@ORYNX AI LABS/db';
+import type { IWorkflowDb } from '@ORYNX AI LABS/db';
+import type { SharedWorkflowRepository } from '@ORYNX AI LABS/db';
+import type { WorkflowExecuteAfterContext } from '@ORYNX AI LABS/decorators';
+import { Container } from '@ORYNX AI LABS/di';
+import { In } from '@ORYNX AI LABS/typeorm';
 import { mock } from 'jest-mock-extended';
 import { DateTime } from 'luxon';
 import {
@@ -12,7 +12,7 @@ import {
 	type ExecutionStatus,
 	type IRun,
 	type WorkflowExecuteMode,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import type { TypeUnit } from '@/modules/insights/database/entities/insights-shared';
 import { InsightsMetadataRepository } from '@/modules/insights/database/repositories/insights-metadata.repository';

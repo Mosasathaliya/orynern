@@ -1,8 +1,8 @@
 import type { FailedAttemptHandler } from '@langchain/core/dist/utils/async_caller';
-import type { ISupplyDataFunctions, JsonObject } from 'n8n-workflow';
-import { NodeApiError } from 'n8n-workflow';
+import type { ISupplyDataFunctions, JsonObject } from 'ORYNX AI LABS-workflow';
+import { NodeApiError } from 'ORYNX AI LABS-workflow';
 
-import { n8nDefaultFailedAttemptHandler } from './n8nDefaultFailedAttemptHandler';
+import { ORYNX AI LABSDefaultFailedAttemptHandler } from './ORYNX AI LABSDefaultFailedAttemptHandler';
 
 /**
  * This function returns a custom failed attempt handler for using with LangChain models.
@@ -20,7 +20,7 @@ export const makeN8nLlmFailedAttemptHandler = (
 			handler?.(error);
 
 			// If it didn't throw an error, use the default handler
-			n8nDefaultFailedAttemptHandler(error);
+			ORYNX AI LABSDefaultFailedAttemptHandler(error);
 		} catch (e) {
 			// Wrap the error in a NodeApiError
 			const apiError = new NodeApiError(ctx.getNode(), e as unknown as JsonObject, {

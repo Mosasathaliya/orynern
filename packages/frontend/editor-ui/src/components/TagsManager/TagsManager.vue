@@ -4,7 +4,7 @@ import type { ITag } from '@/Interface';
 import TagsView from '@/components/TagsManager/TagsView/TagsView.vue';
 import NoTagsView from '@/components/TagsManager/NoTagsView.vue';
 import Modal from '@/components/Modal.vue';
-import { createEventBus } from '@n8n/utils/event-bus';
+import { createEventBus } from '@ORYNX AI LABS/utils/event-bus';
 import { useI18n } from '@/composables/useI18n';
 import type { BaseTextKey } from '@/plugins/i18n';
 
@@ -176,7 +176,7 @@ function onEnter() {
 			</el-row>
 		</template>
 		<template #footer="{ close }">
-			<n8n-button :label="i18n.baseText('tagsManager.done')" float="right" @click="close" />
+			<ORYNX AI LABS-button :label="i18n.baseText('tagsManager.done')" float="right" @click="close" />
 		</template>
 	</Modal>
 </template>

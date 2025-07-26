@@ -3,14 +3,14 @@ import type {
 	ICredentialTestRequest,
 	ICredentialType,
 	INodeProperties,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 export class QdrantApi implements ICredentialType {
 	name = 'qdrantApi';
 
 	displayName = 'QdrantApi';
 
-	documentationUrl = 'https://docs.n8n.io/integrations/builtin/credentials/qdrant/';
+	documentationUrl = 'https://docs.ORYNX AI LABS.io/integrations/builtin/credentials/qdrant/';
 
 	properties: INodeProperties[] = [
 		{

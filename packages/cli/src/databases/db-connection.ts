@@ -1,11 +1,11 @@
-import { inTest } from '@n8n/backend-common';
-import type { Migration } from '@n8n/db';
-import { wrapMigration } from '@n8n/db';
-import { Memoized } from '@n8n/decorators';
-import { Container, Service } from '@n8n/di';
-import { DataSource } from '@n8n/typeorm';
-import { ErrorReporter } from 'n8n-core';
-import { DbConnectionTimeoutError, ensureError } from 'n8n-workflow';
+import { inTest } from '@ORYNX AI LABS/backend-common';
+import type { Migration } from '@ORYNX AI LABS/db';
+import { wrapMigration } from '@ORYNX AI LABS/db';
+import { Memoized } from '@ORYNX AI LABS/decorators';
+import { Container, Service } from '@ORYNX AI LABS/di';
+import { DataSource } from '@ORYNX AI LABS/typeorm';
+import { ErrorReporter } from 'ORYNX AI LABS-core';
+import { DbConnectionTimeoutError, ensureError } from 'ORYNX AI LABS-workflow';
 
 import { DbConnectionOptions } from './db-connection-options';
 

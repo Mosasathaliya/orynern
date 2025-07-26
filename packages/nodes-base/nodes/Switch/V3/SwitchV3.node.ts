@@ -9,8 +9,8 @@ import type {
 	INodeType,
 	INodeTypeBaseDescription,
 	INodeTypeDescription,
-} from 'n8n-workflow';
-import { ApplicationError, NodeConnectionTypes, NodeOperationError } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { ApplicationError, NodeConnectionTypes, NodeOperationError } from 'ORYNX AI LABS-workflow';
 
 import { capitalize } from '@utils/utilities';
 
@@ -103,7 +103,7 @@ export class SwitchV3 implements INodeType {
 							mode: ['expression'],
 						},
 					},
-					// eslint-disable-next-line n8n-nodes-base/node-param-default-wrong-for-number
+					// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-default-wrong-for-number
 					default: '={{}}',
 					description:
 						'The output index to send the input item to. Use an expression to calculate which input item should be routed to which output. The expression must return a number.',
@@ -210,7 +210,7 @@ export class SwitchV3 implements INodeType {
 					},
 					options: [
 						{
-							// eslint-disable-next-line n8n-nodes-base/node-param-display-name-wrong-for-dynamic-options
+							// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-display-name-wrong-for-dynamic-options
 							displayName: 'Fallback Output',
 							name: 'fallbackOutput',
 							type: 'options',
@@ -219,7 +219,7 @@ export class SwitchV3 implements INodeType {
 								loadOptionsMethod: 'getFallbackOutputOptions',
 							},
 							default: 'none',
-							// eslint-disable-next-line n8n-nodes-base/node-param-description-wrong-for-dynamic-options
+							// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-description-wrong-for-dynamic-options
 							description:
 								'If no rule matches the item will be sent to this output, by default they will be ignored',
 						},
@@ -251,7 +251,7 @@ export class SwitchV3 implements INodeType {
 							},
 						},
 						{
-							// eslint-disable-next-line n8n-nodes-base/node-param-display-name-miscased
+							// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-display-name-miscased
 							displayName: 'Send data to all matching outputs',
 							name: 'allMatchingOutputs',
 							type: 'boolean',
@@ -272,7 +272,7 @@ export class SwitchV3 implements INodeType {
 
 				const outputOptions: INodePropertyOptions[] = [
 					{
-						// eslint-disable-next-line n8n-nodes-base/node-param-display-name-miscased
+						// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-display-name-miscased
 						name: 'None (default)',
 						value: 'none',
 						description: 'Items will be ignored',

@@ -6,7 +6,7 @@ import {
 	type IHttpRequestMethods,
 	type ILoadOptionsFunctions,
 	type IWebhookFunctions,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import {
 	addAdditionalFields,
@@ -153,7 +153,7 @@ describe('Telegram > GenericFunctions', () => {
 			addAdditionalFields.call(mockThis, body, index, nodeVersion, instanceId);
 
 			expect(body).toEqual({
-				text: 'Hello, world!\n\n_This message was sent automatically with _[n8n](https://n8n.io/?utm_source=n8n-internal&utm_medium=powered_by&utm_campaign=n8n-nodes-base.telegram_45)',
+				text: 'Hello, world!\n\n_This message was sent automatically with _[ORYNX AI LABS](https://ORYNX AI LABS.io/?utm_source=ORYNX AI LABS-internal&utm_medium=powered_by&utm_campaign=ORYNX AI LABS-nodes-base.telegram_45)',
 				parse_mode: 'Markdown',
 				disable_web_page_preview: true,
 			});
@@ -284,7 +284,7 @@ describe('Telegram > GenericFunctions', () => {
 			expect(body).toEqual({
 				disable_web_page_preview: true,
 				parse_mode: 'Markdown',
-				text: 'Hello, world!\n\n_This message was sent automatically with _[n8n](https://n8n.io/?utm_source=n8n-internal&utm_medium=powered_by&utm_campaign=n8n-nodes-base.telegram)',
+				text: 'Hello, world!\n\n_This message was sent automatically with _[ORYNX AI LABS](https://ORYNX AI LABS.io/?utm_source=ORYNX AI LABS-internal&utm_medium=powered_by&utm_campaign=ORYNX AI LABS-nodes-base.telegram)',
 			});
 		});
 	});

@@ -7,13 +7,13 @@ import type {
 	IRequestOptions,
 	IWebhookFunctions,
 	JsonObject,
-} from 'n8n-workflow';
-import { NodeApiError } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { NodeApiError } from 'ORYNX AI LABS-workflow';
 
 import { getSendAndWaitConfig } from '../../utils/sendAndWait/utils';
 import { createUtmCampaignLink } from '../../utils/utilities';
 
-// Interface in n8n
+// Interface in ORYNX AI LABS
 export interface IMarkupKeyboard {
 	rows?: IMarkupKeyboardRow[];
 }
@@ -81,7 +81,7 @@ export function addAdditionalFields(
 
 	if (operation === 'sendMessage') {
 		const attributionText = 'This message was sent automatically with ';
-		const link = createUtmCampaignLink('n8n-nodes-base.telegram', instanceId);
+		const link = createUtmCampaignLink('ORYNX AI LABS-nodes-base.telegram', instanceId);
 
 		if (nodeVersion && nodeVersion >= 1.1 && additionalFields.appendAttribution === undefined) {
 			additionalFields.appendAttribution = true;
@@ -100,9 +100,9 @@ export function addAdditionalFields(
 
 		if (additionalFields.appendAttribution) {
 			if (additionalFields.parse_mode === 'Markdown') {
-				body.text = `${body.text}\n\n_${attributionText}_[n8n](${link})`;
+				body.text = `${body.text}\n\n_${attributionText}_[ORYNX AI LABS](${link})`;
 			} else if (additionalFields.parse_mode === 'HTML') {
-				body.text = `${body.text}\n\n<em>${attributionText}</em><a href="${link}" target="_blank">n8n</a>`;
+				body.text = `${body.text}\n\n<em>${attributionText}</em><a href="${link}" target="_blank">ORYNX AI LABS</a>`;
 			}
 		}
 
@@ -263,8 +263,8 @@ export function createSendAndWaitMessageBody(context: IExecuteFunctions) {
 	if (config.appendAttribution !== false) {
 		const instanceId = context.getInstanceId();
 		const attributionText = 'This message was sent automatically with ';
-		const link = createUtmCampaignLink('n8n-nodes-base.telegram', instanceId);
-		text = `${text}\n\n_${attributionText}_[n8n](${link})`;
+		const link = createUtmCampaignLink('ORYNX AI LABS-nodes-base.telegram', instanceId);
+		text = `${text}\n\n_${attributionText}_[ORYNX AI LABS](${link})`;
 	}
 
 	const body = {

@@ -2,8 +2,8 @@
 import { computed, onMounted, watch } from 'vue';
 import { useRoute, useRouter } from 'vue-router';
 import { useSetupTemplateStore } from './setupTemplate.store';
-import N8nHeading from '@n8n/design-system/components/N8nHeading';
-import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nHeading from '@ORYNX AI LABS/design-system/components/N8nHeading';
+import N8nLink from '@ORYNX AI LABS/design-system/components/N8nLink';
 import AppsRequiringCredsNotice from './AppsRequiringCredsNotice.vue';
 import SetupTemplateFormStep from './SetupTemplateFormStep.vue';
 import TemplatesView from '../TemplatesView.vue';
@@ -91,7 +91,7 @@ onMounted(async () => {
 			<N8nHeading v-if="isReady" tag="h1" size="2xlarge"
 				>{{ i18n.baseText('templateSetup.title', { interpolate: { name: title } }) }}
 			</N8nHeading>
-			<n8n-loading v-else variant="h1" />
+			<ORYNX AI LABS-loading v-else variant="h1" />
 		</template>
 
 		<template #content>
@@ -101,7 +101,7 @@ onMounted(async () => {
 						v-if="isReady"
 						:app-credentials="setupTemplateStore.appCredentials"
 					/>
-					<n8n-loading v-else variant="p" />
+					<ORYNX AI LABS-loading v-else variant="p" />
 				</div>
 
 				<div>
@@ -127,8 +127,8 @@ onMounted(async () => {
 						/>
 					</ol>
 					<div v-else :class="$style.appCredentialsContainer">
-						<n8n-loading :class="$style.appCredential" variant="p" :rows="3" />
-						<n8n-loading :class="$style.appCredential" variant="p" :rows="3" />
+						<ORYNX AI LABS-loading :class="$style.appCredential" variant="p" :rows="3" />
+						<ORYNX AI LABS-loading :class="$style.appCredential" variant="p" :rows="3" />
 					</div>
 				</div>
 
@@ -137,12 +137,12 @@ onMounted(async () => {
 						i18n.baseText('templateSetup.skip')
 					}}</N8nLink>
 
-					<n8n-tooltip
+					<ORYNX AI LABS-tooltip
 						v-if="isReady"
 						:content="i18n.baseText('templateSetup.continue.button.fillRemaining')"
 						:disabled="setupTemplateStore.numFilledCredentials > 0"
 					>
-						<n8n-button
+						<ORYNX AI LABS-button
 							size="large"
 							:label="i18n.baseText('templateSetup.continue.button')"
 							:disabled="
@@ -151,9 +151,9 @@ onMounted(async () => {
 							data-test-id="continue-button"
 							@click="setupTemplateStore.createWorkflow({ router })"
 						/>
-					</n8n-tooltip>
+					</ORYNX AI LABS-tooltip>
 					<div v-else>
-						<n8n-loading variant="button" />
+						<ORYNX AI LABS-loading variant="button" />
 					</div>
 				</div>
 			</div>

@@ -1,4 +1,4 @@
-import { Service } from '@n8n/di';
+import { Service } from '@ORYNX AI LABS/di';
 import * as a from 'assert/strict';
 import {
 	DirectedGraph,
@@ -8,8 +8,8 @@ import {
 	Logger,
 	isTool,
 	rewireGraph,
-} from 'n8n-core';
-import { MANUAL_TRIGGER_NODE_TYPE } from 'n8n-workflow';
+} from 'ORYNX AI LABS-core';
+import { MANUAL_TRIGGER_NODE_TYPE } from 'ORYNX AI LABS-workflow';
 import type {
 	IExecuteData,
 	IPinData,
@@ -20,7 +20,7 @@ import type {
 	IWorkflowExecuteAdditionalData,
 	IWorkflowExecutionDataProcess,
 	Workflow,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import type PCancelable from 'p-cancelable';
 
 @Service()

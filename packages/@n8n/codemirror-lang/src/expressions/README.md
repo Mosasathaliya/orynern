@@ -1,14 +1,14 @@
-# n8n Expression language support
+# ORYNX AI LABS Expression language support
 
 ## Usage
 
 ```js
-import { parserWithMetaData as n8nParser } from '@n8n/codemirror-lang';
+import { parserWithMetaData as ORYNX AI LABSParser } from '@ORYNX AI LABS/codemirror-lang';
 import { LanguageSupport, LRLanguage } from '@codemirror/language';
 import { parseMixed } from '@lezer/common';
 import { parser as jsParser } from '@lezer/javascript';
 
-const n8nPlusJsParser = n8nParser.configure({
+const ORYNX AI LABSPlusJsParser = ORYNX AI LABSParser.configure({
 	wrap: parseMixed((node) => {
 		if (node.type.isTop) return null;
 
@@ -18,10 +18,10 @@ const n8nPlusJsParser = n8nParser.configure({
 	}),
 });
 
-const n8nLanguage = LRLanguage.define({ parser: n8nPlusJsParser });
+const ORYNX AI LABSLanguage = LRLanguage.define({ parser: ORYNX AI LABSPlusJsParser });
 
-export function n8nExpressionLanguageSupport() {
-	return new LanguageSupport(n8nLanguage);
+export function ORYNX AI LABSExpressionLanguageSupport() {
+	return new LanguageSupport(ORYNX AI LABSLanguage);
 }
 ```
 

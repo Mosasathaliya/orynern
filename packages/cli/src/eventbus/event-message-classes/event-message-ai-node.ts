@@ -1,5 +1,5 @@
-import type { JsonObject } from 'n8n-workflow';
-import { EventMessageTypeNames } from 'n8n-workflow';
+import type { JsonObject } from 'ORYNX AI LABS-workflow';
+import { EventMessageTypeNames } from 'ORYNX AI LABS-workflow';
 
 import type { EventNamesAiNodesType } from '.';
 import { AbstractEventMessage, isEventMessageOptionsWithType } from './abstract-event-message';

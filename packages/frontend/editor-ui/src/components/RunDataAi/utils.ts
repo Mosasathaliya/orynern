@@ -13,7 +13,7 @@ import {
 	type Workflow,
 	type ITaskStartedData,
 	type IRunExecutionData,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import { type LogEntrySelection } from '../CanvasChat/types/logs';
 import { isProxy, isReactive, isRef, toRaw } from 'vue';
 

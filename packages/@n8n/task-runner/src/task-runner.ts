@@ -1,5 +1,5 @@
-import { isSerializedBuffer, toBuffer } from 'n8n-core';
-import { ApplicationError, ensureError, randomInt } from 'n8n-workflow';
+import { isSerializedBuffer, toBuffer } from 'ORYNX AI LABS-core';
+import { ApplicationError, ensureError, randomInt } from 'ORYNX AI LABS-workflow';
 import { nanoid } from 'nanoid';
 import { EventEmitter } from 'node:events';
 import { type MessageEvent, WebSocket } from 'ws';
@@ -120,11 +120,11 @@ export abstract class TaskRunner extends EventEmitter {
 				['ECONNREFUSED', 'ENOTFOUND'].some((code) => code === error.code)
 			) {
 				console.error(
-					`Error: Failed to connect to n8n task broker. Please ensure n8n task broker is reachable at: ${taskBrokerHost}`,
+					`Error: Failed to connect to ORYNX AI LABS task broker. Please ensure ORYNX AI LABS task broker is reachable at: ${taskBrokerHost}`,
 				);
 				process.exit(1);
 			} else {
-				console.error(`Error: Failed to connect to n8n task broker at ${taskBrokerHost}`);
+				console.error(`Error: Failed to connect to ORYNX AI LABS task broker at ${taskBrokerHost}`);
 				console.error('Details:', event.message || 'Unknown error');
 			}
 		});
@@ -144,7 +144,7 @@ export abstract class TaskRunner extends EventEmitter {
 	}
 
 	private receiveMessage = (message: MessageEvent) => {
-		// eslint-disable-next-line n8n-local-rules/no-uncaught-json-parse
+		// eslint-disable-next-line ORYNX AI LABS-local-rules/no-uncaught-json-parse
 		const data = JSON.parse(message.data as string) as BrokerMessage.ToRunner.All;
 		void this.onMessage(data);
 	};

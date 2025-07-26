@@ -45,10 +45,10 @@ const {
 	<div :class="$style.container">
 		<Logo location="authView" :release-channel="releaseChannel" />
 		<div v-if="subtitle" :class="$style.textContainer">
-			<n8n-text size="large">{{ subtitle }}</n8n-text>
+			<ORYNX AI LABS-text size="large">{{ subtitle }}</ORYNX AI LABS-text>
 		</div>
 		<div :class="$style.formContainer">
-			<n8n-form-box
+			<ORYNX AI LABS-form-box
 				v-bind="form"
 				data-test-id="auth-form"
 				:button-loading="formLoading"
@@ -57,7 +57,7 @@ const {
 				@update="onUpdate"
 			>
 				<SSOLogin v-if="withSso" />
-			</n8n-form-box>
+			</ORYNX AI LABS-form-box>
 		</div>
 	</div>
 </template>

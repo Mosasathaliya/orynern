@@ -1,7 +1,7 @@
-import { StatisticsNames, WorkflowStatistics } from '@n8n/db';
-import { WorkflowStatisticsRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
-import { type InsertResult, QueryFailedError } from '@n8n/typeorm';
+import { StatisticsNames, WorkflowStatistics } from '@ORYNX AI LABS/db';
+import { WorkflowStatisticsRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
+import { type InsertResult, QueryFailedError } from '@ORYNX AI LABS/typeorm';
 import { mock, mockClear } from 'jest-mock-extended';
 
 import { mockEntityManager } from '@test/mocking';

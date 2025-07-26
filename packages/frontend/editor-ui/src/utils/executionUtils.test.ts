@@ -6,7 +6,7 @@ import {
 	getExecutionErrorMessage,
 	getExecutionErrorToastConfiguration,
 } from './executionUtils';
-import type { INode, IRunData, IPinData, ExecutionError } from 'n8n-workflow';
+import type { INode, IRunData, IPinData, ExecutionError } from 'ORYNX AI LABS-workflow';
 import { type INodeUi } from '../Interface';
 import { CHAT_TRIGGER_NODE_TYPE, FORM_TRIGGER_NODE_TYPE, GITHUB_NODE_TYPE } from '@/constants';
 import { createTestNode } from '@/__tests__/mocks';
@@ -16,7 +16,7 @@ const WAIT_NODE_TYPE = 'waitNode';
 
 const windowOpenSpy = vi.spyOn(window, 'open');
 
-vi.mock('@n8n/stores/useRootStore', () => ({
+vi.mock('@ORYNX AI LABS/stores/useRootStore', () => ({
 	useRootStore: () => ({
 		formWaitingUrl: 'http://localhost:5678/form-waiting',
 		webhookWaitingUrl: 'http://localhost:5678/webhook-waiting',
@@ -212,7 +212,7 @@ describe('waitingNodeTooltip', () => {
 		const node: INodeUi = {
 			id: '1',
 			name: 'Wait',
-			type: 'n8n-nodes-base.wait',
+			type: 'ORYNX AI LABS-nodes-base.wait',
 			typeVersion: 1,
 			position: [0, 0],
 			parameters: {
@@ -227,7 +227,7 @@ describe('waitingNodeTooltip', () => {
 		const node: INodeUi = {
 			id: '1',
 			name: 'Wait',
-			type: 'n8n-nodes-base.wait',
+			type: 'ORYNX AI LABS-nodes-base.wait',
 			typeVersion: 1,
 			position: [0, 0],
 			parameters: {
@@ -245,7 +245,7 @@ describe('waitingNodeTooltip', () => {
 		const node: INodeUi = {
 			id: '1',
 			name: 'Wait',
-			type: 'n8n-nodes-base.wait',
+			type: 'ORYNX AI LABS-nodes-base.wait',
 			typeVersion: 1,
 			position: [0, 0],
 			parameters: {
@@ -266,7 +266,7 @@ describe('waitingNodeTooltip', () => {
 		const node: INodeUi = {
 			id: '1',
 			name: 'Form',
-			type: 'n8n-nodes-base.form',
+			type: 'ORYNX AI LABS-nodes-base.form',
 			typeVersion: 1,
 			position: [0, 0],
 			parameters: {},
@@ -282,7 +282,7 @@ describe('waitingNodeTooltip', () => {
 		const node: INodeUi = {
 			id: '1',
 			name: 'SendWait',
-			type: 'n8n-nodes-base.sendWait',
+			type: 'ORYNX AI LABS-nodes-base.sendWait',
 			typeVersion: 1,
 			position: [0, 0],
 			parameters: {
@@ -315,7 +315,7 @@ describe('waitingNodeTooltip', () => {
 		const node: INodeUi = {
 			id: '1',
 			name: 'Wait',
-			type: 'n8n-nodes-base.wait',
+			type: 'ORYNX AI LABS-nodes-base.wait',
 			typeVersion: 1,
 			position: [0, 0],
 			parameters: {

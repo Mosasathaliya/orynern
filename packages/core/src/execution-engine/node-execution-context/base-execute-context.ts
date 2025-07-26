@@ -1,4 +1,4 @@
-import { Container } from '@n8n/di';
+import { Container } from '@ORYNX AI LABS/di';
 import { get } from 'lodash';
 import type {
 	Workflow,
@@ -21,14 +21,14 @@ import type {
 	ISourceData,
 	AiEvent,
 	NodeConnectionType,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import {
 	ApplicationError,
 	NodeHelpers,
 	NodeConnectionTypes,
 	WAIT_INDEFINITELY,
 	WorkflowDataProxy,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import { BinaryDataService } from '@/binary-data/binary-data.service';
 
@@ -162,7 +162,7 @@ export class BaseExecuteContext extends NodeExecutionContext {
 
 	getInputSourceData(inputIndex = 0, connectionType = NodeConnectionTypes.Main): ISourceData {
 		if (this.executeData?.source === null) {
-			// Should never happen as n8n sets it automatically
+			// Should never happen as ORYNX AI LABS sets it automatically
 			throw new ApplicationError('Source data is missing');
 		}
 		return this.executeData.source[connectionType][inputIndex]!;

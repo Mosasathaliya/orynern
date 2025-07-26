@@ -2,7 +2,7 @@
 import { formatTokenUsageCount } from '@/components/RunDataAi/utils';
 import { useI18n } from '@/composables/useI18n';
 import { type LlmTokenUsageData } from '@/Interface';
-import { N8nText } from '@n8n/design-system';
+import { N8nText } from '@ORYNX AI LABS/design-system';
 
 const { consumedTokens } = defineProps<{ consumedTokens: LlmTokenUsageData }>();
 const i18n = useI18n();

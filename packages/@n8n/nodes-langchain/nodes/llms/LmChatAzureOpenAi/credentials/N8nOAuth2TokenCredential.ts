@@ -1,12 +1,12 @@
 import type { TokenCredential, AccessToken } from '@azure/identity';
-import type { ClientOAuth2TokenData } from '@n8n/client-oauth2';
-import { ClientOAuth2 } from '@n8n/client-oauth2';
-import type { INode } from 'n8n-workflow';
-import { NodeOperationError } from 'n8n-workflow';
+import type { ClientOAuth2TokenData } from '@ORYNX AI LABS/client-oauth2';
+import { ClientOAuth2 } from '@ORYNX AI LABS/client-oauth2';
+import type { INode } from 'ORYNX AI LABS-workflow';
+import { NodeOperationError } from 'ORYNX AI LABS-workflow';
 
 import type { AzureEntraCognitiveServicesOAuth2ApiCredential } from '../types';
 /**
- * Adapts n8n's credential retrieval into the TokenCredential interface expected by @azure/identity
+ * Adapts ORYNX AI LABS's credential retrieval into the TokenCredential interface expected by @azure/identity
  */
 export class N8nOAuth2TokenCredential implements TokenCredential {
 	constructor(

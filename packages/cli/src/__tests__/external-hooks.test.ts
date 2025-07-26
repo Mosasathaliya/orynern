@@ -1,11 +1,11 @@
-import type { GlobalConfig } from '@n8n/config';
-import type { WorkflowRepository } from '@n8n/db';
-import type { CredentialsRepository, SettingsRepository } from '@n8n/db';
-import type { UserRepository } from '@n8n/db';
+import type { GlobalConfig } from '@ORYNX AI LABS/config';
+import type { WorkflowRepository } from '@ORYNX AI LABS/db';
+import type { CredentialsRepository, SettingsRepository } from '@ORYNX AI LABS/db';
+import type { UserRepository } from '@ORYNX AI LABS/db';
 import { mock } from 'jest-mock-extended';
-import type { ErrorReporter, Logger } from 'n8n-core';
-import type { IWorkflowBase } from 'n8n-workflow';
-import { UnexpectedError } from 'n8n-workflow';
+import type { ErrorReporter, Logger } from 'ORYNX AI LABS-core';
+import type { IWorkflowBase } from 'ORYNX AI LABS-workflow';
+import { UnexpectedError } from 'ORYNX AI LABS-workflow';
 
 import { ExternalHooks } from '@/external-hooks';
 
@@ -83,7 +83,7 @@ describe('ExternalHooks', () => {
 
 	describe('run()', () => {
 		it('should not throw if no hooks are registered', async () => {
-			await externalHooks.run('n8n.stop');
+			await externalHooks.run('ORYNX AI LABS.stop');
 		});
 
 		it('should execute registered hooks', async () => {

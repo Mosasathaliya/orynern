@@ -6,8 +6,8 @@ import type { INodeUi } from '@/Interface';
 import { HTTP_REQUEST_NODE_TYPE, IF_NODE_TYPE, MAX_PINNED_DATA_SIZE } from '@/constants';
 import { useWorkflowsStore } from '@/stores/workflows.store';
 import { useTelemetry } from '@/composables/useTelemetry';
-import { NodeConnectionTypes, STICKY_NODE_TYPE } from 'n8n-workflow';
-import type { NodeConnectionType, INodeTypeDescription } from 'n8n-workflow';
+import { NodeConnectionTypes, STICKY_NODE_TYPE } from 'ORYNX AI LABS-workflow';
+import type { NodeConnectionType, INodeTypeDescription } from 'ORYNX AI LABS-workflow';
 
 vi.mock('@/composables/useToast', () => ({ useToast: vi.fn(() => ({ showError: vi.fn() })) }));
 vi.mock('@/composables/useI18n', () => ({
@@ -240,9 +240,9 @@ describe('usePinnedData', () => {
 			const node = ref({
 				name: 'zero output node',
 				typeVersion: 1,
-				type: 'n8n-nodes-base.stopAndError',
+				type: 'ORYNX AI LABS-nodes-base.stopAndError',
 			} as INodeUi);
-			getNodeType.mockReturnValue(makeNodeType([], 'n8n-nodes-base.stopAndError'));
+			getNodeType.mockReturnValue(makeNodeType([], 'ORYNX AI LABS-nodes-base.stopAndError'));
 
 			const { canPinNode } = usePinnedData(node);
 

@@ -1,6 +1,6 @@
-import { NodeVM } from '@n8n/vm2';
-import type { IExecuteFunctions, INodeExecutionData } from 'n8n-workflow';
-import { NodeOperationError } from 'n8n-workflow';
+import { NodeVM } from '@ORYNX AI LABS/vm2';
+import type { IExecuteFunctions, INodeExecutionData } from 'ORYNX AI LABS-workflow';
+import { NodeOperationError } from 'ORYNX AI LABS-workflow';
 
 const returnRegExp = /\breturn\b/g;
 export function sortByCode(

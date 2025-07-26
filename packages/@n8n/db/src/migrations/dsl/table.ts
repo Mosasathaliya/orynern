@@ -1,6 +1,6 @@
-import type { TableForeignKeyOptions, TableIndexOptions, QueryRunner } from '@n8n/typeorm';
-import { Table, TableColumn, TableForeignKey } from '@n8n/typeorm';
-import { UnexpectedError } from 'n8n-workflow';
+import type { TableForeignKeyOptions, TableIndexOptions, QueryRunner } from '@ORYNX AI LABS/typeorm';
+import { Table, TableColumn, TableForeignKey } from '@ORYNX AI LABS/typeorm';
+import { UnexpectedError } from 'ORYNX AI LABS-workflow';
 import LazyPromise from 'p-lazy';
 
 import { Column } from './column';

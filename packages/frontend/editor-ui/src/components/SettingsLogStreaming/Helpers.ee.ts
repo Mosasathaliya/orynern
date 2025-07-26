@@ -2,12 +2,12 @@ import type {
 	INodeCredentials,
 	INodeParameters,
 	MessageEventBusDestinationOptions,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import type { INodeUi } from '@/Interface';
 
 export function destinationToFakeINodeUi(
 	destination: MessageEventBusDestinationOptions,
-	fakeType = 'n8n-nodes-base.stickyNote',
+	fakeType = 'ORYNX AI LABS-nodes-base.stickyNote',
 ): INodeUi {
 	return {
 		id: destination.id,

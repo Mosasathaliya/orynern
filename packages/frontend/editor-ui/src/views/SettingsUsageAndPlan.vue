@@ -9,7 +9,7 @@ import { useUIStore } from '@/stores/ui.store';
 import { useToast } from '@/composables/useToast';
 import { useDocumentTitle } from '@/composables/useDocumentTitle';
 import { hasPermission } from '@/utils/rbac/permissions';
-import N8nInfoTip from '@n8n/design-system/components/N8nInfoTip';
+import N8nInfoTip from '@ORYNX AI LABS/design-system/components/N8nInfoTip';
 import { COMMUNITY_PLUS_ENROLLMENT_MODAL } from '@/constants';
 import { useUsersStore } from '@/stores/users.store';
 import { getResourcePermissions } from '@/permissions';
@@ -159,11 +159,11 @@ const openCommunityRegisterModal = () => {
 
 <template>
 	<div class="settings-usage-and-plan">
-		<n8n-heading tag="h2" size="2xlarge">{{
+		<ORYNX AI LABS-heading tag="h2" size="2xlarge">{{
 			locale.baseText('settings.usageAndPlan.title')
-		}}</n8n-heading>
+		}}</ORYNX AI LABS-heading>
 		<div v-if="!usageStore.isLoading">
-			<n8n-heading tag="h3" :class="$style.title" size="large">
+			<ORYNX AI LABS-heading tag="h3" :class="$style.title" size="large">
 				<i18n-t keypath="settings.usageAndPlan.description" tag="span">
 					<template #name>{{ badgedPlanName.name ?? usageStore.planName }}</template>
 					<template #type>
@@ -185,7 +185,7 @@ const openCommunityRegisterModal = () => {
 						<N8nBadge>{{ badgedPlanName.badge }}</N8nBadge>
 					</N8nTooltip>
 				</span>
-			</n8n-heading>
+			</ORYNX AI LABS-heading>
 
 			<N8nNotice v-if="isCommunity && canUserRegisterCommunityPlus" class="mt-0" theme="warning">
 				<i18n-t keypath="settings.usageAndPlan.callOut">
@@ -201,9 +201,9 @@ const openCommunityRegisterModal = () => {
 			</N8nNotice>
 
 			<div :class="$style.quota">
-				<n8n-text size="medium" color="text-light">
+				<ORYNX AI LABS-text size="medium" color="text-light">
 					{{ locale.baseText('settings.usageAndPlan.activeWorkflows') }}
-				</n8n-text>
+				</ORYNX AI LABS-text>
 				<div :class="$style.chart">
 					<span v-if="usageStore.activeWorkflowTriggersLimit > 0" :class="$style.chartLine">
 						<span
@@ -230,7 +230,7 @@ const openCommunityRegisterModal = () => {
 			<N8nInfoTip>{{ locale.baseText('settings.usageAndPlan.activeWorkflows.hint') }}</N8nInfoTip>
 
 			<div :class="$style.buttons">
-				<n8n-button
+				<ORYNX AI LABS-button
 					v-if="canUserActivateLicense"
 					:class="$style.buttonTertiary"
 					type="tertiary"
@@ -238,17 +238,17 @@ const openCommunityRegisterModal = () => {
 					@click="onAddActivationKey"
 				>
 					<span>{{ locale.baseText('settings.usageAndPlan.button.activation') }}</span>
-				</n8n-button>
-				<n8n-button v-if="usageStore.managementToken" size="large" @click="onManagePlan">
+				</ORYNX AI LABS-button>
+				<ORYNX AI LABS-button v-if="usageStore.managementToken" size="large" @click="onManagePlan">
 					<a :href="managePlanUrl" target="_blank">{{
 						locale.baseText('settings.usageAndPlan.button.manage')
 					}}</a>
-				</n8n-button>
-				<n8n-button v-else size="large" @click.prevent="onViewPlans">
+				</ORYNX AI LABS-button>
+				<ORYNX AI LABS-button v-else size="large" @click.prevent="onViewPlans">
 					<a :href="viewPlansUrl" target="_blank">{{
 						locale.baseText('settings.usageAndPlan.button.plans')
 					}}</a>
-				</n8n-button>
+				</ORYNX AI LABS-button>
 			</div>
 
 			<el-dialog
@@ -261,19 +261,19 @@ const openCommunityRegisterModal = () => {
 				@opened="onDialogOpened"
 			>
 				<template #default>
-					<n8n-input
+					<ORYNX AI LABS-input
 						ref="activationKeyInput"
 						v-model="activationKey"
 						:placeholder="locale.baseText('settings.usageAndPlan.dialog.activation.label')"
 					/>
 				</template>
 				<template #footer>
-					<n8n-button type="secondary" @click="activationKeyModal = false">
+					<ORYNX AI LABS-button type="secondary" @click="activationKeyModal = false">
 						{{ locale.baseText('settings.usageAndPlan.dialog.activation.cancel') }}
-					</n8n-button>
-					<n8n-button @click="onLicenseActivation">
+					</ORYNX AI LABS-button>
+					<ORYNX AI LABS-button @click="onLicenseActivation">
 						{{ locale.baseText('settings.usageAndPlan.dialog.activation.activate') }}
-					</n8n-button>
+					</ORYNX AI LABS-button>
 				</template>
 			</el-dialog>
 		</div>

@@ -1,4 +1,4 @@
-import { UnexpectedError } from 'n8n-workflow';
+import { UnexpectedError } from 'ORYNX AI LABS-workflow';
 
 type UserLike = {
 	id: string;
@@ -31,7 +31,7 @@ type FieldName = 'user' | 'inviter' | 'invitee';
 /**
  * Mark redactable properties in a `{ user: UserLike }` field in an `LogStreamingEventRelay`
  * method arg. These properties will be later redacted by the log streaming
- * destination based on user prefs. Only for `n8n.audit.*` logs.
+ * destination based on user prefs. Only for `ORYNX AI LABS.audit.*` logs.
  *
  * Also transform `id` to `userId` and `role` to `globalRole`.
  *

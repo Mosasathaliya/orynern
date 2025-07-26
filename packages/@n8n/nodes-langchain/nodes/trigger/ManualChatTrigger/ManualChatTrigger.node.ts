@@ -4,7 +4,7 @@ import {
 	type INodeTypeDescription,
 	type ITriggerResponse,
 	NodeConnectionTypes,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 export class ManualChatTrigger implements INodeType {
 	description: INodeTypeDescription = {
@@ -26,7 +26,7 @@ export class ManualChatTrigger implements INodeType {
 			resources: {
 				primaryDocumentation: [
 					{
-						url: 'https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-langchain.chattrigger/',
+						url: 'https://docs.ORYNX AI LABS.io/integrations/builtin/core-nodes/ORYNX AI LABS-nodes-langchain.chattrigger/',
 					},
 				],
 			},
@@ -45,7 +45,7 @@ export class ManualChatTrigger implements INodeType {
 				default: '',
 			},
 			{
-				// eslint-disable-next-line n8n-nodes-base/node-param-display-name-miscased
+				// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-display-name-miscased
 				displayName: 'Chat and execute workflow',
 				name: 'openChat',
 				type: 'button',

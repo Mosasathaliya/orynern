@@ -1,13 +1,13 @@
-import type { SourceControlledFile } from '@n8n/api-types';
-import type { Variables } from '@n8n/db';
-import type { FolderWithWorkflowAndSubFolderCount } from '@n8n/db';
-import type { TagEntity } from '@n8n/db';
-import type { User } from '@n8n/db';
-import type { FolderRepository } from '@n8n/db';
-import type { TagRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
+import type { SourceControlledFile } from '@ORYNX AI LABS/api-types';
+import type { Variables } from '@ORYNX AI LABS/db';
+import type { FolderWithWorkflowAndSubFolderCount } from '@ORYNX AI LABS/db';
+import type { TagEntity } from '@ORYNX AI LABS/db';
+import type { User } from '@ORYNX AI LABS/db';
+import type { FolderRepository } from '@ORYNX AI LABS/db';
+import type { TagRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
 import { mock } from 'jest-mock-extended';
-import { InstanceSettings } from 'n8n-core';
+import { InstanceSettings } from 'ORYNX AI LABS-core';
 
 import { SourceControlPreferencesService } from '@/environments.ee/source-control/source-control-preferences.service.ee';
 import { SourceControlService } from '@/environments.ee/source-control/source-control.service.ee';

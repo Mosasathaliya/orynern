@@ -1,4 +1,4 @@
-import type { ICredentialType, INodeProperties } from 'n8n-workflow';
+import type { ICredentialType, INodeProperties } from 'ORYNX AI LABS-workflow';
 
 //https://api.slack.com/authentication/oauth-v2
 const userScopes = [
@@ -70,7 +70,7 @@ export class SlackOAuth2Api implements ICredentialType {
 		},
 		{
 			displayName:
-				'If you get an Invalid Scopes error, make sure you add the correct one <a target="_blank" href="https://docs.n8n.io/integrations/builtin/credentials/slack/#using-oauth">here</a> to your Slack integration',
+				'If you get an Invalid Scopes error, make sure you add the correct one <a target="_blank" href="https://docs.ORYNX AI LABS.io/integrations/builtin/credentials/slack/#using-oauth">here</a> to your Slack integration',
 			name: 'notice',
 			type: 'notice',
 			default: '',

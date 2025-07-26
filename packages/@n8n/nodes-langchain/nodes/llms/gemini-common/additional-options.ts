@@ -1,5 +1,5 @@
 import type { HarmBlockThreshold, HarmCategory } from '@google/generative-ai';
-import type { INodeProperties } from 'n8n-workflow';
+import type { INodeProperties } from 'ORYNX AI LABS-workflow';
 
 import { harmCategories, harmThresholds } from './safety-options';
 

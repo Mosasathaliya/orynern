@@ -42,9 +42,9 @@ describe('Subscriber', () => {
 		it('should subscribe to pubsub channel', async () => {
 			const subscriber = new Subscriber(mock(), redisClientService, mock(), mock());
 
-			await subscriber.subscribe('n8n.commands');
+			await subscriber.subscribe('ORYNX AI LABS.commands');
 
-			expect(client.subscribe).toHaveBeenCalledWith('n8n.commands', expect.any(Function));
+			expect(client.subscribe).toHaveBeenCalledWith('ORYNX AI LABS.commands', expect.any(Function));
 		});
 	});
 });

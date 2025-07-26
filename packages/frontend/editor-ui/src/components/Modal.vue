@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { ElDialog } from 'element-plus';
 import { computed, onMounted, onBeforeUnmount } from 'vue';
-import type { EventBus } from '@n8n/utils/event-bus';
+import type { EventBus } from '@ORYNX AI LABS/utils/event-bus';
 import { useUIStore } from '@/stores/ui.store';
 import type { ModalKey } from '@/Interface';
 import { APP_MODALS_ELEMENT_ID } from '@/constants';
@@ -157,10 +157,10 @@ function getCustomClass() {
 		<template v-else-if="title" #title>
 			<div :class="centerTitle ? $style.centerTitle : ''">
 				<div v-if="title">
-					<n8n-heading tag="h1" size="xlarge">{{ title }}</n8n-heading>
+					<ORYNX AI LABS-heading tag="h1" size="xlarge">{{ title }}</ORYNX AI LABS-heading>
 				</div>
 				<div v-if="subtitle" :class="$style.subtitle">
-					<n8n-heading tag="h3" size="small" color="text-light">{{ subtitle }}</n8n-heading>
+					<ORYNX AI LABS-heading tag="h3" size="small" color="text-light">{{ subtitle }}</ORYNX AI LABS-heading>
 				</div>
 			</div>
 		</template>
@@ -172,7 +172,7 @@ function getCustomClass() {
 		>
 			<slot v-if="!loading" name="content" />
 			<div v-else :class="$style.loader">
-				<n8n-spinner />
+				<ORYNX AI LABS-spinner />
 			</div>
 		</div>
 		<div v-if="!loading && $slots.footer" :class="$style.footer">

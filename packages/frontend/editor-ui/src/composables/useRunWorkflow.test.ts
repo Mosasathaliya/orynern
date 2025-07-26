@@ -2,7 +2,7 @@ import { setActivePinia } from 'pinia';
 import { createTestingPinia } from '@pinia/testing';
 import { useRouter } from 'vue-router';
 import type router from 'vue-router';
-import { ExpressionError, NodeConnectionTypes } from 'n8n-workflow';
+import { ExpressionError, NodeConnectionTypes } from 'ORYNX AI LABS-workflow';
 import type {
 	IPinData,
 	IRunData,
@@ -11,7 +11,7 @@ import type {
 	ITaskData,
 	INodeConnections,
 	INode,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import { useRunWorkflow } from '@/composables/useRunWorkflow';
 import type { IExecutionResponse, IStartRunData, IWorkflowData } from '@/Interface';
@@ -25,7 +25,7 @@ import { useSettingsStore } from '@/stores/settings.store';
 import { usePushConnectionStore } from '@/stores/pushConnection.store';
 import { createTestNode, createTestWorkflow } from '@/__tests__/mocks';
 import { waitFor } from '@testing-library/vue';
-import { useAgentRequestStore } from '@n8n/stores/useAgentRequestStore';
+import { useAgentRequestStore } from '@ORYNX AI LABS/stores/useAgentRequestStore';
 
 vi.mock('@/stores/workflows.store', () => {
 	const storeState: Partial<ReturnType<typeof useWorkflowsStore>> & {
@@ -240,7 +240,7 @@ describe('useRunWorkflow({ router })', () => {
 				nodes: [
 					{
 						name: 'Slack',
-						type: 'n8n-nodes-base.slackTrigger',
+						type: 'ORYNX AI LABS-nodes-base.slackTrigger',
 						disabled: false,
 					},
 				],
@@ -271,7 +271,7 @@ describe('useRunWorkflow({ router })', () => {
 				nodes: [
 					{
 						name: 'Slack',
-						type: 'n8n-nodes-base.slackTrigger',
+						type: 'ORYNX AI LABS-nodes-base.slackTrigger',
 						disabled: false,
 					},
 				],
@@ -605,7 +605,7 @@ describe('useRunWorkflow({ router })', () => {
 							param: '0',
 						},
 						position: [0, 0],
-						type: 'n8n-nodes-base.test',
+						type: 'ORYNX AI LABS-nodes-base.test',
 						typeVersion: 1,
 					} as INode,
 				],
@@ -905,7 +905,7 @@ describe('useRunWorkflow({ router })', () => {
 			return {
 				name,
 				position,
-				type: 'n8n-nodes-base.test',
+				type: 'ORYNX AI LABS-nodes-base.test',
 				typeVersion: 1,
 				id: name,
 				parameters: {},

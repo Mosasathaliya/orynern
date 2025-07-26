@@ -1,5 +1,5 @@
 {
-  "name": "@n8n/constants",
+  "name": "@ORYNX AI LABS/constants",
   "version": "0.2.0",
   "scripts": {
     "clean": "rimraf dist .turbo",
@@ -19,6 +19,6 @@
     "dist/**/*"
   ],
   "devDependencies": {
-    "@n8n/typescript-config": "workspace:*"
+    "@ORYNX AI LABS/typescript-config": "workspace:*"
   }
 }

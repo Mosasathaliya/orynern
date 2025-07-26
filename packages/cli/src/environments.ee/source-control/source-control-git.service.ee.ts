@@ -1,8 +1,8 @@
-import type { User } from '@n8n/db';
-import { Service } from '@n8n/di';
+import type { User } from '@ORYNX AI LABS/db';
+import { Service } from '@ORYNX AI LABS/di';
 import { execSync } from 'child_process';
-import { Logger } from 'n8n-core';
-import { UnexpectedError } from 'n8n-workflow';
+import { Logger } from 'ORYNX AI LABS-core';
+import { UnexpectedError } from 'ORYNX AI LABS-workflow';
 import path from 'path';
 import type {
 	CommitResult,

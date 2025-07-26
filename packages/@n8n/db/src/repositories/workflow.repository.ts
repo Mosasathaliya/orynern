@@ -1,6 +1,6 @@
-import { GlobalConfig } from '@n8n/config';
-import { Service } from '@n8n/di';
-import { DataSource, Repository, In, Like } from '@n8n/typeorm';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
+import { Service } from '@ORYNX AI LABS/di';
+import { DataSource, Repository, In, Like } from '@ORYNX AI LABS/typeorm';
 import type {
 	SelectQueryBuilder,
 	UpdateResult,
@@ -9,8 +9,8 @@ import type {
 	FindManyOptions,
 	FindOptionsRelations,
 	EntityManager,
-} from '@n8n/typeorm';
-import { PROJECT_ROOT } from 'n8n-workflow';
+} from '@ORYNX AI LABS/typeorm';
+import { PROJECT_ROOT } from 'ORYNX AI LABS-workflow';
 
 import { FolderRepository } from './folder.repository';
 import { WebhookEntity, TagEntity, WorkflowEntity, WorkflowTagMapping } from '../entities';

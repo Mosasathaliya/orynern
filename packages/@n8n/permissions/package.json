@@ -1,5 +1,5 @@
 {
-  "name": "@n8n/permissions",
+  "name": "@ORYNX AI LABS/permissions",
   "version": "0.24.0",
   "scripts": {
     "clean": "rimraf dist .turbo",
@@ -24,6 +24,6 @@
     "zod": "catalog:"
   },
   "devDependencies": {
-    "@n8n/typescript-config": "workspace:*"
+    "@ORYNX AI LABS/typescript-config": "workspace:*"
   }
 }

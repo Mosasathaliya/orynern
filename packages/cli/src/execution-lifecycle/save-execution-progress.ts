@@ -1,7 +1,7 @@
-import { ExecutionRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
-import { ErrorReporter, Logger } from 'n8n-core';
-import type { IRunExecutionData, ITaskData } from 'n8n-workflow';
+import { ExecutionRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
+import { ErrorReporter, Logger } from 'ORYNX AI LABS-core';
+import type { IRunExecutionData, ITaskData } from 'ORYNX AI LABS-workflow';
 
 export async function saveExecutionProgress(
 	workflowId: string,

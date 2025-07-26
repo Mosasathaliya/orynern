@@ -6,7 +6,7 @@ import {
 	type INodeTypeDescription,
 	type ITriggerResponse,
 	NodeConnectionTypes,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 export class LocalFileTrigger implements INodeType {
 	description: INodeTypeDescription = {

@@ -28,13 +28,13 @@ const closeModal = () => {
 <template>
 	<Modal width="500px" :name="props.modalName" :before-close="props.data.beforeClose">
 		<template #header>
-			<n8n-heading tag="h2" size="xlarge">
+			<ORYNX AI LABS-heading tag="h2" size="xlarge">
 				{{ i18n.baseText('workflowHistory.action.restore.modal.title') }}
-			</n8n-heading>
+			</ORYNX AI LABS-heading>
 		</template>
 		<template #content>
 			<div>
-				<n8n-text>
+				<ORYNX AI LABS-text>
 					<i18n-t keypath="workflowHistory.action.restore.modal.subtitle" tag="span">
 						<template #date>
 							<strong>{{ props.data.formattedCreatedAt }}</strong>
@@ -53,12 +53,12 @@ const closeModal = () => {
 							}}&rdquo;
 						</template>
 					</i18n-t>
-				</n8n-text>
+				</ORYNX AI LABS-text>
 			</div>
 		</template>
 		<template #footer>
 			<div :class="$style.footer">
-				<n8n-button
+				<ORYNX AI LABS-button
 					v-for="(button, index) in props.data.buttons"
 					:key="index"
 					size="medium"
@@ -71,7 +71,7 @@ const closeModal = () => {
 					"
 				>
 					{{ button.text }}
-				</n8n-button>
+				</ORYNX AI LABS-button>
 			</div>
 		</template>
 	</Modal>

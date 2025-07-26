@@ -28,7 +28,7 @@ function createTemplate(icon: Icon): StoryFn {
 			icon,
 		}),
 		template:
-			'<div style="height: 500px"><n8n-icon-picker v-model="icon" v-bind="args" @update:model-value="onIconSelected" /></div>',
+			'<div style="height: 500px"><ORYNX AI LABS-icon-picker v-model="icon" v-bind="args" @update:model-value="onIconSelected" /></div>',
 		methods: {
 			onIconSelected: action('iconSelected'),
 		},

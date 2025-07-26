@@ -6,7 +6,7 @@ import { i18n } from '@/plugins/i18n';
 import { useNodeTypesStore } from '@/stores/nodeTypes.store';
 import { useCommunityNodesStore } from '@/stores/communityNodes.store';
 import { captureException } from '@sentry/vue';
-import { N8nText, N8nTooltip, N8nIcon } from '@n8n/design-system';
+import { N8nText, N8nTooltip, N8nIcon } from '@ORYNX AI LABS/design-system';
 
 const { activeViewStack } = useViewStacks();
 

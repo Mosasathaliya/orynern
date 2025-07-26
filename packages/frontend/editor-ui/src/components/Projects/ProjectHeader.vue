@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import { computed } from 'vue';
 import { useRoute, useRouter } from 'vue-router';
-import type { UserAction } from '@n8n/design-system';
-import { N8nButton, N8nTooltip } from '@n8n/design-system';
+import type { UserAction } from '@ORYNX AI LABS/design-system';
+import { N8nButton, N8nTooltip } from '@ORYNX AI LABS/design-system';
 import { useI18n } from '@/composables/useI18n';
 import { type ProjectIcon as ProjectIconType, ProjectTypes } from '@/types/projects.types';
 import { useProjectsStore } from '@/stores/projects.store';

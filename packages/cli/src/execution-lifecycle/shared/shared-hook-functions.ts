@@ -1,9 +1,9 @@
-import type { IExecutionDb } from '@n8n/db';
-import { ExecutionRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
+import type { IExecutionDb } from '@ORYNX AI LABS/db';
+import { ExecutionRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
 import pick from 'lodash/pick';
-import { Logger } from 'n8n-core';
-import { ensureError, type ExecutionStatus, type IRun, type IWorkflowBase } from 'n8n-workflow';
+import { Logger } from 'ORYNX AI LABS-core';
+import { ensureError, type ExecutionStatus, type IRun, type IWorkflowBase } from 'ORYNX AI LABS-workflow';
 
 import type { UpdateExecutionPayload } from '@/interfaces';
 import { ExecutionMetadataService } from '@/services/execution-metadata.service';

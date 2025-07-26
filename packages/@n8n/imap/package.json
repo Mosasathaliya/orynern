@@ -1,5 +1,5 @@
 {
-  "name": "@n8n/imap",
+  "name": "@ORYNX AI LABS/imap",
   "version": "0.9.0",
   "scripts": {
     "clean": "rimraf dist .turbo",
@@ -27,7 +27,7 @@
     "uuencode": "0.0.4"
   },
   "devDependencies": {
-    "@n8n/typescript-config": "workspace:*",
+    "@ORYNX AI LABS/typescript-config": "workspace:*",
     "@types/imap": "^0.8.40",
     "@types/quoted-printable": "^1.0.2",
     "@types/utf8": "^3.0.3",

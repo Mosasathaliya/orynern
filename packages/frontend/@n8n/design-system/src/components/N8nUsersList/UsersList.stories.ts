@@ -1,7 +1,7 @@
 import { action } from '@storybook/addon-actions';
 import type { StoryFn } from '@storybook/vue3';
 
-import type { IUser } from '@n8n/design-system/types';
+import type { IUser } from '@ORYNX AI LABS/design-system/types';
 
 import N8nUsersList from './UsersList.vue';
 
@@ -24,7 +24,7 @@ const Template: StoryFn = (args, { argTypes }) => ({
 	components: {
 		N8nUsersList,
 	},
-	template: '<n8n-users-list v-bind="args" :actions="actions" @action="action" />',
+	template: '<ORYNX AI LABS-users-list v-bind="args" :actions="actions" @action="action" />',
 	methods,
 });
 
@@ -47,7 +47,7 @@ UsersList.args = {
 			firstName: 'Sunny',
 			lastName: 'Side',
 			fullName: 'Sunny Side',
-			email: 'sunny@n8n.io',
+			email: 'sunny@ORYNX AI LABS.io',
 			isDefaultUser: false,
 			isPendingUser: false,
 			isOwner: true,
@@ -59,7 +59,7 @@ UsersList.args = {
 			firstName: 'Kobi',
 			lastName: 'Dog',
 			fullName: 'Kobi Dog',
-			email: 'kobi@n8n.io',
+			email: 'kobi@ORYNX AI LABS.io',
 			isDefaultUser: false,
 			isPendingUser: false,
 			isOwner: false,
@@ -68,7 +68,7 @@ UsersList.args = {
 		},
 		{
 			id: '3',
-			email: 'invited@n8n.io',
+			email: 'invited@ORYNX AI LABS.io',
 			isDefaultUser: false,
 			isPendingUser: true,
 			isOwner: false,

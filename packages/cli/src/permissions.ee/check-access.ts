@@ -1,10 +1,10 @@
-import type { User } from '@n8n/db';
-import { ProjectRepository, SharedCredentialsRepository, SharedWorkflowRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
-import { hasGlobalScope, rolesWithScope, type Scope } from '@n8n/permissions';
-// eslint-disable-next-line n8n-local-rules/misplaced-n8n-typeorm-import
-import { In } from '@n8n/typeorm';
-import { UnexpectedError } from 'n8n-workflow';
+import type { User } from '@ORYNX AI LABS/db';
+import { ProjectRepository, SharedCredentialsRepository, SharedWorkflowRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
+import { hasGlobalScope, rolesWithScope, type Scope } from '@ORYNX AI LABS/permissions';
+// eslint-disable-next-line ORYNX AI LABS-local-rules/misplaced-ORYNX AI LABS-typeorm-import
+import { In } from '@ORYNX AI LABS/typeorm';
+import { UnexpectedError } from 'ORYNX AI LABS-workflow';
 
 /**
  * Check if a user has the required scopes. The check can be:

@@ -20,7 +20,7 @@ const Template: StoryFn = (args, { argTypes }) => ({
 	// Generics make this difficult to type
 	components: N8nSelectableList as never,
 	template:
-		'<n8n-selectable-list v-bind="args" v-model="model"><template #displayItem="{ name }">Slot content for {{name}}</template></n8n-selectable-list>',
+		'<ORYNX AI LABS-selectable-list v-bind="args" v-model="model"><template #displayItem="{ name }">Slot content for {{name}}</template></ORYNX AI LABS-selectable-list>',
 });
 
 export const SelectableList = Template.bind({});

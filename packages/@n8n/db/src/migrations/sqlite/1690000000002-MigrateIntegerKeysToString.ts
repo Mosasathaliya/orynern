@@ -1,7 +1,7 @@
-import { GlobalConfig } from '@n8n/config';
-import { Container } from '@n8n/di';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
+import { Container } from '@ORYNX AI LABS/di';
 import { statSync } from 'fs';
-import { InstanceSettings } from 'n8n-core';
+import { InstanceSettings } from 'ORYNX AI LABS-core';
 import path from 'path';
 
 import type { MigrationContext, IrreversibleMigration } from '../migration-types';
@@ -193,7 +193,7 @@ const migrationsPruningEnabled = process.env.MIGRATIONS_PRUNING_ENABLED === 'tru
 
 function getSqliteDbFileSize(): number {
 	const filename = path.resolve(
-		Container.get(InstanceSettings).n8nFolder,
+		Container.get(InstanceSettings).ORYNX AI LABSFolder,
 		Container.get(GlobalConfig).database.sqlite.database,
 	);
 	const { size } = statSync(filename);

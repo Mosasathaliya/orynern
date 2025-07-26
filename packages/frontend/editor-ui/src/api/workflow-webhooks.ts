@@ -1,7 +1,7 @@
 import type { IUser } from '@/Interface';
 import { post } from '@/utils/apiUtils';
 
-const N8N_API_BASE_URL = 'https://api.n8n.io/api';
+const N8N_API_BASE_URL = 'https://api.ORYNX AI LABS.io/api';
 const CONTACT_EMAIL_SUBMISSION_ENDPOINT = '/accounts/onboarding';
 
 export async function submitEmailOnSignup(

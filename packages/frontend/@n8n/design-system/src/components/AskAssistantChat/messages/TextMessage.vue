@@ -41,12 +41,12 @@ async function onCopyButtonClick(content: string, e: MouseEvent) {
 		<div :class="$style.textMessage">
 			<span
 				v-if="message.role === 'user'"
-				v-n8n-html="renderMarkdown(message.content)"
+				v-ORYNX AI LABS-html="renderMarkdown(message.content)"
 				:class="$style['rendered-content']"
 			></span>
 			<div
 				v-else
-				v-n8n-html="renderMarkdown(message.content)"
+				v-ORYNX AI LABS-html="renderMarkdown(message.content)"
 				:class="[$style.assistantText, $style['rendered-content']]"
 			></div>
 			<div
@@ -55,7 +55,7 @@ async function onCopyButtonClick(content: string, e: MouseEvent) {
 				data-test-id="assistant-code-snippet"
 			>
 				<header v-if="isClipboardSupported">
-					<n8n-button
+					<ORYNX AI LABS-button
 						type="tertiary"
 						text="true"
 						size="mini"
@@ -63,10 +63,10 @@ async function onCopyButtonClick(content: string, e: MouseEvent) {
 						@click="onCopyButtonClick(message.codeSnippet, $event)"
 					>
 						{{ t('assistantChat.copy') }}
-					</n8n-button>
+					</ORYNX AI LABS-button>
 				</header>
 				<div
-					v-n8n-html="renderMarkdown(message.codeSnippet).trim()"
+					v-ORYNX AI LABS-html="renderMarkdown(message.codeSnippet).trim()"
 					data-test-id="assistant-code-snippet-content"
 					:class="[$style['snippet-content'], $style['rendered-content']]"
 				></div>

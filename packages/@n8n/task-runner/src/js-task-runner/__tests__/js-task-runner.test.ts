@@ -1,6 +1,6 @@
 import { DateTime, Duration, Interval } from 'luxon';
-import type { IBinaryData } from 'n8n-workflow';
-import { setGlobalState, type CodeExecutionMode, type IDataObject } from 'n8n-workflow';
+import type { IBinaryData } from 'ORYNX AI LABS-workflow';
+import { setGlobalState, type CodeExecutionMode, type IDataObject } from 'ORYNX AI LABS-workflow';
 import fs from 'node:fs';
 import { builtinModules } from 'node:module';
 
@@ -58,7 +58,7 @@ describe('JsTaskRunner', () => {
 				dsn: '',
 				deploymentName: '',
 				environment: '',
-				n8nVersion: '',
+				ORYNX AI LABSVersion: '',
 			},
 		});
 
@@ -251,28 +251,28 @@ describe('JsTaskRunner', () => {
 		};
 
 		const testGroups = {
-			// https://docs.n8n.io/code/builtin/current-node-input/
+			// https://docs.ORYNX AI LABS.io/code/builtin/current-node-input/
 			'current node input': [
 				['$input.first()', inputItems[0]],
 				['$input.last()', inputItems[inputItems.length - 1]],
 				['$input.params', { manualTriggerParam: 'empty' }],
 			],
-			// https://docs.n8n.io/code/builtin/output-other-nodes/
+			// https://docs.ORYNX AI LABS.io/code/builtin/output-other-nodes/
 			'output of other nodes': [
 				['$("Trigger").first()', inputItems[0]],
 				['$("Trigger").last()', inputItems[inputItems.length - 1]],
 				['$("Trigger").params', { manualTriggerParam: 'empty' }],
 			],
-			// https://docs.n8n.io/code/builtin/date-time/
+			// https://docs.ORYNX AI LABS.io/code/builtin/date-time/
 			'date and time': [
 				['$now', expect.any(DateTime)],
 				['$today', expect.any(DateTime)],
 				['{dt: DateTime}', { dt: expect.any(Function) }],
 			],
-			// https://docs.n8n.io/code/builtin/jmespath/
+			// https://docs.ORYNX AI LABS.io/code/builtin/jmespath/
 			JMESPath: [['{ val: $jmespath([{ f: 1 },{ f: 2 }], "[*].f") }', { val: [1, 2] }]],
-			// https://docs.n8n.io/code/builtin/n8n-metadata/
-			'n8n metadata': [
+			// https://docs.ORYNX AI LABS.io/code/builtin/ORYNX AI LABS-metadata/
+			'ORYNX AI LABS metadata': [
 				[
 					'$execution',
 					{
@@ -1149,7 +1149,7 @@ describe('JsTaskRunner', () => {
 
 			const allowedCases = [['nanoid', 'require("nanoid").nanoid()', expect.any(String)]];
 
-			const blockedCases = [['n8n-core']];
+			const blockedCases = [['ORYNX AI LABS-core']];
 
 			test.each(allowedCases)(
 				'should allow requiring %s in runOnceForAllItems mode',

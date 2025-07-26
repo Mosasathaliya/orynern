@@ -15,8 +15,8 @@ import {
 	getChatWrapper,
 	getGetStartedButton,
 	getMountingTarget,
-} from '@n8n/chat/__tests__/utils';
-import { createChat } from '@n8n/chat/index';
+} from '@ORYNX AI LABS/chat/__tests__/utils';
+import { createChat } from '@ORYNX AI LABS/chat/index';
 
 describe('createChat()', () => {
 	let app: ReturnType<typeof createChat>;

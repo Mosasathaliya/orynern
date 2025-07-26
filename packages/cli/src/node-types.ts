@@ -1,11 +1,11 @@
-import { Service } from '@n8n/di';
-import type { NeededNodeType } from '@n8n/task-runner';
+import { Service } from '@ORYNX AI LABS/di';
+import type { NeededNodeType } from '@ORYNX AI LABS/task-runner';
 import type { Dirent } from 'fs';
 import { readdir } from 'fs/promises';
-import { RoutingNode } from 'n8n-core';
-import type { ExecuteContext } from 'n8n-core';
-import type { INodeType, INodeTypeDescription, INodeTypes, IVersionedNodeType } from 'n8n-workflow';
-import { NodeHelpers, UnexpectedError, UserError } from 'n8n-workflow';
+import { RoutingNode } from 'ORYNX AI LABS-core';
+import type { ExecuteContext } from 'ORYNX AI LABS-core';
+import type { INodeType, INodeTypeDescription, INodeTypes, IVersionedNodeType } from 'ORYNX AI LABS-workflow';
+import { NodeHelpers, UnexpectedError, UserError } from 'ORYNX AI LABS-workflow';
 import { join, dirname } from 'path';
 
 import { LoadNodesAndCredentials } from './load-nodes-and-credentials';
@@ -102,7 +102,7 @@ export class NodeTypes implements INodeTypes {
 	}) {
 		const nodeDir = dirname(nodeSourcePath);
 		const maxVersion = await this.getMaxVersion(nodeDir);
-		const nodeType = longNodeType.replace('n8n-nodes-base.', '');
+		const nodeType = longNodeType.replace('ORYNX AI LABS-nodes-base.', '');
 
 		return maxVersion
 			? join(nodeDir, `v${maxVersion}`, 'translations', locale, `${nodeType}.json`)
@@ -141,9 +141,9 @@ export class NodeTypes implements INodeTypes {
 			const descriptionCopy = { ...description };
 
 			// TODO: do we still need this?
-			descriptionCopy.name = descriptionCopy.name.startsWith('n8n-nodes')
+			descriptionCopy.name = descriptionCopy.name.startsWith('ORYNX AI LABS-nodes')
 				? descriptionCopy.name
-				: `n8n-nodes-base.${descriptionCopy.name}`; // nodes-base nodes are unprefixed
+				: `ORYNX AI LABS-nodes-base.${descriptionCopy.name}`; // nodes-base nodes are unprefixed
 
 			return descriptionCopy;
 		});

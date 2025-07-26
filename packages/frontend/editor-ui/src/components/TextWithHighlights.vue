@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import type { GenericValue } from 'n8n-workflow';
+import type { GenericValue } from 'ORYNX AI LABS-workflow';
 import { computed } from 'vue';
 
 const props = defineProps<{

@@ -4,7 +4,7 @@ import { defineConfig, mergeConfig } from 'vite';
 import components from 'unplugin-vue-components/vite';
 import icons from 'unplugin-icons/vite';
 import iconsResolver from 'unplugin-icons/resolver';
-import { vitestConfig } from '@n8n/vitest-config/frontend';
+import { vitestConfig } from '@ORYNX AI LABS/vitest-config/frontend';
 
 const packagesDir = resolve(__dirname, '..', '..', '..');
 
@@ -29,9 +29,9 @@ export default mergeConfig(
 		resolve: {
 			alias: {
 				'@': resolve(__dirname, 'src'),
-				'@n8n/design-system': resolve(__dirname, 'src'),
-				'@n8n/composables(.*)': resolve(packagesDir, 'frontend', '@n8n', 'composables', 'src$1'),
-				'@n8n/utils(.*)': resolve(packagesDir, '@n8n', 'utils', 'src$1'),
+				'@ORYNX AI LABS/design-system': resolve(__dirname, 'src'),
+				'@ORYNX AI LABS/composables(.*)': resolve(packagesDir, 'frontend', '@ORYNX AI LABS', 'composables', 'src$1'),
+				'@ORYNX AI LABS/utils(.*)': resolve(packagesDir, '@ORYNX AI LABS', 'utils', 'src$1'),
 				lodash: 'lodash-es',
 			},
 		},
@@ -39,7 +39,7 @@ export default mergeConfig(
 			lib: {
 				entry: resolve(__dirname, 'src', 'index.ts'),
 				name: 'N8nDesignSystem',
-				fileName: (format) => `n8n-design-system.${format}.js`,
+				fileName: (format) => `ORYNX AI LABS-design-system.${format}.js`,
 			},
 			rollupOptions: {
 				// make sure to externalize deps that shouldn't be bundled

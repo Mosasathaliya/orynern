@@ -1,5 +1,5 @@
-import type { IExecuteFunctions, IHookFunctions } from 'n8n-workflow';
-import { NodeApiError } from 'n8n-workflow';
+import type { IExecuteFunctions, IHookFunctions } from 'ORYNX AI LABS-workflow';
+import { NodeApiError } from 'ORYNX AI LABS-workflow';
 
 import { spotifyApiRequest } from '../GenericFunctions';
 
@@ -31,7 +31,7 @@ describe('Spotify -> GenericFunctions', () => {
 			{
 				method,
 				headers: {
-					'User-Agent': 'n8n',
+					'User-Agent': 'ORYNX AI LABS',
 					'Content-Type': 'text/plain',
 					Accept: ' application/json',
 				},

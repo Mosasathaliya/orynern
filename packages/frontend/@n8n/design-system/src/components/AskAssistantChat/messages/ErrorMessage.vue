@@ -20,10 +20,10 @@ const { t } = useI18n();
 	<BaseMessage :message="message" :is-first-of-role="isFirstOfRole" :user="user">
 		<div :class="$style.error" data-test-id="chat-message-system">
 			<p :class="$style.errorText">
-				<n8n-icon icon="exclamation-triangle" size="small" :class="$style.errorIcon" />
+				<ORYNX AI LABS-icon icon="exclamation-triangle" size="small" :class="$style.errorIcon" />
 				{{ message.content }}
 			</p>
-			<n8n-button
+			<ORYNX AI LABS-button
 				v-if="message.retry"
 				type="secondary"
 				size="mini"
@@ -32,7 +32,7 @@ const { t } = useI18n();
 				@click="() => message.retry?.()"
 			>
 				{{ t('generic.retry') }}
-			</n8n-button>
+			</ORYNX AI LABS-button>
 		</div>
 	</BaseMessage>
 </template>

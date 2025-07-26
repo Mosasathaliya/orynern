@@ -1,8 +1,8 @@
-import { EventDestinationsRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
-import { Logger } from 'n8n-core';
-import type { INodeCredentials, MessageEventBusDestinationOptions } from 'n8n-workflow';
-import { MessageEventBusDestinationTypeNames } from 'n8n-workflow';
+import { EventDestinationsRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
+import { Logger } from 'ORYNX AI LABS-core';
+import type { INodeCredentials, MessageEventBusDestinationOptions } from 'ORYNX AI LABS-workflow';
+import { MessageEventBusDestinationTypeNames } from 'ORYNX AI LABS-workflow';
 import { v4 as uuid } from 'uuid';
 
 import { License } from '@/license';

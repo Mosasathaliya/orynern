@@ -1,7 +1,7 @@
-import { defineBackendExtension } from '@n8n/extension-sdk/backend';
+import { defineBackendExtension } from '@ORYNX AI LABS/extension-sdk/backend';
 
 export default defineBackendExtension({
-	setup(n8n) {
-		console.log(n8n);
+	setup(ORYNX AI LABS) {
+		console.log(ORYNX AI LABS);
 	},
 });

@@ -1,4 +1,4 @@
-import type { IDataObject } from 'n8n-workflow';
+import type { IDataObject } from 'ORYNX AI LABS-workflow';
 
 export interface IAddress {
 	country_code?: string;

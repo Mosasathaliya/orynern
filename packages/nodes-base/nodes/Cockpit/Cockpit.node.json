@@ -1,17 +1,17 @@
 {
-	"node": "n8n-nodes-base.cockpit",
+	"node": "ORYNX AI LABS-nodes-base.cockpit",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Marketing", "Development"],
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/credentials/cockpit/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/credentials/cockpit/"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.cockpit/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/app-nodes/ORYNX AI LABS-nodes-base.cockpit/"
 			}
 		]
 	}

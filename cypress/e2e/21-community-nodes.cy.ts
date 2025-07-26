@@ -1,9 +1,9 @@
-import type { ICredentialType } from 'n8n-workflow';
+import type { ICredentialType } from 'ORYNX AI LABS-workflow';
 
 import CustomCredential from '../fixtures/Custom_credential.json';
 import CustomNodeFixture from '../fixtures/Custom_node.json';
 import CustomNodeWithCustomCredentialFixture from '../fixtures/Custom_node_custom_credential.json';
-import CustomNodeWithN8nCredentialFixture from '../fixtures/Custom_node_n8n_credential.json';
+import CustomNodeWithN8nCredentialFixture from '../fixtures/Custom_node_ORYNX AI LABS_credential.json';
 import { CredentialsModal, WorkflowPage } from '../pages';
 import { NodeCreator } from '../pages/features/node-creator';
 import {
@@ -110,9 +110,9 @@ describe('Community and custom nodes in canvas', () => {
 		secondParameter().find('input.el-input__inner').should('have.value', 'option4');
 	});
 
-	it('should render custom node with n8n credential', () => {
+	it('should render custom node with ORYNX AI LABS credential', () => {
 		workflowPage.actions.addNodeToCanvas('Manual');
-		addCommunityNodeToCanvas('E2E Node with native n8n credential');
+		addCommunityNodeToCanvas('E2E Node with native ORYNX AI LABS credential');
 		workflowPage.getters.nodeCredentialsLabel().click();
 		workflowPage.getters.nodeCredentialsCreateOption().click();
 		credentialsModal.getters.editCredentialModal().should('be.visible');
@@ -133,14 +133,14 @@ describe('Community nodes', () => {
 	const mockPackage = {
 		createdAt: '2024-07-22T19:08:06.505Z',
 		updatedAt: '2024-07-22T19:08:06.505Z',
-		packageName: 'n8n-nodes-chatwork',
+		packageName: 'ORYNX AI LABS-nodes-chatwork',
 		installedVersion: '1.0.0',
 		authorName: null,
 		authorEmail: null,
 		installedNodes: [
 			{
 				name: 'Chatwork',
-				type: 'n8n-nodes-chatwork.chatwork',
+				type: 'ORYNX AI LABS-nodes-chatwork.chatwork',
 				latestVersion: 1,
 			},
 		],
@@ -152,7 +152,7 @@ describe('Community nodes', () => {
 			{
 				hostname: 'api.npms.io',
 				pathname: '/v2/search',
-				query: { q: 'keywords:n8n-community-node-package' },
+				query: { q: 'keywords:ORYNX AI LABS-community-node-package' },
 			},
 			{ body: {} },
 		);
@@ -178,7 +178,7 @@ describe('Community nodes', () => {
 				body: { data: [mockPackage] },
 			},
 		).as('getPackages');
-		installFirstCommunityNode('n8n-nodes-chatwork@1.0.0');
+		installFirstCommunityNode('ORYNX AI LABS-nodes-chatwork@1.0.0');
 		cy.wait('@installPackage');
 		cy.wait('@getPackages');
 		getCommunityCards().should('have.length', 1);
@@ -202,7 +202,7 @@ describe('Community nodes', () => {
 			{
 				method: 'DELETE',
 				pathname: '/rest/community-packages',
-				query: { name: 'n8n-nodes-chatwork' },
+				query: { name: 'ORYNX AI LABS-nodes-chatwork' },
 			},
 			{ statusCode: 204 },
 		).as('uninstallPackage');

@@ -1,4 +1,4 @@
-import { deepCopy } from 'n8n-workflow';
+import { deepCopy } from 'ORYNX AI LABS-workflow';
 import type {
 	IDataObject,
 	IRunExecutionData,
@@ -6,7 +6,7 @@ import type {
 	NodeError,
 	NodeOperationError,
 	INode,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import { useWorkflowHelpers } from './useWorkflowHelpers';
 import { useRouter } from 'vue-router';
 import { useNDVStore } from '@/stores/ndv.store';

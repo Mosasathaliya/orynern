@@ -1,10 +1,10 @@
-import { GlobalConfig } from '@n8n/config';
-import { WorkflowRepository } from '@n8n/db';
-import { Service } from '@n8n/di';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
+import { WorkflowRepository } from '@ORYNX AI LABS/db';
+import { Service } from '@ORYNX AI LABS/di';
 import type express from 'express';
 import promBundle from 'express-prom-bundle';
-import { InstanceSettings } from 'n8n-core';
-import { EventMessageTypeNames } from 'n8n-workflow';
+import { InstanceSettings } from 'ORYNX AI LABS-core';
+import { EventMessageTypeNames } from 'ORYNX AI LABS-workflow';
 import promClient, { type Counter, type Gauge } from 'prom-client';
 import semverParse from 'semver/functions/parse';
 
@@ -91,20 +91,20 @@ export class PrometheusMetricsService {
 	}
 
 	/**
-	 * Set up metric for n8n version: `n8n_version_info`
+	 * Set up metric for ORYNX AI LABS version: `ORYNX AI LABS_version_info`
 	 */
 	private initN8nVersionMetric() {
-		const n8nVersion = semverParse(N8N_VERSION ?? '0.0.0');
+		const ORYNX AI LABSVersion = semverParse(N8N_VERSION ?? '0.0.0');
 
-		if (!n8nVersion) return;
+		if (!ORYNX AI LABSVersion) return;
 
 		const versionGauge = new promClient.Gauge({
 			name: this.prefix + 'version_info',
-			help: 'n8n version info.',
+			help: 'ORYNX AI LABS version info.',
 			labelNames: ['version', 'major', 'minor', 'patch'],
 		});
 
-		const { version, major, minor, patch } = n8nVersion;
+		const { version, major, minor, patch } = ORYNX AI LABSVersion;
 
 		versionGauge.set({ version: 'v' + version, major, minor, patch }, 1);
 	}
@@ -185,8 +185,8 @@ export class PrometheusMetricsService {
 	}
 
 	/**
-	 * Set up cache metrics: `n8n_cache_hits_total`, `n8n_cache_misses_total`, and
-	 * `n8n_cache_updates_total`
+	 * Set up cache metrics: `ORYNX AI LABS_cache_hits_total`, `ORYNX AI LABS_cache_misses_total`, and
+	 * `ORYNX AI LABS_cache_updates_total`
 	 */
 	private initCacheMetrics() {
 		if (!this.includes.metrics.cache) return;
@@ -214,7 +214,7 @@ export class PrometheusMetricsService {
 		const { eventName } = event;
 
 		if (!this.counters[eventName]) {
-			const metricName = this.prefix + eventName.replace('n8n.', '').replace(/\./g, '_') + '_total';
+			const metricName = this.prefix + eventName.replace('ORYNX AI LABS.', '').replace(/\./g, '_') + '_total';
 
 			if (!promClient.validateMetricName(metricName)) {
 				this.counters[eventName] = null;
@@ -328,13 +328,13 @@ export class PrometheusMetricsService {
 
 		switch (__type) {
 			case EventMessageTypeNames.audit:
-				if (eventName.startsWith('n8n.audit.user.credentials')) {
+				if (eventName.startsWith('ORYNX AI LABS.audit.user.credentials')) {
 					return this.includes.labels.credentialsType
 						? { credential_type: (event.payload.credentialType ?? 'unknown').replace(/\./g, '_') }
 						: {};
 				}
 
-				if (eventName.startsWith('n8n.audit.workflow')) {
+				if (eventName.startsWith('ORYNX AI LABS.audit.workflow')) {
 					return this.includes.labels.workflowId
 						? { workflow_id: payload.workflowId ?? 'unknown' }
 						: {};
@@ -345,7 +345,7 @@ export class PrometheusMetricsService {
 				return this.includes.labels.nodeType
 					? {
 							node_type: (payload.nodeType ?? 'unknown')
-								.replace('n8n-nodes-', '')
+								.replace('ORYNX AI LABS-nodes-', '')
 								.replace(/\./g, '_'),
 						}
 					: {};

@@ -1,7 +1,7 @@
 import 'tsconfig-paths/register';
-import { GlobalConfig } from '@n8n/config';
-import { Container } from '@n8n/di';
-import { DataSource as Connection } from '@n8n/typeorm';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
+import { Container } from '@ORYNX AI LABS/di';
+import { DataSource as Connection } from '@ORYNX AI LABS/typeorm';
 
 import { getBootstrapDBOptions, testDbPrefix } from './integration/shared/test-db';
 

@@ -15,8 +15,8 @@ import type {
 	ISourceData,
 	IWaitingForExecution,
 	IWaitingForExecutionSource,
-} from 'n8n-workflow';
-import { NodeConnectionTypes, type IPinData, type IRunData } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { NodeConnectionTypes, type IPinData, type IRunData } from 'ORYNX AI LABS-workflow';
 
 import { createNodeData, toITaskData } from './helpers';
 import { DirectedGraph } from '../directed-graph';

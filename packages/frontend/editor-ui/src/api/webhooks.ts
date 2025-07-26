@@ -1,6 +1,6 @@
 import { makeRestApiRequest } from '@/utils/apiUtils';
 import type { IRestApiContext } from '@/Interface';
-import type { IHttpRequestMethods } from 'n8n-workflow';
+import type { IHttpRequestMethods } from 'ORYNX AI LABS-workflow';
 
 type WebhookData = {
 	workflowId: string;

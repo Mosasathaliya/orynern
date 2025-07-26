@@ -1,15 +1,15 @@
-import type { AuthenticatedN8nApiClient } from '@/n8n-api-client/authenticated-n8n-api-client';
-import type { Workflow } from '@/n8n-api-client/n8n-api-client.types';
-import { WorkflowApiClient } from '@/n8n-api-client/workflows-api-client';
+import type { AuthenticatedN8nApiClient } from '@/ORYNX AI LABS-api-client/authenticated-ORYNX AI LABS-api-client';
+import type { Workflow } from '@/ORYNX AI LABS-api-client/ORYNX AI LABS-api-client.types';
+import { WorkflowApiClient } from '@/ORYNX AI LABS-api-client/workflows-api-client';
 
 /**
- * Imports scenario data into an n8n instance
+ * Imports scenario data into an ORYNX AI LABS instance
  */
 export class ScenarioDataImporter {
 	private readonly workflowApiClient: WorkflowApiClient;
 
-	constructor(n8nApiClient: AuthenticatedN8nApiClient) {
-		this.workflowApiClient = new WorkflowApiClient(n8nApiClient);
+	constructor(ORYNX AI LABSApiClient: AuthenticatedN8nApiClient) {
+		this.workflowApiClient = new WorkflowApiClient(ORYNX AI LABSApiClient);
 	}
 
 	async importTestScenarioData(workflows: Workflow[]) {
@@ -21,7 +21,7 @@ export class ScenarioDataImporter {
 	}
 
 	/**
-	 * Imports a single workflow into n8n removing any existing workflows with the same name
+	 * Imports a single workflow into ORYNX AI LABS removing any existing workflows with the same name
 	 */
 	private async importWorkflow(opts: { existingWorkflows: Workflow[]; workflow: Workflow }) {
 		const existingWorkflows = this.findExistingWorkflows(opts.existingWorkflows, opts.workflow);

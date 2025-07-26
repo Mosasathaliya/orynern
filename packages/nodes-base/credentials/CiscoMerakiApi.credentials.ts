@@ -1,4 +1,4 @@
-import type { IAuthenticateGeneric, ICredentialType, INodeProperties } from 'n8n-workflow';
+import type { IAuthenticateGeneric, ICredentialType, INodeProperties } from 'ORYNX AI LABS-workflow';
 
 export class CiscoMerakiApi implements ICredentialType {
 	name = 'ciscoMerakiApi';

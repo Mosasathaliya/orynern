@@ -1,4 +1,4 @@
-import { n8nDefaultFailedAttemptHandler } from './n8nDefaultFailedAttemptHandler';
+import { ORYNX AI LABSDefaultFailedAttemptHandler } from './ORYNX AI LABSDefaultFailedAttemptHandler';
 
 class MockHttpError extends Error {
 	response: { status: number };
@@ -9,15 +9,15 @@ class MockHttpError extends Error {
 	}
 }
 
-describe('n8nDefaultFailedAttemptHandler', () => {
+describe('ORYNX AI LABSDefaultFailedAttemptHandler', () => {
 	it('should throw error if message starts with "Cancel"', () => {
 		const error = new Error('Cancel operation');
-		expect(() => n8nDefaultFailedAttemptHandler(error)).toThrow(error);
+		expect(() => ORYNX AI LABSDefaultFailedAttemptHandler(error)).toThrow(error);
 	});
 
 	it('should throw error if message starts with "AbortError"', () => {
 		const error = new Error('AbortError occurred');
-		expect(() => n8nDefaultFailedAttemptHandler(error)).toThrow(error);
+		expect(() => ORYNX AI LABSDefaultFailedAttemptHandler(error)).toThrow(error);
 	});
 
 	it('should throw error if name is "AbortError"', () => {
@@ -30,7 +30,7 @@ describe('n8nDefaultFailedAttemptHandler', () => {
 
 		const error = new MockAbortError();
 
-		expect(() => n8nDefaultFailedAttemptHandler(error)).toThrow(error);
+		expect(() => ORYNX AI LABSDefaultFailedAttemptHandler(error)).toThrow(error);
 	});
 
 	it('should throw error if code is "ECONNABORTED"', () => {
@@ -44,23 +44,23 @@ describe('n8nDefaultFailedAttemptHandler', () => {
 		}
 
 		const error = new MockAbortError();
-		expect(() => n8nDefaultFailedAttemptHandler(error)).toThrow(error);
+		expect(() => ORYNX AI LABSDefaultFailedAttemptHandler(error)).toThrow(error);
 	});
 
 	it('should throw error if status is in STATUS_NO_RETRY', () => {
 		const error = new MockHttpError('Some error', 400);
-		expect(() => n8nDefaultFailedAttemptHandler(error)).toThrow(error);
+		expect(() => ORYNX AI LABSDefaultFailedAttemptHandler(error)).toThrow(error);
 	});
 
 	it('should not throw error if status is not in STATUS_NO_RETRY', () => {
 		const error = new MockHttpError('Some error', 500);
 		error.response = { status: 500 };
 
-		expect(() => n8nDefaultFailedAttemptHandler(error)).not.toThrow();
+		expect(() => ORYNX AI LABSDefaultFailedAttemptHandler(error)).not.toThrow();
 	});
 
 	it('should not throw error if no conditions are met', () => {
 		const error = new Error('Some random error');
-		expect(() => n8nDefaultFailedAttemptHandler(error)).not.toThrow();
+		expect(() => ORYNX AI LABSDefaultFailedAttemptHandler(error)).not.toThrow();
 	});
 });

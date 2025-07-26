@@ -1,13 +1,13 @@
-import type { PushMessage } from '@n8n/api-types';
-import { inProduction } from '@n8n/backend-common';
-import type { User } from '@n8n/db';
-import { OnShutdown } from '@n8n/decorators';
-import { Container, Service } from '@n8n/di';
+import type { PushMessage } from '@ORYNX AI LABS/api-types';
+import { inProduction } from '@ORYNX AI LABS/backend-common';
+import type { User } from '@ORYNX AI LABS/db';
+import { OnShutdown } from '@ORYNX AI LABS/decorators';
+import { Container, Service } from '@ORYNX AI LABS/di';
 import type { Application } from 'express';
 import { ServerResponse } from 'http';
 import type { Server } from 'http';
-import { InstanceSettings, Logger } from 'n8n-core';
-import { deepCopy } from 'n8n-workflow';
+import { InstanceSettings, Logger } from 'ORYNX AI LABS-core';
+import { deepCopy } from 'ORYNX AI LABS-workflow';
 import { parse as parseUrl } from 'url';
 import { Server as WSServer } from 'ws';
 
@@ -190,7 +190,7 @@ export class Push extends TypedEmitter<PushEvents> {
 	}
 
 	/**
-	 * Relay a push message via the `n8n.commands` pubsub channel,
+	 * Relay a push message via the `ORYNX AI LABS.commands` pubsub channel,
 	 * reducing the payload size if too large.
 	 *
 	 * See {@link shouldRelayViaPubSub} for more details.

@@ -1,4 +1,4 @@
-import { NodeConnectionTypes, NodeOperationError, tryToParseDateTime } from 'n8n-workflow';
+import { NodeConnectionTypes, NodeOperationError, tryToParseDateTime } from 'ORYNX AI LABS-workflow';
 import type {
 	INodeTypeBaseDescription,
 	IExecuteFunctions,
@@ -6,7 +6,7 @@ import type {
 	INodeType,
 	INodeTypeDescription,
 	DeduplicationScope,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import { removeDuplicatesNodeFields } from './RemoveDuplicatesV2.description';
 import { removeDuplicateInputItems } from '../utils';

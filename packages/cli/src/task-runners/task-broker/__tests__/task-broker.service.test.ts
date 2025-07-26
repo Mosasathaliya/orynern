@@ -1,8 +1,8 @@
-import type { TaskRunnersConfig } from '@n8n/config';
-import type { RunnerMessage, TaskResultData } from '@n8n/task-runner';
+import type { TaskRunnersConfig } from '@ORYNX AI LABS/config';
+import type { RunnerMessage, TaskResultData } from '@ORYNX AI LABS/task-runner';
 import { mock } from 'jest-mock-extended';
-import type { Logger } from 'n8n-core';
-import { ApplicationError, type INodeTypeBaseDescription } from 'n8n-workflow';
+import type { Logger } from 'ORYNX AI LABS-core';
+import { ApplicationError, type INodeTypeBaseDescription } from 'ORYNX AI LABS-workflow';
 
 import { Time } from '@/constants';
 import type { TaskRunnerLifecycleEvents } from '@/task-runners/task-runner-lifecycle-events';
@@ -599,7 +599,7 @@ describe('TaskBroker', () => {
 			const requestId = 'request1';
 			const requestParams = [
 				{
-					name: 'n8n-nodes-base.someNode',
+					name: 'ORYNX AI LABS-nodes-base.someNode',
 					version: 1,
 				},
 			];

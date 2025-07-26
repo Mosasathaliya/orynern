@@ -2,8 +2,8 @@ import { HumanMessage } from '@langchain/core/messages';
 import { ChatPromptTemplate, PromptTemplate } from '@langchain/core/prompts';
 import { FakeLLM, FakeChatModel } from '@langchain/core/utils/testing';
 import { mock } from 'jest-mock-extended';
-import type { IExecuteFunctions } from 'n8n-workflow';
-import { OperationalError } from 'n8n-workflow';
+import type { IExecuteFunctions } from 'ORYNX AI LABS-workflow';
+import { OperationalError } from 'ORYNX AI LABS-workflow';
 
 import * as imageUtils from '../methods/imageUtils';
 import { createPromptTemplate } from '../methods/promptUtils';

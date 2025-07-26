@@ -1,6 +1,6 @@
 import { mock } from 'jest-mock-extended';
-import type { INode, ISupplyDataFunctions } from 'n8n-workflow';
-import { jsonParse } from 'n8n-workflow';
+import type { INode, ISupplyDataFunctions } from 'ORYNX AI LABS-workflow';
+import { jsonParse } from 'ORYNX AI LABS-workflow';
 
 import type { N8nTool } from '@utils/N8nTool';
 
@@ -15,7 +15,7 @@ describe('ToolHttpRequest', () => {
 		jest.resetAllMocks();
 		executeFunctions.getNode.mockReturnValue(
 			mock<INode>({
-				type: 'n8n-nodes-base.httpRequest',
+				type: 'ORYNX AI LABS-nodes-base.httpRequest',
 				name: 'HTTP Request',
 				typeVersion: 1.1,
 			}),

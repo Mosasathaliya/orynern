@@ -1,17 +1,17 @@
 {
-	"node": "n8n-nodes-base.togglTrigger",
+	"node": "ORYNX AI LABS-nodes-base.togglTrigger",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Productivity", "Utility"],
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/credentials/toggl/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/credentials/toggl/"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/trigger-nodes/n8n-nodes-base.toggltrigger/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/trigger-nodes/ORYNX AI LABS-nodes-base.toggltrigger/"
 			}
 		]
 	}

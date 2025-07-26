@@ -1,12 +1,12 @@
-import { ApiKeyRepository } from '@n8n/db';
-import { UserRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
-import { getOwnerOnlyApiKeyScopes, type ApiKeyScope } from '@n8n/permissions';
+import { ApiKeyRepository } from '@ORYNX AI LABS/db';
+import { UserRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
+import { getOwnerOnlyApiKeyScopes, type ApiKeyScope } from '@ORYNX AI LABS/permissions';
 import type { Response, NextFunction } from 'express';
 import { mock, mockDeep } from 'jest-mock-extended';
 import { DateTime } from 'luxon';
-import type { InstanceSettings } from 'n8n-core';
-import { randomString } from 'n8n-workflow';
+import type { InstanceSettings } from 'ORYNX AI LABS-core';
+import { randomString } from 'ORYNX AI LABS-workflow';
 import type { OpenAPIV3 } from 'openapi-types';
 
 import type { EventService } from '@/events/event.service';
@@ -22,7 +22,7 @@ const mockReqWith = (apiKey: string, path: string, method: string) => {
 		path,
 		method,
 		headers: {
-			'x-n8n-api-key': apiKey,
+			'x-ORYNX AI LABS-api-key': apiKey,
 		},
 	});
 };
@@ -187,7 +187,7 @@ describe('PublicApiKeyService', () => {
 			const path = '/test';
 			const method = 'GET';
 			const apiVersion = 'v1';
-			const legacyApiKey = `n8n_api_${randomString(10)}`;
+			const legacyApiKey = `ORYNX AI LABS_api_${randomString(10)}`;
 
 			const publicApiKeyService = new PublicApiKeyService(
 				apiKeyRepository,
@@ -383,7 +383,7 @@ describe('PublicApiKeyService', () => {
 			expect(res.json).toHaveBeenCalledWith({ message: 'Forbidden' });
 		});
 
-		it('should deny access when header x-n8n-api-key is not present', async () => {
+		it('should deny access when header x-ORYNX AI LABS-api-key is not present', async () => {
 			// Arrange
 
 			const requiredScope = 'workflow:read' as ApiKeyScope;

@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import type { TextColor } from '@n8n/design-system/types/text';
+import type { TextColor } from '@ORYNX AI LABS/design-system/types/text';
 
 import N8nIcon from '../N8nIcon';
 import N8nText from '../N8nText';
@@ -46,7 +46,7 @@ const addTargetBlank = (html: string) =>
 				v-if="label || $slots.options"
 				:for="inputName"
 				:class="{
-					'n8n-input-label': true,
+					'ORYNX AI LABS-input-label': true,
 					[$style.inputLabel]: true,
 					[$style.heading]: !!label,
 					[$style.underline]: underline,
@@ -76,7 +76,7 @@ const addTargetBlank = (html: string) =>
 						<N8nTooltip placement="top" :popper-class="$style.tooltipPopper" :show-after="300">
 							<N8nIcon :class="$style.icon" icon="question-circle" size="small" />
 							<template #content>
-								<div v-n8n-html="addTargetBlank(tooltipText)" />
+								<div v-ORYNX AI LABS-html="addTargetBlank(tooltipText)" />
 							</template>
 						</N8nTooltip>
 					</span>

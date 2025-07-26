@@ -8,14 +8,14 @@ import type {
 	INodeTypeDescription,
 	IRequestOptions,
 	JsonObject,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import {
 	NodeApiError,
 	NodeOperationError,
 	sleep,
 	removeCircularRefs,
 	NodeConnectionTypes,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import type { Readable } from 'stream';
 
 import type { IAuthDataSanitizeKeys } from '../GenericFunctions';
@@ -214,7 +214,7 @@ export class HttpRequestV2 implements INodeType {
 					name: 'allowUnauthorizedCerts',
 					type: 'boolean',
 					default: false,
-					// eslint-disable-next-line n8n-nodes-base/node-param-description-wrong-for-ignore-ssl-issues
+					// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-description-wrong-for-ignore-ssl-issues
 					description:
 						'Whether to download the response even if SSL certificate validation is not possible',
 				},
@@ -789,7 +789,7 @@ export class HttpRequestV2 implements INodeType {
 							const contentTypesAllowed = ['raw', 'multipart-form-data'];
 
 							if (!contentTypesAllowed.includes(options.bodyContentType as string)) {
-								// As n8n-workflow.NodeHelpers.getParameterResolveOrder can not be changed
+								// As ORYNX AI LABS-workflow.NodeHelpers.getParameterResolveOrder can not be changed
 								// easily to handle parameters in dot.notation simply error for now.
 								throw new NodeOperationError(
 									this.getNode(),

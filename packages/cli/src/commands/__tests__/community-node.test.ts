@@ -1,6 +1,6 @@
-import { type InstalledNodes } from '@n8n/db';
-import { type CredentialsEntity } from '@n8n/db';
-import { type User } from '@n8n/db';
+import { type InstalledNodes } from '@ORYNX AI LABS/db';
+import { type CredentialsEntity } from '@ORYNX AI LABS/db';
+import { type User } from '@ORYNX AI LABS/db';
 import { type Config } from '@oclif/core';
 import { mock } from 'jest-mock-extended';
 
@@ -143,7 +143,7 @@ describe('uninstallCredential', () => {
 describe('uninstallPackage', () => {
 	const config: Config = mock<Config>();
 	const communityNode = new CommunityNode(
-		['--uninstall', '--package', 'n8n-nodes-evolution-api.evolutionApi'],
+		['--uninstall', '--package', 'ORYNX AI LABS-nodes-evolution-api.evolutionApi'],
 		config,
 	);
 
@@ -165,7 +165,7 @@ describe('uninstallPackage', () => {
 		};
 
 		communityNode.parseFlags = jest.fn().mockReturnValue({
-			flags: { package: 'n8n-nodes-evolution-api', uninstall: true },
+			flags: { package: 'ORYNX AI LABS-nodes-evolution-api', uninstall: true },
 		});
 		communityNode.findCommunityPackage = jest.fn().mockReturnValue(communityPackage);
 
@@ -176,14 +176,14 @@ describe('uninstallPackage', () => {
 		await communityNode.run();
 
 		expect(findCommunityPackage).toHaveBeenCalledTimes(1);
-		expect(findCommunityPackage).toHaveBeenCalledWith('n8n-nodes-evolution-api');
+		expect(findCommunityPackage).toHaveBeenCalledWith('ORYNX AI LABS-nodes-evolution-api');
 
 		expect(deleteCommunityNode).toHaveBeenCalledTimes(1);
 		expect(deleteCommunityNode).toHaveBeenCalledWith(installedNode);
 
 		expect(removeCommunityPackageSpy).toHaveBeenCalledTimes(1);
 		expect(removeCommunityPackageSpy).toHaveBeenCalledWith(
-			'n8n-nodes-evolution-api',
+			'ORYNX AI LABS-nodes-evolution-api',
 			communityPackage,
 		);
 	});
@@ -197,7 +197,7 @@ describe('uninstallPackage', () => {
 		};
 
 		communityNode.parseFlags = jest.fn().mockReturnValue({
-			flags: { package: 'n8n-nodes-evolution-api', uninstall: true },
+			flags: { package: 'ORYNX AI LABS-nodes-evolution-api', uninstall: true },
 		});
 		communityNode.findCommunityPackage = jest.fn().mockReturnValue(communityPackage);
 
@@ -208,7 +208,7 @@ describe('uninstallPackage', () => {
 		await communityNode.run();
 
 		expect(findCommunityPackage).toHaveBeenCalledTimes(1);
-		expect(findCommunityPackage).toHaveBeenCalledWith('n8n-nodes-evolution-api');
+		expect(findCommunityPackage).toHaveBeenCalledWith('ORYNX AI LABS-nodes-evolution-api');
 
 		expect(deleteCommunityNode).toHaveBeenCalledTimes(2);
 		expect(deleteCommunityNode).toHaveBeenCalledWith(installedNode0);
@@ -216,14 +216,14 @@ describe('uninstallPackage', () => {
 
 		expect(removeCommunityPackageSpy).toHaveBeenCalledTimes(1);
 		expect(removeCommunityPackageSpy).toHaveBeenCalledWith(
-			'n8n-nodes-evolution-api',
+			'ORYNX AI LABS-nodes-evolution-api',
 			communityPackage,
 		);
 	});
 
 	it('should return if a package is not found', async () => {
 		communityNode.parseFlags = jest.fn().mockReturnValue({
-			flags: { package: 'n8n-nodes-evolution-api', uninstall: true },
+			flags: { package: 'ORYNX AI LABS-nodes-evolution-api', uninstall: true },
 		});
 		communityNode.findCommunityPackage = jest.fn().mockReturnValue(null);
 
@@ -234,7 +234,7 @@ describe('uninstallPackage', () => {
 		await communityNode.run();
 
 		expect(findCommunityPackage).toHaveBeenCalledTimes(1);
-		expect(findCommunityPackage).toHaveBeenCalledWith('n8n-nodes-evolution-api');
+		expect(findCommunityPackage).toHaveBeenCalledWith('ORYNX AI LABS-nodes-evolution-api');
 
 		expect(deleteCommunityNode).toHaveBeenCalledTimes(0);
 
@@ -247,7 +247,7 @@ describe('uninstallPackage', () => {
 		};
 
 		communityNode.parseFlags = jest.fn().mockReturnValue({
-			flags: { package: 'n8n-nodes-evolution-api', uninstall: true },
+			flags: { package: 'ORYNX AI LABS-nodes-evolution-api', uninstall: true },
 		});
 		communityNode.findCommunityPackage = jest.fn().mockReturnValue(communityPackage);
 
@@ -258,13 +258,13 @@ describe('uninstallPackage', () => {
 		await communityNode.run();
 
 		expect(findCommunityPackage).toHaveBeenCalledTimes(1);
-		expect(findCommunityPackage).toHaveBeenCalledWith('n8n-nodes-evolution-api');
+		expect(findCommunityPackage).toHaveBeenCalledWith('ORYNX AI LABS-nodes-evolution-api');
 
 		expect(deleteCommunityNode).toHaveBeenCalledTimes(0);
 
 		expect(removeCommunityPackageSpy).toHaveBeenCalledTimes(1);
 		expect(removeCommunityPackageSpy).toHaveBeenCalledWith(
-			'n8n-nodes-evolution-api',
+			'ORYNX AI LABS-nodes-evolution-api',
 			communityPackage,
 		);
 	});

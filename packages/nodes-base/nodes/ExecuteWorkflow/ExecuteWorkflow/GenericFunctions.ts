@@ -1,12 +1,12 @@
 import { readFile as fsReadFile } from 'fs/promises';
-import { NodeOperationError, jsonParse } from 'n8n-workflow';
+import { NodeOperationError, jsonParse } from 'ORYNX AI LABS-workflow';
 import type {
 	IExecuteFunctions,
 	IExecuteWorkflowInfo,
 	ILoadOptionsFunctions,
 	INodeParameterResourceLocator,
 	IRequestOptions,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 export async function getWorkflowInfo(
 	this: ILoadOptionsFunctions | IExecuteFunctions,

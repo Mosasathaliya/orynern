@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import type { INodePropertyTypeOptions, ResourceMapperFields } from 'n8n-workflow';
+import type { INodePropertyTypeOptions, ResourceMapperFields } from 'ORYNX AI LABS-workflow';
 import { computed, ref, watch } from 'vue';
 import { i18n as locale } from '@/plugins/i18n';
 import { useNodeSpecificationValues } from '@/composables/useNodeSpecificationValues';
-import { N8nInputLabel, N8nSelect, N8nText } from '@n8n/design-system';
+import { N8nInputLabel, N8nSelect, N8nText } from '@ORYNX AI LABS/design-system';
 
 interface Props {
 	initialValue: string;
@@ -131,7 +131,7 @@ defineExpose({
 							<div class="option-headline">
 								{{ option.name }}
 							</div>
-							<div v-n8n-html="option.description" class="option-description" />
+							<div v-ORYNX AI LABS-html="option.description" class="option-description" />
 						</div>
 					</N8nOption>
 				</N8nSelect>

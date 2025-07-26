@@ -3,16 +3,16 @@ import type {
 	IConnections,
 	INodeTypeDescription,
 	NodeConnectionType,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import type { INodeUi } from '@/Interface';
 import type { BoundingBox, CanvasConnection, CanvasConnectionPort } from '@/types';
 import { CanvasConnectionMode } from '@/types';
 import type { Connection } from '@vue-flow/core';
 import { isValidCanvasConnectionMode, isValidNodeConnectionType } from '@/utils/typeGuards';
-import { NodeConnectionTypes } from 'n8n-workflow';
+import { NodeConnectionTypes } from 'ORYNX AI LABS-workflow';
 
 /**
- * Maps multiple legacy n8n connections to VueFlow connections
+ * Maps multiple legacy ORYNX AI LABS connections to VueFlow connections
  */
 export function mapLegacyConnectionsToCanvasConnections(
 	legacyConnections: IConnections,
@@ -84,7 +84,7 @@ export function mapLegacyConnectionsToCanvasConnections(
 }
 
 /**
- * Maps a single legacy n8n connection to a VueFlow connection
+ * Maps a single legacy ORYNX AI LABS connection to a VueFlow connection
  */
 export function mapLegacyConnectionToCanvasConnection(
 	sourceNode: INodeUi,
@@ -158,7 +158,7 @@ export function createCanvasConnectionId(connection: Connection) {
 }
 
 /**
- * Maps a VueFlow connection to a legacy n8n connection
+ * Maps a VueFlow connection to a legacy ORYNX AI LABS connection
  */
 export function mapCanvasConnectionToLegacyConnection(
 	sourceNode: INodeUi,
@@ -192,7 +192,7 @@ export function mapCanvasConnectionToLegacyConnection(
 }
 
 /**
- * Maps legacy n8n node inputs to VueFlow connection handles
+ * Maps legacy ORYNX AI LABS node inputs to VueFlow connection handles
  */
 export function mapLegacyEndpointsToCanvasConnectionPort(
 	endpoints: INodeTypeDescription['inputs'],

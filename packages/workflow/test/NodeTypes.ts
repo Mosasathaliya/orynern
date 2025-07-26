@@ -15,7 +15,7 @@ const stickyNode: LoadedClass<INodeType> = {
 	type: {
 		description: {
 			displayName: 'Sticky Note',
-			name: 'n8n-nodes-base.stickyNote',
+			name: 'ORYNX AI LABS-nodes-base.stickyNote',
 			icon: 'fa:sticky-note',
 			group: ['input'],
 			version: 1,
@@ -30,7 +30,7 @@ const stickyNode: LoadedClass<INodeType> = {
 					type: 'string',
 					required: true,
 					default:
-						"## I'm a note \n**Double click** to edit me. [Guide](https://docs.n8n.io/workflows/sticky-notes/)",
+						"## I'm a note \n**Double click** to edit me. [Guide](https://docs.ORYNX AI LABS.io/workflows/sticky-notes/)",
 				},
 				{ displayName: 'Height', name: 'height', type: 'number', required: true, default: 160 },
 				{ displayName: 'Width', name: 'width', type: 'number', required: true, default: 240 },
@@ -578,11 +578,11 @@ const manualTriggerNode: LoadedClass<INodeType> = {
 	type: {
 		description: {
 			displayName: 'Manual Trigger',
-			name: 'n8n-nodes-base.manualTrigger',
+			name: 'ORYNX AI LABS-nodes-base.manualTrigger',
 			icon: 'fa:mouse-pointer',
 			group: ['trigger'],
 			version: 1,
-			description: 'Runs the flow on clicking a button in n8n',
+			description: 'Runs the flow on clicking a button in ORYNX AI LABS',
 			eventTriggerDescription: '',
 			maxNodes: 1,
 			defaults: {
@@ -607,7 +607,7 @@ const manualTriggerNode: LoadedClass<INodeType> = {
 const executeWorkflowNode: LoadedClass<INodeType> = {
 	type: {
 		description: {
-			name: 'n8n-nodes-base.executeWorkflow',
+			name: 'ORYNX AI LABS-nodes-base.executeWorkflow',
 			displayName: 'Execute Sub-workflow',
 			icon: 'fa:sign-in-alt',
 			iconColor: 'orange-red',
@@ -732,7 +732,7 @@ const executeWorkflowNode: LoadedClass<INodeType> = {
 				},
 				{
 					displayName:
-						'Any data you pass into this node will be output by the Execute Workflow Trigger. <a href="https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.executeworkflow/" target="_blank">More info</a>',
+						'Any data you pass into this node will be output by the Execute Workflow Trigger. <a href="https://docs.ORYNX AI LABS.io/integrations/builtin/core-nodes/ORYNX AI LABS-nodes-base.executeworkflow/" target="_blank">More info</a>',
 					name: 'executeWorkflowNotice',
 					type: 'notice',
 					default: '',
@@ -814,11 +814,11 @@ const executeWorkflowNode: LoadedClass<INodeType> = {
 			codex: {
 				categories: ['Core Nodes'],
 				subcategories: { 'Core Nodes': ['Helpers', 'Flow'] },
-				alias: ['n8n', 'call', 'sub', 'workflow', 'sub-workflow', 'subworkflow'],
+				alias: ['ORYNX AI LABS', 'call', 'sub', 'workflow', 'sub-workflow', 'subworkflow'],
 				resources: {
 					primaryDocumentation: [
 						{
-							url: 'https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.executeworkflow/',
+							url: 'https://docs.ORYNX AI LABS.io/integrations/builtin/core-nodes/ORYNX AI LABS-nodes-base.executeworkflow/',
 						},
 					],
 				},
@@ -833,7 +833,7 @@ const aiAgentNode: LoadedClass<INodeType> = {
 	type: {
 		description: {
 			displayName: 'AI Agent',
-			name: '@n8n/n8n-nodes-langchain.agent',
+			name: '@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.agent',
 			icon: 'fa:robot',
 			iconColor: 'black',
 			group: ['transform'],
@@ -860,7 +860,7 @@ const wikipediaTool: LoadedClass<INodeType> = {
 	type: {
 		description: {
 			displayName: 'Wikipedia',
-			name: '@n8n/n8n-nodes-langchain.toolWikipedia',
+			name: '@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.toolWikipedia',
 			icon: 'file:wikipedia.svg',
 			group: ['transform'],
 			version: 1,
@@ -880,7 +880,7 @@ const calculatorTool: LoadedClass<INodeType> = {
 	type: {
 		description: {
 			displayName: 'Calculator',
-			name: '@n8n/n8n-nodes-langchain.toolCalculator',
+			name: '@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.toolCalculator',
 			icon: 'fa:calculator',
 			iconColor: 'black',
 			group: ['transform'],
@@ -901,7 +901,7 @@ const googleCalendarTool: LoadedClass<INodeType> = {
 	type: {
 		description: {
 			displayName: 'Google Calendar',
-			name: 'n8n-nodes-base.googleCalendarTool',
+			name: 'ORYNX AI LABS-nodes-base.googleCalendarTool',
 			icon: 'file:googleCalendar.svg',
 			group: ['input'],
 			version: [1, 1.1, 1.2, 1.3],
@@ -1003,11 +1003,11 @@ const googleCalendarTool: LoadedClass<INodeType> = {
 
 export class NodeTypes implements INodeTypes {
 	nodeTypes: INodeTypeData = {
-		'n8n-nodes-base.stickyNote': stickyNode,
-		'n8n-nodes-base.set': setNode,
+		'ORYNX AI LABS-nodes-base.stickyNote': stickyNode,
+		'ORYNX AI LABS-nodes-base.set': setNode,
 		'test.googleSheets': googleSheetsNode,
 		'test.set': setNode,
-		'n8n-nodes-base.executeWorkflow': executeWorkflowNode,
+		'ORYNX AI LABS-nodes-base.executeWorkflow': executeWorkflowNode,
 		'test.setMulti': {
 			sourcePath: '',
 			type: {
@@ -1059,11 +1059,11 @@ export class NodeTypes implements INodeTypes {
 				},
 			},
 		},
-		'n8n-nodes-base.manualTrigger': manualTriggerNode,
-		'@n8n/n8n-nodes-langchain.agent': aiAgentNode,
-		'n8n-nodes-base.googleCalendarTool': googleCalendarTool,
-		'@n8n/n8n-nodes-langchain.toolCalculator': calculatorTool,
-		'@n8n/n8n-nodes-langchain.toolWikipedia': wikipediaTool,
+		'ORYNX AI LABS-nodes-base.manualTrigger': manualTriggerNode,
+		'@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.agent': aiAgentNode,
+		'ORYNX AI LABS-nodes-base.googleCalendarTool': googleCalendarTool,
+		'@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.toolCalculator': calculatorTool,
+		'@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.toolWikipedia': wikipediaTool,
 	};
 
 	getByName(nodeType: string): INodeType | IVersionedNodeType {

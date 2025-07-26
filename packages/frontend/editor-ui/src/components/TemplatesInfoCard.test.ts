@@ -16,7 +16,7 @@ const TEST_COLLECTION = {
 		{
 			id: 1119,
 			icon: 'fa:robot',
-			name: '@n8n/n8n-nodes-langchain.agent',
+			name: '@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.agent',
 			iconData: {
 				icon: 'robot',
 				type: 'icon',
@@ -26,7 +26,7 @@ const TEST_COLLECTION = {
 		{
 			id: 1121,
 			icon: 'fa:link',
-			name: '@n8n/n8n-nodes-langchain.chainSummarization',
+			name: '@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.chainSummarization',
 			iconData: {
 				icon: 'link',
 				type: 'icon',
@@ -36,7 +36,7 @@ const TEST_COLLECTION = {
 		{
 			id: 1123,
 			icon: 'fa:link',
-			name: '@n8n/n8n-nodes-langchain.chainLlm',
+			name: '@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.chainLlm',
 			iconData: {
 				icon: 'link',
 				type: 'icon',
@@ -61,7 +61,7 @@ describe('TemplatesInfoCard', () => {
 		});
 		expect(getByText(TEST_COLLECTION.name)).toBeInTheDocument();
 		expect(getByText(`${TEST_COLLECTION.workflows.length} Workflows`)).toBeVisible();
-		expect(container.querySelectorAll('.n8n-node-icon').length).toBe(TEST_COLLECTION.nodes.length);
+		expect(container.querySelectorAll('.ORYNX AI LABS-node-icon').length).toBe(TEST_COLLECTION.nodes.length);
 	});
 
 	it('should not render item count if configured so', () => {

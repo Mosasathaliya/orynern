@@ -5,7 +5,7 @@
       "parameters": {},
       "id": "b3f0815d-b733-413f-ab3f-74e48277bd3a",
       "name": "When clicking ‘Execute workflow’",
-      "type": "n8n-nodes-base.manualTrigger",
+      "type": "ORYNX AI LABS-nodes-base.manualTrigger",
       "typeVersion": 1,
       "position": [
         -20,
@@ -16,7 +16,7 @@
       "parameters": {},
       "id": "fbc5b12a-6165-4cab-80a1-9fd6e4fbe39f",
       "name": "One",
-      "type": "n8n-nodes-base.noOp",
+      "type": "ORYNX AI LABS-nodes-base.noOp",
       "typeVersion": 1,
       "position": [
         620,
@@ -41,7 +41,7 @@
       },
       "id": "8c5a72a5-17ef-40e0-8477-764f24770174",
       "name": "Edit Fields",
-      "type": "n8n-nodes-base.set",
+      "type": "ORYNX AI LABS-nodes-base.set",
       "typeVersion": 3.3,
       "position": [
         160,
@@ -64,7 +64,7 @@
       },
       "id": "bc3fb81d-2ddf-4b28-a93d-762a48e8fd6b",
       "name": "Edit Fields1",
-      "type": "n8n-nodes-base.set",
+      "type": "ORYNX AI LABS-nodes-base.set",
       "typeVersion": 3.3,
       "position": [
         160,
@@ -126,7 +126,7 @@
       },
       "id": "296ba553-c6c5-4c84-89fb-9056b24bab30",
       "name": "Switch",
-      "type": "n8n-nodes-base.switch",
+      "type": "ORYNX AI LABS-nodes-base.switch",
       "typeVersion": 3,
       "position": [
         360,
@@ -137,7 +137,7 @@
       "parameters": {},
       "id": "da787dd6-8e85-4dd5-8326-198705b4ae4b",
       "name": "Merge",
-      "type": "n8n-nodes-base.merge",
+      "type": "ORYNX AI LABS-nodes-base.merge",
       "typeVersion": 2.1,
       "position": [
         880,

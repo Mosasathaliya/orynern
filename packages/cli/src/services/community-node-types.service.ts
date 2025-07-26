@@ -1,17 +1,17 @@
-import type { CommunityNodeAttributes, CommunityNodeData } from '@n8n/api-types';
-import { GlobalConfig } from '@n8n/config';
-import { Service } from '@n8n/di';
-import { Logger } from 'n8n-core';
-import type { INodeTypeDescription } from 'n8n-workflow';
-import { ensureError } from 'n8n-workflow';
+import type { CommunityNodeAttributes, CommunityNodeData } from '@ORYNX AI LABS/api-types';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
+import { Service } from '@ORYNX AI LABS/di';
+import { Logger } from 'ORYNX AI LABS-core';
+import type { INodeTypeDescription } from 'ORYNX AI LABS-workflow';
+import { ensureError } from 'ORYNX AI LABS-workflow';
 
 import { CommunityPackagesService } from './community-packages.service';
 import { paginatedRequest } from '../utils/community-nodes-request-utils';
 
 const UPDATE_INTERVAL = 8 * 60 * 60 * 1000;
 
-const N8N_VETTED_NODE_TYPES_STAGING_URL = 'https://api-staging.n8n.io/api/community-nodes';
-const N8N_VETTED_NODE_TYPES_PRODUCTION_URL = 'https://api.n8n.io/api/community-nodes';
+const N8N_VETTED_NODE_TYPES_STAGING_URL = 'https://api-staging.ORYNX AI LABS.io/api/community-nodes';
+const N8N_VETTED_NODE_TYPES_PRODUCTION_URL = 'https://api.ORYNX AI LABS.io/api/community-nodes';
 
 @Service()
 export class CommunityNodeTypesService {

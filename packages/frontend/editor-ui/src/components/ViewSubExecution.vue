@@ -2,7 +2,7 @@
 import { useExecutionHelpers } from '@/composables/useExecutionHelpers';
 import { useI18n } from '@/composables/useI18n';
 import type { IRunDataDisplayMode } from '@/Interface';
-import type { ITaskMetadata } from 'n8n-workflow';
+import type { ITaskMetadata } from 'ORYNX AI LABS-workflow';
 import { computed } from 'vue';
 
 const { trackOpeningRelatedExecution, resolveRelatedExecutionUrl } = useExecutionHelpers();

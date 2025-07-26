@@ -1,11 +1,11 @@
-import { STORES } from '@n8n/stores';
+import { STORES } from '@ORYNX AI LABS/stores';
 import { defineStore } from 'pinia';
-import { useRootStore } from '@n8n/stores/useRootStore';
+import { useRootStore } from '@ORYNX AI LABS/stores/useRootStore';
 
 import * as publicApiApi from '@/api/api-keys';
 import { computed, ref } from 'vue';
-import type { ApiKey, CreateApiKeyRequestDto, UpdateApiKeyRequestDto } from '@n8n/api-types';
-import type { ApiKeyScope } from '@n8n/permissions';
+import type { ApiKey, CreateApiKeyRequestDto, UpdateApiKeyRequestDto } from '@ORYNX AI LABS/api-types';
+import type { ApiKeyScope } from '@ORYNX AI LABS/permissions';
 
 export const useApiKeysStore = defineStore(STORES.API_KEYS, () => {
 	const apiKeys = ref<ApiKey[]>([]);

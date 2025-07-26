@@ -7,8 +7,8 @@ import type {
 	INodeType,
 	INodeTypeDescription,
 	IWebhookResponseData,
-} from 'n8n-workflow';
-import { NodeConnectionTypes } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { NodeConnectionTypes } from 'ORYNX AI LABS-workflow';
 
 import type { Profile } from './GenericFunctions';
 import { getTriggerName, livePublicKey, testPublicKey, wiseApiRequest } from './GenericFunctions';
@@ -47,7 +47,7 @@ export class WiseTrigger implements INodeType {
 				name: 'profileId',
 				type: 'options',
 				description:
-					'Choose from the list, or specify an ID using an <a href="https://docs.n8n.io/code/expressions/">expression</a>',
+					'Choose from the list, or specify an ID using an <a href="https://docs.ORYNX AI LABS.io/code/expressions/">expression</a>',
 				required: true,
 				typeOptions: {
 					loadOptionsMethod: 'getProfiles',
@@ -130,7 +130,7 @@ export class WiseTrigger implements INodeType {
 				const event = this.getNodeParameter('event') as string;
 				const trigger = getTriggerName(event);
 				const body: IDataObject = {
-					name: 'n8n Webhook',
+					name: 'ORYNX AI LABS Webhook',
 					trigger_on: trigger,
 					delivery: {
 						version: '2.0.0',

@@ -10,8 +10,8 @@ import type { BaseMessage } from '@langchain/core/messages';
 import type { LLMResult } from '@langchain/core/outputs';
 import { encodingForModel } from '@langchain/core/utils/tiktoken';
 import { pick } from 'lodash';
-import type { IDataObject, ISupplyDataFunctions, JsonObject } from 'n8n-workflow';
-import { NodeConnectionTypes, NodeError, NodeOperationError } from 'n8n-workflow';
+import type { IDataObject, ISupplyDataFunctions, JsonObject } from 'ORYNX AI LABS-workflow';
+import { NodeConnectionTypes, NodeError, NodeOperationError } from 'ORYNX AI LABS-workflow';
 
 import { logAiEvent } from '@utils/helpers';
 

@@ -5,7 +5,7 @@
       "parameters": {},
       "id": "9e2c2dc5-bd37-460b-a5a4-943860dcc03e",
       "name": "When clicking \"Execute Workflow\"",
-      "type": "n8n-nodes-base.manualTrigger",
+      "type": "ORYNX AI LABS-nodes-base.manualTrigger",
       "typeVersion": 1,
       "position": [
         -720,
@@ -16,7 +16,7 @@
       "parameters": {},
       "id": "3184fda2-b1d0-400a-a882-5844bbe99ae3",
       "name": "false",
-      "type": "n8n-nodes-base.noOp",
+      "type": "ORYNX AI LABS-nodes-base.noOp",
       "typeVersion": 1,
       "position": [
         0,
@@ -29,7 +29,7 @@
       },
       "id": "85de5f5c-0a4c-4da1-805b-9e056089bcd5",
       "name": "Code",
-      "type": "n8n-nodes-base.code",
+      "type": "ORYNX AI LABS-nodes-base.code",
       "typeVersion": 2,
       "position": [
         -500,
@@ -40,7 +40,7 @@
       "parameters": {},
       "id": "8577ab3b-b9f8-4c4d-a3a1-abb6a9269473",
       "name": "true",
-      "type": "n8n-nodes-base.noOp",
+      "type": "ORYNX AI LABS-nodes-base.noOp",
       "typeVersion": 1,
       "position": [
         0,
@@ -73,7 +73,7 @@
         "looseTypeValidation": true,
         "options": {}
       },
-      "type": "n8n-nodes-base.if",
+      "type": "ORYNX AI LABS-nodes-base.if",
       "typeVersion": 2.2,
       "position": [
         -280,

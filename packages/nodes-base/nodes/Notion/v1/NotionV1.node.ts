@@ -8,7 +8,7 @@ import type {
 	INodeType,
 	INodeTypeBaseDescription,
 	INodeTypeDescription,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import { versionDescription } from './VersionDescription';
 import type { SortData } from '../shared/GenericFunctions';
@@ -213,7 +213,7 @@ export class NotionV1 implements INodeType {
 				returnData.unshift({
 					name: 'Default',
 					value: 'default',
-					description: 'Timezone set in n8n',
+					description: 'Timezone set in ORYNX AI LABS',
 				});
 				return returnData;
 			},

@@ -1,5 +1,5 @@
-import type { TaskRunner } from '@n8n/task-runner';
-import { UnexpectedError } from 'n8n-workflow';
+import type { TaskRunner } from '@ORYNX AI LABS/task-runner';
+import { UnexpectedError } from 'ORYNX AI LABS-workflow';
 
 export class TaskRunnerDisconnectedError extends UnexpectedError {
 	description: string;

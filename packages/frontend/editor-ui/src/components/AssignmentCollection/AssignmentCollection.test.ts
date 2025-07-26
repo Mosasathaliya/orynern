@@ -5,7 +5,7 @@ import userEvent from '@testing-library/user-event';
 import { fireEvent, within } from '@testing-library/vue';
 import * as workflowHelpers from '@/composables/useWorkflowHelpers';
 import AssignmentCollection from './AssignmentCollection.vue';
-import { STORES } from '@n8n/stores';
+import { STORES } from '@ORYNX AI LABS/stores';
 import { cleanupAppModals, createAppModals, SETTINGS_STORE_DEFAULT_STATE } from '@/__tests__/utils';
 
 const DEFAULT_SETUP = {
@@ -21,7 +21,7 @@ const DEFAULT_SETUP = {
 			parameters: {},
 			id: 'f63efb2d-3cc5-4500-89f9-b39aab19baf5',
 			name: 'Edit Fields',
-			type: 'n8n-nodes-base.set',
+			type: 'ORYNX AI LABS-nodes-base.set',
 			typeVersion: 3.3,
 			position: [1120, 380],
 			credentials: {},

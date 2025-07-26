@@ -1,13 +1,13 @@
-import { inDevelopment, inProduction } from '@n8n/backend-common';
-import { SecurityConfig } from '@n8n/config';
-import { Container, Service } from '@n8n/di';
+import { inDevelopment, inProduction } from '@ORYNX AI LABS/backend-common';
+import { SecurityConfig } from '@ORYNX AI LABS/config';
+import { Container, Service } from '@ORYNX AI LABS/di';
 import cookieParser from 'cookie-parser';
 import express from 'express';
 import { access as fsAccess } from 'fs/promises';
 import helmet from 'helmet';
 import { isEmpty } from 'lodash';
-import { InstanceSettings } from 'n8n-core';
-import { jsonParse } from 'n8n-workflow';
+import { InstanceSettings } from 'ORYNX AI LABS-core';
+import { jsonParse } from 'ORYNX AI LABS-workflow';
 import { resolve } from 'path';
 
 import { AbstractServer } from '@/abstract-server';
@@ -257,7 +257,7 @@ export class Server extends AbstractServer {
 						dsn: this.globalConfig.sentry.frontendDsn,
 						environment: process.env.ENVIRONMENT || 'development',
 						serverName: process.env.DEPLOYMENT_NAME,
-						release: `n8n@${N8N_VERSION}`,
+						release: `ORYNX AI LABS@${N8N_VERSION}`,
 					}),
 				);
 				res.end();
@@ -371,8 +371,8 @@ export class Server extends AbstractServer {
 				ieNoOpen: false,
 				// This is already disabled in AbstractServer
 				xPoweredBy: false,
-				// Enable HSTS headers only when n8n handles TLS.
-				// if n8n is behind a reverse-proxy, then these headers needs to be configured there
+				// Enable HSTS headers only when ORYNX AI LABS handles TLS.
+				// if ORYNX AI LABS is behind a reverse-proxy, then these headers needs to be configured there
 				strictTransportSecurity: isTLSEnabled
 					? {
 							maxAge: 180 * Time.days.toSeconds,

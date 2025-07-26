@@ -4,8 +4,8 @@ import type {
 	INodeType,
 	INodeTypeDescription,
 	IVersionedNodeType,
-} from 'n8n-workflow';
-import { deepCopy } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { deepCopy } from 'ORYNX AI LABS-workflow';
 import fs from 'node:fs';
 import fsPromises from 'node:fs/promises';
 
@@ -33,8 +33,8 @@ import { PackageDirectoryLoader } from '../package-directory-loader';
 describe('DirectoryLoader', () => {
 	const directory = '/not/a/real/path';
 	const packageJson = JSON.stringify({
-		name: 'n8n-nodes-testing',
-		n8n: {
+		name: 'ORYNX AI LABS-nodes-testing',
+		ORYNX AI LABS: {
 			credentials: ['dist/Credential1.js'],
 			nodes: ['dist/Node1/Node1.node.js', 'dist/Node2/Node2.node.js'],
 		},
@@ -110,7 +110,7 @@ describe('DirectoryLoader', () => {
 			mockFs.readFileSync.calledWith(`${directory}/package.json`).mockReturnValue(packageJson);
 
 			const loader = new PackageDirectoryLoader(directory);
-			expect(loader.packageName).toEqual('n8n-nodes-testing');
+			expect(loader.packageName).toEqual('ORYNX AI LABS-nodes-testing');
 
 			await loader.loadAll();
 
@@ -126,9 +126,9 @@ describe('DirectoryLoader', () => {
 				node1: { sourcePath: 'dist/Node1/Node1.node.js', type: mockNode1 },
 				node2: { sourcePath: 'dist/Node2/Node2.node.js', type: mockNode2 },
 			});
-			expect(mockCredential1.iconUrl).toBe('icons/n8n-nodes-testing/dist/credential1.svg');
-			expect(mockNode1.description.iconUrl).toBe('icons/n8n-nodes-testing/dist/Node1/node1.svg');
-			expect(mockNode2.description.iconUrl).toBe('icons/n8n-nodes-testing/dist/Node2/node2.svg');
+			expect(mockCredential1.iconUrl).toBe('icons/ORYNX AI LABS-nodes-testing/dist/credential1.svg');
+			expect(mockNode1.description.iconUrl).toBe('icons/ORYNX AI LABS-nodes-testing/dist/Node1/node1.svg');
+			expect(mockNode2.description.iconUrl).toBe('icons/ORYNX AI LABS-nodes-testing/dist/Node2/node2.svg');
 		});
 
 		it('should throw error when package.json is missing', async () => {
@@ -145,10 +145,10 @@ describe('DirectoryLoader', () => {
 			expect(() => new PackageDirectoryLoader(directory)).toThrow('Failed to parse JSON');
 		});
 
-		it('should do nothing if package.json has no n8n field', async () => {
+		it('should do nothing if package.json has no ORYNX AI LABS field', async () => {
 			mockFs.readFileSync.calledWith(`${directory}/package.json`).mockReturnValue(
 				JSON.stringify({
-					name: 'n8n-nodes-testing',
+					name: 'ORYNX AI LABS-nodes-testing',
 				}),
 			);
 
@@ -199,7 +199,7 @@ describe('DirectoryLoader', () => {
 			mockFsPromises.readFile.mockResolvedValue('[]');
 
 			const loader = new LazyPackageDirectoryLoader(directory);
-			expect(loader.packageName).toEqual('n8n-nodes-testing');
+			expect(loader.packageName).toEqual('ORYNX AI LABS-nodes-testing');
 
 			await loader.loadAll();
 
@@ -244,7 +244,7 @@ describe('DirectoryLoader', () => {
 				throw new Error('File not found');
 			});
 
-			const loader = new LazyPackageDirectoryLoader(directory, [], ['n8n-nodes-testing.node1']);
+			const loader = new LazyPackageDirectoryLoader(directory, [], ['ORYNX AI LABS-nodes-testing.node1']);
 			await loader.loadAll();
 
 			expect(loader.isLazyLoaded).toBe(true);
@@ -283,7 +283,7 @@ describe('DirectoryLoader', () => {
 			const loader = new LazyPackageDirectoryLoader(
 				directory,
 				[],
-				['n8n-nodes-testing.nonexistent'],
+				['ORYNX AI LABS-nodes-testing.nonexistent'],
 			);
 			await loader.loadAll();
 
@@ -317,7 +317,7 @@ describe('DirectoryLoader', () => {
 				throw new Error('File not found');
 			});
 
-			const loader = new LazyPackageDirectoryLoader(directory, ['n8n-nodes-testing.node1']);
+			const loader = new LazyPackageDirectoryLoader(directory, ['ORYNX AI LABS-nodes-testing.node1']);
 			await loader.loadAll();
 
 			expect(loader.isLazyLoaded).toBe(true);

@@ -17,13 +17,13 @@ export const parserWithMetaData = parser.configure({
 	],
 });
 
-export const n8nLanguage = LRLanguage.define({
+export const ORYNX AI LABSLanguage = LRLanguage.define({
 	parser: parserWithMetaData,
 	languageData: {
 		commentTokens: { line: ';' },
 	},
 });
 
-export function n8nExpression() {
-	return new LanguageSupport(n8nLanguage);
+export function ORYNX AI LABSExpression() {
+	return new LanguageSupport(ORYNX AI LABSLanguage);
 }

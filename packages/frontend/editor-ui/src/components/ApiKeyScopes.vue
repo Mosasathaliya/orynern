@@ -118,9 +118,9 @@ function goToUpgradeApiKeyScopes() {
 		<N8nNotice v-if="!enabled">
 			<i18n-t keypath="settings.api.scopes.upgrade">
 				<template #link>
-					<n8n-link size="small" @click="goToUpgradeApiKeyScopes">
+					<ORYNX AI LABS-link size="small" @click="goToUpgradeApiKeyScopes">
 						{{ i18n.baseText('settings.api.scopes.upgrade.link') }}
-					</n8n-link>
+					</ORYNX AI LABS-link>
 				</template>
 			</i18n-t>
 		</N8nNotice>

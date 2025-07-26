@@ -1,7 +1,7 @@
-import { AiWorkflowBuilderService } from '@n8n/ai-workflow-builder';
-import { GlobalConfig } from '@n8n/config';
-import { Service } from '@n8n/di';
-import type { IUser } from 'n8n-workflow';
+import { AiWorkflowBuilderService } from '@ORYNX AI LABS/ai-workflow-builder';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
+import { Service } from '@ORYNX AI LABS/di';
+import type { IUser } from 'ORYNX AI LABS-workflow';
 
 import { N8N_VERSION } from '@/constants';
 import { License } from '@/license';

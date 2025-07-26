@@ -28,7 +28,7 @@ export const testTemplate2 = mock<ITemplatesWorkflowFull>({
 		nodes: [
 			{
 				name: 'Telegram',
-				type: 'n8n-nodes-base.telegram',
+				type: 'ORYNX AI LABS-nodes-base.telegram',
 				typeVersion: 1,
 				position: [0, 0],
 				credentials: {

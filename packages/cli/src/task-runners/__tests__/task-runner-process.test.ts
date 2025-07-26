@@ -1,6 +1,6 @@
-import { TaskRunnersConfig } from '@n8n/config';
+import { TaskRunnersConfig } from '@ORYNX AI LABS/config';
 import { mock } from 'jest-mock-extended';
-import { Logger } from 'n8n-core';
+import { Logger } from 'ORYNX AI LABS-core';
 import type { ChildProcess, SpawnOptions } from 'node:child_process';
 
 import type { TaskBrokerAuthService } from '@/task-runners/task-broker/auth/task-broker-auth.service';
@@ -158,7 +158,7 @@ describe('TaskRunnerProcess', () => {
 			expect(spawnMock.mock.calls[0].at(1)).toEqual([
 				'--disallow-code-generation-from-strings',
 				'--disable-proto=delete',
-				expect.stringContaining('/packages/@n8n/task-runner/dist/start.js'),
+				expect.stringContaining('/packages/@ORYNX AI LABS/task-runner/dist/start.js'),
 			]);
 		});
 	});

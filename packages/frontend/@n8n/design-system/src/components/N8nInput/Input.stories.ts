@@ -43,7 +43,7 @@ const Template: StoryFn = (args, { argTypes }) => ({
 		N8nInput,
 	},
 	template:
-		'<n8n-input v-bind="args" v-model="val" @update:modelValue="onUpdateModelValue" @change="onChange" @focus="onFocus" />',
+		'<ORYNX AI LABS-input v-bind="args" v-model="val" @update:modelValue="onUpdateModelValue" @change="onChange" @focus="onFocus" />',
 	data() {
 		return {
 			val: '',
@@ -64,7 +64,7 @@ const ManyTemplate: StoryFn = (args, { argTypes }) => ({
 		N8nInput,
 	},
 	template:
-		'<div class="multi-container"> <n8n-input size="xlarge" v-bind="args" v-model="val" @update:modelValue="onUpdateModelValue" @change="onChange" @focus="onFocus" /> <n8n-input v-bind="args" v-model="val" @update:modelValue="onUpdateModelValue" @change="onChange" @focus="onFocus" /> <n8n-input v-bind="args" size="medium" v-model="val" @update:modelValue="onUpdateModelValue" @change="onChange" @focus="onFocus" /> <n8n-input v-bind="args" size="small" v-model="val" @update:modelValue="onUpdateModelValue" @change="onChange" @focus="onFocus" /> <n8n-input v-bind="args" v-model="val" size="mini" @update:modelValue="onUpdateModelValue" @change="onChange" @focus="onFocus" /> </div> ',
+		'<div class="multi-container"> <ORYNX AI LABS-input size="xlarge" v-bind="args" v-model="val" @update:modelValue="onUpdateModelValue" @change="onChange" @focus="onFocus" /> <ORYNX AI LABS-input v-bind="args" v-model="val" @update:modelValue="onUpdateModelValue" @change="onChange" @focus="onFocus" /> <ORYNX AI LABS-input v-bind="args" size="medium" v-model="val" @update:modelValue="onUpdateModelValue" @change="onChange" @focus="onFocus" /> <ORYNX AI LABS-input v-bind="args" size="small" v-model="val" @update:modelValue="onUpdateModelValue" @change="onChange" @focus="onFocus" /> <ORYNX AI LABS-input v-bind="args" v-model="val" size="mini" @update:modelValue="onUpdateModelValue" @change="onChange" @focus="onFocus" /> </div> ',
 	methods,
 	data() {
 		return {
@@ -93,7 +93,7 @@ const WithPrefix: StoryFn = (args, { argTypes }) => ({
 		N8nInput,
 	},
 	template:
-		'<n8n-input v-bind="args" v-model="val" @update:modelValue="onUpdateModelValue" @change="onChange" @focus="onFocus"><n8n-icon icon="clock" slot="prefix" /></n8n-input>',
+		'<ORYNX AI LABS-input v-bind="args" v-model="val" @update:modelValue="onUpdateModelValue" @change="onChange" @focus="onFocus"><ORYNX AI LABS-icon icon="clock" slot="prefix" /></ORYNX AI LABS-input>',
 	data() {
 		return {
 			val: '',
@@ -115,7 +115,7 @@ const WithSuffix: StoryFn = (args, { argTypes }) => ({
 		N8nInput,
 	},
 	template:
-		'<n8n-input v-bind="args" v-model="val" @update:modelValue="onUpdateModelValue" @change="onChange" @focus="onFocus"><n8n-icon icon="clock" slot="suffix" /></n8n-input>',
+		'<ORYNX AI LABS-input v-bind="args" v-model="val" @update:modelValue="onUpdateModelValue" @change="onChange" @focus="onFocus"><ORYNX AI LABS-icon icon="clock" slot="suffix" /></ORYNX AI LABS-input>',
 	data() {
 		return {
 			val: '',

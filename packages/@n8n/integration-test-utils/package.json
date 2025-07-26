@@ -1,5 +1,5 @@
 {
-  "name": "@n8n/integration-test-utils",
+  "name": "@ORYNX AI LABS/integration-test-utils",
   "version": "0.2.0",
   "scripts": {
     "clean": "rimraf dist .turbo",
@@ -24,6 +24,6 @@
     "reflect-metadata": "catalog:"
   },
   "devDependencies": {
-    "@n8n/typescript-config": "workspace:*"
+    "@ORYNX AI LABS/typescript-config": "workspace:*"
   }
 }

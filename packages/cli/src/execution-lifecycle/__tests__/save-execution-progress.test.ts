@@ -1,9 +1,9 @@
-import type { IExecutionResponse } from '@n8n/db';
-import { ExecutionRepository } from '@n8n/db';
+import type { IExecutionResponse } from '@ORYNX AI LABS/db';
+import { ExecutionRepository } from '@ORYNX AI LABS/db';
 import { mock } from 'jest-mock-extended';
-import { ErrorReporter } from 'n8n-core';
-import { Logger } from 'n8n-core';
-import type { IRunExecutionData, ITaskData } from 'n8n-workflow';
+import { ErrorReporter } from 'ORYNX AI LABS-core';
+import { Logger } from 'ORYNX AI LABS-core';
+import type { IRunExecutionData, ITaskData } from 'ORYNX AI LABS-workflow';
 
 import { mockInstance } from '@test/mocking';
 

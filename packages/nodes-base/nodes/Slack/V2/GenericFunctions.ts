@@ -7,8 +7,8 @@ import type {
 	IHttpRequestMethods,
 	IRequestOptions,
 	IWebhookFunctions,
-} from 'n8n-workflow';
-import { NodeOperationError } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { NodeOperationError } from 'ORYNX AI LABS-workflow';
 
 import type { SendAndWaitMessageBody } from './MessageInterface';
 import { getSendAndWaitConfig } from '../../../utils/sendAndWait/utils';
@@ -161,9 +161,9 @@ export function getMessageContent(
 	) as IDataObject;
 
 	const { id } = this.getWorkflow();
-	const automatedMessage = `_Automated with this <${this.getInstanceBaseUrl()}workflow/${id}?utm_source=n8n-internal&utm_medium=powered_by&utm_campaign=${encodeURIComponent(
-		'n8n-nodes-base.slack',
-	)}${instanceId ? '_' + instanceId : ''}|n8n workflow>_`;
+	const automatedMessage = `_Automated with this <${this.getInstanceBaseUrl()}workflow/${id}?utm_source=ORYNX AI LABS-internal&utm_medium=powered_by&utm_campaign=${encodeURIComponent(
+		'ORYNX AI LABS-nodes-base.slack',
+	)}${instanceId ? '_' + instanceId : ''}|ORYNX AI LABS workflow>_`;
 	const messageType = this.getNodeParameter('messageType', i) as string;
 
 	let content: IDataObject = {};
@@ -311,12 +311,12 @@ export function createSendAndWaitMessageBody(context: IExecuteFunctions) {
 	if (config.appendAttribution) {
 		const instanceId = context.getInstanceId();
 		const attributionText = 'This message was sent automatically with ';
-		const link = createUtmCampaignLink('n8n-nodes-base.slack', instanceId);
+		const link = createUtmCampaignLink('ORYNX AI LABS-nodes-base.slack', instanceId);
 		body.blocks.push({
 			type: 'section',
 			text: {
 				type: 'mrkdwn',
-				text: `${attributionText} _<${link}|n8n>_`,
+				text: `${attributionText} _<${link}|ORYNX AI LABS>_`,
 			},
 		});
 	}

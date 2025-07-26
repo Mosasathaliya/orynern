@@ -1,6 +1,6 @@
-import { Get, Post, Patch, RestController, Delete } from '@n8n/decorators';
+import { Get, Post, Patch, RestController, Delete } from '@ORYNX AI LABS/decorators';
 import express from 'express';
-import { UserError } from 'n8n-workflow';
+import { UserError } from 'ORYNX AI LABS-workflow';
 import assert from 'node:assert';
 
 import { ForbiddenError } from '@/errors/response-errors/forbidden.error';

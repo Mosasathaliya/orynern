@@ -1,17 +1,17 @@
 {
-	"node": "n8n-nodes-base.rabbitmqTrigger",
+	"node": "ORYNX AI LABS-nodes-base.rabbitmqTrigger",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Development"],
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/credentials/rabbitMQ/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/credentials/rabbitMQ/"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/trigger-nodes/n8n-nodes-base.rabbitmqtrigger/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/trigger-nodes/ORYNX AI LABS-nodes-base.rabbitmqtrigger/"
 			}
 		]
 	}

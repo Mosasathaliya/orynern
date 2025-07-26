@@ -1,7 +1,7 @@
 <script lang="ts" setup>
 import { computed, useCssModule } from 'vue';
 
-import type { TextAlign, TextColor, TextSize } from '@n8n/design-system/types/text';
+import type { TextAlign, TextColor, TextSize } from '@ORYNX AI LABS/design-system/types/text';
 
 interface TextProps {
 	bold?: boolean;
@@ -42,7 +42,7 @@ const classes = computed(() => {
 </script>
 
 <template>
-	<component :is="tag" :class="['n8n-text', ...classes]" v-bind="$attrs">
+	<component :is="tag" :class="['ORYNX AI LABS-text', ...classes]" v-bind="$attrs">
 		<slot></slot>
 	</component>
 </template>

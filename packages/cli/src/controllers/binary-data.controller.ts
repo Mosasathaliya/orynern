@@ -1,8 +1,8 @@
-import { BinaryDataQueryDto, BinaryDataSignedQueryDto, ViewableMimeTypes } from '@n8n/api-types';
-import { Get, Query, RestController } from '@n8n/decorators';
+import { BinaryDataQueryDto, BinaryDataSignedQueryDto, ViewableMimeTypes } from '@ORYNX AI LABS/api-types';
+import { Get, Query, RestController } from '@ORYNX AI LABS/decorators';
 import { Request, Response } from 'express';
 import { JsonWebTokenError } from 'jsonwebtoken';
-import { BinaryDataService, FileNotFoundError, isValidNonDefaultMode } from 'n8n-core';
+import { BinaryDataService, FileNotFoundError, isValidNonDefaultMode } from 'ORYNX AI LABS-core';
 
 import { BadRequestError } from '@/errors/response-errors/bad-request.error';
 

@@ -24,7 +24,7 @@ const DefaultTemplate: StoryFn = (args, { argTypes }) => ({
 		isChecked: false,
 	}),
 	template:
-		'<n8n-checkbox v-model="isChecked" v-bind="args" @update:modelValue="onUpdateModelValue"></n8n-checkbox>',
+		'<ORYNX AI LABS-checkbox v-model="isChecked" v-bind="args" @update:modelValue="onUpdateModelValue"></ORYNX AI LABS-checkbox>',
 	methods,
 });
 

@@ -1,5 +1,5 @@
 {
-  "name": "@n8n/design-system",
+  "name": "@ORYNX AI LABS/design-system",
   "version": "1.81.0",
   "main": "src/index.ts",
   "import": "src/index.ts",
@@ -19,10 +19,10 @@
     "lintfix": "eslint src --ext .js,.ts,.vue --fix"
   },
   "devDependencies": {
-    "@n8n/eslint-config": "workspace:*",
-    "@n8n/typescript-config": "workspace:*",
-    "@n8n/vitest-config": "workspace:*",
-    "@n8n/storybook": "workspace:*",
+    "@ORYNX AI LABS/eslint-config": "workspace:*",
+    "@ORYNX AI LABS/typescript-config": "workspace:*",
+    "@ORYNX AI LABS/vitest-config": "workspace:*",
+    "@ORYNX AI LABS/storybook": "workspace:*",
     "@testing-library/jest-dom": "catalog:frontend",
     "@testing-library/user-event": "catalog:frontend",
     "@testing-library/vue": "catalog:frontend",
@@ -44,8 +44,8 @@
     "vue-tsc": "catalog:frontend"
   },
   "dependencies": {
-    "@n8n/composables": "workspace:*",
-    "@n8n/utils": "workspace:*",
+    "@ORYNX AI LABS/composables": "workspace:*",
+    "@ORYNX AI LABS/utils": "workspace:*",
     "@fortawesome/fontawesome-svg-core": "^1.2.36",
     "@fortawesome/free-solid-svg-icons": "^5.15.4",
     "@fortawesome/vue-fontawesome": "^3.0.3",

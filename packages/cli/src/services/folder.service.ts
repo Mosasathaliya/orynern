@@ -1,14 +1,14 @@
-import type { CreateFolderDto, DeleteFolderDto, UpdateFolderDto } from '@n8n/api-types';
+import type { CreateFolderDto, DeleteFolderDto, UpdateFolderDto } from '@ORYNX AI LABS/api-types';
 import type {
 	FolderWithWorkflowAndSubFolderCount,
 	FolderWithWorkflowAndSubFolderCountAndPath,
 	User,
-} from '@n8n/db';
-import { Folder, FolderTagMappingRepository, FolderRepository, WorkflowRepository } from '@n8n/db';
-import { Service } from '@n8n/di';
-// eslint-disable-next-line n8n-local-rules/misplaced-n8n-typeorm-import
-import type { EntityManager } from '@n8n/typeorm';
-import { UserError, PROJECT_ROOT } from 'n8n-workflow';
+} from '@ORYNX AI LABS/db';
+import { Folder, FolderTagMappingRepository, FolderRepository, WorkflowRepository } from '@ORYNX AI LABS/db';
+import { Service } from '@ORYNX AI LABS/di';
+// eslint-disable-next-line ORYNX AI LABS-local-rules/misplaced-ORYNX AI LABS-typeorm-import
+import type { EntityManager } from '@ORYNX AI LABS/typeorm';
+import { UserError, PROJECT_ROOT } from 'ORYNX AI LABS-workflow';
 
 import { FolderNotFoundError } from '@/errors/folder-not-found.error';
 import type { ListQuery } from '@/requests';

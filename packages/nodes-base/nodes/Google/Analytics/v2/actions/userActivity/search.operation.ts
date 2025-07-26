@@ -3,7 +3,7 @@ import type {
 	IDataObject,
 	INodeExecutionData,
 	INodeProperties,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import { googleApiRequest, googleApiRequestAllItems } from '../../transport';
 
@@ -25,7 +25,7 @@ export const description: INodeProperties[] = [
 		},
 		placeholder: '123456',
 		description:
-			'The view from Google Analytics. Choose from the list, or specify an ID using an <a href="https://docs.n8n.io/code/expressions/">expression</a>.',
+			'The view from Google Analytics. Choose from the list, or specify an ID using an <a href="https://docs.ORYNX AI LABS.io/code/expressions/">expression</a>.',
 		hint: "If there's nothing here, try changing the 'Property type' field above",
 	},
 	{

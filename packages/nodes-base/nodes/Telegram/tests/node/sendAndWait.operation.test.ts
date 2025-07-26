@@ -1,6 +1,6 @@
 import type { MockProxy } from 'jest-mock-extended';
 import { mock } from 'jest-mock-extended';
-import { type INode, SEND_AND_WAIT_OPERATION, type IExecuteFunctions } from 'n8n-workflow';
+import { type INode, SEND_AND_WAIT_OPERATION, type IExecuteFunctions } from 'ORYNX AI LABS-workflow';
 
 import * as genericFunctions from '../../GenericFunctions';
 import { Telegram } from '../../Telegram.node';
@@ -66,7 +66,7 @@ describe('Test Telegram, message => sendAndWait', () => {
 					[{ text: 'Approve', url: 'http://localhost/waiting-webhook/nodeID?approved=true' }],
 				],
 			},
-			text: 'my message\n\n_This message was sent automatically with _[n8n](https://n8n.io/?utm_source=n8n-internal&utm_medium=powered_by&utm_campaign=n8n-nodes-base.telegram_instanceId)',
+			text: 'my message\n\n_This message was sent automatically with _[ORYNX AI LABS](https://ORYNX AI LABS.io/?utm_source=ORYNX AI LABS-internal&utm_medium=powered_by&utm_campaign=ORYNX AI LABS-nodes-base.telegram_instanceId)',
 		});
 	});
 });

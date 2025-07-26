@@ -1,17 +1,17 @@
 {
-	"node": "n8n-nodes-base.ldap",
+	"node": "ORYNX AI LABS-nodes-base.ldap",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Development", "Developer Tools"],
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/credentials/ldap/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/credentials/ldap/"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.ldap/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/core-nodes/ORYNX AI LABS-nodes-base.ldap/"
 			}
 		]
 	},

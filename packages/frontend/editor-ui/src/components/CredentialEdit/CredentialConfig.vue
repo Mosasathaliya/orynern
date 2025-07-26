@@ -6,7 +6,7 @@ import type {
 	ICredentialDataDecryptedObject,
 	ICredentialType,
 	INodeProperties,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import type { IUpdateInformation } from '@/Interface';
 import AuthTypeSelector from '@/components/CredentialEdit/AuthTypeSelector.vue';
@@ -23,7 +23,7 @@ import type { PermissionsRecord } from '@/permissions';
 import { addCredentialTranslation } from '@/plugins/i18n';
 import { useCredentialsStore } from '@/stores/credentials.store';
 import { useNDVStore } from '@/stores/ndv.store';
-import { useRootStore } from '@n8n/stores/useRootStore';
+import { useRootStore } from '@ORYNX AI LABS/stores/useRootStore';
 import { useUIStore } from '@/stores/ui.store';
 import { useWorkflowsStore } from '@/stores/workflows.store';
 import Banner from '../Banner.vue';
@@ -32,7 +32,7 @@ import CredentialInputs from './CredentialInputs.vue';
 import GoogleAuthButton from './GoogleAuthButton.vue';
 import OauthButton from './OauthButton.vue';
 import { useAssistantStore } from '@/stores/assistant.store';
-import InlineAskAssistantButton from '@n8n/design-system/components/InlineAskAssistantButton/InlineAskAssistantButton.vue';
+import InlineAskAssistantButton from '@ORYNX AI LABS/design-system/components/InlineAskAssistantButton/InlineAskAssistantButton.vue';
 
 type Props = {
 	mode: string;
@@ -84,7 +84,7 @@ onBeforeMount(async () => {
 
 	if (rootStore.defaultLocale === 'en') return;
 
-	const key = `n8n-nodes-base.credentials.${props.credentialType.name}`;
+	const key = `ORYNX AI LABS-nodes-base.credentials.${props.credentialType.name}`;
 
 	if (i18n.exists(key)) return;
 
@@ -134,7 +134,7 @@ const documentationUrl = computed(() => {
 	}
 
 	if (url.hostname === DOCS_DOMAIN) {
-		url.searchParams.set('utm_source', 'n8n_app');
+		url.searchParams.set('utm_source', 'ORYNX AI LABS_app');
 		url.searchParams.set('utm_medium', 'credential_settings');
 		url.searchParams.set('utm_campaign', 'create_new_credentials_modal');
 	}
@@ -225,9 +225,9 @@ watch(showOAuthSuccessBanner, (newValue, oldValue) => {
 </script>
 
 <template>
-	<n8n-callout v-if="isManaged" theme="warning" icon="exclamation-triangle">
+	<ORYNX AI LABS-callout v-if="isManaged" theme="warning" icon="exclamation-triangle">
 		{{ i18n.baseText('freeAi.credits.credentials.edit') }}
-	</n8n-callout>
+	</ORYNX AI LABS-callout>
 	<div v-else>
 		<div :class="$style.config" data-test-id="node-credentials-config-container">
 			<Banner
@@ -293,14 +293,14 @@ watch(showOAuthSuccessBanner, (newValue, oldValue) => {
 			/>
 
 			<template v-if="credentialPermissions.update">
-				<n8n-notice v-if="documentationUrl && credentialProperties.length" theme="warning">
+				<ORYNX AI LABS-notice v-if="documentationUrl && credentialProperties.length" theme="warning">
 					{{ i18n.baseText('credentialEdit.credentialConfig.needHelpFillingOutTheseFields') }}
 					<span class="ml-4xs">
-						<n8n-link :to="documentationUrl" size="small" bold @click="onDocumentationUrlClick">
+						<ORYNX AI LABS-link :to="documentationUrl" size="small" bold @click="onDocumentationUrlClick">
 							{{ i18n.baseText('credentialEdit.credentialConfig.openDocs') }}
-						</n8n-link>
+						</ORYNX AI LABS-link>
 					</span>
-				</n8n-notice>
+				</ORYNX AI LABS-notice>
 
 				<AuthTypeSelector
 					v-if="showAuthTypeSelector && isNewCredential"
@@ -335,13 +335,13 @@ watch(showOAuthSuccessBanner, (newValue, oldValue) => {
 			</template>
 			<EnterpriseEdition v-else :features="[EnterpriseEditionFeature.Sharing]">
 				<div>
-					<n8n-info-tip :bold="false">
+					<ORYNX AI LABS-info-tip :bold="false">
 						{{
 							i18n.baseText('credentialEdit.credentialEdit.info.sharee', {
 								interpolate: { credentialOwnerName },
 							})
 						}}
-					</n8n-info-tip>
+					</ORYNX AI LABS-info-tip>
 				</div>
 			</EnterpriseEdition>
 
@@ -366,18 +366,18 @@ watch(showOAuthSuccessBanner, (newValue, oldValue) => {
 				@click="$emit('oauth')"
 			/>
 
-			<n8n-text v-if="isMissingCredentials" color="text-base" size="medium">
+			<ORYNX AI LABS-text v-if="isMissingCredentials" color="text-base" size="medium">
 				{{ i18n.baseText('credentialEdit.credentialConfig.missingCredentialType') }}
-			</n8n-text>
+			</ORYNX AI LABS-text>
 
 			<EnterpriseEdition :features="[EnterpriseEditionFeature.ExternalSecrets]">
 				<template #fallback>
-					<n8n-info-tip class="mt-s">
+					<ORYNX AI LABS-info-tip class="mt-s">
 						{{ i18n.baseText('credentialEdit.credentialConfig.externalSecrets') }}
-						<n8n-link bold :to="i18n.baseText('settings.externalSecrets.docs')" size="small">
+						<ORYNX AI LABS-link bold :to="i18n.baseText('settings.externalSecrets.docs')" size="small">
 							{{ i18n.baseText('credentialEdit.credentialConfig.externalSecrets.moreInfo') }}
-						</n8n-link>
-					</n8n-info-tip>
+						</ORYNX AI LABS-link>
+					</ORYNX AI LABS-info-tip>
 				</template>
 			</EnterpriseEdition>
 		</div>

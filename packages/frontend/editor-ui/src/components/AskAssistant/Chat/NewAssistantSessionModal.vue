@@ -1,13 +1,13 @@
 <script lang="ts" setup>
 import { NEW_ASSISTANT_SESSION_MODAL } from '@/constants';
 import Modal from '@/components/Modal.vue';
-import AssistantIcon from '@n8n/design-system/components/AskAssistantIcon/AssistantIcon.vue';
-import AssistantText from '@n8n/design-system/components/AskAssistantText/AssistantText.vue';
+import AssistantIcon from '@ORYNX AI LABS/design-system/components/AskAssistantIcon/AssistantIcon.vue';
+import AssistantText from '@ORYNX AI LABS/design-system/components/AskAssistantText/AssistantText.vue';
 import { useI18n } from '@/composables/useI18n';
 import { useUIStore } from '@/stores/ui.store';
 import type { ChatRequest } from '@/types/assistant.types';
 import { useAssistantStore } from '@/stores/assistant.store';
-import type { ICredentialType } from 'n8n-workflow';
+import type { ICredentialType } from 'ORYNX AI LABS-workflow';
 
 const i18n = useI18n();
 const uiStore = useUIStore();
@@ -57,17 +57,17 @@ const startNewSession = async () => {
 		<template #content>
 			<div :class="$style.container">
 				<p>
-					<n8n-text>{{ i18n.baseText('aiAssistant.newSessionModal.message') }}</n8n-text>
+					<ORYNX AI LABS-text>{{ i18n.baseText('aiAssistant.newSessionModal.message') }}</ORYNX AI LABS-text>
 				</p>
 				<p>
-					<n8n-text>{{ i18n.baseText('aiAssistant.newSessionModal.question') }}</n8n-text>
+					<ORYNX AI LABS-text>{{ i18n.baseText('aiAssistant.newSessionModal.question') }}</ORYNX AI LABS-text>
 				</p>
 			</div>
 		</template>
 		<template #footer>
 			<div :class="$style.footer">
-				<n8n-button :label="i18n.baseText('generic.cancel')" type="secondary" @click="close" />
-				<n8n-button
+				<ORYNX AI LABS-button :label="i18n.baseText('generic.cancel')" type="secondary" @click="close" />
+				<ORYNX AI LABS-button
 					:label="i18n.baseText('aiAssistant.newSessionModal.confirm')"
 					@click="startNewSession"
 				/>

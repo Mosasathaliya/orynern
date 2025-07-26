@@ -1,9 +1,9 @@
-import { GlobalConfig } from '@n8n/config';
-import { generateNanoId } from '@n8n/db';
-import { WorkflowRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
+import { generateNanoId } from '@ORYNX AI LABS/db';
+import { WorkflowRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
 import { mock } from 'jest-mock-extended';
-import { NodeConnectionTypes } from 'n8n-workflow';
+import { NodeConnectionTypes } from 'ORYNX AI LABS-workflow';
 import { v4 as uuid } from 'uuid';
 
 import { INSTANCE_REPORT, WEBHOOK_VALIDATOR_NODE_TYPES } from '@/security-audit/constants';
@@ -54,7 +54,7 @@ test('should report webhook lacking authentication', async () => {
 				},
 				id: targetNodeId,
 				name: 'Webhook',
-				type: 'n8n-nodes-base.webhook',
+				type: 'ORYNX AI LABS-nodes-base.webhook',
 				typeVersion: 1,
 				position: [0, 0] as [number, number],
 				webhookId: uuid(),
@@ -98,7 +98,7 @@ test('should not report webhooks having basic or header auth', async () => {
 					},
 					id: uuid(),
 					name: 'Webhook',
-					type: 'n8n-nodes-base.webhook',
+					type: 'ORYNX AI LABS-nodes-base.webhook',
 					typeVersion: 1,
 					position: [0, 0] as [number, number],
 					webhookId: uuid(),
@@ -141,7 +141,7 @@ test('should not report webhooks validated by direct children', async () => {
 					},
 					id: uuid(),
 					name: 'Webhook',
-					type: 'n8n-nodes-base.webhook',
+					type: 'ORYNX AI LABS-nodes-base.webhook',
 					typeVersion: 1,
 					position: [0, 0] as [number, number],
 					webhookId: uuid(),

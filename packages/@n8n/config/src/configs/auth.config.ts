@@ -8,11 +8,11 @@ type Samesite = z.infer<typeof samesiteSchema>;
 
 @Config
 class CookieConfig {
-	/** This sets the `Secure` flag on n8n auth cookie */
+	/** This sets the `Secure` flag on ORYNX AI LABS auth cookie */
 	@Env('N8N_SECURE_COOKIE')
 	secure: boolean = true;
 
-	/** This sets the `Samesite` flag on n8n auth cookie */
+	/** This sets the `Samesite` flag on ORYNX AI LABS auth cookie */
 	@Env('N8N_SAMESITE_COOKIE', samesiteSchema)
 	samesite: Samesite = 'lax';
 }

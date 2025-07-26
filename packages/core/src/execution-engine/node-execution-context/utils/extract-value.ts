@@ -14,7 +14,7 @@ import {
 	type INodePropertyOptions,
 	type INodeType,
 	type NodeParameterValueType,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 function findPropertyFromParameterName(
 	parameterName: string,

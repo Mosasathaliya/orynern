@@ -1,23 +1,23 @@
 {
-	"node": "n8n-nodes-base.awsRekognition",
+	"node": "ORYNX AI LABS-nodes-base.awsRekognition",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Development"],
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/credentials/aws/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/credentials/aws/"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.awsrekognition/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/app-nodes/ORYNX AI LABS-nodes-base.awsrekognition/"
 			}
 		],
 		"generic": [
 			{
 				"label": "7 no-code workflow automations for Amazon Web Services",
-				"url": "https://n8n.io/blog/aws-workflow-automation/"
+				"url": "https://ORYNX AI LABS.io/blog/aws-workflow-automation/"
 			}
 		]
 	}

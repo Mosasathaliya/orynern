@@ -1,5 +1,5 @@
 {
-  "name": "@n8n/task-runner",
+  "name": "@ORYNX AI LABS/task-runner",
   "version": "1.30.0",
   "scripts": {
     "clean": "rimraf dist .turbo",
@@ -34,20 +34,20 @@
     }
   },
   "dependencies": {
-    "@n8n/config": "workspace:*",
-    "@n8n/di": "workspace:*",
+    "@ORYNX AI LABS/config": "workspace:*",
+    "@ORYNX AI LABS/di": "workspace:*",
     "@sentry/node": "catalog:",
     "acorn": "8.14.0",
     "acorn-walk": "8.3.4",
     "lodash": "catalog:",
     "luxon": "catalog:",
-    "n8n-core": "workspace:*",
-    "n8n-workflow": "workspace:*",
+    "ORYNX AI LABS-core": "workspace:*",
+    "ORYNX AI LABS-workflow": "workspace:*",
     "nanoid": "catalog:",
     "ws": "^8.18.0"
   },
   "devDependencies": {
-    "@n8n/typescript-config": "workspace:*",
+    "@ORYNX AI LABS/typescript-config": "workspace:*",
     "@types/lodash": "catalog:"
   }
 }

@@ -5,7 +5,7 @@ const { tmpdir } = require('os');
 const { join } = require('path');
 
 function runTests(options) {
-	const testsDir = join(tmpdir(), 'n8n-e2e/');
+	const testsDir = join(tmpdir(), 'ORYNX AI LABS-e2e/');
 	mkdirSync(testsDir, { recursive: true });
 
 	const userFolder = mkdtempSync(testsDir);

@@ -1,9 +1,9 @@
-import { isObjectLiteral } from '@n8n/backend-common';
-import { GlobalConfig } from '@n8n/config';
-import { ExecutionRepository } from '@n8n/db';
-import { OnLeaderStepdown, OnLeaderTakeover, OnShutdown } from '@n8n/decorators';
-import { Container, Service } from '@n8n/di';
-import { ErrorReporter, InstanceSettings, Logger } from 'n8n-core';
+import { isObjectLiteral } from '@ORYNX AI LABS/backend-common';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
+import { ExecutionRepository } from '@ORYNX AI LABS/db';
+import { OnLeaderStepdown, OnLeaderTakeover, OnShutdown } from '@ORYNX AI LABS/decorators';
+import { Container, Service } from '@ORYNX AI LABS/di';
+import { ErrorReporter, InstanceSettings, Logger } from 'ORYNX AI LABS-core';
 import {
 	BINARY_ENCODING,
 	sleep,
@@ -11,8 +11,8 @@ import {
 	ensureError,
 	ExecutionCancelledError,
 	UnexpectedError,
-} from 'n8n-workflow';
-import type { IExecuteResponsePromiseData } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import type { IExecuteResponsePromiseData } from 'ORYNX AI LABS-workflow';
 import assert, { strict } from 'node:assert';
 
 import { ActiveExecutions } from '@/active-executions';

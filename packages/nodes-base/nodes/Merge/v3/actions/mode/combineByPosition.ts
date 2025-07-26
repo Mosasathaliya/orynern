@@ -4,7 +4,7 @@ import type {
 	INodeExecutionData,
 	INodeProperties,
 	IPairedItemData,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import { updateDisplayOptions } from '@utils/utilities';
 

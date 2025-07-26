@@ -1,10 +1,10 @@
-import { GlobalConfig } from '@n8n/config';
-import { Container } from '@n8n/di';
-import type { ObjectLiteral } from '@n8n/typeorm';
-import type { QueryRunner } from '@n8n/typeorm/query-runner/QueryRunner';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
+import { Container } from '@ORYNX AI LABS/di';
+import type { ObjectLiteral } from '@ORYNX AI LABS/typeorm';
+import type { QueryRunner } from '@ORYNX AI LABS/typeorm/query-runner/QueryRunner';
 import { readFileSync, rmSync } from 'fs';
-import { InstanceSettings, Logger } from 'n8n-core';
-import { jsonParse, UnexpectedError } from 'n8n-workflow';
+import { InstanceSettings, Logger } from 'ORYNX AI LABS-core';
+import { jsonParse, UnexpectedError } from 'ORYNX AI LABS-workflow';
 
 import { createSchemaBuilder } from './dsl';
 import type { BaseMigration, Migration, MigrationContext, MigrationFn } from './migration-types';
@@ -14,7 +14,7 @@ const PERSONALIZATION_SURVEY_FILENAME = 'personalizationSurvey.json';
 function loadSurveyFromDisk(): string | null {
 	try {
 		const filename = `${
-			Container.get(InstanceSettings).n8nFolder
+			Container.get(InstanceSettings).ORYNX AI LABSFolder
 		}/${PERSONALIZATION_SURVEY_FILENAME}`;
 		const surveyFile = readFileSync(filename, 'utf-8');
 		rmSync(filename);

@@ -12,8 +12,8 @@ import type {
 	Workflow,
 	WorkflowActivateMode,
 	WorkflowExecuteMode,
-} from 'n8n-workflow';
-import { ApplicationError } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { ApplicationError } from 'ORYNX AI LABS-workflow';
 
 import { HookContext } from '../hook-context';
 

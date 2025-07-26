@@ -9,7 +9,7 @@ import type {
 	INodeParameters,
 	IRunExecutionData,
 	ITaskData,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 export namespace ChatRequest {
 	export interface NodeExecutionSchema {
@@ -153,7 +153,7 @@ export namespace ChatRequest {
 		role: 'assistant';
 		type: 'message';
 		text: string;
-		step?: 'n8n_documentation' | 'n8n_forum';
+		step?: 'ORYNX AI LABS_documentation' | 'ORYNX AI LABS_forum';
 		codeSnippet?: string;
 	}
 

@@ -11,8 +11,8 @@ import type {
 	INodeTypeDescription,
 	INodeIssues,
 	ITaskData,
-} from 'n8n-workflow';
-import { NodeConnectionTypes, NodeHelpers, Workflow } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { NodeConnectionTypes, NodeHelpers, Workflow } from 'ORYNX AI LABS-workflow';
 import { v4 as uuid } from 'uuid';
 import { mock } from 'vitest-mock-extended';
 
@@ -29,7 +29,7 @@ import {
 } from '@/constants';
 import type { IExecutionResponse, INodeUi, IWorkflowDb } from '@/Interface';
 import { CanvasNodeRenderType } from '@/types';
-import type { FrontendSettings } from '@n8n/api-types';
+import type { FrontendSettings } from '@ORYNX AI LABS/api-types';
 import { type LogEntry } from '@/components/RunDataAi/utils';
 
 export const mockNode = ({
@@ -206,7 +206,7 @@ export function createTestNode(node: Partial<INode> = {}): INode {
 	return {
 		id: uuid(),
 		name: 'Node',
-		type: 'n8n-nodes-base.set',
+		type: 'ORYNX AI LABS-nodes-base.set',
 		typeVersion: 1,
 		position: [0, 0] as [number, number],
 		parameters: {},

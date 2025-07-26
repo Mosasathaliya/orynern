@@ -1,13 +1,13 @@
 /* eslint-disable @typescript-eslint/no-unsafe-call */
 /* eslint-disable @typescript-eslint/no-unsafe-member-access */
-import { LICENSE_FEATURES } from '@n8n/constants';
-import { ExecutionRepository, SettingsRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
+import { LICENSE_FEATURES } from '@ORYNX AI LABS/constants';
+import { ExecutionRepository, SettingsRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
 import { Flags } from '@oclif/core';
 import glob from 'fast-glob';
 import { createReadStream, createWriteStream, existsSync } from 'fs';
 import { mkdir } from 'fs/promises';
-import { jsonParse, randomString, type IWorkflowExecutionDataProcess } from 'n8n-workflow';
+import { jsonParse, randomString, type IWorkflowExecutionDataProcess } from 'ORYNX AI LABS-workflow';
 import path from 'path';
 import replaceStream from 'replacestream';
 import { pipeline } from 'stream/promises';
@@ -37,13 +37,13 @@ import { BaseCommand } from './base-command';
 const open = require('open');
 
 export class Start extends BaseCommand {
-	static description = 'Starts n8n. Makes Web-UI available and starts active workflows';
+	static description = 'Starts ORYNX AI LABS. Makes Web-UI available and starts active workflows';
 
 	static examples = [
-		'$ n8n start',
-		'$ n8n start --tunnel',
-		'$ n8n start -o',
-		'$ n8n start --tunnel -o',
+		'$ ORYNX AI LABS start',
+		'$ ORYNX AI LABS start --tunnel',
+		'$ ORYNX AI LABS start -o',
+		'$ ORYNX AI LABS start --tunnel -o',
 	];
 
 	static flags = {
@@ -54,11 +54,11 @@ export class Start extends BaseCommand {
 		}),
 		tunnel: Flags.boolean({
 			description:
-				'runs the webhooks via a hooks.n8n.cloud tunnel server. Use only for testing and development!',
+				'runs the webhooks via a hooks.ORYNX AI LABS.cloud tunnel server. Use only for testing and development!',
 		}),
 		reinstallMissingPackages: Flags.boolean({
 			description:
-				'Attempts to self heal n8n if packages with nodes are missing. Might drastically increase startup times.',
+				'Attempts to self heal ORYNX AI LABS if packages with nodes are missing. Might drastically increase startup times.',
 		}),
 	};
 
@@ -86,12 +86,12 @@ export class Start extends BaseCommand {
 	}
 
 	/**
-	 * Stop n8n in a graceful way.
+	 * Stop ORYNX AI LABS in a graceful way.
 	 * Make for example sure that all the webhooks from third party services
 	 * get removed.
 	 */
 	async stopProcess() {
-		this.logger.info('\nStopping n8n...');
+		this.logger.info('\nStopping ORYNX AI LABS...');
 
 		try {
 			// Stop with trying to activate workflows that could not be activated
@@ -99,7 +99,7 @@ export class Start extends BaseCommand {
 
 			Container.get(WaitTracker).stopTracking();
 
-			await this.externalHooks?.run('n8n.stop');
+			await this.externalHooks?.run('ORYNX AI LABS.stop');
 
 			await this.activeWorkflowManager.removeAllTriggerAndPollerBasedWorkflows();
 
@@ -119,7 +119,7 @@ export class Start extends BaseCommand {
 			// Finally shut down Event Bus
 			await Container.get(MessageEventBus).close();
 		} catch (error) {
-			await this.exitWithCrash('There was an error shutting down n8n.', error);
+			await this.exitWithCrash('There was an error shutting down ORYNX AI LABS.', error);
 		}
 
 		await this.exitSuccessFully();
@@ -127,7 +127,7 @@ export class Start extends BaseCommand {
 
 	private async generateStaticAssets() {
 		// Read the index file and replace the path placeholder
-		const n8nPath = this.globalConfig.path;
+		const ORYNX AI LABSPath = this.globalConfig.path;
 		const hooksUrls = config.getEnv('externalFrontendHooksUrls');
 
 		let scriptsString = '';
@@ -146,10 +146,10 @@ export class Start extends BaseCommand {
 				await mkdir(path.dirname(destFile), { recursive: true });
 				const streams = [
 					createReadStream(filePath, 'utf-8'),
-					replaceStream('/{{BASE_PATH}}/', n8nPath, { ignoreCase: false }),
-					replaceStream('/%7B%7BBASE_PATH%7D%7D/', n8nPath, { ignoreCase: false }),
-					replaceStream('/%257B%257BBASE_PATH%257D%257D/', n8nPath, { ignoreCase: false }),
-					replaceStream('/static/', n8nPath + 'static/', { ignoreCase: false }),
+					replaceStream('/{{BASE_PATH}}/', ORYNX AI LABSPath, { ignoreCase: false }),
+					replaceStream('/%7B%7BBASE_PATH%7D%7D/', ORYNX AI LABSPath, { ignoreCase: false }),
+					replaceStream('/%257B%257BBASE_PATH%257D%257D/', ORYNX AI LABSPath, { ignoreCase: false }),
+					replaceStream('/static/', ORYNX AI LABSPath + 'static/', { ignoreCase: false }),
 				];
 				if (filePath.endsWith('index.html')) {
 					streams.push(
@@ -174,7 +174,7 @@ export class Start extends BaseCommand {
 	async init() {
 		await this.initCrashJournal();
 
-		this.logger.info('Initializing n8n process');
+		this.logger.info('Initializing ORYNX AI LABS process');
 		if (config.getEnv('executions.mode') === 'queue') {
 			const scopedLogger = this.logger.scoped('scaling');
 			scopedLogger.debug('Starting main instance in scaling mode');
@@ -255,8 +255,8 @@ export class Start extends BaseCommand {
 		Container.get(PubSubHandler).init();
 
 		const subscriber = Container.get(Subscriber);
-		await subscriber.subscribe('n8n.commands');
-		await subscriber.subscribe('n8n.worker-response');
+		await subscriber.subscribe('ORYNX AI LABS.commands');
+		await subscriber.subscribe('ORYNX AI LABS.worker-response');
 
 		if (this.instanceSettings.isMultiMain) {
 			await Container.get(MultiMainSetup).init();
@@ -297,18 +297,18 @@ export class Start extends BaseCommand {
 				this.instanceSettings.update({ tunnelSubdomain });
 			}
 
-			const { default: localtunnel } = await import('@n8n/localtunnel');
+			const { default: localtunnel } = await import('@ORYNX AI LABS/localtunnel');
 			const { port } = this.globalConfig;
 
 			const webhookTunnel = await localtunnel(port, {
-				host: 'https://hooks.n8n.cloud',
+				host: 'https://hooks.ORYNX AI LABS.cloud',
 				subdomain: tunnelSubdomain,
 			});
 
 			process.env.WEBHOOK_URL = `${webhookTunnel.url}/`;
 			this.log(`Tunnel URL: ${process.env.WEBHOOK_URL}\n`);
 			this.log(
-				'IMPORTANT! Do not share with anybody as it would give people access to your n8n instance!',
+				'IMPORTANT! Do not share with anybody as it would give people access to your ORYNX AI LABS instance!',
 			);
 		}
 
@@ -327,7 +327,7 @@ export class Start extends BaseCommand {
 
 		this.log(`\nEditor is now accessible via:\n${editorUrl}`);
 
-		// Allow to open n8n editor by pressing "o"
+		// Allow to open ORYNX AI LABS editor by pressing "o"
 		if (Boolean(process.stdout.isTTY) && process.stdin.setRawMode) {
 			process.stdin.setRawMode(true);
 			process.stdin.resume();

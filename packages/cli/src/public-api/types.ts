@@ -1,5 +1,5 @@
-import type { TagEntity, WorkflowEntity } from '@n8n/db';
-import type { ExecutionStatus, ICredentialDataDecryptedObject } from 'n8n-workflow';
+import type { TagEntity, WorkflowEntity } from '@ORYNX AI LABS/db';
+import type { ExecutionStatus, ICredentialDataDecryptedObject } from 'ORYNX AI LABS-workflow';
 
 import type { AuthlessRequest, AuthenticatedRequest } from '@/requests';
 import type { Risk } from '@/security-audit/types';

@@ -1,12 +1,12 @@
-import type { CredentialsEntity } from '@n8n/db';
-import type { User } from '@n8n/db';
-import { CredentialsRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
+import type { CredentialsEntity } from '@ORYNX AI LABS/db';
+import type { User } from '@ORYNX AI LABS/db';
+import { CredentialsRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
 import Csrf from 'csrf';
 import { type Response } from 'express';
 import { captor, mock } from 'jest-mock-extended';
-import { Cipher, type InstanceSettings, Logger } from 'n8n-core';
-import type { IWorkflowExecuteAdditionalData } from 'n8n-workflow';
+import { Cipher, type InstanceSettings, Logger } from 'ORYNX AI LABS-core';
+import type { IWorkflowExecuteAdditionalData } from 'ORYNX AI LABS-workflow';
 import nock from 'nock';
 
 import { CREDENTIAL_BLANKING_VALUE, Time } from '@/constants';

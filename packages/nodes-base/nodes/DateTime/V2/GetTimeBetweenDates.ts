@@ -1,4 +1,4 @@
-import type { INodeProperties } from 'n8n-workflow';
+import type { INodeProperties } from 'ORYNX AI LABS-workflow';
 
 import { includeInputFields } from './common.descriptions';
 
@@ -29,7 +29,7 @@ export const GetTimeBetweenDatesDescription: INodeProperties[] = [
 		displayName: 'Units',
 		name: 'units',
 		type: 'multiOptions',
-		// eslint-disable-next-line n8n-nodes-base/node-param-multi-options-type-unsorted-items
+		// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-multi-options-type-unsorted-items
 		options: [
 			{
 				name: 'Year',

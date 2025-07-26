@@ -1,17 +1,17 @@
 {
-	"node": "n8n-nodes-base.microsoftSql",
+	"node": "ORYNX AI LABS-nodes-base.microsoftSql",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Development", "Data & Storage"],
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/credentials/microsoftSql/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/credentials/microsoftSql/"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.microsoftsql/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/app-nodes/ORYNX AI LABS-nodes-base.microsoftsql/"
 			}
 		]
 	}

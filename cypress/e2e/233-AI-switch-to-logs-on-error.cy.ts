@@ -1,4 +1,4 @@
-import type { ExecutionError } from 'n8n-workflow';
+import type { ExecutionError } from 'ORYNX AI LABS-workflow';
 
 import * as logs from '../composables/logs';
 import {
@@ -114,11 +114,11 @@ function createRunDataWithError(inputMessage: string) {
 					parameters: {
 						notice: '',
 						sessionIdType: 'fromInput',
-						tableName: 'n8n_chat_histories',
+						tableName: 'ORYNX AI LABS_chat_histories',
 					},
 					id: '6b9141da-0135-4e9d-94d1-2d658cbf48b5',
 					name: 'Postgres Chat Memory',
-					type: '@n8n/n8n-nodes-langchain.memoryPostgresChat',
+					type: '@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.memoryPostgresChat',
 					typeVersion: 1,
 					position: [1140, 500],
 					credentials: {

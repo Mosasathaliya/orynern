@@ -9,7 +9,7 @@
 				"respondWith": "allIncomingItems",
 				"options": {}
 			},
-			"type": "n8n-nodes-base.respondToWebhook",
+			"type": "ORYNX AI LABS-nodes-base.respondToWebhook",
 			"typeVersion": 1.1,
 			"position": [1280, 460],
 			"id": "0067e317-09b8-478a-8c50-e19b4c9e294c",
@@ -20,7 +20,7 @@
 				"mode": "runOnceForEachItem",
 				"jsCode": "// Add new field\n$input.item.json.age = 10 + Math.floor(Math.random() * 30);\n// Mutate existing field\n$input.item.json.password = $input.item.json.password.split('').map(() => '*').join(\"\")\n// Remove field\ndelete $input.item.json.lastname\n// New object field\nconst emailParts = $input.item.json.email.split(\"@\")\n$input.item.json.emailData = {\n  user: emailParts[0],\n  domain: emailParts[1]\n}\n\nreturn $input.item;"
 			},
-			"type": "n8n-nodes-base.code",
+			"type": "ORYNX AI LABS-nodes-base.code",
 			"typeVersion": 2,
 			"position": [1040, 460],
 			"id": "56d751c0-0d30-43c3-89fa-bebf3a9d436f",
@@ -33,7 +33,7 @@
 				"responseMode": "responseNode",
 				"options": {}
 			},
-			"type": "n8n-nodes-base.webhook",
+			"type": "ORYNX AI LABS-nodes-base.webhook",
 			"typeVersion": 2,
 			"position": [580, 460],
 			"id": "417d749d-156c-4ffe-86ea-336f702dc5da",
@@ -46,7 +46,7 @@
 			},
 			"id": "c30db155-73ca-48b9-8860-c3fe7a0926fb",
 			"name": "Code",
-			"type": "n8n-nodes-base.code",
+			"type": "ORYNX AI LABS-nodes-base.code",
 			"typeVersion": 2,
 			"position": [820, 460]
 		}

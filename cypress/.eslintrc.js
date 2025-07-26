@@ -1,10 +1,10 @@
-const sharedOptions = require('@n8n/eslint-config/shared');
+const sharedOptions = require('@ORYNX AI LABS/eslint-config/shared');
 
 /**
  * @type {import('@types/eslint').ESLint.ConfigData}
  */
 module.exports = {
-	extends: ['@n8n/eslint-config/base', 'plugin:cypress/recommended'],
+	extends: ['@ORYNX AI LABS/eslint-config/base', 'plugin:cypress/recommended'],
 
 	...sharedOptions(__dirname),
 
@@ -25,7 +25,7 @@ module.exports = {
 		'@typescript-eslint/no-unused-expressions': 'off',
 		'@typescript-eslint/no-use-before-define': 'off',
 		'@typescript-eslint/promise-function-async': 'off',
-		'n8n-local-rules/no-uncaught-json-parse': 'off',
+		'ORYNX AI LABS-local-rules/no-uncaught-json-parse': 'off',
 		'cypress/no-assigning-return-values': 'warn',
 		'cypress/no-unnecessary-waiting': 'warn',
 		'cypress/unsafe-to-chain-command': 'warn',

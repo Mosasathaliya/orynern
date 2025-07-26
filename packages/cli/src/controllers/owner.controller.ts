@@ -1,8 +1,8 @@
-import { DismissBannerRequestDto, OwnerSetupRequestDto } from '@n8n/api-types';
-import { SettingsRepository, UserRepository } from '@n8n/db';
-import { Body, GlobalScope, Post, RestController } from '@n8n/decorators';
+import { DismissBannerRequestDto, OwnerSetupRequestDto } from '@ORYNX AI LABS/api-types';
+import { SettingsRepository, UserRepository } from '@ORYNX AI LABS/db';
+import { Body, GlobalScope, Post, RestController } from '@ORYNX AI LABS/decorators';
 import { Response } from 'express';
-import { Logger } from 'n8n-core';
+import { Logger } from 'ORYNX AI LABS-core';
 
 import { AuthService } from '@/auth/auth.service';
 import config from '@/config';
@@ -30,7 +30,7 @@ export class OwnerController {
 	) {}
 
 	/**
-	 * Promote a shell into the owner of the n8n instance,
+	 * Promote a shell into the owner of the ORYNX AI LABS instance,
 	 * and enable `isInstanceOwnerSetUp` setting.
 	 */
 	@Post('/setup', { skipAuth: true })

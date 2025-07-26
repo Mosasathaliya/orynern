@@ -1,5 +1,5 @@
-import type { GlobalRole, Scope } from '@n8n/permissions';
-import type { FindOperator } from '@n8n/typeorm';
+import type { GlobalRole, Scope } from '@ORYNX AI LABS/permissions';
+import type { FindOperator } from '@ORYNX AI LABS/typeorm';
 import type {
 	ICredentialsEncrypted,
 	IRunExecutionData,
@@ -11,7 +11,7 @@ import type {
 	AnnotationVote,
 	ExecutionSummary,
 	IUser,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import type { CredentialsEntity } from './credentials-entity';
 import type { Folder } from './folder';
@@ -108,10 +108,10 @@ export interface PublicUser {
 	globalScopes?: Scope[];
 	signInType: AuthProviderType;
 	disabled: boolean;
-	settings?: IUserSettings | null; // External type from n8n-workflow
+	settings?: IUserSettings | null; // External type from ORYNX AI LABS-workflow
 	inviteAcceptUrl?: string;
 	isOwner?: boolean;
-	featureFlags?: FeatureFlags; // External type from n8n-workflow
+	featureFlags?: FeatureFlags; // External type from ORYNX AI LABS-workflow
 }
 
 export type UserSettings = Pick<User, 'id' | 'settings'>;

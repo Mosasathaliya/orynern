@@ -1,8 +1,8 @@
 import { SETTINGS_STORE_DEFAULT_STATE } from '@/__tests__/utils';
-import { STORES } from '@n8n/stores';
+import { STORES } from '@ORYNX AI LABS/stores';
 import { createTestingPinia } from '@pinia/testing';
 import { merge } from 'lodash-es';
-import type { ResourceMapperFields, ResourceMapperValue } from 'n8n-workflow';
+import type { ResourceMapperFields, ResourceMapperValue } from 'ORYNX AI LABS-workflow';
 
 export const NODE_PARAMETER_VALUES = {
 	authentication: 'oAuth2',
@@ -106,7 +106,7 @@ export const DEFAULT_SETUP = {
 			parameters: NODE_PARAMETER_VALUES,
 			id: 'f63efb2d-3cc5-4500-89f9-b39aab19baf5',
 			name: 'Google Sheets',
-			type: 'n8n-nodes-base.googleSheets',
+			type: 'ORYNX AI LABS-nodes-base.googleSheets',
 			typeVersion: 4,
 			position: [1120, 380],
 			credentials: {},

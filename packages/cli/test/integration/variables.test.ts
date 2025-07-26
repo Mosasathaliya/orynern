@@ -1,5 +1,5 @@
-import type { Variables } from '@n8n/db';
-import { Container } from '@n8n/di';
+import type { Variables } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
 
 import { CacheService } from '@/services/cache/cache.service';
 import { createVariable, getVariableById, getVariableByKey } from '@test-integration/db/variables';

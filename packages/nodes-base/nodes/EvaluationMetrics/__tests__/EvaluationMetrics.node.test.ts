@@ -1,6 +1,6 @@
 import { mock } from 'jest-mock-extended';
-import type { INodeTypes, IExecuteFunctions, AssignmentCollectionValue } from 'n8n-workflow';
-import { NodeOperationError } from 'n8n-workflow';
+import type { INodeTypes, IExecuteFunctions, AssignmentCollectionValue } from 'ORYNX AI LABS-workflow';
+import { NodeOperationError } from 'ORYNX AI LABS-workflow';
 
 import { EvaluationMetrics } from '../EvaluationMetrics.node';
 

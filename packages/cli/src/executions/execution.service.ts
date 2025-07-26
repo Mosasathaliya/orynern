@@ -1,20 +1,20 @@
-import { GlobalConfig } from '@n8n/config';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
 import type {
 	User,
 	CreateExecutionPayload,
 	ExecutionSummaries,
 	IExecutionResponse,
 	IGetExecutionsQueryFilter,
-} from '@n8n/db';
+} from '@ORYNX AI LABS/db';
 import {
 	ExecutionAnnotationRepository,
 	ExecutionRepository,
 	AnnotationTagMappingRepository,
 	WorkflowRepository,
-} from '@n8n/db';
-import { Service } from '@n8n/di';
+} from '@ORYNX AI LABS/db';
+import { Service } from '@ORYNX AI LABS/di';
 import { validate as jsonSchemaValidate } from 'jsonschema';
-import { Logger } from 'n8n-core';
+import { Logger } from 'ORYNX AI LABS-core';
 import type {
 	ExecutionError,
 	ExecutionStatus,
@@ -23,14 +23,14 @@ import type {
 	IWorkflowBase,
 	WorkflowExecuteMode,
 	IWorkflowExecutionDataProcess,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import {
 	ExecutionStatusList,
 	UnexpectedError,
 	UserError,
 	Workflow,
 	WorkflowOperationError,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import { ActiveExecutions } from '@/active-executions';
 import { ConcurrencyControlService } from '@/concurrency/concurrency-control.service';

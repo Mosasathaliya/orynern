@@ -3,9 +3,9 @@ import {
 	ResourceLocatorRequestDto,
 	ResourceMapperFieldsRequestDto,
 	ActionResultRequestDto,
-} from '@n8n/api-types';
-import { Post, RestController, Body } from '@n8n/decorators';
-import type { INodePropertyOptions, NodeParameterValueType } from 'n8n-workflow';
+} from '@ORYNX AI LABS/api-types';
+import { Post, RestController, Body } from '@ORYNX AI LABS/decorators';
+import type { INodePropertyOptions, NodeParameterValueType } from 'ORYNX AI LABS-workflow';
 
 import { AuthenticatedRequest } from '@/requests';
 import { DynamicNodeParametersService } from '@/services/dynamic-node-parameters.service';

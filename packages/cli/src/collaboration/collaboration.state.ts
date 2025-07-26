@@ -1,7 +1,7 @@
-import type { Iso8601DateTimeString } from '@n8n/api-types';
-import type { User } from '@n8n/db';
-import { Service } from '@n8n/di';
-import type { Workflow } from 'n8n-workflow';
+import type { Iso8601DateTimeString } from '@ORYNX AI LABS/api-types';
+import type { User } from '@ORYNX AI LABS/db';
+import { Service } from '@ORYNX AI LABS/di';
+import type { Workflow } from 'ORYNX AI LABS-workflow';
 
 import { Time } from '@/constants';
 import { CacheService } from '@/services/cache/cache.service';

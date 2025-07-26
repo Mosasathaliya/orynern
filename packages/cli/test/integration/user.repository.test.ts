@@ -1,6 +1,6 @@
-import { ProjectRelationRepository } from '@n8n/db';
-import { UserRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
+import { ProjectRelationRepository } from '@ORYNX AI LABS/db';
+import { UserRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
 
 import { createAdmin, createMember, createOwner } from './shared/db/users';
 import { randomEmail } from './shared/random';

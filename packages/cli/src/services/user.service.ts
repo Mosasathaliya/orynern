@@ -1,11 +1,11 @@
-import type { RoleChangeRequestDto } from '@n8n/api-types';
-import type { PublicUser } from '@n8n/db';
-import { User, UserRepository } from '@n8n/db';
-import { Service } from '@n8n/di';
-import { getGlobalScopes, type AssignableGlobalRole } from '@n8n/permissions';
-import { Logger } from 'n8n-core';
-import type { IUserSettings } from 'n8n-workflow';
-import { UnexpectedError } from 'n8n-workflow';
+import type { RoleChangeRequestDto } from '@ORYNX AI LABS/api-types';
+import type { PublicUser } from '@ORYNX AI LABS/db';
+import { User, UserRepository } from '@ORYNX AI LABS/db';
+import { Service } from '@ORYNX AI LABS/di';
+import { getGlobalScopes, type AssignableGlobalRole } from '@ORYNX AI LABS/permissions';
+import { Logger } from 'ORYNX AI LABS-core';
+import type { IUserSettings } from 'ORYNX AI LABS-workflow';
+import { UnexpectedError } from 'ORYNX AI LABS-workflow';
 
 import { InternalServerError } from '@/errors/response-errors/internal-server.error';
 import { EventService } from '@/events/event.service';

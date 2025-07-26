@@ -1,6 +1,6 @@
-import { Container } from '@n8n/di';
-import { BinaryDataConfig, BinaryDataService } from 'n8n-core';
-import type { IRun } from 'n8n-workflow';
+import { Container } from '@ORYNX AI LABS/di';
+import { BinaryDataConfig, BinaryDataService } from 'ORYNX AI LABS-core';
+import type { IRun } from 'ORYNX AI LABS-workflow';
 
 import { restoreBinaryDataId } from '@/execution-lifecycle/restore-binary-data-id';
 import { mockInstance } from '@test/mocking';

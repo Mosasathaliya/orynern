@@ -7,7 +7,7 @@ describe('UserStack', () => {
 	it('should render flat user list', () => {
 		const { container } = render(UserStack, {
 			props: {
-				currentUserEmail: 'hello@n8n.io',
+				currentUserEmail: 'hello@ORYNX AI LABS.io',
 				users: {
 					Owners: [
 						{
@@ -15,7 +15,7 @@ describe('UserStack', () => {
 							firstName: 'Sunny',
 							lastName: 'Side',
 							fullName: 'Sunny Side',
-							email: 'hello@n8n.io',
+							email: 'hello@ORYNX AI LABS.io',
 							isPendingUser: false,
 							isOwner: true,
 							signInType: 'email',
@@ -26,7 +26,7 @@ describe('UserStack', () => {
 							firstName: 'Kobi',
 							lastName: 'Dog',
 							fullName: 'Kobi Dog',
-							email: 'kobi@n8n.io',
+							email: 'kobi@ORYNX AI LABS.io',
 							isPendingUser: false,
 							isOwner: false,
 							signInType: 'ldap',
@@ -37,8 +37,8 @@ describe('UserStack', () => {
 			},
 			global: {
 				components: {
-					'n8n-avatar': N8nAvatar,
-					'n8n-user-info': N8nUserInfo,
+					'ORYNX AI LABS-avatar': N8nAvatar,
+					'ORYNX AI LABS-user-info': N8nUserInfo,
 				},
 			},
 		});
@@ -49,7 +49,7 @@ describe('UserStack', () => {
 	it('should not show all avatars', async () => {
 		const { container } = render(UserStack, {
 			props: {
-				currentUserEmail: 'hello@n8n.io',
+				currentUserEmail: 'hello@ORYNX AI LABS.io',
 				users: {
 					Owners: [
 						{
@@ -57,7 +57,7 @@ describe('UserStack', () => {
 							firstName: 'Sunny',
 							lastName: 'Side',
 							fullName: 'Sunny Side',
-							email: 'hello@n8n.io',
+							email: 'hello@ORYNX AI LABS.io',
 							isPendingUser: false,
 							isOwner: true,
 							signInType: 'email',
@@ -68,7 +68,7 @@ describe('UserStack', () => {
 							firstName: 'Kobi',
 							lastName: 'Dog',
 							fullName: 'Kobi Dog',
-							email: 'kobi@n8n.io',
+							email: 'kobi@ORYNX AI LABS.io',
 							isPendingUser: false,
 							isOwner: false,
 							signInType: 'ldap',
@@ -79,7 +79,7 @@ describe('UserStack', () => {
 							firstName: 'John',
 							lastName: 'Doe',
 							fullName: 'John Doe',
-							email: 'john@n8n.io',
+							email: 'john@ORYNX AI LABS.io',
 							isPendingUser: false,
 							isOwner: false,
 							signInType: 'email',
@@ -90,7 +90,7 @@ describe('UserStack', () => {
 							firstName: 'Jane',
 							lastName: 'Doe',
 							fullName: 'Jane Doe',
-							email: 'jane@n8n.io',
+							email: 'jane@ORYNX AI LABS.io',
 							isPendingUser: false,
 							isOwner: false,
 							signInType: 'ldap',
@@ -101,8 +101,8 @@ describe('UserStack', () => {
 			},
 			global: {
 				components: {
-					'n8n-avatar': N8nAvatar,
-					'n8n-user-info': N8nUserInfo,
+					'ORYNX AI LABS-avatar': N8nAvatar,
+					'ORYNX AI LABS-user-info': N8nUserInfo,
 				},
 			},
 		});

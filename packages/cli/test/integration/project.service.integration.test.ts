@@ -1,5 +1,5 @@
-import { SharedWorkflowRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
+import { SharedWorkflowRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
 
 import { ProjectService } from '@/services/project.service.ee';
 

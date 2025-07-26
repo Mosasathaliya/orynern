@@ -1,5 +1,5 @@
-import type { BooleanLicenseFeature } from '@n8n/constants';
-import { Container } from '@n8n/di';
+import type { BooleanLicenseFeature } from '@ORYNX AI LABS/constants';
+import { Container } from '@ORYNX AI LABS/di';
 
 import { ControllerRegistryMetadata } from './controller-registry-metadata';
 import type { Controller } from './types';

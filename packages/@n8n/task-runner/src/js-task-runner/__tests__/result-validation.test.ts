@@ -13,7 +13,7 @@ describe('result validation', () => {
 			}).toThrowError(ValidationError);
 		});
 
-		it('should throw an error if the output is an array and at least one item has a non-n8n key', () => {
+		it('should throw an error if the output is an array and at least one item has a non-ORYNX AI LABS key', () => {
 			expect(() => {
 				validateRunForAllItemsOutput([{ json: {} }, { json: {}, unknownKey: {} }]);
 			}).toThrowError(ValidationError);
@@ -97,7 +97,7 @@ describe('result validation', () => {
 			}).toThrowError(ValidationError);
 		});
 
-		it('should throw an error if the output is an array and at least one item has a non-n8n key', () => {
+		it('should throw an error if the output is an array and at least one item has a non-ORYNX AI LABS key', () => {
 			expect(() => {
 				validateRunForEachItemOutput({ json: {}, unknownKey: {} }, index);
 			}).toThrowError(ValidationError);

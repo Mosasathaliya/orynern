@@ -12,7 +12,7 @@
       },
       "id": "78395fdf-2e8b-4064-a102-c1c0335e0d94",
       "name": "HubSpot Trigger",
-      "type": "n8n-nodes-base.hubspotTrigger",
+      "type": "ORYNX AI LABS-nodes-base.hubspotTrigger",
       "typeVersion": 1,
       "position": [
         580,
@@ -36,7 +36,7 @@
       },
       "id": "3888d918-c140-47a1-8024-d50fddb3f8f0",
       "name": "IF",
-      "type": "n8n-nodes-base.if",
+      "type": "ORYNX AI LABS-nodes-base.if",
       "typeVersion": 1,
       "position": [
         820,
@@ -49,7 +49,7 @@
       "parameters": {},
       "id": "416a8876-f496-499c-a089-aad243daabc6",
       "name": "Is Gmail, Don't Add to Sheet",
-      "type": "n8n-nodes-base.noOp",
+      "type": "ORYNX AI LABS-nodes-base.noOp",
       "typeVersion": 1,
       "position": [
         1140,
@@ -64,7 +64,7 @@
       },
       "id": "cf69cda9-ba96-468f-990c-6c3ad5242053",
       "name": "Sticky Note1",
-      "type": "n8n-nodes-base.stickyNote",
+      "type": "ORYNX AI LABS-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
         520,
@@ -129,7 +129,7 @@
       },
       "id": "1e4084bd-b7fb-41f1-a340-1414ef134468",
       "name": "Google Sheets",
-      "type": "n8n-nodes-base.googleSheets",
+      "type": "ORYNX AI LABS-nodes-base.googleSheets",
       "typeVersion": 4,
       "position": [
         1140,

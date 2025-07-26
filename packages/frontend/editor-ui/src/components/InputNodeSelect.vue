@@ -4,10 +4,10 @@ import { useNDVStore } from '@/stores/ndv.store';
 import { useNodeTypesStore } from '@/stores/nodeTypes.store';
 import { useWorkflowsStore } from '@/stores/workflows.store';
 import { isPresent } from '@/utils/typesUtils';
-import type { IConnectedNode, Workflow } from 'n8n-workflow';
+import type { IConnectedNode, Workflow } from 'ORYNX AI LABS-workflow';
 import { computed } from 'vue';
 import NodeIcon from './NodeIcon.vue';
-import { truncate } from '@n8n/utils/string/truncate';
+import { truncate } from '@ORYNX AI LABS/utils/string/truncate';
 
 type Props = {
 	nodes: IConnectedNode[];
@@ -117,7 +117,7 @@ function onInputNodeChange(value: string) {
 </script>
 
 <template>
-	<n8n-select
+	<ORYNX AI LABS-select
 		:model-value="modelValue"
 		:no-data-text="i18n.baseText('ndv.input.noNodesFound')"
 		:placeholder="i18n.baseText('ndv.input.parentNodes')"
@@ -137,7 +137,7 @@ function onInputNodeChange(value: string) {
 			/>
 		</template>
 
-		<n8n-option
+		<ORYNX AI LABS-option
 			v-for="{ node, type, depth } of inputNodes"
 			:key="node.name"
 			:value="node.name"
@@ -160,8 +160,8 @@ function onInputNodeChange(value: string) {
 			<span :class="$style.subtitle">{{
 				connectedTo(node.name) ? connectedTo(node.name) : subtitle(node.name, depth)
 			}}</span>
-		</n8n-option>
-	</n8n-select>
+		</ORYNX AI LABS-option>
+	</ORYNX AI LABS-select>
 </template>
 
 <style lang="scss" module>

@@ -1,5 +1,5 @@
 {
-  "name": "@n8n/stores",
+  "name": "@ORYNX AI LABS/stores",
   "type": "module",
   "version": "1.0.0",
   "files": [
@@ -33,12 +33,12 @@
     "format:check": "biome ci . && prettier --check . --ignore-path ../../../../.prettierignore"
   },
   "dependencies": {
-    "n8n-workflow": "workspace:*"
+    "ORYNX AI LABS-workflow": "workspace:*"
   },
   "devDependencies": {
-    "@n8n/eslint-config": "workspace:*",
-    "@n8n/typescript-config": "workspace:*",
-    "@n8n/vitest-config": "workspace:*",
+    "@ORYNX AI LABS/eslint-config": "workspace:*",
+    "@ORYNX AI LABS/typescript-config": "workspace:*",
+    "@ORYNX AI LABS/vitest-config": "workspace:*",
     "@testing-library/jest-dom": "catalog:frontend",
     "@testing-library/user-event": "catalog:frontend",
     "@testing-library/vue": "catalog:frontend",

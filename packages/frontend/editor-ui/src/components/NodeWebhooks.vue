@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import type { INodeTypeDescription, IWebhookDescription } from 'n8n-workflow';
+import type { INodeTypeDescription, IWebhookDescription } from 'ORYNX AI LABS-workflow';
 import { useToast } from '@/composables/useToast';
 import {
 	CHAT_TRIGGER_NODE_TYPE,
@@ -198,12 +198,12 @@ watch(
 				<div v-if="!isProductionOnly" class="url-selection">
 					<el-row>
 						<el-col :span="24">
-							<n8n-radio-buttons v-model="showUrlFor" :options="urlOptions" />
+							<ORYNX AI LABS-radio-buttons v-model="showUrlFor" :options="urlOptions" />
 						</el-col>
 					</el-row>
 				</div>
 
-				<n8n-tooltip
+				<ORYNX AI LABS-tooltip
 					v-for="(webhook, index) in visibleWebhookUrls"
 					:key="index"
 					class="item"
@@ -227,7 +227,7 @@ watch(
 							</div>
 						</div>
 					</div>
-				</n8n-tooltip>
+				</ORYNX AI LABS-tooltip>
 			</div>
 		</el-collapse-transition>
 	</div>

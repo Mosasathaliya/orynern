@@ -4,7 +4,7 @@ import { type LogEntry } from '@/components/RunDataAi/utils';
 import { useI18n } from '@/composables/useI18n';
 import { type IRunDataDisplayMode, type NodePanelType } from '@/Interface';
 import { useNDVStore } from '@/stores/ndv.store';
-import { N8nLink, N8nText } from '@n8n/design-system';
+import { N8nLink, N8nText } from '@ORYNX AI LABS/design-system';
 import { computed, ref } from 'vue';
 import { I18nT } from 'vue-i18n';
 

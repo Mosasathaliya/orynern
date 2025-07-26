@@ -1,13 +1,13 @@
-import { StatisticsNames, WorkflowStatisticsRepository } from '@n8n/db';
-import { Service } from '@n8n/di';
-import { Logger } from 'n8n-core';
+import { StatisticsNames, WorkflowStatisticsRepository } from '@ORYNX AI LABS/db';
+import { Service } from '@ORYNX AI LABS/di';
+import { Logger } from 'ORYNX AI LABS-core';
 import type {
 	ExecutionStatus,
 	INode,
 	IRun,
 	IWorkflowBase,
 	WorkflowExecuteMode,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import { EventService } from '@/events/event.service';
 import { UserService } from '@/services/user.service';

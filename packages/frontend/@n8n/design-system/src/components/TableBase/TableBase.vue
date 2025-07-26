@@ -1,8 +1,8 @@
 <script setup lang="ts"></script>
 
 <template>
-	<div :class="$style.n8nTable">
-		<div :class="$style.n8nTableScroll">
+	<div :class="$style.ORYNX AI LABSTable">
+		<div :class="$style.ORYNX AI LABSTableScroll">
 			<table>
 				<slot />
 			</table>
@@ -11,12 +11,12 @@
 </template>
 
 <style lang="scss" module>
-.n8nTableScroll {
+.ORYNX AI LABSTableScroll {
 	max-height: 100%;
 	overflow: auto;
 	position: relative;
 }
-.n8nTable {
+.ORYNX AI LABSTable {
 	height: 100%;
 	border-radius: 8px;
 	border: 1px solid var(--color-foreground-base);

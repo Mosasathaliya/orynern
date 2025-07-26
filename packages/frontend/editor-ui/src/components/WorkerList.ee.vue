@@ -7,7 +7,7 @@ import { useOrchestrationStore } from '@/stores/orchestration.store';
 import { useDocumentTitle } from '@/composables/useDocumentTitle';
 import { usePushConnection } from '@/composables/usePushConnection';
 import { usePushConnectionStore } from '@/stores/pushConnection.store';
-import { useRootStore } from '@n8n/stores/useRootStore';
+import { useRootStore } from '@ORYNX AI LABS/stores/useRootStore';
 import { useTelemetry } from '@/composables/useTelemetry';
 import WorkerCard from './Workers/WorkerCard.ee.vue';
 
@@ -69,10 +69,10 @@ onBeforeUnmount(() => {
 	<div>
 		<PushConnectionTracker class="actions"></PushConnectionTracker>
 		<div :class="$style.workerListHeader">
-			<n8n-heading tag="h1" size="2xlarge">{{ pageTitle }}</n8n-heading>
+			<ORYNX AI LABS-heading tag="h1" size="2xlarge">{{ pageTitle }}</ORYNX AI LABS-heading>
 		</div>
 		<div v-if="!initialStatusReceived">
-			<n8n-spinner />
+			<ORYNX AI LABS-spinner />
 		</div>
 		<div v-else>
 			<div v-if="workerIds.length === 0">{{ i18n.baseText('workerList.empty') }}</div>

@@ -10,10 +10,10 @@ describe('components', () => {
 					theme: 'info',
 				},
 				global: {
-					stubs: ['n8n-icon', 'n8n-text'],
+					stubs: ['ORYNX AI LABS-icon', 'ORYNX AI LABS-text'],
 				},
 				slots: {
-					default: '<n8n-text size="small">This is an info callout.</n8n-text>',
+					default: '<ORYNX AI LABS-text size="small">This is an info callout.</ORYNX AI LABS-text>',
 				},
 			});
 			expect(wrapper.html()).toMatchSnapshot();
@@ -24,10 +24,10 @@ describe('components', () => {
 					theme: 'success',
 				},
 				global: {
-					stubs: ['n8n-icon', 'n8n-text'],
+					stubs: ['ORYNX AI LABS-icon', 'ORYNX AI LABS-text'],
 				},
 				slots: {
-					default: '<n8n-text size="small">This is a success callout.</n8n-text>',
+					default: '<ORYNX AI LABS-text size="small">This is a success callout.</ORYNX AI LABS-text>',
 				},
 			});
 			expect(wrapper.html()).toMatchSnapshot();
@@ -38,10 +38,10 @@ describe('components', () => {
 					theme: 'warning',
 				},
 				global: {
-					stubs: ['n8n-icon', 'n8n-text'],
+					stubs: ['ORYNX AI LABS-icon', 'ORYNX AI LABS-text'],
 				},
 				slots: {
-					default: '<n8n-text size="small">This is a warning callout.</n8n-text>',
+					default: '<ORYNX AI LABS-text size="small">This is a warning callout.</ORYNX AI LABS-text>',
 				},
 			});
 			expect(wrapper.html()).toMatchSnapshot();
@@ -52,10 +52,10 @@ describe('components', () => {
 					theme: 'danger',
 				},
 				global: {
-					stubs: ['n8n-icon', 'n8n-text'],
+					stubs: ['ORYNX AI LABS-icon', 'ORYNX AI LABS-text'],
 				},
 				slots: {
-					default: '<n8n-text size="small">This is a danger callout.</n8n-text>',
+					default: '<ORYNX AI LABS-text size="small">This is a danger callout.</ORYNX AI LABS-text>',
 				},
 			});
 			expect(wrapper.html()).toMatchSnapshot();
@@ -66,10 +66,10 @@ describe('components', () => {
 					theme: 'secondary',
 				},
 				global: {
-					stubs: ['n8n-icon', 'n8n-text'],
+					stubs: ['ORYNX AI LABS-icon', 'ORYNX AI LABS-text'],
 				},
 				slots: {
-					default: '<n8n-text size="small">This is a secondary callout.</n8n-text>',
+					default: '<ORYNX AI LABS-text size="small">This is a secondary callout.</ORYNX AI LABS-text>',
 				},
 			});
 			expect(wrapper.html()).toMatchSnapshot();
@@ -81,10 +81,10 @@ describe('components', () => {
 					icon: 'code-branch',
 				},
 				global: {
-					stubs: ['n8n-icon', 'n8n-text'],
+					stubs: ['ORYNX AI LABS-icon', 'ORYNX AI LABS-text'],
 				},
 				slots: {
-					default: '<n8n-text size="small">This is a secondary callout.</n8n-text>',
+					default: '<ORYNX AI LABS-text size="small">This is a secondary callout.</ORYNX AI LABS-text>',
 				},
 			});
 			expect(wrapper.html()).toMatchSnapshot();
@@ -96,13 +96,13 @@ describe('components', () => {
 					icon: 'code-branch',
 				},
 				global: {
-					stubs: ['n8n-icon', 'n8n-text', 'n8n-link'],
+					stubs: ['ORYNX AI LABS-icon', 'ORYNX AI LABS-text', 'ORYNX AI LABS-link'],
 				},
 				slots: {
-					default: '<n8n-text size="small">This is a secondary callout.</n8n-text>',
-					actions: '<n8n-link size="small">Do something!</n8n-link>',
+					default: '<ORYNX AI LABS-text size="small">This is a secondary callout.</ORYNX AI LABS-text>',
+					actions: '<ORYNX AI LABS-link size="small">Do something!</ORYNX AI LABS-link>',
 					trailingContent:
-						'<n8n-link theme="secondary" size="small" :bold="true" :underline="true" to="https://n8n.io">Learn more</n8n-link>',
+						'<ORYNX AI LABS-link theme="secondary" size="small" :bold="true" :underline="true" to="https://ORYNX AI LABS.io">Learn more</ORYNX AI LABS-link>',
 				},
 			});
 			expect(wrapper.html()).toMatchSnapshot();

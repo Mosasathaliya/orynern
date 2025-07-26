@@ -1,19 +1,19 @@
-import { smartDecimal } from '@n8n/utils/number/smartDecimal';
+import { smartDecimal } from '@ORYNX AI LABS/utils/number/smartDecimal';
 import type { DirectiveBinding, FunctionDirective } from 'vue';
 
 /**
- * Custom directive `n8nSmartDecimal` to format numbers with smart decimal places.
+ * Custom directive `ORYNX AI LABSSmartDecimal` to format numbers with smart decimal places.
  *
  * Usage:
- * In your Vue template, use the directive `v-n8n-smart-decimal` passing the number and optionally the decimal places.
+ * In your Vue template, use the directive `v-ORYNX AI LABS-smart-decimal` passing the number and optionally the decimal places.
  *
  * Example:
- * <p v-n8n-smart-decimal="42.567" />
+ * <p v-ORYNX AI LABS-smart-decimal="42.567" />
  *
  * Compiles to: <p>42.57</p>
  *
  * Example with specified decimal places:
- * <p v-n8n-smart-decimal:4="42.56789" />
+ * <p v-ORYNX AI LABS-smart-decimal:4="42.56789" />
  *
  * Compiles to: <p>42.5679</p>
  *
@@ -24,7 +24,7 @@ import type { DirectiveBinding, FunctionDirective } from 'vue';
  * https://vuejs.org/guide/reusability/custom-directives#usage-on-components
  */
 
-export const n8nSmartDecimal: FunctionDirective = (
+export const ORYNX AI LABSSmartDecimal: FunctionDirective = (
 	el: HTMLElement,
 	binding: DirectiveBinding<number | undefined>,
 ) => {

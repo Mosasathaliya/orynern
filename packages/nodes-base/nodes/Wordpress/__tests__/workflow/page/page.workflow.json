@@ -3,7 +3,7 @@
 	"nodes": [
 		{
 			"parameters": {},
-			"type": "n8n-nodes-base.manualTrigger",
+			"type": "ORYNX AI LABS-nodes-base.manualTrigger",
 			"typeVersion": 1,
 			"position": [0, 300],
 			"id": "5a1fb2b5-9262-4511-9247-727111edca0f",
@@ -21,7 +21,7 @@
 					"menuOrder": 1
 				}
 			},
-			"type": "n8n-nodes-base.wordpress",
+			"type": "ORYNX AI LABS-nodes-base.wordpress",
 			"typeVersion": 1,
 			"position": [220, 0],
 			"id": "28b998b4-0ff7-4abb-bd3f-e6d62eeacb51",
@@ -40,7 +40,7 @@
 				"pageId": "2",
 				"options": {}
 			},
-			"type": "n8n-nodes-base.wordpress",
+			"type": "ORYNX AI LABS-nodes-base.wordpress",
 			"typeVersion": 1,
 			"position": [220, 200],
 			"id": "b32743c1-3f56-4ac0-8071-e3f4beb9af15",
@@ -59,7 +59,7 @@
 				"limit": 1,
 				"options": {}
 			},
-			"type": "n8n-nodes-base.wordpress",
+			"type": "ORYNX AI LABS-nodes-base.wordpress",
 			"typeVersion": 1,
 			"position": [220, 400],
 			"id": "5e5eacfd-58cd-49e0-b129-46ae235ec139",
@@ -82,7 +82,7 @@
 					"slug": "new-slug"
 				}
 			},
-			"type": "n8n-nodes-base.wordpress",
+			"type": "ORYNX AI LABS-nodes-base.wordpress",
 			"typeVersion": 1,
 			"position": [220, 600],
 			"id": "441a92ae-5c9f-411e-866c-dbb820950246",
@@ -96,7 +96,7 @@
 		},
 		{
 			"parameters": {},
-			"type": "n8n-nodes-base.noOp",
+			"type": "ORYNX AI LABS-nodes-base.noOp",
 			"typeVersion": 1,
 			"position": [440, 0],
 			"id": "840c6389-3a8e-43a2-bf51-cb463896e907",
@@ -104,7 +104,7 @@
 		},
 		{
 			"parameters": {},
-			"type": "n8n-nodes-base.noOp",
+			"type": "ORYNX AI LABS-nodes-base.noOp",
 			"typeVersion": 1,
 			"position": [440, 200],
 			"id": "b659b27b-fa95-4cbf-b80e-5956ea03ac83",
@@ -112,7 +112,7 @@
 		},
 		{
 			"parameters": {},
-			"type": "n8n-nodes-base.noOp",
+			"type": "ORYNX AI LABS-nodes-base.noOp",
 			"typeVersion": 1,
 			"position": [440, 400],
 			"id": "d33fbb73-4204-43db-a88c-0b00cd65de3f",
@@ -120,7 +120,7 @@
 		},
 		{
 			"parameters": {},
-			"type": "n8n-nodes-base.noOp",
+			"type": "ORYNX AI LABS-nodes-base.noOp",
 			"typeVersion": 1,
 			"position": [440, 600],
 			"id": "a50396a0-8838-4051-afa8-8ea13e4e75e4",

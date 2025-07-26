@@ -98,7 +98,7 @@ ceil.doc = {
 	description: 'Rounds the number up to the next whole number',
 	examples: [{ example: '(1.234).ceil()', evaluated: '2' }],
 	returnType: 'number',
-	docURL: 'https://docs.n8n.io/code/builtin/data-transformation-functions/numbers/#number-ceil',
+	docURL: 'https://docs.ORYNX AI LABS.io/code/builtin/data-transformation-functions/numbers/#number-ceil',
 };
 
 floor.doc = {
@@ -106,7 +106,7 @@ floor.doc = {
 	description: 'Rounds the number down to the nearest whole number',
 	examples: [{ example: '(1.234).floor()', evaluated: '1' }],
 	returnType: 'number',
-	docURL: 'https://docs.n8n.io/code/builtin/data-transformation-functions/numbers/#number-floor',
+	docURL: 'https://docs.ORYNX AI LABS.io/code/builtin/data-transformation-functions/numbers/#number-floor',
 };
 
 isEven.doc = {
@@ -118,7 +118,7 @@ isEven.doc = {
 		{ example: '(42).isEven()', evaluated: 'true' },
 	],
 	returnType: 'boolean',
-	docURL: 'https://docs.n8n.io/code/builtin/data-transformation-functions/numbers/#number-isEven',
+	docURL: 'https://docs.ORYNX AI LABS.io/code/builtin/data-transformation-functions/numbers/#number-isEven',
 };
 
 isOdd.doc = {
@@ -130,7 +130,7 @@ isOdd.doc = {
 		{ example: '(42).isOdd()', evaluated: 'false' },
 	],
 	returnType: 'boolean',
-	docURL: 'https://docs.n8n.io/code/builtin/data-transformation-functions/numbers/#number-isOdd',
+	docURL: 'https://docs.ORYNX AI LABS.io/code/builtin/data-transformation-functions/numbers/#number-isOdd',
 };
 
 format.doc = {
@@ -162,7 +162,7 @@ format.doc = {
 			type: 'object',
 		},
 	],
-	docURL: 'https://docs.n8n.io/code/builtin/data-transformation-functions/numbers/#number-format',
+	docURL: 'https://docs.ORYNX AI LABS.io/code/builtin/data-transformation-functions/numbers/#number-format',
 };
 
 round.doc = {
@@ -183,7 +183,7 @@ round.doc = {
 			type: 'number',
 		},
 	],
-	docURL: 'https://docs.n8n.io/code/builtin/data-transformation-functions/numbers/#number-round',
+	docURL: 'https://docs.ORYNX AI LABS.io/code/builtin/data-transformation-functions/numbers/#number-round',
 };
 
 toBoolean.doc = {
@@ -198,7 +198,7 @@ toBoolean.doc = {
 	section: 'cast',
 	returnType: 'boolean',
 	docURL:
-		'https://docs.n8n.io/code/builtin/data-transformation-functions/numbers/#number-toBoolean',
+		'https://docs.ORYNX AI LABS.io/code/builtin/data-transformation-functions/numbers/#number-toBoolean',
 };
 
 toDateTime.doc = {
@@ -224,7 +224,7 @@ toDateTime.doc = {
 		},
 	],
 	docURL:
-		'https://docs.n8n.io/code/builtin/data-transformation-functions/numbers/#number-toDateTime',
+		'https://docs.ORYNX AI LABS.io/code/builtin/data-transformation-functions/numbers/#number-toDateTime',
 };
 
 abs.doc = {
@@ -235,7 +235,7 @@ abs.doc = {
 		{ example: '(1.7).abs()', evaluated: '1.7' },
 	],
 	returnType: 'number',
-	docURL: 'https://docs.n8n.io/code/builtin/data-transformation-functions/numbers/#number-abs',
+	docURL: 'https://docs.ORYNX AI LABS.io/code/builtin/data-transformation-functions/numbers/#number-abs',
 };
 
 isInteger.doc = {
@@ -248,7 +248,7 @@ isInteger.doc = {
 	],
 	returnType: 'boolean',
 	docURL:
-		'https://docs.n8n.io/code/builtin/data-transformation-functions/numbers/#number-isInteger',
+		'https://docs.ORYNX AI LABS.io/code/builtin/data-transformation-functions/numbers/#number-isInteger',
 };
 
 export const numberExtensions: ExtensionMap = {

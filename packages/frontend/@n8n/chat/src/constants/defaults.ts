@@ -1,4 +1,4 @@
-import type { ChatOptions } from '@n8n/chat/types';
+import type { ChatOptions } from '@ORYNX AI LABS/chat/types';
 
 export const defaultOptions: ChatOptions = {
 	webhookUrl: 'http://localhost:5678',
@@ -6,7 +6,7 @@ export const defaultOptions: ChatOptions = {
 		method: 'POST',
 		headers: {},
 	},
-	target: '#n8n-chat',
+	target: '#ORYNX AI LABS-chat',
 	mode: 'window',
 	loadPreviousSession: true,
 	chatInputKey: 'chatInput',
@@ -27,4 +27,4 @@ export const defaultOptions: ChatOptions = {
 	theme: {},
 };
 
-export const defaultMountingTarget = '#n8n-chat';
+export const defaultMountingTarget = '#ORYNX AI LABS-chat';

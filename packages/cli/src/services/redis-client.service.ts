@@ -1,9 +1,9 @@
-import { GlobalConfig } from '@n8n/config';
-import { Debounce } from '@n8n/decorators';
-import { Service } from '@n8n/di';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
+import { Debounce } from '@ORYNX AI LABS/decorators';
+import { Service } from '@ORYNX AI LABS/di';
 import ioRedis from 'ioredis';
 import type { Cluster, RedisOptions } from 'ioredis';
-import { Logger } from 'n8n-core';
+import { Logger } from 'ORYNX AI LABS-core';
 
 import { TypedEmitter } from '@/typed-emitter';
 

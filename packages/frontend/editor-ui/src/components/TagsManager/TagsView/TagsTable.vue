@@ -3,7 +3,7 @@ import { ElTable } from 'element-plus';
 import { MAX_TAG_NAME_LENGTH } from '@/constants';
 import type { ITagRow } from '@/Interface';
 import { onMounted, ref, watch } from 'vue';
-import { N8nInput } from '@n8n/design-system';
+import { N8nInput } from '@ORYNX AI LABS/design-system';
 import type { BaseTextKey } from '@/plugins/i18n';
 import { useI18n } from '@/composables/useI18n';
 
@@ -181,52 +181,52 @@ onMounted(() => {
 			<template #default="scope">
 				<transition name="fade" mode="out-in">
 					<div v-if="scope.row.create" :class="$style.ops">
-						<n8n-button
+						<ORYNX AI LABS-button
 							:label="i18n.baseText('tagsTable.cancel')"
 							type="secondary"
 							:disabled="isSaving"
 							@click.stop="cancel"
 						/>
-						<n8n-button
+						<ORYNX AI LABS-button
 							:label="i18n.baseText('tagsTable.createTag')"
 							:loading="isSaving"
 							@click.stop="apply"
 						/>
 					</div>
 					<div v-else-if="scope.row.update" :class="$style.ops">
-						<n8n-button
+						<ORYNX AI LABS-button
 							:label="i18n.baseText('tagsTable.cancel')"
 							type="secondary"
 							:disabled="isSaving"
 							@click.stop="cancel"
 						/>
-						<n8n-button
+						<ORYNX AI LABS-button
 							:label="i18n.baseText('tagsTable.saveChanges')"
 							:loading="isSaving"
 							@click.stop="apply"
 						/>
 					</div>
 					<div v-else-if="scope.row.delete" :class="$style.ops">
-						<n8n-button
+						<ORYNX AI LABS-button
 							:label="i18n.baseText('tagsTable.cancel')"
 							type="secondary"
 							:disabled="isSaving"
 							@click.stop="cancel"
 						/>
-						<n8n-button
+						<ORYNX AI LABS-button
 							:label="i18n.baseText('tagsTable.deleteTag')"
 							:loading="isSaving"
 							@click.stop="apply"
 						/>
 					</div>
 					<div v-else-if="!scope.row.disable" :class="[$style.ops, $style.main]">
-						<n8n-icon-button
+						<ORYNX AI LABS-icon-button
 							:title="i18n.baseText('tagsTable.editTag')"
 							icon="pen"
 							data-test-id="edit-tag-button"
 							@click.stop="enableUpdate(scope.row)"
 						/>
-						<n8n-icon-button
+						<ORYNX AI LABS-icon-button
 							v-if="scope.row.canDelete"
 							:title="i18n.baseText('tagsTable.deleteTag')"
 							icon="trash"

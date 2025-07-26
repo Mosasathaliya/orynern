@@ -1,6 +1,6 @@
-import { type InstalledNodes, type InstalledPackages, type User } from '@n8n/db';
-import { CredentialsRepository, InstalledNodesRepository, UserRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
+import { type InstalledNodes, type InstalledPackages, type User } from '@ORYNX AI LABS/db';
+import { CredentialsRepository, InstalledNodesRepository, UserRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
 import { Flags } from '@oclif/core';
 
 import { CredentialsService } from '@/credentials/credentials.service';
@@ -12,8 +12,8 @@ export class CommunityNode extends BaseCommand {
 	static description = '\nUninstall a community node and its credentials';
 
 	static examples = [
-		'$ n8n community-node --uninstall --package n8n-nodes-evolution-api',
-		'$ n8n community-node --uninstall --credential evolutionApi --userId 1234',
+		'$ ORYNX AI LABS community-node --uninstall --package ORYNX AI LABS-nodes-evolution-api',
+		'$ ORYNX AI LABS community-node --uninstall --credential evolutionApi --userId 1234',
 	];
 
 	static flags = {

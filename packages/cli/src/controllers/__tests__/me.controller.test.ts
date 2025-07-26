@@ -1,10 +1,10 @@
-import { UserUpdateRequestDto } from '@n8n/api-types';
-import type { User } from '@n8n/db';
-import type { PublicUser } from '@n8n/db';
-import { AuthUserRepository } from '@n8n/db';
-import { InvalidAuthTokenRepository } from '@n8n/db';
-import { UserRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
+import { UserUpdateRequestDto } from '@ORYNX AI LABS/api-types';
+import type { User } from '@ORYNX AI LABS/db';
+import type { PublicUser } from '@ORYNX AI LABS/db';
+import { AuthUserRepository } from '@ORYNX AI LABS/db';
+import { InvalidAuthTokenRepository } from '@ORYNX AI LABS/db';
+import { UserRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
 import type { Response } from 'express';
 import { mock, anyObject } from 'jest-mock-extended';
 import jwt from 'jsonwebtoken';
@@ -355,7 +355,7 @@ describe('MeController', () => {
 			req.body = {
 				version: 'v4',
 				personalization_survey_submitted_at: '2024-08-06T12:19:51.268Z',
-				personalization_survey_n8n_version: '1.0.0',
+				personalization_survey_ORYNX AI LABS_version: '1.0.0',
 				companySize: '<20',
 				otherCompanyIndustryExtended: ['test'],
 				automationGoalSm: ['test'],
@@ -380,7 +380,7 @@ describe('MeController', () => {
 			const req = mock<MeRequest.SurveyAnswers>();
 			req.body = {
 				version: 'v4',
-				personalization_survey_n8n_version: '1.0.0',
+				personalization_survey_ORYNX AI LABS_version: '1.0.0',
 				personalization_survey_submitted_at: new Date().toISOString(),
 				[fieldName]: ['<script>alert("XSS")</script>'],
 			};
@@ -400,7 +400,7 @@ describe('MeController', () => {
 			const req = mock<MeRequest.SurveyAnswers>();
 			req.body = {
 				version: 'v4',
-				personalization_survey_n8n_version: '1.0.0',
+				personalization_survey_ORYNX AI LABS_version: '1.0.0',
 				personalization_survey_submitted_at: new Date().toISOString(),
 				[fieldName]: '<script>alert("XSS")</script>',
 			};

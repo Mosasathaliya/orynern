@@ -5,7 +5,7 @@ import type {
 	INodeListSearchResult,
 	INodePropertyOptions,
 	ResourceMapperFields,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 export const returnData: INodeExecutionData[] = [
 	{

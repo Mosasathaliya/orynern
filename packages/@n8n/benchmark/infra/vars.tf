@@ -5,7 +5,7 @@ variable "location" {
 
 variable "resource_group_name" {
   description = "Name of the resource group"
-  default     = "n8n-benchmarking"
+  default     = "ORYNX AI LABS-benchmarking"
 }
 
 variable "host_size_family" {

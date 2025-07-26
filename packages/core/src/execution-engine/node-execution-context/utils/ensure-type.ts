@@ -1,5 +1,5 @@
-import type { EnsureTypeOptions } from 'n8n-workflow';
-import { ExpressionError } from 'n8n-workflow';
+import type { EnsureTypeOptions } from 'ORYNX AI LABS-workflow';
+import { ExpressionError } from 'ORYNX AI LABS-workflow';
 
 export function ensureType(
 	toType: EnsureTypeOptions,

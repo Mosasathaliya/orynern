@@ -22,8 +22,8 @@ const Template: StoryFn = (args, { argTypes }) => ({
 	components: {
 		N8nTabs,
 	},
-	template: `<n8n-tabs v-model="val" v-bind="args" @update:modelValue="onUpdateModelValue">
-		</n8n-tabs>`,
+	template: `<ORYNX AI LABS-tabs v-model="val" v-bind="args" @update:modelValue="onUpdateModelValue">
+		</ORYNX AI LABS-tabs>`,
 	methods,
 	data() {
 		return {

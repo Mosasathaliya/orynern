@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import type { RunningJobSummary } from '@n8n/api-types';
+import type { RunningJobSummary } from '@ORYNX AI LABS/api-types';
 import WorkerAccordion from './WorkerAccordion.ee.vue';
 import { useI18n } from '@/composables/useI18n';
 
@@ -30,12 +30,12 @@ function runningSince(started: Date): string {
 					<a :href="'/workflow/' + item.workflowId + '/executions/' + item.executionId">
 						Execution {{ item.executionId }} - {{ item.workflowName }}</a
 					>
-					<n8n-text color="text-base" size="small" align="left">
+					<ORYNX AI LABS-text color="text-base" size="small" align="left">
 						| Started at:
 						{{ new Date(item.startedAt)?.toLocaleTimeString() }} | Running for
 						{{ runningSince(new Date(item.startedAt)) }}
 						{{ item.retryOf ? `| Retry of: ${item.retryOf}` : '' }} |
-					</n8n-text>
+					</ORYNX AI LABS-text>
 					<a target="_blank" :href="'/workflow/' + item.workflowId"> (Open workflow)</a>
 				</div>
 			</div>

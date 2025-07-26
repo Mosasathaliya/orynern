@@ -1,12 +1,12 @@
 {
-	"node": "n8n-nodes-base.evaluationTrigger",
+	"node": "ORYNX AI LABS-nodes-base.evaluationTrigger",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Utility"],
 	"resources": {
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.evaluationTrigger/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/core-nodes/ORYNX AI LABS-nodes-base.evaluationTrigger/"
 			}
 		],
 		"generic": []

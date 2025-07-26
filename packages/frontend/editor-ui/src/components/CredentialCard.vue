@@ -129,12 +129,12 @@ function moveResource() {
 </script>
 
 <template>
-	<n8n-card :class="$style.cardLink" @click.stop="onClick">
+	<ORYNX AI LABS-card :class="$style.cardLink" @click.stop="onClick">
 		<template #prepend>
 			<CredentialIcon :credential-type-name="credentialType?.name ?? ''" />
 		</template>
 		<template #header>
-			<n8n-text tag="h2" bold :class="$style.cardHeading">
+			<ORYNX AI LABS-text tag="h2" bold :class="$style.cardHeading">
 				{{ data.name }}
 				<N8nBadge v-if="readOnly" class="ml-3xs" theme="tertiary" bold>
 					{{ locale.baseText('credentials.item.readonly') }}
@@ -142,10 +142,10 @@ function moveResource() {
 				<N8nBadge v-if="needsSetup" class="ml-3xs" theme="warning">
 					{{ locale.baseText('credentials.item.needsSetup') }}
 				</N8nBadge>
-			</n8n-text>
+			</ORYNX AI LABS-text>
 		</template>
 		<div :class="$style.cardDescription">
-			<n8n-text color="text-light" size="small">
+			<ORYNX AI LABS-text color="text-light" size="small">
 				<span v-if="credentialType">{{ credentialType.displayName }} | </span>
 				<span v-show="data"
 					>{{ locale.baseText('credentials.item.updated') }} <TimeAgo :date="data.updatedAt" /> |
@@ -153,7 +153,7 @@ function moveResource() {
 				<span v-show="data"
 					>{{ locale.baseText('credentials.item.created') }} {{ formattedCreatedAtDate }}
 				</span>
-			</n8n-text>
+			</ORYNX AI LABS-text>
 		</div>
 		<template #append>
 			<div :class="$style.cardActions" @click.stop>
@@ -165,7 +165,7 @@ function moveResource() {
 					:personal-project="projectsStore.personalProject"
 					:show-badge-border="false"
 				/>
-				<n8n-action-toggle
+				<ORYNX AI LABS-action-toggle
 					data-test-id="credential-card-actions"
 					:actions="actions"
 					theme="dark"
@@ -173,7 +173,7 @@ function moveResource() {
 				/>
 			</div>
 		</template>
-	</n8n-card>
+	</ORYNX AI LABS-card>
 </template>
 
 <style lang="scss" module>

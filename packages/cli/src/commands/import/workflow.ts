@@ -1,17 +1,17 @@
-import type { WorkflowEntity } from '@n8n/db';
+import type { WorkflowEntity } from '@ORYNX AI LABS/db';
 import {
 	generateNanoId,
 	ProjectRepository,
 	SharedWorkflowRepository,
 	WorkflowRepository,
 	UserRepository,
-} from '@n8n/db';
-import { Container } from '@n8n/di';
+} from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
 import { Flags } from '@oclif/core';
 import glob from 'fast-glob';
 import fs from 'fs';
-import type { IWorkflowBase, WorkflowId } from 'n8n-workflow';
-import { jsonParse, UserError } from 'n8n-workflow';
+import type { IWorkflowBase, WorkflowId } from 'ORYNX AI LABS-workflow';
+import { jsonParse, UserError } from 'ORYNX AI LABS-workflow';
 
 import { UM_FIX_INSTRUCTION } from '@/constants';
 import type { IWorkflowToImport } from '@/interfaces';
@@ -37,11 +37,11 @@ export class ImportWorkflowsCommand extends BaseCommand {
 	static description = 'Import workflows';
 
 	static examples = [
-		'$ n8n import:workflow --input=file.json',
-		'$ n8n import:workflow --separate --input=backups/latest/',
-		'$ n8n import:workflow --input=file.json --userId=1d64c3d2-85fe-4a83-a649-e446b07b3aae',
-		'$ n8n import:workflow --input=file.json --projectId=Ox8O54VQrmBrb4qL',
-		'$ n8n import:workflow --separate --input=backups/latest/ --userId=1d64c3d2-85fe-4a83-a649-e446b07b3aae',
+		'$ ORYNX AI LABS import:workflow --input=file.json',
+		'$ ORYNX AI LABS import:workflow --separate --input=backups/latest/',
+		'$ ORYNX AI LABS import:workflow --input=file.json --userId=1d64c3d2-85fe-4a83-a649-e446b07b3aae',
+		'$ ORYNX AI LABS import:workflow --input=file.json --projectId=Ox8O54VQrmBrb4qL',
+		'$ ORYNX AI LABS import:workflow --separate --input=backups/latest/ --userId=1d64c3d2-85fe-4a83-a649-e446b07b3aae',
 	];
 
 	static flags = {

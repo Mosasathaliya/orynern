@@ -12,9 +12,9 @@ import type {
 	INodeTypes,
 	IExecuteFunctions,
 	IRunData,
-} from 'n8n-workflow';
-import type { ITaskData } from 'n8n-workflow';
-import { NodeConnectionTypes, NodeOperationError } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import type { ITaskData } from 'ORYNX AI LABS-workflow';
+import { NodeConnectionTypes, NodeOperationError } from 'ORYNX AI LABS-workflow';
 
 import { ExecuteContext } from '../../execute-context';
 import { makeHandleToolInvocation } from '../get-input-connection-data';

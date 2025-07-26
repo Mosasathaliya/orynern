@@ -1,24 +1,24 @@
 {
-	"node": "n8n-nodes-base.todoist",
+	"node": "ORYNX AI LABS-nodes-base.todoist",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Productivity"],
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/credentials/todoist/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/credentials/todoist/"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.todoist/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/app-nodes/ORYNX AI LABS-nodes-base.todoist/"
 			}
 		],
 		"generic": [
 			{
-				"label": "Benefits of automation and n8n: An interview with HubSpot's Hugh Durkin",
+				"label": "Benefits of automation and ORYNX AI LABS: An interview with HubSpot's Hugh Durkin",
 				"icon": "🎖",
-				"url": "https://n8n.io/blog/benefits-of-automation-and-n8n-an-interview-with-hubspots-hugh-durkin/"
+				"url": "https://ORYNX AI LABS.io/blog/benefits-of-automation-and-ORYNX AI LABS-an-interview-with-hubspots-hugh-durkin/"
 			}
 		]
 	}

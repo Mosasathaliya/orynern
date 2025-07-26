@@ -1,5 +1,5 @@
-import { isObjectLiteral } from '@n8n/backend-common';
-import type { IDataObject, INodeExecutionData } from 'n8n-workflow';
+import { isObjectLiteral } from '@ORYNX AI LABS/backend-common';
+import type { IDataObject, INodeExecutionData } from 'ORYNX AI LABS-workflow';
 
 import type { MigrationContext, IrreversibleMigration } from '../migration-types';
 

@@ -1,12 +1,12 @@
 import { get } from 'lodash';
-import { constructExecutionMetaData } from 'n8n-core';
+import { constructExecutionMetaData } from 'ORYNX AI LABS-core';
 import {
 	NodeOperationError,
 	type IDataObject,
 	type IExecuteFunctions,
 	type IGetNodeParameterOptions,
 	type INode,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import { type SetNodeOptions } from '../../v2/helpers/interfaces';
 import * as utils from '../../v2/helpers/utils';
@@ -15,7 +15,7 @@ import { execute } from '../../v2/raw.mode';
 const node: INode = {
 	id: '11',
 	name: 'Set Node',
-	type: 'n8n-nodes-base.set',
+	type: 'ORYNX AI LABS-nodes-base.set',
 	typeVersion: 3,
 	position: [42, 42],
 	parameters: {

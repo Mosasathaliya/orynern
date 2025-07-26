@@ -9,8 +9,8 @@ import type {
 	IDataObject,
 	INodeExecutionData,
 	IPairedItemData,
-} from 'n8n-workflow';
-import { ApplicationError } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { ApplicationError } from 'ORYNX AI LABS-workflow';
 
 import { fuzzyCompare, preparePairedItemDataArray } from '@utils/utilities';
 

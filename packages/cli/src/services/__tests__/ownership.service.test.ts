@@ -1,8 +1,8 @@
-import type { SharedCredentials } from '@n8n/db';
-import { Project, SharedWorkflow, User, WorkflowEntity, ProjectRelation } from '@n8n/db';
-import { ProjectRelationRepository } from '@n8n/db';
-import { SharedWorkflowRepository } from '@n8n/db';
-import { UserRepository } from '@n8n/db';
+import type { SharedCredentials } from '@ORYNX AI LABS/db';
+import { Project, SharedWorkflow, User, WorkflowEntity, ProjectRelation } from '@ORYNX AI LABS/db';
+import { ProjectRelationRepository } from '@ORYNX AI LABS/db';
+import { SharedWorkflowRepository } from '@ORYNX AI LABS/db';
+import { UserRepository } from '@ORYNX AI LABS/db';
 import { mock } from 'jest-mock-extended';
 import { v4 as uuid } from 'uuid';
 

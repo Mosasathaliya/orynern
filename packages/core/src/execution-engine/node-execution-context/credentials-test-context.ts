@@ -1,6 +1,6 @@
-import { Memoized } from '@n8n/decorators';
-import { Container } from '@n8n/di';
-import type { ICredentialTestFunctions } from 'n8n-workflow';
+import { Memoized } from '@ORYNX AI LABS/decorators';
+import { Container } from '@ORYNX AI LABS/di';
+import type { ICredentialTestFunctions } from 'ORYNX AI LABS-workflow';
 
 import { Logger } from '@/logging';
 

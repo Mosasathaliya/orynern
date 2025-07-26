@@ -8,7 +8,7 @@ import {
 	type INodeType,
 	type INodeTypeDescription,
 	NodeConnectionTypes,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import { zoomApiRequest, zoomApiRequestAllItems } from './GenericFunctions';
 import { meetingFields, meetingOperations } from './MeetingDescription';
@@ -293,7 +293,7 @@ export class Zoom implements INodeType {
 									'YYYY-MM-DDTHH:mm:ss',
 								);
 							} else {
-								// if none timezone it's defined used n8n timezone
+								// if none timezone it's defined used ORYNX AI LABS timezone
 								body.start_time = moment
 									.tz(additionalFields.startTime as string, this.getTimezone())
 									.format();

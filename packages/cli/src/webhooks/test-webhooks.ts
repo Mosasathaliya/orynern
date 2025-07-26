@@ -1,14 +1,14 @@
-import { Service } from '@n8n/di';
+import { Service } from '@ORYNX AI LABS/di';
 import type express from 'express';
-import { InstanceSettings } from 'n8n-core';
-import { WebhookPathTakenError, Workflow } from 'n8n-workflow';
+import { InstanceSettings } from 'ORYNX AI LABS-core';
+import { WebhookPathTakenError, Workflow } from 'ORYNX AI LABS-workflow';
 import type {
 	IWebhookData,
 	IWorkflowExecuteAdditionalData,
 	IHttpRequestMethods,
 	IRunData,
 	IWorkflowBase,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import { TEST_WEBHOOK_TIMEOUT } from '@/constants';
 import { NotFoundError } from '@/errors/response-errors/not-found.error';
@@ -34,7 +34,7 @@ import type {
 
 /**
  * Service for handling the execution of webhooks of manual executions
- * that use the [Test URL](https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.webhook/#webhook-urls).
+ * that use the [Test URL](https://docs.ORYNX AI LABS.io/integrations/builtin/core-nodes/ORYNX AI LABS-nodes-base.webhook/#webhook-urls).
  */
 @Service()
 export class TestWebhooks implements IWebhookManager {
@@ -435,7 +435,7 @@ export class TestWebhooks implements IWebhookManager {
 
 	/**
 	 * Convert a `IWorkflowBase` interface (e.g. `WorkflowEntity`) to a temporary
-	 * `Workflow` from `n8n-workflow`.
+	 * `Workflow` from `ORYNX AI LABS-workflow`.
 	 */
 	toWorkflow(workflowEntity: IWorkflowBase) {
 		return new Workflow({

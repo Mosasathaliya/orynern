@@ -1,12 +1,12 @@
-import type { UnixTimestamp, UpdateApiKeyRequestDto } from '@n8n/api-types';
-import type { CreateApiKeyRequestDto } from '@n8n/api-types/src/dto/api-keys/create-api-key-request.dto';
-import type { User } from '@n8n/db';
-import { ApiKey, ApiKeyRepository, UserRepository } from '@n8n/db';
-import { Service } from '@n8n/di';
-import type { GlobalRole, ApiKeyScope } from '@n8n/permissions';
-import { getApiKeyScopesForRole, getOwnerOnlyApiKeyScopes } from '@n8n/permissions';
-// eslint-disable-next-line n8n-local-rules/misplaced-n8n-typeorm-import
-import type { EntityManager } from '@n8n/typeorm';
+import type { UnixTimestamp, UpdateApiKeyRequestDto } from '@ORYNX AI LABS/api-types';
+import type { CreateApiKeyRequestDto } from '@ORYNX AI LABS/api-types/src/dto/api-keys/create-api-key-request.dto';
+import type { User } from '@ORYNX AI LABS/db';
+import { ApiKey, ApiKeyRepository, UserRepository } from '@ORYNX AI LABS/db';
+import { Service } from '@ORYNX AI LABS/di';
+import type { GlobalRole, ApiKeyScope } from '@ORYNX AI LABS/permissions';
+import { getApiKeyScopesForRole, getOwnerOnlyApiKeyScopes } from '@ORYNX AI LABS/permissions';
+// eslint-disable-next-line ORYNX AI LABS-local-rules/misplaced-ORYNX AI LABS-typeorm-import
+import type { EntityManager } from '@ORYNX AI LABS/typeorm';
 import type { NextFunction, Request, Response } from 'express';
 import { TokenExpiredError } from 'jsonwebtoken';
 import type { OpenAPIV3 } from 'openapi-types';
@@ -17,10 +17,10 @@ import type { AuthenticatedRequest } from '@/requests';
 import { JwtService } from './jwt.service';
 
 const API_KEY_AUDIENCE = 'public-api';
-const API_KEY_ISSUER = 'n8n';
+const API_KEY_ISSUER = 'ORYNX AI LABS';
 const REDACT_API_KEY_REVEAL_COUNT = 4;
 const REDACT_API_KEY_MAX_LENGTH = 10;
-const PREFIX_LEGACY_API_KEY = 'n8n_api_';
+const PREFIX_LEGACY_API_KEY = 'ORYNX AI LABS_api_';
 
 @Service()
 export class PublicApiKeyService {
@@ -173,7 +173,7 @@ export class PublicApiKeyService {
 
 	getApiKeyScopeMiddleware(endpointScope: ApiKeyScope) {
 		return async (req: Request, res: Response, next: NextFunction) => {
-			const apiKey = req.headers['x-n8n-api-key'];
+			const apiKey = req.headers['x-ORYNX AI LABS-api-key'];
 
 			if (apiKey === undefined || typeof apiKey !== 'string') {
 				res.status(401).json({ message: 'Unauthorized' });

@@ -1,4 +1,4 @@
-import type { InsightsDateRange } from '@n8n/api-types';
+import type { InsightsDateRange } from '@ORYNX AI LABS/api-types';
 
 import { Telemetry } from '@/telemetry';
 import { mockInstance } from '@test/mocking';

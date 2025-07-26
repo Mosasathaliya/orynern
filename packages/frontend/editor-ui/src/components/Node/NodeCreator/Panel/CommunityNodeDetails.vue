@@ -13,7 +13,7 @@ import { getNodeIconSource } from '@/utils/nodeIcon';
 
 import { prepareCommunityNodeDetailsViewStack, removePreviewToken } from '../utils';
 
-import { N8nText } from '@n8n/design-system';
+import { N8nText } from '@ORYNX AI LABS/design-system';
 
 const { activeViewStack, pushViewStack, popViewStack, getAllNodeCreateElements } = useViewStacks();
 

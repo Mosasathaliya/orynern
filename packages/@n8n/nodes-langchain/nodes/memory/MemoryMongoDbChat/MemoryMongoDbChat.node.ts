@@ -6,8 +6,8 @@ import type {
 	INodeType,
 	INodeTypeDescription,
 	SupplyData,
-} from 'n8n-workflow';
-import { NodeConnectionTypes, NodeOperationError } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { NodeConnectionTypes, NodeOperationError } from 'ORYNX AI LABS-workflow';
 
 import { getSessionId } from '@utils/helpers';
 import { logWrapper } from '@utils/logWrapper';
@@ -46,7 +46,7 @@ export class MemoryMongoDbChat implements INodeType {
 			resources: {
 				primaryDocumentation: [
 					{
-						url: 'https://docs.n8n.io/integrations/builtin/cluster-nodes/sub-nodes/n8n-nodes-langchain.memorymongochat/',
+						url: 'https://docs.ORYNX AI LABS.io/integrations/builtin/cluster-nodes/sub-nodes/ORYNX AI LABS-nodes-langchain.memorymongochat/',
 					},
 				],
 			},
@@ -63,7 +63,7 @@ export class MemoryMongoDbChat implements INodeType {
 				displayName: 'Collection Name',
 				name: 'collectionName',
 				type: 'string',
-				default: 'n8n_chat_histories',
+				default: 'ORYNX AI LABS_chat_histories',
 				description:
 					'The collection name to store the chat history in. If collection does not exist, it will be created.',
 			},
@@ -93,7 +93,7 @@ export class MemoryMongoDbChat implements INodeType {
 		const collectionName = this.getNodeParameter(
 			'collectionName',
 			itemIndex,
-			'n8n_chat_histories',
+			'ORYNX AI LABS_chat_histories',
 		) as string;
 		const databaseName = this.getNodeParameter('databaseName', itemIndex, '') as string;
 		const sessionId = getSessionId(this, itemIndex);
@@ -113,7 +113,7 @@ export class MemoryMongoDbChat implements INodeType {
 			const authString = user && password ? `${user}:${password}@` : '';
 			const tls = credentials.tls;
 
-			connectionString = `mongodb://${authString}${host}:${port}/?appname=n8n`;
+			connectionString = `mongodb://${authString}${host}:${port}/?appname=ORYNX AI LABS`;
 			if (tls) {
 				connectionString += '&ssl=true';
 			}

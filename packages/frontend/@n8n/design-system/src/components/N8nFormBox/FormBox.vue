@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import type { IFormInput } from '@n8n/design-system/types';
+import type { IFormInput } from '@ORYNX AI LABS/design-system/types';
 
 import { createFormEventBus } from '../../utils';
 import N8nButton from '../N8nButton';
@@ -42,7 +42,7 @@ const onSecondaryButtonClick = (event: Event) => emit('secondaryClick', event);
 </script>
 
 <template>
-	<div :class="['n8n-form-box', $style.container]">
+	<div :class="['ORYNX AI LABS-form-box', $style.container]">
 		<div v-if="title" :class="$style.heading">
 			<N8nHeading size="xlarge">
 				{{ title }}

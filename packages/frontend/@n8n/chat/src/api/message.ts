@@ -1,9 +1,9 @@
-import { get, post, postWithFiles } from '@n8n/chat/api/generic';
+import { get, post, postWithFiles } from '@ORYNX AI LABS/chat/api/generic';
 import type {
 	ChatOptions,
 	LoadPreviousSessionResponse,
 	SendMessageResponse,
-} from '@n8n/chat/types';
+} from '@ORYNX AI LABS/chat/types';
 
 export async function loadPreviousSession(sessionId: string, options: ChatOptions) {
 	const method = options.webhookConfig?.method === 'POST' ? post : get;

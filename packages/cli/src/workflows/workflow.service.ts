@@ -1,5 +1,5 @@
-import { GlobalConfig } from '@n8n/config';
-import type { User, WorkflowEntity, ListQueryDb, WorkflowFolderUnionFull } from '@n8n/db';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
+import type { User, WorkflowEntity, ListQueryDb, WorkflowFolderUnionFull } from '@ORYNX AI LABS/db';
 import {
 	SharedWorkflow,
 	ExecutionRepository,
@@ -7,18 +7,18 @@ import {
 	WorkflowTagMappingRepository,
 	SharedWorkflowRepository,
 	WorkflowRepository,
-} from '@n8n/db';
-import { Service } from '@n8n/di';
-import type { Scope } from '@n8n/permissions';
-// eslint-disable-next-line n8n-local-rules/misplaced-n8n-typeorm-import
-import type { EntityManager } from '@n8n/typeorm';
-// eslint-disable-next-line n8n-local-rules/misplaced-n8n-typeorm-import
-import { In } from '@n8n/typeorm';
-import type { QueryDeepPartialEntity } from '@n8n/typeorm/query-builder/QueryPartialEntity';
+} from '@ORYNX AI LABS/db';
+import { Service } from '@ORYNX AI LABS/di';
+import type { Scope } from '@ORYNX AI LABS/permissions';
+// eslint-disable-next-line ORYNX AI LABS-local-rules/misplaced-ORYNX AI LABS-typeorm-import
+import type { EntityManager } from '@ORYNX AI LABS/typeorm';
+// eslint-disable-next-line ORYNX AI LABS-local-rules/misplaced-ORYNX AI LABS-typeorm-import
+import { In } from '@ORYNX AI LABS/typeorm';
+import type { QueryDeepPartialEntity } from '@ORYNX AI LABS/typeorm/query-builder/QueryPartialEntity';
 import omit from 'lodash/omit';
 import pick from 'lodash/pick';
-import { BinaryDataService, Logger } from 'n8n-core';
-import { NodeApiError, PROJECT_ROOT } from 'n8n-workflow';
+import { BinaryDataService, Logger } from 'ORYNX AI LABS-core';
+import { NodeApiError, PROJECT_ROOT } from 'ORYNX AI LABS-workflow';
 import { v4 as uuid } from 'uuid';
 
 import { ActiveWorkflowManager } from '@/active-workflow-manager';

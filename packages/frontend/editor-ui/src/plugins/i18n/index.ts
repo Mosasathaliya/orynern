@@ -1,12 +1,12 @@
 import axios from 'axios';
 import { createI18n } from 'vue-i18n';
-import { locale } from '@n8n/design-system';
-import type { INodeProperties, INodePropertyCollection, INodePropertyOptions } from 'n8n-workflow';
+import { locale } from '@ORYNX AI LABS/design-system';
+import type { INodeProperties, INodePropertyCollection, INodePropertyOptions } from 'ORYNX AI LABS-workflow';
 
 import type { INodeTranslationHeaders } from '@/Interface';
 import { useUIStore } from '@/stores/ui.store';
 import { useNDVStore } from '@/stores/ndv.store';
-import { useRootStore } from '@n8n/stores/useRootStore';
+import { useRootStore } from '@ORYNX AI LABS/stores/useRootStore';
 import englishBaseText from './locales/en.json';
 import {
 	deriveMiddleKey,
@@ -43,7 +43,7 @@ export class I18nClass {
 	}
 
 	shortNodeType(longNodeType: string) {
-		return longNodeType.replace('n8n-nodes-base.', '');
+		return longNodeType.replace('ORYNX AI LABS-nodes-base.', '');
 	}
 
 	get locale() {
@@ -121,7 +121,7 @@ export class I18nClass {
 	credText() {
 		const uiStore = useUIStore();
 		const credentialType = uiStore.activeCredentialType;
-		const credentialPrefix = `n8n-nodes-base.credentials.${credentialType}`;
+		const credentialPrefix = `ORYNX AI LABS-nodes-base.credentials.${credentialType}`;
 		const context = this;
 
 		return {
@@ -208,7 +208,7 @@ export class I18nClass {
 		const ndvStore = useNDVStore();
 		const activeNode = ndvStore.activeNode;
 		const nodeType = activeNode ? this.shortNodeType(activeNode.type) : ''; // unused in eventTriggerDescription
-		const initialKey = `n8n-nodes-base.nodes.${nodeType}.nodeView`;
+		const initialKey = `ORYNX AI LABS-nodes-base.nodes.${nodeType}.nodeView`;
 		const context = this;
 
 		return {
@@ -348,7 +348,7 @@ export class I18nClass {
 
 			eventTriggerDescription(nodeType: string, eventTriggerDescription: string) {
 				return context.dynamicRender({
-					key: `n8n-nodes-base.nodes.${nodeType}.nodeView.eventTriggerDescription`,
+					key: `ORYNX AI LABS-nodes-base.nodes.${nodeType}.nodeView.eventTriggerDescription`,
 					fallback: eventTriggerDescription,
 				});
 			},
@@ -380,7 +380,7 @@ async function setLanguage(language: string) {
 	axios.defaults.headers.common['Accept-Language'] = language;
 	document!.querySelector('html')!.setAttribute('lang', language);
 
-	// update n8n design system and element ui
+	// update ORYNX AI LABS design system and element ui
 	await locale.use(language);
 
 	return language;
@@ -416,7 +416,7 @@ export function addNodeTranslation(
 	language: string,
 ) {
 	const newMessages = {
-		'n8n-nodes-base': {
+		'ORYNX AI LABS-nodes-base': {
 			nodes: nodeTranslation,
 		},
 	};
@@ -432,7 +432,7 @@ export function addCredentialTranslation(
 	language: string,
 ) {
 	const newMessages = {
-		'n8n-nodes-base': {
+		'ORYNX AI LABS-nodes-base': {
 			credentials: nodeCredentialTranslation,
 		},
 	};

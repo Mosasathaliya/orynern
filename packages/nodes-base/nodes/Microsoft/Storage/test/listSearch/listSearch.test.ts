@@ -1,4 +1,4 @@
-import type { ILoadOptionsFunctions, INodeParameterResourceLocator } from 'n8n-workflow';
+import type { ILoadOptionsFunctions, INodeParameterResourceLocator } from 'ORYNX AI LABS-workflow';
 
 import { AzureStorage } from '../../AzureStorage.node';
 import { XMsVersion } from '../../GenericFunctions';
@@ -20,14 +20,14 @@ describe('Azure Storage Node', () => {
 						value: 'mycontainer',
 					} as INodeParameterResourceLocator;
 				}
-				// eslint-disable-next-line n8n-local-rules/no-plain-errors
+				// eslint-disable-next-line ORYNX AI LABS-local-rules/no-plain-errors
 				throw new Error('Unknown parameter');
 			});
 			const mockGetCredentials = jest.fn(async (type: string, _itemIndex?: number) => {
 				if (type === 'azureStorageSharedKeyApi') {
 					return credentials.azureStorageSharedKeyApi;
 				}
-				// eslint-disable-next-line n8n-local-rules/no-plain-errors
+				// eslint-disable-next-line ORYNX AI LABS-local-rules/no-plain-errors
 				throw new Error('Unknown credentials');
 			});
 			const mockContext = {
@@ -57,7 +57,7 @@ describe('Azure Storage Node', () => {
 				body: {},
 			});
 			expect(listSearchResult).toEqual({
-				// eslint-disable-next-line n8n-nodes-base/node-param-display-name-miscased
+				// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-display-name-miscased
 				results: [{ name: 'myblob1', value: 'myblob1' }],
 				paginationToken: 'myblob2',
 			});
@@ -70,14 +70,14 @@ describe('Azure Storage Node', () => {
 				if (parameterName === 'authentication') {
 					return 'sharedKey';
 				}
-				// eslint-disable-next-line n8n-local-rules/no-plain-errors
+				// eslint-disable-next-line ORYNX AI LABS-local-rules/no-plain-errors
 				throw new Error('Unknown parameter');
 			});
 			const mockGetCredentials = jest.fn(async (type: string, _itemIndex?: number) => {
 				if (type === 'azureStorageSharedKeyApi') {
 					return credentials.azureStorageSharedKeyApi;
 				}
-				// eslint-disable-next-line n8n-local-rules/no-plain-errors
+				// eslint-disable-next-line ORYNX AI LABS-local-rules/no-plain-errors
 				throw new Error('Unknown credentials');
 			});
 			const mockContext = {
@@ -106,7 +106,7 @@ describe('Azure Storage Node', () => {
 				body: {},
 			});
 			expect(listSearchResult).toEqual({
-				// eslint-disable-next-line n8n-nodes-base/node-param-display-name-miscased
+				// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-display-name-miscased
 				results: [{ name: 'mycontainer1', value: 'mycontainer1' }],
 				paginationToken: 'mycontainer2',
 			});

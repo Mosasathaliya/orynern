@@ -3,8 +3,8 @@ import type {
 	EnterpriseEditionFeatureValue,
 	NodeCreatorOpenSource,
 } from './Interface';
-import type { NodeConnectionType } from 'n8n-workflow';
-import { NodeConnectionTypes } from 'n8n-workflow';
+import type { NodeConnectionType } from 'ORYNX AI LABS-workflow';
+import { NodeConnectionTypes } from 'ORYNX AI LABS-workflow';
 import type {
 	CanvasInjectionData,
 	CanvasNodeHandleInjectionData,
@@ -95,8 +95,8 @@ export const BREAKPOINT_MD = 992;
 export const BREAKPOINT_LG = 1200;
 export const BREAKPOINT_XL = 1920;
 
-export const N8N_IO_BASE_URL = 'https://api.n8n.io/api/';
-export const DOCS_DOMAIN = 'docs.n8n.io';
+export const N8N_IO_BASE_URL = 'https://api.ORYNX AI LABS.io/api/';
+export const DOCS_DOMAIN = 'docs.ORYNX AI LABS.io';
 export const BUILTIN_NODES_DOCS_URL = `https://${DOCS_DOMAIN}/integrations/builtin/`;
 export const BUILTIN_CREDENTIALS_DOCS_URL = `https://${DOCS_DOMAIN}/integrations/builtin/credentials/`;
 export const DATA_PINNING_DOCS_URL = `https://${DOCS_DOMAIN}/data/data-pinning/`;
@@ -106,120 +106,120 @@ export const MFA_DOCS_URL = `https://${DOCS_DOMAIN}/user-management/two-factor-a
 export const NPM_COMMUNITY_NODE_SEARCH_API_URL = 'https://api.npms.io/v2/';
 export const NPM_PACKAGE_DOCS_BASE_URL = 'https://www.npmjs.com/package/';
 export const NPM_KEYWORD_SEARCH_URL =
-	'https://www.npmjs.com/search?q=keywords%3An8n-community-node-package';
+	'https://www.npmjs.com/search?q=keywords%3AORYNX AI LABS-community-node-package';
 export const N8N_QUEUE_MODE_DOCS_URL = `https://${DOCS_DOMAIN}/hosting/scaling/queue-mode/`;
 export const COMMUNITY_NODES_INSTALLATION_DOCS_URL = `https://${DOCS_DOMAIN}/integrations/community-nodes/installation/gui-install/`;
 export const COMMUNITY_NODES_RISKS_DOCS_URL = `https://${DOCS_DOMAIN}/integrations/community-nodes/risks/`;
 export const COMMUNITY_NODES_BLOCKLIST_DOCS_URL = `https://${DOCS_DOMAIN}/integrations/community-nodes/blocklist/`;
-export const CUSTOM_NODES_DOCS_URL = `https://${DOCS_DOMAIN}/integrations/creating-nodes/code/create-n8n-nodes-module/`;
+export const CUSTOM_NODES_DOCS_URL = `https://${DOCS_DOMAIN}/integrations/creating-nodes/code/create-ORYNX AI LABS-nodes-module/`;
 export const EXPRESSIONS_DOCS_URL = `https://${DOCS_DOMAIN}/code-examples/expressions/`;
-export const N8N_PRICING_PAGE_URL = 'https://n8n.io/pricing';
-export const N8N_MAIN_GITHUB_REPO_URL = 'https://github.com/n8n-io/n8n';
+export const N8N_PRICING_PAGE_URL = 'https://ORYNX AI LABS.io/pricing';
+export const N8N_MAIN_GITHUB_REPO_URL = 'https://github.com/ORYNX AI LABS-io/ORYNX AI LABS';
 
 export const NODE_INSERT_SPACER_BETWEEN_INPUT_GROUPS = false;
 export const NODE_MIN_INPUT_ITEMS_COUNT = 4;
 
 // node types
-export const BAMBOO_HR_NODE_TYPE = 'n8n-nodes-base.bambooHr';
-export const CALENDLY_TRIGGER_NODE_TYPE = 'n8n-nodes-base.calendlyTrigger';
-export const CODE_NODE_TYPE = 'n8n-nodes-base.code';
-export const AI_CODE_NODE_TYPE = '@n8n/n8n-nodes-langchain.code';
-export const AI_MCP_TOOL_NODE_TYPE = '@n8n/n8n-nodes-langchain.mcpClientTool';
-export const WIKIPEDIA_TOOL_NODE_TYPE = '@n8n/n8n-nodes-langchain.toolWikipedia';
-export const CRON_NODE_TYPE = 'n8n-nodes-base.cron';
-export const CLEARBIT_NODE_TYPE = 'n8n-nodes-base.clearbit';
-export const FILTER_NODE_TYPE = 'n8n-nodes-base.filter';
-export const FUNCTION_NODE_TYPE = 'n8n-nodes-base.function';
-export const GITHUB_TRIGGER_NODE_TYPE = 'n8n-nodes-base.githubTrigger';
-export const GIT_NODE_TYPE = 'n8n-nodes-base.git';
-export const GOOGLE_GMAIL_NODE_TYPE = 'n8n-nodes-base.gmail';
-export const GOOGLE_SHEETS_NODE_TYPE = 'n8n-nodes-base.googleSheets';
-export const ERROR_TRIGGER_NODE_TYPE = 'n8n-nodes-base.errorTrigger';
-export const ELASTIC_SECURITY_NODE_TYPE = 'n8n-nodes-base.elasticSecurity';
-export const EMAIL_SEND_NODE_TYPE = 'n8n-nodes-base.emailSend';
-export const EMAIL_IMAP_NODE_TYPE = 'n8n-nodes-base.emailReadImap';
-export const EXECUTE_COMMAND_NODE_TYPE = 'n8n-nodes-base.executeCommand';
-export const FORM_TRIGGER_NODE_TYPE = 'n8n-nodes-base.formTrigger';
-export const HTML_NODE_TYPE = 'n8n-nodes-base.html';
-export const HTTP_REQUEST_NODE_TYPE = 'n8n-nodes-base.httpRequest';
-export const HTTP_REQUEST_TOOL_NODE_TYPE = 'n8n-nodes-base.httpRequestTool';
-export const HUBSPOT_TRIGGER_NODE_TYPE = 'n8n-nodes-base.hubspotTrigger';
-export const IF_NODE_TYPE = 'n8n-nodes-base.if';
-export const INTERVAL_NODE_TYPE = 'n8n-nodes-base.interval';
-export const ITEM_LISTS_NODE_TYPE = 'n8n-nodes-base.itemLists';
-export const JIRA_NODE_TYPE = 'n8n-nodes-base.jira';
-export const JIRA_TRIGGER_NODE_TYPE = 'n8n-nodes-base.jiraTrigger';
-export const MICROSOFT_EXCEL_NODE_TYPE = 'n8n-nodes-base.microsoftExcel';
-export const MANUAL_TRIGGER_NODE_TYPE = 'n8n-nodes-base.manualTrigger';
-export const MANUAL_CHAT_TRIGGER_NODE_TYPE = '@n8n/n8n-nodes-langchain.manualChatTrigger';
-export const MCP_TRIGGER_NODE_TYPE = '@n8n/n8n-nodes-langchain.mcpTrigger';
-export const CHAT_TRIGGER_NODE_TYPE = '@n8n/n8n-nodes-langchain.chatTrigger';
-export const AGENT_NODE_TYPE = '@n8n/n8n-nodes-langchain.agent';
-export const OPEN_AI_NODE_TYPE = '@n8n/n8n-nodes-langchain.openAi';
+export const BAMBOO_HR_NODE_TYPE = 'ORYNX AI LABS-nodes-base.bambooHr';
+export const CALENDLY_TRIGGER_NODE_TYPE = 'ORYNX AI LABS-nodes-base.calendlyTrigger';
+export const CODE_NODE_TYPE = 'ORYNX AI LABS-nodes-base.code';
+export const AI_CODE_NODE_TYPE = '@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.code';
+export const AI_MCP_TOOL_NODE_TYPE = '@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.mcpClientTool';
+export const WIKIPEDIA_TOOL_NODE_TYPE = '@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.toolWikipedia';
+export const CRON_NODE_TYPE = 'ORYNX AI LABS-nodes-base.cron';
+export const CLEARBIT_NODE_TYPE = 'ORYNX AI LABS-nodes-base.clearbit';
+export const FILTER_NODE_TYPE = 'ORYNX AI LABS-nodes-base.filter';
+export const FUNCTION_NODE_TYPE = 'ORYNX AI LABS-nodes-base.function';
+export const GITHUB_TRIGGER_NODE_TYPE = 'ORYNX AI LABS-nodes-base.githubTrigger';
+export const GIT_NODE_TYPE = 'ORYNX AI LABS-nodes-base.git';
+export const GOOGLE_GMAIL_NODE_TYPE = 'ORYNX AI LABS-nodes-base.gmail';
+export const GOOGLE_SHEETS_NODE_TYPE = 'ORYNX AI LABS-nodes-base.googleSheets';
+export const ERROR_TRIGGER_NODE_TYPE = 'ORYNX AI LABS-nodes-base.errorTrigger';
+export const ELASTIC_SECURITY_NODE_TYPE = 'ORYNX AI LABS-nodes-base.elasticSecurity';
+export const EMAIL_SEND_NODE_TYPE = 'ORYNX AI LABS-nodes-base.emailSend';
+export const EMAIL_IMAP_NODE_TYPE = 'ORYNX AI LABS-nodes-base.emailReadImap';
+export const EXECUTE_COMMAND_NODE_TYPE = 'ORYNX AI LABS-nodes-base.executeCommand';
+export const FORM_TRIGGER_NODE_TYPE = 'ORYNX AI LABS-nodes-base.formTrigger';
+export const HTML_NODE_TYPE = 'ORYNX AI LABS-nodes-base.html';
+export const HTTP_REQUEST_NODE_TYPE = 'ORYNX AI LABS-nodes-base.httpRequest';
+export const HTTP_REQUEST_TOOL_NODE_TYPE = 'ORYNX AI LABS-nodes-base.httpRequestTool';
+export const HUBSPOT_TRIGGER_NODE_TYPE = 'ORYNX AI LABS-nodes-base.hubspotTrigger';
+export const IF_NODE_TYPE = 'ORYNX AI LABS-nodes-base.if';
+export const INTERVAL_NODE_TYPE = 'ORYNX AI LABS-nodes-base.interval';
+export const ITEM_LISTS_NODE_TYPE = 'ORYNX AI LABS-nodes-base.itemLists';
+export const JIRA_NODE_TYPE = 'ORYNX AI LABS-nodes-base.jira';
+export const JIRA_TRIGGER_NODE_TYPE = 'ORYNX AI LABS-nodes-base.jiraTrigger';
+export const MICROSOFT_EXCEL_NODE_TYPE = 'ORYNX AI LABS-nodes-base.microsoftExcel';
+export const MANUAL_TRIGGER_NODE_TYPE = 'ORYNX AI LABS-nodes-base.manualTrigger';
+export const MANUAL_CHAT_TRIGGER_NODE_TYPE = '@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.manualChatTrigger';
+export const MCP_TRIGGER_NODE_TYPE = '@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.mcpTrigger';
+export const CHAT_TRIGGER_NODE_TYPE = '@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.chatTrigger';
+export const AGENT_NODE_TYPE = '@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.agent';
+export const OPEN_AI_NODE_TYPE = '@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.openAi';
 export const OPEN_AI_NODE_MESSAGE_ASSISTANT_TYPE =
-	'@n8n/n8n-nodes-langchain.openAi.assistant.message';
-export const OPEN_AI_ASSISTANT_NODE_TYPE = '@n8n/n8n-nodes-langchain.openAiAssistant';
-export const BASIC_CHAIN_NODE_TYPE = '@n8n/n8n-nodes-langchain.chainLlm';
-export const QA_CHAIN_NODE_TYPE = '@n8n/n8n-nodes-langchain.chainRetrievalQa';
-export const MICROSOFT_TEAMS_NODE_TYPE = 'n8n-nodes-base.microsoftTeams';
-export const N8N_NODE_TYPE = 'n8n-nodes-base.n8n';
-export const NO_OP_NODE_TYPE = 'n8n-nodes-base.noOp';
-export const STICKY_NODE_TYPE = 'n8n-nodes-base.stickyNote';
-export const NOTION_TRIGGER_NODE_TYPE = 'n8n-nodes-base.notionTrigger';
-export const PAGERDUTY_NODE_TYPE = 'n8n-nodes-base.pagerDuty';
-export const SALESFORCE_NODE_TYPE = 'n8n-nodes-base.salesforce';
-export const SEGMENT_NODE_TYPE = 'n8n-nodes-base.segment';
-export const SET_NODE_TYPE = 'n8n-nodes-base.set';
-export const SCHEDULE_TRIGGER_NODE_TYPE = 'n8n-nodes-base.scheduleTrigger';
-export const SERVICENOW_NODE_TYPE = 'n8n-nodes-base.serviceNow';
-export const SLACK_NODE_TYPE = 'n8n-nodes-base.slack';
-export const SPREADSHEET_FILE_NODE_TYPE = 'n8n-nodes-base.spreadsheetFile';
-export const SPLIT_IN_BATCHES_NODE_TYPE = 'n8n-nodes-base.splitInBatches';
-export const START_NODE_TYPE = 'n8n-nodes-base.start';
-export const SWITCH_NODE_TYPE = 'n8n-nodes-base.switch';
-export const TELEGRAM_NODE_TYPE = 'n8n-nodes-base.telegram';
-export const THE_HIVE_TRIGGER_NODE_TYPE = 'n8n-nodes-base.theHiveTrigger';
-export const QUICKBOOKS_NODE_TYPE = 'n8n-nodes-base.quickbooks';
-export const WAIT_NODE_TYPE = 'n8n-nodes-base.wait';
-export const WEBHOOK_NODE_TYPE = 'n8n-nodes-base.webhook';
-export const WORKABLE_TRIGGER_NODE_TYPE = 'n8n-nodes-base.workableTrigger';
-export const WORKFLOW_TRIGGER_NODE_TYPE = 'n8n-nodes-base.workflowTrigger';
-export const EXECUTE_WORKFLOW_NODE_TYPE = 'n8n-nodes-base.executeWorkflow';
-export const EXECUTE_WORKFLOW_TRIGGER_NODE_TYPE = 'n8n-nodes-base.executeWorkflowTrigger';
-export const WOOCOMMERCE_TRIGGER_NODE_TYPE = 'n8n-nodes-base.wooCommerceTrigger';
-export const XERO_NODE_TYPE = 'n8n-nodes-base.xero';
-export const ZENDESK_NODE_TYPE = 'n8n-nodes-base.zendesk';
-export const ZENDESK_TRIGGER_NODE_TYPE = 'n8n-nodes-base.zendeskTrigger';
-export const DISCORD_NODE_TYPE = 'n8n-nodes-base.discord';
-export const EXTRACT_FROM_FILE_NODE_TYPE = 'n8n-nodes-base.extractFromFile';
-export const CONVERT_TO_FILE_NODE_TYPE = 'n8n-nodes-base.convertToFile';
-export const DATETIME_NODE_TYPE = 'n8n-nodes-base.dateTime';
-export const REMOVE_DUPLICATES_NODE_TYPE = 'n8n-nodes-base.removeDuplicates';
-export const SPLIT_OUT_NODE_TYPE = 'n8n-nodes-base.splitOut';
-export const LIMIT_NODE_TYPE = 'n8n-nodes-base.limit';
-export const SUMMARIZE_NODE_TYPE = 'n8n-nodes-base.summarize';
-export const AGGREGATE_NODE_TYPE = 'n8n-nodes-base.aggregate';
-export const MERGE_NODE_TYPE = 'n8n-nodes-base.merge';
-export const MARKDOWN_NODE_TYPE = 'n8n-nodes-base.markdown';
-export const XML_NODE_TYPE = 'n8n-nodes-base.xml';
-export const CRYPTO_NODE_TYPE = 'n8n-nodes-base.crypto';
-export const RSS_READ_NODE_TYPE = 'n8n-nodes-base.rssFeedRead';
-export const COMPRESSION_NODE_TYPE = 'n8n-nodes-base.compression';
-export const EDIT_IMAGE_NODE_TYPE = 'n8n-nodes-base.editImage';
+	'@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.openAi.assistant.message';
+export const OPEN_AI_ASSISTANT_NODE_TYPE = '@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.openAiAssistant';
+export const BASIC_CHAIN_NODE_TYPE = '@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.chainLlm';
+export const QA_CHAIN_NODE_TYPE = '@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.chainRetrievalQa';
+export const MICROSOFT_TEAMS_NODE_TYPE = 'ORYNX AI LABS-nodes-base.microsoftTeams';
+export const N8N_NODE_TYPE = 'ORYNX AI LABS-nodes-base.ORYNX AI LABS';
+export const NO_OP_NODE_TYPE = 'ORYNX AI LABS-nodes-base.noOp';
+export const STICKY_NODE_TYPE = 'ORYNX AI LABS-nodes-base.stickyNote';
+export const NOTION_TRIGGER_NODE_TYPE = 'ORYNX AI LABS-nodes-base.notionTrigger';
+export const PAGERDUTY_NODE_TYPE = 'ORYNX AI LABS-nodes-base.pagerDuty';
+export const SALESFORCE_NODE_TYPE = 'ORYNX AI LABS-nodes-base.salesforce';
+export const SEGMENT_NODE_TYPE = 'ORYNX AI LABS-nodes-base.segment';
+export const SET_NODE_TYPE = 'ORYNX AI LABS-nodes-base.set';
+export const SCHEDULE_TRIGGER_NODE_TYPE = 'ORYNX AI LABS-nodes-base.scheduleTrigger';
+export const SERVICENOW_NODE_TYPE = 'ORYNX AI LABS-nodes-base.serviceNow';
+export const SLACK_NODE_TYPE = 'ORYNX AI LABS-nodes-base.slack';
+export const SPREADSHEET_FILE_NODE_TYPE = 'ORYNX AI LABS-nodes-base.spreadsheetFile';
+export const SPLIT_IN_BATCHES_NODE_TYPE = 'ORYNX AI LABS-nodes-base.splitInBatches';
+export const START_NODE_TYPE = 'ORYNX AI LABS-nodes-base.start';
+export const SWITCH_NODE_TYPE = 'ORYNX AI LABS-nodes-base.switch';
+export const TELEGRAM_NODE_TYPE = 'ORYNX AI LABS-nodes-base.telegram';
+export const THE_HIVE_TRIGGER_NODE_TYPE = 'ORYNX AI LABS-nodes-base.theHiveTrigger';
+export const QUICKBOOKS_NODE_TYPE = 'ORYNX AI LABS-nodes-base.quickbooks';
+export const WAIT_NODE_TYPE = 'ORYNX AI LABS-nodes-base.wait';
+export const WEBHOOK_NODE_TYPE = 'ORYNX AI LABS-nodes-base.webhook';
+export const WORKABLE_TRIGGER_NODE_TYPE = 'ORYNX AI LABS-nodes-base.workableTrigger';
+export const WORKFLOW_TRIGGER_NODE_TYPE = 'ORYNX AI LABS-nodes-base.workflowTrigger';
+export const EXECUTE_WORKFLOW_NODE_TYPE = 'ORYNX AI LABS-nodes-base.executeWorkflow';
+export const EXECUTE_WORKFLOW_TRIGGER_NODE_TYPE = 'ORYNX AI LABS-nodes-base.executeWorkflowTrigger';
+export const WOOCOMMERCE_TRIGGER_NODE_TYPE = 'ORYNX AI LABS-nodes-base.wooCommerceTrigger';
+export const XERO_NODE_TYPE = 'ORYNX AI LABS-nodes-base.xero';
+export const ZENDESK_NODE_TYPE = 'ORYNX AI LABS-nodes-base.zendesk';
+export const ZENDESK_TRIGGER_NODE_TYPE = 'ORYNX AI LABS-nodes-base.zendeskTrigger';
+export const DISCORD_NODE_TYPE = 'ORYNX AI LABS-nodes-base.discord';
+export const EXTRACT_FROM_FILE_NODE_TYPE = 'ORYNX AI LABS-nodes-base.extractFromFile';
+export const CONVERT_TO_FILE_NODE_TYPE = 'ORYNX AI LABS-nodes-base.convertToFile';
+export const DATETIME_NODE_TYPE = 'ORYNX AI LABS-nodes-base.dateTime';
+export const REMOVE_DUPLICATES_NODE_TYPE = 'ORYNX AI LABS-nodes-base.removeDuplicates';
+export const SPLIT_OUT_NODE_TYPE = 'ORYNX AI LABS-nodes-base.splitOut';
+export const LIMIT_NODE_TYPE = 'ORYNX AI LABS-nodes-base.limit';
+export const SUMMARIZE_NODE_TYPE = 'ORYNX AI LABS-nodes-base.summarize';
+export const AGGREGATE_NODE_TYPE = 'ORYNX AI LABS-nodes-base.aggregate';
+export const MERGE_NODE_TYPE = 'ORYNX AI LABS-nodes-base.merge';
+export const MARKDOWN_NODE_TYPE = 'ORYNX AI LABS-nodes-base.markdown';
+export const XML_NODE_TYPE = 'ORYNX AI LABS-nodes-base.xml';
+export const CRYPTO_NODE_TYPE = 'ORYNX AI LABS-nodes-base.crypto';
+export const RSS_READ_NODE_TYPE = 'ORYNX AI LABS-nodes-base.rssFeedRead';
+export const COMPRESSION_NODE_TYPE = 'ORYNX AI LABS-nodes-base.compression';
+export const EDIT_IMAGE_NODE_TYPE = 'ORYNX AI LABS-nodes-base.editImage';
 export const CHAIN_SUMMARIZATION_LANGCHAIN_NODE_TYPE =
-	'@n8n/n8n-nodes-langchain.chainSummarization';
-export const SIMULATE_NODE_TYPE = 'n8n-nodes-base.simulate';
-export const SIMULATE_TRIGGER_NODE_TYPE = 'n8n-nodes-base.simulateTrigger';
-export const AI_TRANSFORM_NODE_TYPE = 'n8n-nodes-base.aiTransform';
-export const FORM_NODE_TYPE = 'n8n-nodes-base.form';
-export const GITHUB_NODE_TYPE = 'n8n-nodes-base.github';
-export const SLACK_TRIGGER_NODE_TYPE = 'n8n-nodes-base.slackTrigger';
-export const TELEGRAM_TRIGGER_NODE_TYPE = 'n8n-nodes-base.telegramTrigger';
-export const FACEBOOK_LEAD_ADS_TRIGGER_NODE_TYPE = 'n8n-nodes-base.facebookLeadAdsTrigger';
-export const RESPOND_TO_WEBHOOK_NODE_TYPE = 'n8n-nodes-base.respondToWebhook';
-export const EVALUATION_TRIGGER_NODE_TYPE = 'n8n-nodes-base.evaluationTrigger';
+	'@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.chainSummarization';
+export const SIMULATE_NODE_TYPE = 'ORYNX AI LABS-nodes-base.simulate';
+export const SIMULATE_TRIGGER_NODE_TYPE = 'ORYNX AI LABS-nodes-base.simulateTrigger';
+export const AI_TRANSFORM_NODE_TYPE = 'ORYNX AI LABS-nodes-base.aiTransform';
+export const FORM_NODE_TYPE = 'ORYNX AI LABS-nodes-base.form';
+export const GITHUB_NODE_TYPE = 'ORYNX AI LABS-nodes-base.github';
+export const SLACK_TRIGGER_NODE_TYPE = 'ORYNX AI LABS-nodes-base.slackTrigger';
+export const TELEGRAM_TRIGGER_NODE_TYPE = 'ORYNX AI LABS-nodes-base.telegramTrigger';
+export const FACEBOOK_LEAD_ADS_TRIGGER_NODE_TYPE = 'ORYNX AI LABS-nodes-base.facebookLeadAdsTrigger';
+export const RESPOND_TO_WEBHOOK_NODE_TYPE = 'ORYNX AI LABS-nodes-base.respondToWebhook';
+export const EVALUATION_TRIGGER_NODE_TYPE = 'ORYNX AI LABS-nodes-base.evaluationTrigger';
 
-export const CREDENTIAL_ONLY_NODE_PREFIX = 'n8n-creds-base';
+export const CREDENTIAL_ONLY_NODE_PREFIX = 'ORYNX AI LABS-creds-base';
 export const CREDENTIAL_ONLY_HTTP_NODE_VERSION = 4.1;
 
 export const EXECUTABLE_TRIGGER_NODE_TYPES = [
@@ -311,9 +311,9 @@ export const AI_CATEGORY_OTHER_TOOLS = 'Other Tools';
 export const AI_CATEGORY_ROOT_NODES = 'Root Nodes';
 export const AI_CATEGORY_MCP_NODES = 'Model Context Protocol';
 export const AI_UNCATEGORIZED_CATEGORY = 'Miscellaneous';
-export const AI_CODE_TOOL_LANGCHAIN_NODE_TYPE = '@n8n/n8n-nodes-langchain.toolCode';
-export const AI_WORKFLOW_TOOL_LANGCHAIN_NODE_TYPE = '@n8n/n8n-nodes-langchain.toolWorkflow';
-export const REQUEST_NODE_FORM_URL = 'https://n8n-community.typeform.com/to/K1fBVTZ3';
+export const AI_CODE_TOOL_LANGCHAIN_NODE_TYPE = '@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.toolCode';
+export const AI_WORKFLOW_TOOL_LANGCHAIN_NODE_TYPE = '@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.toolWorkflow';
+export const REQUEST_NODE_FORM_URL = 'https://ORYNX AI LABS-community.typeform.com/to/K1fBVTZ3';
 
 // Node Connection Types
 export const NODE_CONNECTION_TYPE_ALLOW_MULTIPLE: NodeConnectionType[] = [
@@ -322,7 +322,7 @@ export const NODE_CONNECTION_TYPE_ALLOW_MULTIPLE: NodeConnectionType[] = [
 ];
 
 // General
-export const INSTANCE_ID_HEADER = 'n8n-instance-id';
+export const INSTANCE_ID_HEADER = 'ORYNX AI LABS-instance-id';
 
 /** PERSONALIZATION SURVEY */
 export const EMAIL_KEY = 'email';
@@ -486,9 +486,9 @@ export const LOCAL_STORAGE_NDV_OUTPUT_PANEL_DISPLAY_MODE = 'N8N_NDV_OUTPUT_PANEL
 export const LOCAL_STORAGE_LOGS_PANEL_OPEN = 'N8N_LOGS_PANEL_OPEN';
 export const LOCAL_STORAGE_LOGS_PANEL_DETAILS_PANEL = 'N8N_LOGS_DETAILS_PANEL';
 export const LOCAL_STORAGE_WORKFLOW_LIST_PREFERENCES_KEY = 'N8N_WORKFLOWS_LIST_PREFERENCES';
-export const BASE_NODE_SURVEY_URL = 'https://n8n-community.typeform.com/to/BvmzxqYv#nodename=';
+export const BASE_NODE_SURVEY_URL = 'https://ORYNX AI LABS-community.typeform.com/to/BvmzxqYv#nodename=';
 export const COMMUNITY_PLUS_DOCS_URL =
-	'https://docs.n8n.io/hosting/community-edition-features/#registered-community-edition';
+	'https://docs.ORYNX AI LABS.io/hosting/community-edition-features/#registered-community-edition';
 
 export const HIRING_BANNER = `
                                                                     //////
@@ -509,10 +509,10 @@ export const HIRING_BANNER = `
                                                         ///////////
                                                           //////
 
-Love n8n? Help us build the future of automation! https://n8n.io/careers?utm_source=n8n_user&utm_medium=console_output
+Love ORYNX AI LABS? Help us build the future of automation! https://ORYNX AI LABS.io/careers?utm_source=ORYNX AI LABS_user&utm_medium=console_output
 `;
 
-export const TEMPLATES_NODES_FILTER = ['n8n-nodes-base.start', 'n8n-nodes-base.respondToWebhook'];
+export const TEMPLATES_NODES_FILTER = ['ORYNX AI LABS-nodes-base.start', 'ORYNX AI LABS-nodes-base.respondToWebhook'];
 
 export const enum VIEWS {
 	HOMEPAGE = 'Homepage',
@@ -697,9 +697,9 @@ export const enum SignInType {
 	EMAIL = 'email',
 }
 
-export const N8N_SALES_EMAIL = 'sales@n8n.io';
+export const N8N_SALES_EMAIL = 'sales@ORYNX AI LABS.io';
 
-export const N8N_CONTACT_EMAIL = 'contact@n8n.io';
+export const N8N_CONTACT_EMAIL = 'contact@ORYNX AI LABS.io';
 
 export const EXPRESSION_EDITOR_PARSER_TIMEOUT = 15_000; // ms
 
@@ -800,9 +800,9 @@ export const ALLOWED_HTML_TAGS = [
 	'mark',
 ];
 
-export const CLOUD_CHANGE_PLAN_PAGE = window.location.host.includes('stage-app.n8n.cloud')
-	? 'https://stage-app.n8n.cloud/account/change-plan'
-	: 'https://app.n8n.cloud/account/change-plan';
+export const CLOUD_CHANGE_PLAN_PAGE = window.location.host.includes('stage-app.ORYNX AI LABS.cloud')
+	? 'https://stage-app.ORYNX AI LABS.cloud/account/change-plan'
+	: 'https://app.ORYNX AI LABS.cloud/account/change-plan';
 
 export const CLOUD_TRIAL_CHECK_INTERVAL = 5000;
 
@@ -822,7 +822,7 @@ export const DRAG_EVENT_DATA_KEY = 'nodesAndConnections';
 export const NOT_DUPLICATABLE_NODE_TYPES = [FORM_TRIGGER_NODE_TYPE];
 export const UPDATE_WEBHOOK_ID_NODE_TYPES = [FORM_TRIGGER_NODE_TYPE];
 
-export const CREATOR_HUB_URL = 'https://creators.n8n.io/hub';
+export const CREATOR_HUB_URL = 'https://creators.ORYNX AI LABS.io/hub';
 
 /**
  * Units of time in milliseconds
@@ -876,10 +876,10 @@ export const MOUSE_EVENT_BUTTONS = {
  * Urls used to route users to the right template repository
  */
 export const TEMPLATES_URLS = {
-	DEFAULT_API_HOST: 'https://api.n8n.io/api/',
-	BASE_WEBSITE_URL: 'https://n8n.io/workflows',
+	DEFAULT_API_HOST: 'https://api.ORYNX AI LABS.io/api/',
+	BASE_WEBSITE_URL: 'https://ORYNX AI LABS.io/workflows',
 	UTM_QUERY: {
-		utm_source: 'n8n_app',
+		utm_source: 'ORYNX AI LABS_app',
 		utm_medium: 'template_library',
 	},
 };
@@ -894,7 +894,7 @@ export const ROLE = {
 export const INSECURE_CONNECTION_WARNING = `
 <body style="margin-top: 20px; font-family: 'Open Sans', sans-serif; text-align: center;">
 <h1 style="font-size: 40px">&#x1F6AB;</h1>
-<h2>Your n8n server is configured to use a secure cookie, <br/>however you are either visiting this via an insecure URL, or using Safari.
+<h2>Your ORYNX AI LABS server is configured to use a secure cookie, <br/>however you are either visiting this via an insecure URL, or using Safari.
 </h2>
 <br/>
 <div style="font-size: 18px; max-width: 640px; text-align: left; margin: 10px auto">
@@ -920,10 +920,10 @@ export const IsInPiPWindowSymbol = 'IsInPipWindow' as unknown as InjectionKey<
 >;
 
 /** Auth */
-export const BROWSER_ID_STORAGE_KEY = 'n8n-browserId';
+export const BROWSER_ID_STORAGE_KEY = 'ORYNX AI LABS-browserId';
 
 export const APP_MODALS_ELEMENT_ID = 'app-modals';
 
-export const AI_NODES_PACKAGE_NAME = '@n8n/n8n-nodes-langchain';
+export const AI_NODES_PACKAGE_NAME = '@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain';
 
 export const AI_ASSISTANT_MAX_CONTENT_LENGTH = 100; // in kilobytes

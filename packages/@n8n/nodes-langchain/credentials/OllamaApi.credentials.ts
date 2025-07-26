@@ -1,4 +1,4 @@
-import type { ICredentialTestRequest, ICredentialType, INodeProperties } from 'n8n-workflow';
+import type { ICredentialTestRequest, ICredentialType, INodeProperties } from 'ORYNX AI LABS-workflow';
 
 export class OllamaApi implements ICredentialType {
 	name = 'ollamaApi';

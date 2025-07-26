@@ -1,6 +1,6 @@
-import { InviteUsersRequestDto, RoleChangeRequestDto } from '@n8n/api-types';
-import { ProjectRelationRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
+import { InviteUsersRequestDto, RoleChangeRequestDto } from '@ORYNX AI LABS/api-types';
+import { ProjectRelationRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
 import type express from 'express';
 import type { Response } from 'express';
 

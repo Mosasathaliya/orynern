@@ -1,4 +1,4 @@
-import { createEventBus } from '@n8n/utils/event-bus';
+import { createEventBus } from '@ORYNX AI LABS/utils/event-bus';
 
 export interface HtmlEditorEventBusEvents {
 	/** Command to format the content in the HtmlEditor */

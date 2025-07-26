@@ -1,7 +1,7 @@
 export function visitTemplateCollectionPage(withFixture: Fixture) {
 	cy.intercept(
 		'GET',
-		`https://api.n8n.io/api/templates/collections/${testData.ecommerceStarterPack.id}`,
+		`https://api.ORYNX AI LABS.io/api/templates/collections/${testData.ecommerceStarterPack.id}`,
 		{
 			fixture: withFixture.fixture,
 		},

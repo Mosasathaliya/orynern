@@ -1,8 +1,8 @@
-import type { PushMessage } from '@n8n/api-types';
-import type { User } from '@n8n/db';
-import { Service } from '@n8n/di';
-import { ErrorReporter, Logger } from 'n8n-core';
-import { assert, jsonStringify } from 'n8n-workflow';
+import type { PushMessage } from '@ORYNX AI LABS/api-types';
+import type { User } from '@ORYNX AI LABS/db';
+import { Service } from '@ORYNX AI LABS/di';
+import { ErrorReporter, Logger } from 'ORYNX AI LABS-core';
+import { assert, jsonStringify } from 'ORYNX AI LABS-workflow';
 
 import type { OnPushMessage } from '@/push/types';
 import { TypedEmitter } from '@/typed-emitter';

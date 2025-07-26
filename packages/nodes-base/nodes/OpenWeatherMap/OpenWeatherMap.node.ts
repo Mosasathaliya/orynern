@@ -6,8 +6,8 @@ import type {
 	INodeTypeDescription,
 	JsonObject,
 	IRequestOptions,
-} from 'n8n-workflow';
-import { NodeApiError, NodeConnectionTypes, NodeOperationError } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { NodeApiError, NodeConnectionTypes, NodeOperationError } from 'ORYNX AI LABS-workflow';
 
 export class OpenWeatherMap implements INodeType {
 	description: INodeTypeDescription = {

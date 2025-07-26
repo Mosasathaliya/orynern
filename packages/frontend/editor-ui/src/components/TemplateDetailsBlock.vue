@@ -7,7 +7,7 @@ defineProps<{
 <template>
 	<div :class="$style.block">
 		<div :class="$style.header">
-			<n8n-heading tag="h3" size="small" color="text-base">{{ title }}</n8n-heading>
+			<ORYNX AI LABS-heading tag="h3" size="small" color="text-base">{{ title }}</ORYNX AI LABS-heading>
 		</div>
 		<div :class="$style.content">
 			<slot></slot>

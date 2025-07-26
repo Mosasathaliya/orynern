@@ -1,4 +1,4 @@
-import type { INodeExecutionData, IRunData, NodeConnectionType } from 'n8n-workflow';
+import type { INodeExecutionData, IRunData, NodeConnectionType } from 'ORYNX AI LABS-workflow';
 
 export function getIncomingData(
 	runData: IRunData,

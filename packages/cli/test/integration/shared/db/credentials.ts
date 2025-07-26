@@ -1,12 +1,12 @@
-import type { Project } from '@n8n/db';
-import type { User } from '@n8n/db';
-import type { ICredentialsDb } from '@n8n/db';
-import { CredentialsEntity } from '@n8n/db';
-import { CredentialsRepository } from '@n8n/db';
-import { ProjectRepository } from '@n8n/db';
-import { SharedCredentialsRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
-import type { CredentialSharingRole } from '@n8n/permissions';
+import type { Project } from '@ORYNX AI LABS/db';
+import type { User } from '@ORYNX AI LABS/db';
+import type { ICredentialsDb } from '@ORYNX AI LABS/db';
+import { CredentialsEntity } from '@ORYNX AI LABS/db';
+import { CredentialsRepository } from '@ORYNX AI LABS/db';
+import { ProjectRepository } from '@ORYNX AI LABS/db';
+import { SharedCredentialsRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
+import type { CredentialSharingRole } from '@ORYNX AI LABS/permissions';
 
 import type { CredentialPayload } from '../types';
 

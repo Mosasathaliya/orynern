@@ -1,4 +1,4 @@
-import type { CronExpression } from 'n8n-workflow';
+import type { CronExpression } from 'ORYNX AI LABS-workflow';
 
 export type IRecurrenceRule =
 	| { activated: false }

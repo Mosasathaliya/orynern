@@ -2,11 +2,11 @@
 import type { IAiDataContent } from '@/Interface';
 import { capitalize } from 'lodash-es';
 import { computed, ref } from 'vue';
-import { NodeConnectionTypes } from 'n8n-workflow';
-import type { NodeConnectionType, NodeError } from 'n8n-workflow';
+import { NodeConnectionTypes } from 'ORYNX AI LABS-workflow';
+import type { NodeConnectionType, NodeError } from 'ORYNX AI LABS-workflow';
 import RunDataAi from '@/components/RunDataParsedAiContent.vue';
 import { parseAiContent } from '@/utils/aiUtils';
-import { N8nRadioButtons } from '@n8n/design-system';
+import { N8nRadioButtons } from '@ORYNX AI LABS/design-system';
 import { FontAwesomeIcon } from '@fortawesome/vue-fontawesome';
 
 const props = defineProps<{

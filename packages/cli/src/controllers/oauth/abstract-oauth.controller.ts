@@ -1,12 +1,12 @@
-import { GlobalConfig } from '@n8n/config';
-import type { CredentialsEntity, ICredentialsDb } from '@n8n/db';
-import { CredentialsRepository } from '@n8n/db';
-import { Service } from '@n8n/di';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
+import type { CredentialsEntity, ICredentialsDb } from '@ORYNX AI LABS/db';
+import { CredentialsRepository } from '@ORYNX AI LABS/db';
+import { Service } from '@ORYNX AI LABS/di';
 import Csrf from 'csrf';
 import type { Response } from 'express';
-import { Credentials, Logger } from 'n8n-core';
-import type { ICredentialDataDecryptedObject, IWorkflowExecuteAdditionalData } from 'n8n-workflow';
-import { jsonParse, UnexpectedError } from 'n8n-workflow';
+import { Credentials, Logger } from 'ORYNX AI LABS-core';
+import type { ICredentialDataDecryptedObject, IWorkflowExecuteAdditionalData } from 'ORYNX AI LABS-workflow';
+import { jsonParse, UnexpectedError } from 'ORYNX AI LABS-workflow';
 
 import { RESPONSE_ERROR_MESSAGES, Time } from '@/constants';
 import { CredentialsFinderService } from '@/credentials/credentials-finder.service';
@@ -33,7 +33,7 @@ type CsrfStateParam = {
 const MAX_CSRF_AGE = 5 * Time.minutes.toMilliseconds;
 
 // TODO: Flip this flag in v2
-// https://linear.app/n8n/issue/CAT-329
+// https://linear.app/ORYNX AI LABS/issue/CAT-329
 export const skipAuthOnOAuthCallback = process.env.N8N_SKIP_AUTH_ON_OAUTH_CALLBACK !== 'true';
 
 @Service()

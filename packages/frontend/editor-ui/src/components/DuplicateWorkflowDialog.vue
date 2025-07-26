@@ -7,7 +7,7 @@ import Modal from '@/components/Modal.vue';
 import { useSettingsStore } from '@/stores/settings.store';
 import { useWorkflowsStore } from '@/stores/workflows.store';
 import type { IWorkflowDataUpdate } from '@/Interface';
-import { createEventBus, type EventBus } from '@n8n/utils/event-bus';
+import { createEventBus, type EventBus } from '@ORYNX AI LABS/utils/event-bus';
 import { useCredentialsStore } from '@/stores/credentials.store';
 import { useWorkflowHelpers } from '@/composables/useWorkflowHelpers';
 import { useRouter } from 'vue-router';
@@ -161,7 +161,7 @@ onMounted(async () => {
 	>
 		<template #content>
 			<div :class="$style.content">
-				<n8n-input
+				<ORYNX AI LABS-input
 					ref="nameInputRef"
 					v-model="name"
 					:placeholder="i18n.baseText('duplicateWorkflowDialog.enterWorkflowName')"
@@ -181,13 +181,13 @@ onMounted(async () => {
 		</template>
 		<template #footer="{ close }">
 			<div :class="$style.footer">
-				<n8n-button
+				<ORYNX AI LABS-button
 					:loading="isSaving"
 					:label="i18n.baseText('duplicateWorkflowDialog.save')"
 					float="right"
 					@click="save"
 				/>
-				<n8n-button
+				<ORYNX AI LABS-button
 					type="secondary"
 					:disabled="isSaving"
 					:label="i18n.baseText('duplicateWorkflowDialog.cancel')"

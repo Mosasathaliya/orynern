@@ -1,13 +1,13 @@
 import get from 'lodash/get';
 import set from 'lodash/set';
 import { MongoClient, ObjectId } from 'mongodb';
-import { NodeOperationError } from 'n8n-workflow';
+import { NodeOperationError } from 'ORYNX AI LABS-workflow';
 import type {
 	ICredentialDataDecryptedObject,
 	IDataObject,
 	IExecuteFunctions,
 	INodeExecutionData,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import { createSecureContext } from 'tls';
 
 import type {

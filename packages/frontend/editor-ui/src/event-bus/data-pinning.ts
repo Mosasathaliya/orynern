@@ -1,5 +1,5 @@
-import { createEventBus } from '@n8n/utils/event-bus';
-import type { IPinData } from 'n8n-workflow';
+import { createEventBus } from '@ORYNX AI LABS/utils/event-bus';
+import type { IPinData } from 'ORYNX AI LABS-workflow';
 
 export type DataPinningDiscoveryEvent = {
 	isTooltipVisible: boolean;

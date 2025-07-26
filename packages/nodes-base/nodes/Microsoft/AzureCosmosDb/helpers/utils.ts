@@ -5,8 +5,8 @@ import type {
 	IN8nHttpFullResponse,
 	INodeExecutionData,
 	NodeApiError,
-} from 'n8n-workflow';
-import { jsonParse, NodeOperationError, OperationalError } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { jsonParse, NodeOperationError, OperationalError } from 'ORYNX AI LABS-workflow';
 
 import { HeaderConstants } from './constants';
 import { ErrorMap } from './errorHandler';

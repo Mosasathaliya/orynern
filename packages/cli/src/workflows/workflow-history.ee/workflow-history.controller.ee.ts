@@ -1,5 +1,5 @@
-import { PaginationDto } from '@n8n/api-types';
-import { RestController, Get, Middleware, Query } from '@n8n/decorators';
+import { PaginationDto } from '@ORYNX AI LABS/api-types';
+import { RestController, Get, Middleware, Query } from '@ORYNX AI LABS/decorators';
 import { Request, Response, NextFunction } from 'express';
 
 import { NotFoundError } from '@/errors/response-errors/not-found.error';

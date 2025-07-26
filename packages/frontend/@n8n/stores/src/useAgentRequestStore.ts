@@ -1,4 +1,4 @@
-import type { INodeParameters, NodeParameterValueType } from 'n8n-workflow';
+import type { INodeParameters, NodeParameterValueType } from 'ORYNX AI LABS-workflow';
 import { defineStore } from 'pinia';
 import { ref, watch } from 'vue';
 
@@ -8,7 +8,7 @@ interface IAgentRequestStoreState {
 	};
 }
 
-const STORAGE_KEY = 'n8n-agent-requests';
+const STORAGE_KEY = 'ORYNX AI LABS-agent-requests';
 
 export const useAgentRequestStore = defineStore('agentRequest', () => {
 	// State

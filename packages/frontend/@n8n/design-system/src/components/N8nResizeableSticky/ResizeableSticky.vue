@@ -1,7 +1,7 @@
 <script lang="ts" setup>
 import { computed, ref, useAttrs } from 'vue';
 
-import { type ResizeData } from '@n8n/design-system/types';
+import { type ResizeData } from '@ORYNX AI LABS/design-system/types';
 
 import N8nResizeWrapper from '../N8nResizeWrapper/ResizeWrapper.vue';
 import { defaultStickyProps } from '../N8nSticky/constants';

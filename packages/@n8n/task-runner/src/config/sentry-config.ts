@@ -1,4 +1,4 @@
-import { Config, Env } from '@n8n/config';
+import { Config, Env } from '@ORYNX AI LABS/config';
 
 @Config
 export class SentryConfig {
@@ -9,7 +9,7 @@ export class SentryConfig {
 	//#region Metadata about the environment
 
 	@Env('N8N_VERSION')
-	n8nVersion: string = '';
+	ORYNX AI LABSVersion: string = '';
 
 	@Env('ENVIRONMENT')
 	environment: string = '';

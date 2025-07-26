@@ -2,8 +2,8 @@
 import type { StoryObj } from '@storybook/vue3';
 import { onMounted } from 'vue';
 
-import { createChat } from '@n8n/chat/index';
-import type { ChatOptions } from '@n8n/chat/types';
+import { createChat } from '@ORYNX AI LABS/chat/index';
+import type { ChatOptions } from '@ORYNX AI LABS/chat/types';
 
 const webhookUrl = 'http://localhost:5678/webhook/f406671e-c954-4691-b39a-66c90aa2f103/chat';
 
@@ -17,7 +17,7 @@ const meta = {
 
 			return {};
 		},
-		template: '<div id="n8n-chat" />',
+		template: '<div id="ORYNX AI LABS-chat" />',
 	}),
 	parameters: {
 		layout: 'fullscreen',

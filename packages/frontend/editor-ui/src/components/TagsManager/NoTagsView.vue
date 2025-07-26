@@ -21,15 +21,15 @@ const i18n = useI18n();
 			<div class="icon">🗄️</div>
 			<div>
 				<div class="mb-s">
-					<n8n-heading size="large">
+					<ORYNX AI LABS-heading size="large">
 						{{ i18n.baseText(titleLocaleKey) }}
-					</n8n-heading>
+					</ORYNX AI LABS-heading>
 				</div>
 				<div class="description">
 					{{ i18n.baseText(descriptionLocaleKey) }}
 				</div>
 			</div>
-			<n8n-button label="Create a tag" size="large" @click="$emit('enableCreate')" />
+			<ORYNX AI LABS-button label="Create a tag" size="large" @click="$emit('enableCreate')" />
 		</el-col>
 	</div>
 </template>

@@ -1,9 +1,9 @@
-import { GlobalConfig } from '@n8n/config';
-import type { WorkflowRepository } from '@n8n/db';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
+import type { WorkflowRepository } from '@ORYNX AI LABS/db';
 import type express from 'express';
 import promBundle from 'express-prom-bundle';
 import { mock } from 'jest-mock-extended';
-import type { InstanceSettings } from 'n8n-core';
+import type { InstanceSettings } from 'ORYNX AI LABS-core';
 import promClient from 'prom-client';
 
 import config from '@/config';
@@ -28,7 +28,7 @@ describe('PrometheusMetricsService', () => {
 	const globalConfig = mockInstance(GlobalConfig, {
 		endpoints: {
 			metrics: {
-				prefix: 'n8n_',
+				prefix: 'ORYNX AI LABS_',
 				includeDefaultMetrics: false,
 				includeApiEndpoints: false,
 				includeCacheMetrics: false,
@@ -86,7 +86,7 @@ describe('PrometheusMetricsService', () => {
 			await customPrometheusMetricsService.init(app);
 
 			expect(promClient.Counter).toHaveBeenCalledWith({
-				name: 'n8n_cache_hits_total',
+				name: 'ORYNX AI LABS_cache_hits_total',
 				help: 'Total number of cache hits.',
 				labelNames: ['cache'],
 			});
@@ -94,12 +94,12 @@ describe('PrometheusMetricsService', () => {
 	});
 
 	describe('init', () => {
-		it('should set up `n8n_version_info`', async () => {
+		it('should set up `ORYNX AI LABS_version_info`', async () => {
 			await prometheusMetricsService.init(app);
 
 			expect(promClient.Gauge).toHaveBeenNthCalledWith(1, {
-				name: 'n8n_version_info',
-				help: 'n8n version info.',
+				name: 'ORYNX AI LABS_version_info',
+				help: 'ORYNX AI LABS version info.',
 				labelNames: ['version', 'major', 'minor', 'patch'],
 			});
 		});
@@ -111,34 +111,34 @@ describe('PrometheusMetricsService', () => {
 			expect(promClient.collectDefaultMetrics).toHaveBeenCalled();
 		});
 
-		it('should set up `n8n_cache_hits_total`', async () => {
+		it('should set up `ORYNX AI LABS_cache_hits_total`', async () => {
 			prometheusMetricsService.enableMetric('cache');
 			await prometheusMetricsService.init(app);
 
 			expect(promClient.Counter).toHaveBeenCalledWith({
-				name: 'n8n_cache_hits_total',
+				name: 'ORYNX AI LABS_cache_hits_total',
 				help: 'Total number of cache hits.',
 				labelNames: ['cache'],
 			});
 		});
 
-		it('should set up `n8n_cache_misses_total`', async () => {
+		it('should set up `ORYNX AI LABS_cache_misses_total`', async () => {
 			prometheusMetricsService.enableMetric('cache');
 			await prometheusMetricsService.init(app);
 
 			expect(promClient.Counter).toHaveBeenCalledWith({
-				name: 'n8n_cache_misses_total',
+				name: 'ORYNX AI LABS_cache_misses_total',
 				help: 'Total number of cache misses.',
 				labelNames: ['cache'],
 			});
 		});
 
-		it('should set up `n8n_cache_updates_total`', async () => {
+		it('should set up `ORYNX AI LABS_cache_updates_total`', async () => {
 			prometheusMetricsService.enableMetric('cache');
 			await prometheusMetricsService.init(app);
 
 			expect(promClient.Counter).toHaveBeenCalledWith({
-				name: 'n8n_cache_updates_total',
+				name: 'ORYNX AI LABS_cache_updates_total',
 				help: 'Total number of cache updates.',
 				labelNames: ['cache'],
 			});
@@ -159,7 +159,7 @@ describe('PrometheusMetricsService', () => {
 			});
 
 			expect(promClient.Gauge).toHaveBeenNthCalledWith(2, {
-				name: 'n8n_last_activity',
+				name: 'ORYNX AI LABS_last_activity',
 				help: 'last instance activity (backend request).',
 				labelNames: ['timestamp'],
 			});
@@ -192,25 +192,25 @@ describe('PrometheusMetricsService', () => {
 
 			await prometheusMetricsService.init(app);
 
-			// call 1 is for `n8n_version_info` (always enabled)
+			// call 1 is for `ORYNX AI LABS_version_info` (always enabled)
 
 			expect(promClient.Gauge).toHaveBeenNthCalledWith(2, {
-				name: 'n8n_scaling_mode_queue_jobs_waiting',
+				name: 'ORYNX AI LABS_scaling_mode_queue_jobs_waiting',
 				help: 'Current number of enqueued jobs waiting for pickup in scaling mode.',
 			});
 
 			expect(promClient.Gauge).toHaveBeenNthCalledWith(3, {
-				name: 'n8n_scaling_mode_queue_jobs_active',
+				name: 'ORYNX AI LABS_scaling_mode_queue_jobs_active',
 				help: 'Current number of jobs being processed across all workers in scaling mode.',
 			});
 
 			expect(promClient.Counter).toHaveBeenNthCalledWith(1, {
-				name: 'n8n_scaling_mode_queue_jobs_completed',
+				name: 'ORYNX AI LABS_scaling_mode_queue_jobs_completed',
 				help: 'Total number of jobs completed across all workers in scaling mode since instance start.',
 			});
 
 			expect(promClient.Counter).toHaveBeenNthCalledWith(2, {
-				name: 'n8n_scaling_mode_queue_jobs_failed',
+				name: 'ORYNX AI LABS_scaling_mode_queue_jobs_failed',
 				help: 'Total number of jobs failed across all workers in scaling mode since instance start.',
 			});
 
@@ -244,11 +244,11 @@ describe('PrometheusMetricsService', () => {
 		it('should setup active workflow count metric', async () => {
 			await prometheusMetricsService.init(app);
 
-			// First call is n8n version metric
+			// First call is ORYNX AI LABS version metric
 			expect(promClient.Gauge).toHaveBeenCalledTimes(2);
 
 			expect(promClient.Gauge).toHaveBeenNthCalledWith(2, {
-				name: 'n8n_active_workflow_count',
+				name: 'ORYNX AI LABS_active_workflow_count',
 				help: 'Total number of active workflows.',
 				collect: expect.any(Function),
 			});

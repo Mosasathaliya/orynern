@@ -21,7 +21,7 @@ import {
 	NodeConnectionTypes,
 	type IBinaryData,
 	type INodeExecutionData,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import { setActivePinia } from 'pinia';
 import { mock } from 'vitest-mock-extended';
 import { defaultSettings } from '../__tests__/defaults';
@@ -60,14 +60,14 @@ const ifNode = createTestNode({
 
 const aiTool = createTestNode({
 	name: 'AI Tool',
-	type: '@n8n/n8n-nodes-langchain.memoryBufferWindow',
+	type: '@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.memoryBufferWindow',
 	typeVersion: 1,
 	disabled: false,
 });
 
 const nodeWithCredential = createTestNode({
 	name: 'Notion',
-	type: 'n8n-nodes-base.notion',
+	type: 'ORYNX AI LABS-nodes-base.notion',
 	typeVersion: 1,
 	credentials: { notionApi: { id: 'testId', name: 'testName' } },
 	disabled: false,
@@ -120,7 +120,7 @@ async function setupStore() {
 			outputs: [NodeConnectionTypes.Main, NodeConnectionTypes.Main],
 		}),
 		mockNodeTypeDescription({
-			name: 'n8n-nodes-base.notion',
+			name: 'ORYNX AI LABS-nodes-base.notion',
 			outputs: [NodeConnectionTypes.Main],
 		}),
 	]);
@@ -500,7 +500,7 @@ describe('VirtualSchema.vue', () => {
 						src_view: 'schema',
 						src_field_name: 'name',
 						src_field_nest_level: 0,
-						src_node_type: 'n8n-nodes-base.manualTrigger',
+						src_node_type: 'ORYNX AI LABS-nodes-base.manualTrigger',
 						src_nodes_back: '1',
 						src_has_credential: false,
 					}),

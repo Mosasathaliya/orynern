@@ -3,8 +3,8 @@ import type {
 	INodeExecutionData,
 	INodeType,
 	INodeTypeDescription,
-} from 'n8n-workflow';
-import { NodeConnectionTypes } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { NodeConnectionTypes } from 'ORYNX AI LABS-workflow';
 
 const data = [
 	{
@@ -51,18 +51,18 @@ const data = [
 
 export class N8nTrainingCustomerDatastore implements INodeType {
 	description: INodeTypeDescription = {
-		displayName: 'Customer Datastore (n8n training)',
-		name: 'n8nTrainingCustomerDatastore',
+		displayName: 'Customer Datastore (ORYNX AI LABS training)',
+		name: 'ORYNX AI LABSTrainingCustomerDatastore',
 		icon: {
-			light: 'file:n8nTrainingCustomerDatastore.svg',
-			dark: 'file:n8nTrainingCustomerDatastore.dark.svg',
+			light: 'file:ORYNX AI LABSTrainingCustomerDatastore.svg',
+			dark: 'file:ORYNX AI LABSTrainingCustomerDatastore.dark.svg',
 		},
 		group: ['transform'],
 		version: 1,
 		subtitle: '={{$parameter["operation"]}}',
-		description: 'Dummy node used for n8n training',
+		description: 'Dummy node used for ORYNX AI LABS training',
 		defaults: {
-			name: 'Customer Datastore (n8n training)',
+			name: 'Customer Datastore (ORYNX AI LABS training)',
 		},
 		inputs: [NodeConnectionTypes.Main],
 		outputs: [NodeConnectionTypes.Main],

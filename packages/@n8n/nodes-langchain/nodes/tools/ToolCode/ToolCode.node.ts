@@ -1,10 +1,10 @@
-/* eslint-disable n8n-nodes-base/node-dirname-against-convention */
+/* eslint-disable ORYNX AI LABS-nodes-base/node-dirname-against-convention */
 import { DynamicStructuredTool, DynamicTool } from '@langchain/core/tools';
 import type { JSONSchema7 } from 'json-schema';
-import { JavaScriptSandbox } from 'n8n-nodes-base/dist/nodes/Code/JavaScriptSandbox';
-import { PythonSandbox } from 'n8n-nodes-base/dist/nodes/Code/PythonSandbox';
-import type { Sandbox } from 'n8n-nodes-base/dist/nodes/Code/Sandbox';
-import { getSandboxContext } from 'n8n-nodes-base/dist/nodes/Code/Sandbox';
+import { JavaScriptSandbox } from 'ORYNX AI LABS-nodes-base/dist/nodes/Code/JavaScriptSandbox';
+import { PythonSandbox } from 'ORYNX AI LABS-nodes-base/dist/nodes/Code/PythonSandbox';
+import type { Sandbox } from 'ORYNX AI LABS-nodes-base/dist/nodes/Code/Sandbox';
+import { getSandboxContext } from 'ORYNX AI LABS-nodes-base/dist/nodes/Code/Sandbox';
 import type {
 	INodeType,
 	INodeTypeDescription,
@@ -12,8 +12,8 @@ import type {
 	SupplyData,
 	ExecutionError,
 	IDataObject,
-} from 'n8n-workflow';
-import { jsonParse, NodeConnectionTypes, NodeOperationError } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { jsonParse, NodeConnectionTypes, NodeOperationError } from 'ORYNX AI LABS-workflow';
 
 import {
 	buildInputSchemaField,
@@ -47,14 +47,14 @@ export class ToolCode implements INodeType {
 			resources: {
 				primaryDocumentation: [
 					{
-						url: 'https://docs.n8n.io/integrations/builtin/cluster-nodes/sub-nodes/n8n-nodes-langchain.toolcode/',
+						url: 'https://docs.ORYNX AI LABS.io/integrations/builtin/cluster-nodes/sub-nodes/ORYNX AI LABS-nodes-langchain.toolcode/',
 					},
 				],
 			},
 		},
-		// eslint-disable-next-line n8n-nodes-base/node-class-description-inputs-wrong-regular-node
+		// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-class-description-inputs-wrong-regular-node
 		inputs: [],
-		// eslint-disable-next-line n8n-nodes-base/node-class-description-outputs-wrong
+		// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-class-description-outputs-wrong
 		outputs: [NodeConnectionTypes.AiTool],
 		outputNames: ['Tool'],
 		properties: [
@@ -138,7 +138,7 @@ export class ToolCode implements INodeType {
 					'// Example: convert the incoming query to uppercase and return it\nreturn query.toUpperCase()',
 				// TODO: Add proper text here later
 				hint: 'You can access the input the tool receives via the input property "query". The returned value should be a single string.',
-				// eslint-disable-next-line n8n-nodes-base/node-param-description-missing-final-period
+				// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-description-missing-final-period
 				description: 'E.g. Converts any text to uppercase',
 				noDataExpression: true,
 			},
@@ -159,7 +159,7 @@ export class ToolCode implements INodeType {
 					'# Example: convert the incoming query to uppercase and return it\nreturn query.upper()',
 				// TODO: Add proper text here later
 				hint: 'You can access the input the tool receives via the input property "query". The returned value should be a single string.',
-				// eslint-disable-next-line n8n-nodes-base/node-param-description-missing-final-period
+				// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-description-missing-final-period
 				description: 'E.g. Converts any text to uppercase',
 				noDataExpression: true,
 			},

@@ -1,5 +1,5 @@
-import type { PushMessage, WorkerStatus } from '@n8n/api-types';
-import type { IWorkflowBase } from 'n8n-workflow';
+import type { PushMessage, WorkerStatus } from '@ORYNX AI LABS/api-types';
+import type { IWorkflowBase } from 'ORYNX AI LABS-workflow';
 
 export type PubSubEventMap = PubSubCommandMap & PubSubWorkerResponseMap;
 

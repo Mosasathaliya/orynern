@@ -1,6 +1,6 @@
-import type { User } from '@n8n/db';
-import { StatisticsNames } from '@n8n/db';
-import { Container } from '@n8n/di';
+import type { User } from '@ORYNX AI LABS/db';
+import { StatisticsNames } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
 
 import { CtaService } from '@/services/cta.service';
 

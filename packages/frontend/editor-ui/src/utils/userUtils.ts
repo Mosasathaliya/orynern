@@ -69,10 +69,10 @@ import type {
 	IUser,
 	ILogInStatus,
 } from '@/Interface';
-import type { IPersonalizationSurveyAnswersV4 } from 'n8n-workflow';
+import type { IPersonalizationSurveyAnswersV4 } from 'ORYNX AI LABS-workflow';
 
 /*
-	Utility functions used to handle users in n8n
+	Utility functions used to handle users in ORYNX AI LABS
 */
 
 function isPersonalizationSurveyV2OrLater(

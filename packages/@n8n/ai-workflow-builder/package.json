@@ -1,5 +1,5 @@
 {
-  "name": "@n8n/ai-workflow-builder",
+  "name": "@ORYNX AI LABS/ai-workflow-builder",
   "version": "0.4.0",
   "scripts": {
     "clean": "rimraf dist .turbo",
@@ -31,13 +31,13 @@
     "@langchain/core": "catalog:",
     "@langchain/langgraph": "0.2.45",
     "@langchain/openai": "catalog:",
-    "@n8n/config": "workspace:*",
-    "@n8n/di": "workspace:*",
-    "@n8n_io/ai-assistant-sdk": "catalog:",
-    "n8n-workflow": "workspace:*",
+    "@ORYNX AI LABS/config": "workspace:*",
+    "@ORYNX AI LABS/di": "workspace:*",
+    "@ORYNX AI LABS_io/ai-assistant-sdk": "catalog:",
+    "ORYNX AI LABS-workflow": "workspace:*",
     "zod": "catalog:"
   },
   "devDependencies": {
-    "@n8n/typescript-config": "workspace:*"
+    "@ORYNX AI LABS/typescript-config": "workspace:*"
   }
 }

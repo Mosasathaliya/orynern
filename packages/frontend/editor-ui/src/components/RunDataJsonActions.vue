@@ -1,7 +1,7 @@
 <script lang="ts" setup>
 import jp from 'jsonpath';
 import type { INodeUi } from '@/Interface';
-import type { IDataObject } from 'n8n-workflow';
+import type { IDataObject } from 'ORYNX AI LABS-workflow';
 import { clearJsonKey, convertPath } from '@/utils/typesUtils';
 import { executionDataToJson } from '@/utils/nodeTypesUtils';
 import { useWorkflowsStore } from '@/stores/workflows.store';
@@ -176,7 +176,7 @@ function handleCopyClick(commandData: { command: string }) {
 
 <template>
 	<div :class="$style.actionsGroup" data-test-id="ndv-json-actions">
-		<n8n-icon-button
+		<ORYNX AI LABS-icon-button
 			v-if="noSelection"
 			:title="i18n.baseText('runData.copyToClipboard')"
 			icon="copy"
@@ -186,7 +186,7 @@ function handleCopyClick(commandData: { command: string }) {
 		/>
 		<el-dropdown v-else trigger="click" @command="handleCopyClick">
 			<span class="el-dropdown-link">
-				<n8n-icon-button
+				<ORYNX AI LABS-icon-button
 					:title="i18n.baseText('runData.copyToClipboard')"
 					icon="copy"
 					type="tertiary"

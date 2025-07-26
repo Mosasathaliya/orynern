@@ -1,7 +1,7 @@
 import { DynamicTool, DynamicStructuredTool } from '@langchain/core/tools';
 import { mock } from 'jest-mock-extended';
-import type { IExecuteFunctions, INode } from 'n8n-workflow';
-import { NodeConnectionTypes, NodeOperationError } from 'n8n-workflow';
+import type { IExecuteFunctions, INode } from 'ORYNX AI LABS-workflow';
+import { NodeConnectionTypes, NodeOperationError } from 'ORYNX AI LABS-workflow';
 import { z } from 'zod';
 
 import { ToolExecutor } from '../ToolExecutor.node';

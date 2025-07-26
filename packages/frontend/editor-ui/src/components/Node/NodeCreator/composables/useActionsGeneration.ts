@@ -14,7 +14,7 @@ import type {
 	INodePropertyCollection,
 	INodePropertyOptions,
 	INodeTypeDescription,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import { i18n } from '@/plugins/i18n';
 
@@ -38,7 +38,7 @@ const customNodeActionsParsers: {
 		nodeTypeDescription: INodeTypeDescription,
 	) => ActionTypeDescription[] | undefined;
 } = {
-	['n8n-nodes-base.hubspotTrigger']: (matchedProperty, nodeTypeDescription) => {
+	['ORYNX AI LABS-nodes-base.hubspotTrigger']: (matchedProperty, nodeTypeDescription) => {
 		const collection = matchedProperty?.options?.[0] as INodePropertyCollection;
 
 		return (collection?.values[0]?.options as INodePropertyOptions[])?.map(
@@ -344,8 +344,8 @@ export function useActionsGenerator() {
 				return true;
 			}
 			return (
-				node.name !== 'n8n-nodes-base.evaluation' &&
-				node.name !== 'n8n-nodes-base.evaluationTrigger'
+				node.name !== 'ORYNX AI LABS-nodes-base.evaluation' &&
+				node.name !== 'ORYNX AI LABS-nodes-base.evaluationTrigger'
 			);
 		});
 

@@ -13,7 +13,7 @@ import {
 } from '@/__tests__/mocks';
 import { mockedStore } from '@/__tests__/utils';
 import { useSettingsStore } from '@/stores/settings.store';
-import { type FrontendSettings } from '@n8n/api-types';
+import { type FrontendSettings } from '@ORYNX AI LABS/api-types';
 import { LOG_DETAILS_PANEL_STATE } from '../../types/logs';
 import type { LogEntry } from '@/components/RunDataAi/utils';
 

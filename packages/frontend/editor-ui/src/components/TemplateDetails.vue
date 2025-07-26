@@ -39,7 +39,7 @@ const redirectToSearchPage = (node: ITemplatesNode) => {
 
 <template>
 	<div>
-		<n8n-loading :loading="loading" :rows="5" variant="p" />
+		<ORYNX AI LABS-loading :loading="loading" :rows="5" variant="p" />
 
 		<TemplateDetailsBlock
 			v-if="!loading && template && template.nodes.length > 0"
@@ -65,7 +65,7 @@ const redirectToSearchPage = (node: ITemplatesNode) => {
 			v-if="!loading && isFullTemplatesCollection(template) && template.categories.length > 0"
 			:title="i18n.baseText('template.details.categories')"
 		>
-			<n8n-tags :tags="template.categories" @click:tag="redirectToCategory" />
+			<ORYNX AI LABS-tags :tags="template.categories" @click:tag="redirectToCategory" />
 		</TemplateDetailsBlock>
 
 		<TemplateDetailsBlock
@@ -73,15 +73,15 @@ const redirectToSearchPage = (node: ITemplatesNode) => {
 			:title="i18n.baseText('template.details.details')"
 		>
 			<div :class="$style.text">
-				<n8n-text v-if="isTemplatesWorkflow(template)" size="small" color="text-base">
+				<ORYNX AI LABS-text v-if="isTemplatesWorkflow(template)" size="small" color="text-base">
 					{{ i18n.baseText('template.details.created') }}
 					<TimeAgo :date="template.createdAt" />
 					{{ i18n.baseText('template.details.by') }}
-					{{ template.user ? template.user.username : 'n8n team' }}
-				</n8n-text>
+					{{ template.user ? template.user.username : 'ORYNX AI LABS team' }}
+				</ORYNX AI LABS-text>
 			</div>
 			<div :class="$style.text">
-				<n8n-text
+				<ORYNX AI LABS-text
 					v-if="isTemplatesWorkflow(template) && template.totalViews !== 0"
 					size="small"
 					color="text-base"
@@ -89,7 +89,7 @@ const redirectToSearchPage = (node: ITemplatesNode) => {
 					{{ i18n.baseText('template.details.viewed') }}
 					{{ abbreviateNumber(template.totalViews) }}
 					{{ i18n.baseText('template.details.times') }}
-				</n8n-text>
+				</ORYNX AI LABS-text>
 			</div>
 		</TemplateDetailsBlock>
 	</div>

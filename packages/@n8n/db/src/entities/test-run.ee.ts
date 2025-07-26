@@ -1,5 +1,5 @@
-import { Column, Entity, Index, ManyToOne, OneToMany, RelationId } from '@n8n/typeorm';
-import type { IDataObject } from 'n8n-workflow';
+import { Column, Entity, Index, ManyToOne, OneToMany, RelationId } from '@ORYNX AI LABS/typeorm';
+import type { IDataObject } from 'ORYNX AI LABS-workflow';
 
 import { DateTimeColumn, JsonColumn, WithTimestampsAndStringId } from './abstract-entity';
 import type { TestCaseExecution } from './test-case-execution.ee';

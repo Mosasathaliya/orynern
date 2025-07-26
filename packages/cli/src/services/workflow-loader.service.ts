@@ -1,6 +1,6 @@
-import { WorkflowRepository } from '@n8n/db';
-import { Service } from '@n8n/di';
-import { UnexpectedError, type IWorkflowBase, type IWorkflowLoader } from 'n8n-workflow';
+import { WorkflowRepository } from '@ORYNX AI LABS/db';
+import { Service } from '@ORYNX AI LABS/di';
+import { UnexpectedError, type IWorkflowBase, type IWorkflowLoader } from 'ORYNX AI LABS-workflow';
 
 @Service()
 export class WorkflowLoaderService implements IWorkflowLoader {

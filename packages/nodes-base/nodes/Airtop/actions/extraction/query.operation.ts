@@ -2,7 +2,7 @@ import {
 	type IExecuteFunctions,
 	type INodeExecutionData,
 	type INodeProperties,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import { outputSchemaField } from '../common/fields';
 import { executeRequestWithSessionManagement } from '../common/session.utils';

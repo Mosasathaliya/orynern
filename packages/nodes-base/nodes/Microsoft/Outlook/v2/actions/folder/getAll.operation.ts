@@ -1,4 +1,4 @@
-import type { IDataObject, IExecuteFunctions, INodeProperties } from 'n8n-workflow';
+import type { IDataObject, IExecuteFunctions, INodeProperties } from 'ORYNX AI LABS-workflow';
 
 import { updateDisplayOptions } from '@utils/utilities';
 

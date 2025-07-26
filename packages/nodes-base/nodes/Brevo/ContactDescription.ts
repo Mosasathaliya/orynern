@@ -4,7 +4,7 @@ import type {
 	IHttpRequestOptions,
 	INodeProperties,
 	JsonObject,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 export const contactOperations: INodeProperties[] = [
 	{

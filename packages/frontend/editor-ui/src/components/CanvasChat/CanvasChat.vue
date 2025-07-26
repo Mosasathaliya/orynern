@@ -11,7 +11,7 @@ import { useResize } from './composables/useResize';
 // Types
 import { useWorkflowsStore } from '@/stores/workflows.store';
 import { usePiPWindow } from '@/components/CanvasChat/composables/usePiPWindow';
-import { N8nResizeWrapper } from '@n8n/design-system';
+import { N8nResizeWrapper } from '@ORYNX AI LABS/design-system';
 import { useTelemetry } from '@/composables/useTelemetry';
 import { useChatState } from '@/components/CanvasChat/composables/useChatState';
 import { LOGS_PANEL_STATE } from '@/components/CanvasChat/types/logs';
@@ -149,14 +149,14 @@ watch(
 								:slim="logsWidth < 700"
 							>
 								<template #actions>
-									<n8n-icon-button
+									<ORYNX AI LABS-icon-button
 										v-if="canPopOut && !isPoppedOut"
 										icon="pop-out"
 										type="secondary"
 										size="medium"
 										@click="onPopOut"
 									/>
-									<n8n-icon-button
+									<ORYNX AI LABS-icon-button
 										v-if="!isPoppedOut"
 										outline
 										icon="times"

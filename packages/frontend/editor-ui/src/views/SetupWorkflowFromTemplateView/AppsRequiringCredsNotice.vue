@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed } from 'vue';
-import N8nNotice from '@n8n/design-system/components/N8nNotice';
+import N8nNotice from '@ORYNX AI LABS/design-system/components/N8nNotice';
 import { formatList } from '@/utils/formatters/listFormatter';
 import { useI18n } from '@/composables/useI18n';
 import type {
@@ -28,7 +28,7 @@ const appNodeCounts = computed(() => {
 <template>
 	<N8nNotice :class="$style.notice" theme="info">
 		<i18n-t tag="span" keypath="templateSetup.instructions" scope="global">
-			<span v-n8n-html="appNodeCounts" />
+			<span v-ORYNX AI LABS-html="appNodeCounts" />
 		</i18n-t>
 	</N8nNotice>
 </template>

@@ -1,8 +1,8 @@
 import { render } from '@testing-library/vue';
 
-import { n8nSmartDecimal } from './n8n-smart-decimal';
+import { ORYNX AI LABSSmartDecimal } from './ORYNX AI LABS-smart-decimal';
 
-describe('Directive n8n-truncate', () => {
+describe('Directive ORYNX AI LABS-truncate', () => {
 	it('should leave number as is without decimals', async () => {
 		const { html } = render(
 			{
@@ -11,7 +11,7 @@ describe('Directive n8n-truncate', () => {
 						type: String,
 					},
 				},
-				template: '<p v-n8n-smart-decimal="text" />',
+				template: '<p v-ORYNX AI LABS-smart-decimal="text" />',
 			},
 			{
 				props: {
@@ -19,7 +19,7 @@ describe('Directive n8n-truncate', () => {
 				},
 				global: {
 					directives: {
-						n8nSmartDecimal,
+						ORYNX AI LABSSmartDecimal,
 					},
 				},
 			},
@@ -35,7 +35,7 @@ describe('Directive n8n-truncate', () => {
 						type: String,
 					},
 				},
-				template: '<p v-n8n-smart-decimal:3="text" />',
+				template: '<p v-ORYNX AI LABS-smart-decimal:3="text" />',
 			},
 			{
 				props: {
@@ -43,7 +43,7 @@ describe('Directive n8n-truncate', () => {
 				},
 				global: {
 					directives: {
-						n8nSmartDecimal,
+						ORYNX AI LABSSmartDecimal,
 					},
 				},
 			},
@@ -59,7 +59,7 @@ describe('Directive n8n-truncate', () => {
 						type: String,
 					},
 				},
-				template: '<p v-n8n-smart-decimal="text" />',
+				template: '<p v-ORYNX AI LABS-smart-decimal="text" />',
 			},
 			{
 				props: {
@@ -67,7 +67,7 @@ describe('Directive n8n-truncate', () => {
 				},
 				global: {
 					directives: {
-						n8nSmartDecimal,
+						ORYNX AI LABSSmartDecimal,
 					},
 				},
 			},
@@ -83,7 +83,7 @@ describe('Directive n8n-truncate', () => {
 						type: String,
 					},
 				},
-				template: '<p v-n8n-smart-decimal="text">',
+				template: '<p v-ORYNX AI LABS-smart-decimal="text">',
 			},
 			{
 				props: {
@@ -91,7 +91,7 @@ describe('Directive n8n-truncate', () => {
 				},
 				global: {
 					directives: {
-						n8nSmartDecimal,
+						ORYNX AI LABSSmartDecimal,
 					},
 				},
 			},
@@ -107,7 +107,7 @@ describe('Directive n8n-truncate', () => {
 						type: String,
 					},
 				},
-				template: '<p v-n8n-smart-decimal:1="text">',
+				template: '<p v-ORYNX AI LABS-smart-decimal:1="text">',
 			},
 			{
 				props: {
@@ -115,7 +115,7 @@ describe('Directive n8n-truncate', () => {
 				},
 				global: {
 					directives: {
-						n8nSmartDecimal,
+						ORYNX AI LABSSmartDecimal,
 					},
 				},
 			},
@@ -131,7 +131,7 @@ describe('Directive n8n-truncate', () => {
 						type: String,
 					},
 				},
-				template: '<p v-n8n-smart-decimal:3="text" />',
+				template: '<p v-ORYNX AI LABS-smart-decimal:3="text" />',
 			},
 			{
 				props: {
@@ -139,7 +139,7 @@ describe('Directive n8n-truncate', () => {
 				},
 				global: {
 					directives: {
-						n8nSmartDecimal,
+						ORYNX AI LABSSmartDecimal,
 					},
 				},
 			},
@@ -155,7 +155,7 @@ describe('Directive n8n-truncate', () => {
 						type: String,
 					},
 				},
-				template: '<p v-n8n-smart-decimal="text" />',
+				template: '<p v-ORYNX AI LABS-smart-decimal="text" />',
 			},
 			{
 				props: {
@@ -163,7 +163,7 @@ describe('Directive n8n-truncate', () => {
 				},
 				global: {
 					directives: {
-						n8nSmartDecimal,
+						ORYNX AI LABSSmartDecimal,
 					},
 				},
 			},
@@ -179,7 +179,7 @@ describe('Directive n8n-truncate', () => {
 						type: String,
 					},
 				},
-				template: '<p v-n8n-smart-decimal="text" />',
+				template: '<p v-ORYNX AI LABS-smart-decimal="text" />',
 			},
 			{
 				props: {
@@ -187,7 +187,7 @@ describe('Directive n8n-truncate', () => {
 				},
 				global: {
 					directives: {
-						n8nSmartDecimal,
+						ORYNX AI LABSSmartDecimal,
 					},
 				},
 			},
@@ -203,7 +203,7 @@ describe('Directive n8n-truncate', () => {
 						type: String,
 					},
 				},
-				template: '<p v-n8n-smart-decimal:5="text" />',
+				template: '<p v-ORYNX AI LABS-smart-decimal:5="text" />',
 			},
 			{
 				props: {
@@ -211,7 +211,7 @@ describe('Directive n8n-truncate', () => {
 				},
 				global: {
 					directives: {
-						n8nSmartDecimal,
+						ORYNX AI LABSSmartDecimal,
 					},
 				},
 			},
@@ -227,7 +227,7 @@ describe('Directive n8n-truncate', () => {
 						type: String,
 					},
 				},
-				template: '<p v-n8n-smart-decimal:3="text" />',
+				template: '<p v-ORYNX AI LABS-smart-decimal:3="text" />',
 			},
 			{
 				props: {
@@ -235,7 +235,7 @@ describe('Directive n8n-truncate', () => {
 				},
 				global: {
 					directives: {
-						n8nSmartDecimal,
+						ORYNX AI LABSSmartDecimal,
 					},
 				},
 			},
@@ -251,7 +251,7 @@ describe('Directive n8n-truncate', () => {
 						type: String,
 					},
 				},
-				template: '<p v-n8n-smart-decimal:3="text" />',
+				template: '<p v-ORYNX AI LABS-smart-decimal:3="text" />',
 			},
 			{
 				props: {
@@ -259,7 +259,7 @@ describe('Directive n8n-truncate', () => {
 				},
 				global: {
 					directives: {
-						n8nSmartDecimal,
+						ORYNX AI LABSSmartDecimal,
 					},
 				},
 			},

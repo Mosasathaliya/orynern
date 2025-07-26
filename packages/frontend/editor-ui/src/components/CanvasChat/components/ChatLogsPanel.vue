@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import type { INode, Workflow } from 'n8n-workflow';
+import type { INode, Workflow } from 'ORYNX AI LABS-workflow';
 import RunDataAi from '@/components/RunDataAi/RunDataAi.vue';
 import { useI18n } from '@/composables/useI18n';
 

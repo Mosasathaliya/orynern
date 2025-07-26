@@ -1,17 +1,17 @@
-import { GlobalConfig } from '@n8n/config';
-import type { WorkflowEntity } from '@n8n/db';
-import { ExecutionRepository } from '@n8n/db';
-import { WorkflowRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
+import type { WorkflowEntity } from '@ORYNX AI LABS/db';
+import { ExecutionRepository } from '@ORYNX AI LABS/db';
+import { WorkflowRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
 import { mock } from 'jest-mock-extended';
-import type { IWorkflowBase } from 'n8n-workflow';
+import type { IWorkflowBase } from 'ORYNX AI LABS-workflow';
 import type {
 	IExecuteWorkflowInfo,
 	IWorkflowExecuteAdditionalData,
 	ExecuteWorkflowOptions,
 	IRun,
 	INodeExecutionData,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import type PCancelable from 'p-cancelable';
 
 import { ActiveExecutions } from '@/active-executions';
@@ -74,9 +74,9 @@ const getCancelablePromise = async (run: IRun) =>
 
 const processRunExecutionData = jest.fn();
 
-jest.mock('n8n-core', () => ({
+jest.mock('ORYNX AI LABS-core', () => ({
 	__esModule: true,
-	...jest.requireActual('n8n-core'),
+	...jest.requireActual('ORYNX AI LABS-core'),
 	WorkflowExecute: jest.fn().mockImplementation(() => ({
 		processRunExecutionData,
 	})),
@@ -110,10 +110,10 @@ describe('WorkflowExecuteAdditionalData', () => {
 		const payload = {
 			msg: 'test message',
 			executionId: '123',
-			nodeName: 'n8n-memory',
+			nodeName: 'ORYNX AI LABS-memory',
 			workflowId: 'workflow-id',
 			workflowName: 'workflow-name',
-			nodeType: 'n8n-memory',
+			nodeType: 'ORYNX AI LABS-memory',
 		};
 
 		additionalData.logAiEvent(eventName, payload);
@@ -205,7 +205,7 @@ describe('WorkflowExecuteAdditionalData', () => {
 			name: 'test',
 			nodes: [
 				{
-					type: 'n8n-nodes-base.executeWorkflowTrigger',
+					type: 'ORYNX AI LABS-nodes-base.executeWorkflowTrigger',
 				},
 			],
 			active: false,

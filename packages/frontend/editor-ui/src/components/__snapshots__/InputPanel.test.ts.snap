@@ -27,14 +27,14 @@ exports[`InputPanel > should render 1`] = `
             Input
           </span>
           <div
-            class="n8n-radio-buttons radioGroup"
+            class="ORYNX AI LABS-radio-buttons radioGroup"
             data-test-id="input-panel-mode"
             role="radiogroup"
           >
             
             <label
               aria-checked="true"
-              class="n8n-radio-button container hoverable"
+              class="ORYNX AI LABS-radio-button container hoverable"
               role="radio"
               tabindex="-1"
             >
@@ -49,7 +49,7 @@ exports[`InputPanel > should render 1`] = `
             </label>
             <label
               aria-checked="false"
-              class="n8n-radio-button container hoverable"
+              class="ORYNX AI LABS-radio-button container hoverable"
               role="radio"
               tabindex="-1"
             >
@@ -74,7 +74,7 @@ exports[`InputPanel > should render 1`] = `
       >
         <!---->
         <div
-          class="n8n-radio-buttons radioGroup displayModeSelect"
+          class="ORYNX AI LABS-radio-buttons radioGroup displayModeSelect"
           data-test-id="ndv-run-data-display-mode"
           data-v-2e5cd75c=""
           role="radiogroup"
@@ -82,7 +82,7 @@ exports[`InputPanel > should render 1`] = `
           
           <label
             aria-checked="true"
-            class="n8n-radio-button container hoverable"
+            class="ORYNX AI LABS-radio-button container hoverable"
             role="radio"
             tabindex="-1"
           >
@@ -97,7 +97,7 @@ exports[`InputPanel > should render 1`] = `
           </label>
           <label
             aria-checked="false"
-            class="n8n-radio-button container hoverable"
+            class="ORYNX AI LABS-radio-button container hoverable"
             role="radio"
             tabindex="-1"
           >
@@ -112,7 +112,7 @@ exports[`InputPanel > should render 1`] = `
           </label>
           <label
             aria-checked="false"
-            class="n8n-radio-button container hoverable"
+            class="ORYNX AI LABS-radio-button container hoverable"
             role="radio"
             tabindex="-1"
           >
@@ -185,7 +185,7 @@ exports[`InputPanel > should render 1`] = `
     >
       <div
         aria-hidden="true"
-        class="n8n-block-ui uiBlocker"
+        class="ORYNX AI LABS-block-ui uiBlocker"
         data-v-1a77a378=""
         role="dialog"
         style="display: none;"

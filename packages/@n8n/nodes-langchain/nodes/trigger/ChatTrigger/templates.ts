@@ -30,7 +30,7 @@ export function createPage({
 	const validAuthenticationOptions: AuthenticationChatOption[] = [
 		'none',
 		'basicAuth',
-		'n8nUserAuth',
+		'ORYNX AI LABSUserAuth',
 	];
 	const validLoadPreviousSessionOptions: LoadPreviousSessionChatOption[] = [
 		'manually',
@@ -62,11 +62,11 @@ export function createPage({
 			<meta name="viewport" content="width=device-width, initial-scale=1">
 			<title>Chat</title>
 			<link href="https://cdn.jsdelivr.net/npm/normalize.css@8.0.1/normalize.min.css" rel="stylesheet" />
-			<link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" rel="stylesheet" />
+			<link href="https://cdn.jsdelivr.net/npm/@ORYNX AI LABS/chat/dist/style.css" rel="stylesheet" />
 			<style>
 				html,
 				body,
-				#n8n-chat {
+				#ORYNX AI LABS-chat {
 					width: 100%;
 					height: 100%;
 				}
@@ -75,16 +75,16 @@ export function createPage({
 		</head>
 		<body>
 			<script type="module">
-				import { createChat } from 'https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js';
+				import { createChat } from 'https://cdn.jsdelivr.net/npm/@ORYNX AI LABS/chat/dist/chat.bundle.es.js';
 
 				(async function () {
 					const authentication = '${sanitizedAuthentication}';
 					let metadata;
-					if (authentication === 'n8nUserAuth') {
+					if (authentication === 'ORYNX AI LABSUserAuth') {
 						try {
 							const response = await fetch('/rest/login', {
 									method: 'GET',
-									headers: { 'browser-id': localStorage.getItem('n8n-browserId') }
+									headers: { 'browser-id': localStorage.getItem('ORYNX AI LABS-browserId') }
 							});
 
 							if (response.status !== 200) {

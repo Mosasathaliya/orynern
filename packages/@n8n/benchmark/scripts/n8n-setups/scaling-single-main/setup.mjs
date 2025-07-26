@@ -7,7 +7,7 @@ import { fs } from 'zx';
  * Creates the needed directories so the permissions get set correctly.
  */
 export function setup({ runDir }) {
-	const neededDirs = ['n8n-worker1', 'n8n-worker2', 'n8n-main', 'postgres'];
+	const neededDirs = ['ORYNX AI LABS-worker1', 'ORYNX AI LABS-worker2', 'ORYNX AI LABS-main', 'postgres'];
 
 	for (const dir of neededDirs) {
 		fs.ensureDirSync(path.join(runDir, dir));

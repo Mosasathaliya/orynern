@@ -1,4 +1,4 @@
-import { Service } from '@n8n/di';
+import { Service } from '@ORYNX AI LABS/di';
 import type {
 	ICredentialType,
 	INodeType,
@@ -7,7 +7,7 @@ import type {
 	LoadedClass,
 	LoadedNodesAndCredentials,
 	LoadingDetails,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import path from 'node:path';
 
 import { UnrecognizedCredentialTypeError, UnrecognizedNodeTypeError } from '../dist/errors';

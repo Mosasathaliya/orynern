@@ -2,12 +2,12 @@ import {
 	ChangePasswordRequestDto,
 	ForgotPasswordRequestDto,
 	ResolvePasswordTokenQueryDto,
-} from '@n8n/api-types';
-import { UserRepository } from '@n8n/db';
-import { Body, Get, Post, Query, RestController } from '@n8n/decorators';
-import { hasGlobalScope } from '@n8n/permissions';
+} from '@ORYNX AI LABS/api-types';
+import { UserRepository } from '@ORYNX AI LABS/db';
+import { Body, Get, Post, Query, RestController } from '@ORYNX AI LABS/decorators';
+import { hasGlobalScope } from '@ORYNX AI LABS/permissions';
 import { Response } from 'express';
-import { Logger } from 'n8n-core';
+import { Logger } from 'ORYNX AI LABS-core';
 
 import { AuthService } from '@/auth/auth.service';
 import { RESPONSE_ERROR_MESSAGES } from '@/constants';

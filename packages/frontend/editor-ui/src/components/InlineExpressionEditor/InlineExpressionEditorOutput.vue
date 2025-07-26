@@ -39,20 +39,20 @@ onBeforeUnmount(() => {
 <template>
 	<div v-if="visible" :class="$style.dropdown" title="">
 		<div :class="$style.header">
-			<n8n-text bold size="small" compact>
+			<ORYNX AI LABS-text bold size="small" compact>
 				{{ i18n.baseText('parameterInput.result') }}
-			</n8n-text>
+			</ORYNX AI LABS-text>
 
 			<OutputItemSelect />
 		</div>
-		<n8n-text :class="$style.body">
+		<ORYNX AI LABS-text :class="$style.body">
 			<ExpressionOutput
 				data-test-id="inline-expression-editor-output"
 				:segments="segments"
 				:extensions="theme"
 			>
 			</ExpressionOutput>
-		</n8n-text>
+		</ORYNX AI LABS-text>
 		<div v-if="!isReadOnly" :class="$style.footer">
 			<InlineExpressionTip
 				:editor-state="editorState"

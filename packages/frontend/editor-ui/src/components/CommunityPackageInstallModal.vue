@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { createEventBus } from '@n8n/utils/event-bus';
+import { createEventBus } from '@ORYNX AI LABS/utils/event-bus';
 import Modal from '@/components/Modal.vue';
 import {
 	COMMUNITY_PACKAGE_INSTALL_MODAL_KEY,
@@ -100,15 +100,15 @@ const onLearnMoreLinkClick = () => {
 		<template #content>
 			<div :class="[$style.descriptionContainer, 'p-s']">
 				<div>
-					<n8n-text>
+					<ORYNX AI LABS-text>
 						{{ i18n.baseText('settings.communityNodes.installModal.description') }}
-					</n8n-text>
+					</ORYNX AI LABS-text>
 					{{ ' ' }}
-					<n8n-link :to="COMMUNITY_NODES_INSTALLATION_DOCS_URL" @click="onMoreInfoTopClick">
+					<ORYNX AI LABS-link :to="COMMUNITY_NODES_INSTALLATION_DOCS_URL" @click="onMoreInfoTopClick">
 						{{ i18n.baseText('generic.moreInfo') }}
-					</n8n-link>
+					</ORYNX AI LABS-link>
 				</div>
-				<n8n-button
+				<ORYNX AI LABS-button
 					:label="i18n.baseText('settings.communityNodes.browseButton.label')"
 					icon="external-link-alt"
 					:class="$style.browseButton"
@@ -116,7 +116,7 @@ const onLearnMoreLinkClick = () => {
 				/>
 			</div>
 			<div :class="[$style.formContainer, 'mt-m']">
-				<n8n-input-label
+				<ORYNX AI LABS-input-label
 					:class="$style.labelTooltip"
 					:label="i18n.baseText('settings.communityNodes.installModal.packageName.label')"
 					:tooltip-text="
@@ -125,7 +125,7 @@ const onLearnMoreLinkClick = () => {
 						})
 					"
 				>
-					<n8n-input
+					<ORYNX AI LABS-input
 						v-model="packageName"
 						name="packageNameInput"
 						type="text"
@@ -138,7 +138,7 @@ const onLearnMoreLinkClick = () => {
 						:disabled="loading"
 						@blur="onInputBlur"
 					/>
-				</n8n-input-label>
+				</ORYNX AI LABS-input-label>
 				<div :class="[$style.infoText, 'mt-4xs']">
 					<span
 						size="small"
@@ -153,17 +153,17 @@ const onLearnMoreLinkClick = () => {
 					data-test-id="user-agreement-checkbox"
 					@update:model-value="onCheckboxChecked"
 				>
-					<n8n-text>
-						{{ i18n.baseText('settings.communityNodes.installModal.checkbox.label') }} </n8n-text
+					<ORYNX AI LABS-text>
+						{{ i18n.baseText('settings.communityNodes.installModal.checkbox.label') }} </ORYNX AI LABS-text
 					><br />
-					<n8n-link :to="COMMUNITY_NODES_RISKS_DOCS_URL" @click="onLearnMoreLinkClick">{{
+					<ORYNX AI LABS-link :to="COMMUNITY_NODES_RISKS_DOCS_URL" @click="onLearnMoreLinkClick">{{
 						i18n.baseText('generic.moreInfo')
-					}}</n8n-link>
+					}}</ORYNX AI LABS-link>
 				</el-checkbox>
 			</div>
 		</template>
 		<template #footer>
-			<n8n-button
+			<ORYNX AI LABS-button
 				:loading="loading"
 				:disabled="!userAgreed || packageName === '' || loading"
 				:label="

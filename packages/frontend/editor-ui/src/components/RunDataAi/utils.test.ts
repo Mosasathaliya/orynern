@@ -22,7 +22,7 @@ import {
 	type ITaskData,
 	type ITaskStartedData,
 	NodeConnectionTypes,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import { type LogEntrySelection } from '../CanvasChat/types/logs';
 import { type IExecutionResponse } from '@/Interface';
 import { isReactive, reactive } from 'vue';

@@ -1,6 +1,6 @@
-import { GlobalConfig } from '@n8n/config';
-import { Service } from '@n8n/di';
-import { DataSource, Repository, Entity } from '@n8n/typeorm';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
+import { Service } from '@ORYNX AI LABS/di';
+import { DataSource, Repository, Entity } from '@ORYNX AI LABS/typeorm';
 
 @Entity()
 export class LicenseMetrics {}

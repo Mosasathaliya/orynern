@@ -13,7 +13,7 @@ import type {
 	Workflow,
 	WorkflowExecuteMode,
 	WorkflowParameters,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 export interface InputDataChunkDefinition {
 	startIndex: number;
@@ -156,7 +156,7 @@ export const UNSUPPORTED_HELPER_FUNCTIONS = [
 	'helpers.returnJsonArray',
 	'helpers.normalizeItems',
 
-	// The client is instantiated and lives on the n8n instance, so we can't
+	// The client is instantiated and lives on the ORYNX AI LABS instance, so we can't
 	// expose it over RPC without implementing object marshalling
 	'helpers.getSSHClient',
 

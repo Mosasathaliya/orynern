@@ -1,6 +1,6 @@
 import { get } from 'lodash';
-import { constructExecutionMetaData } from 'n8n-core';
-import type { IDataObject, IExecuteFunctions, IGetNodeParameterOptions, INode } from 'n8n-workflow';
+import { constructExecutionMetaData } from 'ORYNX AI LABS-core';
+import type { IDataObject, IExecuteFunctions, IGetNodeParameterOptions, INode } from 'ORYNX AI LABS-workflow';
 
 export const createMockExecuteFunction = <T = IExecuteFunctions>(
 	nodeParameters: IDataObject,

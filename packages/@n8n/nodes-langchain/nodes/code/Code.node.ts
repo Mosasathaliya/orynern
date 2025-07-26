@@ -1,10 +1,10 @@
-/* eslint-disable n8n-nodes-base/node-dirname-against-convention */
+/* eslint-disable ORYNX AI LABS-nodes-base/node-dirname-against-convention */
 import type { Tool } from '@langchain/core/tools';
-import { makeResolverFromLegacyOptions } from '@n8n/vm2';
-import { JavaScriptSandbox } from 'n8n-nodes-base/dist/nodes/Code/JavaScriptSandbox';
-import { getSandboxContext } from 'n8n-nodes-base/dist/nodes/Code/Sandbox';
-import { standardizeOutput } from 'n8n-nodes-base/dist/nodes/Code/utils';
-import { NodeOperationError, NodeConnectionTypes } from 'n8n-workflow';
+import { makeResolverFromLegacyOptions } from '@ORYNX AI LABS/vm2';
+import { JavaScriptSandbox } from 'ORYNX AI LABS-nodes-base/dist/nodes/Code/JavaScriptSandbox';
+import { getSandboxContext } from 'ORYNX AI LABS-nodes-base/dist/nodes/Code/Sandbox';
+import { standardizeOutput } from 'ORYNX AI LABS-nodes-base/dist/nodes/Code/utils';
+import { NodeOperationError, NodeConnectionTypes } from 'ORYNX AI LABS-workflow';
 import type {
 	IExecuteFunctions,
 	INodeExecutionData,
@@ -13,7 +13,7 @@ import type {
 	INodeOutputConfiguration,
 	SupplyData,
 	ISupplyDataFunctions,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 // TODO: Add support for execute function. Got already started but got commented out
 
@@ -62,7 +62,7 @@ export const vmResolver = makeResolverFromLegacyOptions({
 	},
 	resolve(moduleName, parentDirname) {
 		if (moduleName.match(/^langchain\//) ?? moduleName.match(/^@langchain\//)) {
-			return require.resolve(`@n8n/n8n-nodes-langchain/node_modules/${moduleName}.cjs`, {
+			return require.resolve(`@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain/node_modules/${moduleName}.cjs`, {
 				paths: [parentDirname],
 			});
 		}
@@ -130,7 +130,7 @@ export class Code implements INodeType {
 			resources: {
 				primaryDocumentation: [
 					{
-						url: 'https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.code/',
+						url: 'https://docs.ORYNX AI LABS.io/integrations/builtin/cluster-nodes/root-nodes/ORYNX AI LABS-nodes-langchain.code/',
 					},
 				],
 			},

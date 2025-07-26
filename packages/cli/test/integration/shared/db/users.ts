@@ -1,11 +1,11 @@
-import { AuthIdentity } from '@n8n/db';
-import { type User } from '@n8n/db';
-import { AuthIdentityRepository } from '@n8n/db';
-import { AuthUserRepository } from '@n8n/db';
-import { UserRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
-import type { ApiKeyScope, GlobalRole } from '@n8n/permissions';
-import { getApiKeyScopesForRole } from '@n8n/permissions';
+import { AuthIdentity } from '@ORYNX AI LABS/db';
+import { type User } from '@ORYNX AI LABS/db';
+import { AuthIdentityRepository } from '@ORYNX AI LABS/db';
+import { AuthUserRepository } from '@ORYNX AI LABS/db';
+import { UserRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
+import type { ApiKeyScope, GlobalRole } from '@ORYNX AI LABS/permissions';
+import { getApiKeyScopesForRole } from '@ORYNX AI LABS/permissions';
 import { hash } from 'bcryptjs';
 
 import { MfaService } from '@/mfa/mfa.service';

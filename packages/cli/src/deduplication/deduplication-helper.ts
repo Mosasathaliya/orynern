@@ -1,8 +1,8 @@
-import type { ProcessedData } from '@n8n/db';
-import { ProcessedDataRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
+import type { ProcessedData } from '@ORYNX AI LABS/db';
+import { ProcessedDataRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
 import { createHash } from 'crypto';
-import { tryToParseDateTime } from 'n8n-workflow';
+import { tryToParseDateTime } from 'ORYNX AI LABS-workflow';
 import type {
 	IProcessedDataEntries,
 	IProcessedDataLatest,
@@ -13,7 +13,7 @@ import type {
 	DeduplicationScope,
 	DeduplicationItemTypes,
 	DeduplicationMode,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import * as assert from 'node:assert/strict';
 
 import { DeduplicationError } from '@/errors/deduplication.error';

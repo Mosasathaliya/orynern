@@ -1,12 +1,12 @@
-import type { ExecutionRepository } from '@n8n/db';
+import type { ExecutionRepository } from '@ORYNX AI LABS/db';
 import { captor, mock } from 'jest-mock-extended';
 import type {
 	IDeferredPromise,
 	IExecuteResponsePromiseData,
 	IRun,
 	IWorkflowExecutionDataProcess,
-} from 'n8n-workflow';
-import { ExecutionCancelledError, randomInt, sleep } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { ExecutionCancelledError, randomInt, sleep } from 'ORYNX AI LABS-workflow';
 import PCancelable from 'p-cancelable';
 import { v4 as uuid } from 'uuid';
 
@@ -15,8 +15,8 @@ import { ConcurrencyControlService } from '@/concurrency/concurrency-control.ser
 import config from '@/config';
 import { mockInstance } from '@test/mocking';
 
-jest.mock('n8n-workflow', () => ({
-	...jest.requireActual('n8n-workflow'),
+jest.mock('ORYNX AI LABS-workflow', () => ({
+	...jest.requireActual('ORYNX AI LABS-workflow'),
 	sleep: jest.fn(),
 }));
 

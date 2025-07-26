@@ -1,5 +1,5 @@
-import { Container } from '@n8n/di';
-import { UnexpectedError } from 'n8n-workflow';
+import { Container } from '@ORYNX AI LABS/di';
+import { UnexpectedError } from 'ORYNX AI LABS-workflow';
 
 import { DEFAULT_SHUTDOWN_PRIORITY } from './constants';
 import { ShutdownRegistryMetadata } from './shutdown-registry-metadata';

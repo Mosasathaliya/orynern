@@ -1,7 +1,7 @@
-import { generateNanoId } from '@n8n/db';
-import { VariablesRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
-import { randomString } from 'n8n-workflow';
+import { generateNanoId } from '@ORYNX AI LABS/db';
+import { VariablesRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
+import { randomString } from 'ORYNX AI LABS-workflow';
 
 import { VariablesService } from '@/environments.ee/variables/variables.service.ee';
 

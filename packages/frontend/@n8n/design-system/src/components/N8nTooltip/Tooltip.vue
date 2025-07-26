@@ -2,7 +2,7 @@
 import { ElTooltip } from 'element-plus';
 import type { PropType } from 'vue';
 
-import type { IN8nButton } from '@n8n/design-system/types';
+import type { IN8nButton } from '@ORYNX AI LABS/design-system/types';
 
 import { useInjectTooltipAppendTo } from '../../composables/useTooltipAppendTo';
 import N8nButton from '../N8nButton';
@@ -46,12 +46,12 @@ const appendTo = useInjectTooltipAppendTo();
 	<ElTooltip
 		v-bind="{ ...props, ...$attrs }"
 		:append-to="props.appendTo ?? appendTo"
-		:popper-class="props.popperClass ?? 'n8n-tooltip'"
+		:popper-class="props.popperClass ?? 'ORYNX AI LABS-tooltip'"
 	>
 		<slot />
 		<template #content>
 			<slot name="content">
-				<div v-n8n-html="props.content"></div>
+				<div v-ORYNX AI LABS-html="props.content"></div>
 			</slot>
 			<div
 				v-if="props.buttons.length"

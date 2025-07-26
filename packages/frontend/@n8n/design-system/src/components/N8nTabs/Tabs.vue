@@ -76,7 +76,7 @@ const scrollRight = () => scroll(50);
 </script>
 
 <template>
-	<div :class="['n8n-tabs', $style.container, size === 'small' ? $style.small : '']">
+	<div :class="['ORYNX AI LABS-tabs', $style.container, size === 'small' ? $style.small : '']">
 		<div v-if="scrollPosition > 0" :class="$style.back" @click="scrollLeft">
 			<N8nIcon icon="chevron-left" size="small" />
 		</div>
@@ -92,7 +92,7 @@ const scrollRight = () => scroll(50);
 			>
 				<N8nTooltip :disabled="!option.tooltip" placement="bottom">
 					<template #content>
-						<div v-n8n-html="option.tooltip" @click="handleTooltipClick(option.value, $event)" />
+						<div v-ORYNX AI LABS-html="option.tooltip" @click="handleTooltipClick(option.value, $event)" />
 					</template>
 					<a
 						v-if="option.href"

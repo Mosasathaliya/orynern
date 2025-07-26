@@ -1,10 +1,10 @@
-const sharedOptions = require('@n8n/eslint-config/shared');
+const sharedOptions = require('@ORYNX AI LABS/eslint-config/shared');
 
 /**
  * @type {import('@types/eslint').ESLint.ConfigData}
  */
 module.exports = {
-	extends: ['@n8n/eslint-config/node'],
+	extends: ['@ORYNX AI LABS/eslint-config/node'],
 
 	...sharedOptions(__dirname),
 
@@ -21,9 +21,9 @@ module.exports = {
 	rules: {
 		'unicorn/filename-case': ['error', { case: 'kebabCase' }],
 
-		'n8n-local-rules/no-dynamic-import-template': 'error',
-		'n8n-local-rules/misplaced-n8n-typeorm-import': 'error',
-		'n8n-local-rules/no-type-unsafe-event-emitter': 'error',
+		'ORYNX AI LABS-local-rules/no-dynamic-import-template': 'error',
+		'ORYNX AI LABS-local-rules/misplaced-ORYNX AI LABS-typeorm-import': 'error',
+		'ORYNX AI LABS-local-rules/no-type-unsafe-event-emitter': 'error',
 		complexity: 'error',
 
 		// TODO: Remove this
@@ -54,13 +54,13 @@ module.exports = {
 				'./src/**/__tests__/**/*.ts',
 			],
 			rules: {
-				'n8n-local-rules/misplaced-n8n-typeorm-import': 'off',
+				'ORYNX AI LABS-local-rules/misplaced-ORYNX AI LABS-typeorm-import': 'off',
 			},
 		},
 		{
 			files: ['./test/**/*.ts', './src/**/__tests__/**/*.ts'],
 			rules: {
-				'n8n-local-rules/no-type-unsafe-event-emitter': 'off',
+				'ORYNX AI LABS-local-rules/no-type-unsafe-event-emitter': 'off',
 			},
 		},
 		{
@@ -79,7 +79,7 @@ module.exports = {
 		{
 			files: ['./test/**/*.ts', './src/**/__tests__/**/*.ts'],
 			rules: {
-				'n8n-local-rules/no-dynamic-import-template': 'off',
+				'ORYNX AI LABS-local-rules/no-dynamic-import-template': 'off',
 			},
 		},
 	],

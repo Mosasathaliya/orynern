@@ -6,8 +6,8 @@ import type {
 	INodePropertyOptions,
 	IRequestOptions,
 	JsonObject,
-} from 'n8n-workflow';
-import { NodeApiError } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { NodeApiError } from 'ORYNX AI LABS-workflow';
 
 /**
  * Return the access token URL based on the user's environment.
@@ -43,7 +43,7 @@ export async function bitwardenApiRequest(
 	const baseUrl = await getBaseUrl.call(this);
 	const options: IRequestOptions = {
 		headers: {
-			'user-agent': 'n8n',
+			'user-agent': 'ORYNX AI LABS',
 			Authorization: `Bearer ${token}`,
 			'Content-Type': 'application/json',
 		},
@@ -87,9 +87,9 @@ export async function getAccessToken(
 			client_secret: credentials.clientSecret,
 			grant_type: 'client_credentials',
 			scope: 'api.organization',
-			deviceName: 'n8n',
+			deviceName: 'ORYNX AI LABS',
 			deviceType: 2, // https://github.com/bitwarden/server/blob/master/src/Core/Enums/DeviceType.cs
-			deviceIdentifier: 'n8n',
+			deviceIdentifier: 'ORYNX AI LABS',
 		},
 		uri: await getTokenUrl.call(this),
 		json: true,

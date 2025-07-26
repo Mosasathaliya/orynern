@@ -1,17 +1,17 @@
 {
-	"node": "n8n-nodes-base.shopify",
+	"node": "ORYNX AI LABS-nodes-base.shopify",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Sales"],
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/credentials/shopify/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/credentials/shopify/"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.shopify/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/app-nodes/ORYNX AI LABS-nodes-base.shopify/"
 			}
 		]
 	}

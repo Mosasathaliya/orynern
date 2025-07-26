@@ -1,12 +1,12 @@
-import type { Migration } from '@n8n/db';
-import { wrapMigration } from '@n8n/db';
-import { Container } from '@n8n/di';
-// eslint-disable-next-line n8n-local-rules/misplaced-n8n-typeorm-import
-import type { DataSourceOptions as ConnectionOptions } from '@n8n/typeorm';
-// eslint-disable-next-line n8n-local-rules/misplaced-n8n-typeorm-import
-import { MigrationExecutor, DataSource as Connection } from '@n8n/typeorm';
+import type { Migration } from '@ORYNX AI LABS/db';
+import { wrapMigration } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
+// eslint-disable-next-line ORYNX AI LABS-local-rules/misplaced-ORYNX AI LABS-typeorm-import
+import type { DataSourceOptions as ConnectionOptions } from '@ORYNX AI LABS/typeorm';
+// eslint-disable-next-line ORYNX AI LABS-local-rules/misplaced-ORYNX AI LABS-typeorm-import
+import { MigrationExecutor, DataSource as Connection } from '@ORYNX AI LABS/typeorm';
 import { Command, Flags } from '@oclif/core';
-import { Logger } from 'n8n-core';
+import { Logger } from 'ORYNX AI LABS-core';
 
 import { DbConnectionOptions } from '@/databases/db-connection-options';
 
@@ -39,10 +39,10 @@ export async function main(
 
 	if (lastMigrationInstance === undefined) {
 		logger.error(
-			`The last migration that was executed is "${lastExecutedMigration.name}", but I could not find that migration's code in the currently installed version of n8n.`,
+			`The last migration that was executed is "${lastExecutedMigration.name}", but I could not find that migration's code in the currently installed version of ORYNX AI LABS.`,
 		);
 		logger.error(
-			'This usually means that you downgraded n8n before running `n8n db:revert`. Please upgrade n8n again and run `n8n db:revert` and then downgrade again.',
+			'This usually means that you downgraded ORYNX AI LABS before running `ORYNX AI LABS db:revert`. Please upgrade ORYNX AI LABS again and run `ORYNX AI LABS db:revert` and then downgrade again.',
 		);
 		return;
 	}
@@ -64,7 +64,7 @@ export async function main(
 export class DbRevertMigrationCommand extends Command {
 	static description = 'Revert last database migration';
 
-	static examples = ['$ n8n db:revert'];
+	static examples = ['$ ORYNX AI LABS db:revert'];
 
 	static flags = {
 		help: Flags.help({ char: 'h' }),

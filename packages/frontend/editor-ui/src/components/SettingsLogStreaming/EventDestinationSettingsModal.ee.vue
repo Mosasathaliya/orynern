@@ -10,7 +10,7 @@ import type {
 	MessageEventBusDestinationSentryOptions,
 	MessageEventBusDestinationSyslogOptions,
 	MessageEventBusDestinationWebhookOptions,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import {
 	deepCopy,
 	messageEventBusDestinationTypeNames,
@@ -19,9 +19,9 @@ import {
 	MessageEventBusDestinationTypeNames,
 	defaultMessageEventBusDestinationSyslogOptions,
 	defaultMessageEventBusDestinationSentryOptions,
-} from 'n8n-workflow';
-import type { EventBus } from '@n8n/utils/event-bus';
-import { createEventBus } from '@n8n/utils/event-bus';
+} from 'ORYNX AI LABS-workflow';
+import type { EventBus } from '@ORYNX AI LABS/utils/event-bus';
+import { createEventBus } from '@ORYNX AI LABS/utils/event-bus';
 
 import { useLogStreamingStore } from '@/stores/logStreaming.store';
 import { useNDVStore } from '@/stores/ndv.store';
@@ -40,7 +40,7 @@ import InlineNameEdit from '@/components/InlineNameEdit.vue';
 import SaveButton from '@/components/SaveButton.vue';
 import EventSelection from '@/components/SettingsLogStreaming/EventSelection.ee.vue';
 import { useTelemetry } from '@/composables/useTelemetry';
-import { useRootStore } from '@n8n/stores/useRootStore';
+import { useRootStore } from '@ORYNX AI LABS/stores/useRootStore';
 
 import {
 	webhookModalDescription,
@@ -386,7 +386,7 @@ function callEventBus(event: string, data: unknown) {
 						/>
 					</div>
 					<div :class="$style.destinationActions">
-						<n8n-button
+						<ORYNX AI LABS-button
 							v-if="nodeParameters && hasOnceBeenSaved && unchanged"
 							:icon="testMessageSent ? (testMessageResult ? 'check' : 'exclamation-triangle') : ''"
 							:title="
@@ -401,7 +401,7 @@ function callEventBus(event: string, data: unknown) {
 							@click="sendTestEvent"
 						/>
 						<template v-if="canManageLogStreaming">
-							<n8n-icon-button
+							<ORYNX AI LABS-icon-button
 								v-if="nodeParameters && hasOnceBeenSaved"
 								:title="i18n.baseText('settings.log-streaming.delete')"
 								icon="trash"
@@ -427,7 +427,7 @@ function callEventBus(event: string, data: unknown) {
 		<template #content>
 			<div :class="$style.container">
 				<template v-if="isTypeAbstract">
-					<n8n-input-label
+					<ORYNX AI LABS-input-label
 						:class="$style.typeSelector"
 						:label="i18n.baseText('settings.log-streaming.selecttype')"
 						:tooltip-text="i18n.baseText('settings.log-streaming.selecttypehint')"
@@ -435,7 +435,7 @@ function callEventBus(event: string, data: unknown) {
 						size="medium"
 						:underline="false"
 					>
-						<n8n-select
+						<ORYNX AI LABS-select
 							ref="typeSelectRef"
 							:model-value="typeSelectValue"
 							:placeholder="typeSelectPlaceholder"
@@ -443,28 +443,28 @@ function callEventBus(event: string, data: unknown) {
 							name="name"
 							@update:model-value="onTypeSelectInput"
 						>
-							<n8n-option
+							<ORYNX AI LABS-option
 								v-for="option in typeSelectOptions || []"
 								:key="option.value"
 								:value="option.value"
 								:label="i18n.baseText(option.label)"
 							/>
-						</n8n-select>
+						</ORYNX AI LABS-select>
 						<div class="mt-m text-right">
-							<n8n-button
+							<ORYNX AI LABS-button
 								size="large"
 								data-test-id="select-destination-button"
 								:disabled="!typeSelectValue"
 								@click="onContinueAddClicked"
 							>
 								{{ i18n.baseText(`settings.log-streaming.continue`) }}
-							</n8n-button>
+							</ORYNX AI LABS-button>
 						</div>
-					</n8n-input-label>
+					</ORYNX AI LABS-input-label>
 				</template>
 				<template v-else>
 					<div :class="$style.sidebar">
-						<n8n-menu mode="tabs" :items="sidebarItems" @select="onTabSelect"></n8n-menu>
+						<ORYNX AI LABS-menu mode="tabs" :items="sidebarItems" @select="onTabSelect"></ORYNX AI LABS-menu>
 					</div>
 					<div v-if="activeTab === 'settings'" ref="content" :class="$style.mainContent">
 						<template v-if="isTypeWebhook">
@@ -500,7 +500,7 @@ function callEventBus(event: string, data: unknown) {
 					</div>
 					<div v-if="activeTab === 'events'" :class="$style.mainContent">
 						<div class="">
-							<n8n-input-label
+							<ORYNX AI LABS-input-label
 								class="mb-m mt-m"
 								:label="i18n.baseText('settings.log-streaming.tab.events.title')"
 								:bold="true"

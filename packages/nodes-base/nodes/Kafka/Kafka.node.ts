@@ -11,8 +11,8 @@ import type {
 	INodeExecutionData,
 	INodeType,
 	INodeTypeDescription,
-} from 'n8n-workflow';
-import { ApplicationError, NodeConnectionTypes, NodeOperationError } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { ApplicationError, NodeConnectionTypes, NodeOperationError } from 'ORYNX AI LABS-workflow';
 
 import { generatePairedItemData } from '../../utils/utilities';
 

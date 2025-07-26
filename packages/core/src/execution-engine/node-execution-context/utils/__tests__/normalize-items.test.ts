@@ -1,5 +1,5 @@
-import type { IBinaryData, INodeExecutionData } from 'n8n-workflow';
-import { ApplicationError } from 'n8n-workflow';
+import type { IBinaryData, INodeExecutionData } from 'ORYNX AI LABS-workflow';
+import { ApplicationError } from 'ORYNX AI LABS-workflow';
 
 import { normalizeItems } from '../normalize-items';
 

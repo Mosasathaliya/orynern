@@ -1,5 +1,5 @@
-import { SettingsRepository, WorkflowEntity } from '@n8n/db';
-import { Container } from '@n8n/di';
+import { SettingsRepository, WorkflowEntity } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
 import { mock } from 'jest-mock-extended';
 import {
 	BinaryDataConfig,
@@ -7,15 +7,15 @@ import {
 	InstanceSettings,
 	UnrecognizedNodeTypeError,
 	type DirectoryLoader,
-} from 'n8n-core';
-import { Ftp } from 'n8n-nodes-base/credentials/Ftp.credentials';
-import { GithubApi } from 'n8n-nodes-base/credentials/GithubApi.credentials';
-import { Cron } from 'n8n-nodes-base/nodes/Cron/Cron.node';
-import { FormTrigger } from 'n8n-nodes-base/nodes/Form/FormTrigger.node';
-import { ScheduleTrigger } from 'n8n-nodes-base/nodes/Schedule/ScheduleTrigger.node';
-import { Set } from 'n8n-nodes-base/nodes/Set/Set.node';
-import { Start } from 'n8n-nodes-base/nodes/Start/Start.node';
-import type { INodeTypeData, INode } from 'n8n-workflow';
+} from 'ORYNX AI LABS-core';
+import { Ftp } from 'ORYNX AI LABS-nodes-base/credentials/Ftp.credentials';
+import { GithubApi } from 'ORYNX AI LABS-nodes-base/credentials/GithubApi.credentials';
+import { Cron } from 'ORYNX AI LABS-nodes-base/nodes/Cron/Cron.node';
+import { FormTrigger } from 'ORYNX AI LABS-nodes-base/nodes/Form/FormTrigger.node';
+import { ScheduleTrigger } from 'ORYNX AI LABS-nodes-base/nodes/Schedule/ScheduleTrigger.node';
+import { Set } from 'ORYNX AI LABS-nodes-base/nodes/Set/Set.node';
+import { Start } from 'ORYNX AI LABS-nodes-base/nodes/Start/Start.node';
+import type { INodeTypeData, INode } from 'ORYNX AI LABS-workflow';
 import type request from 'supertest';
 import { v4 as uuid } from 'uuid';
 
@@ -71,23 +71,23 @@ export async function initCredentialsTypes(): Promise<void> {
  */
 export async function initNodeTypes(customNodes?: INodeTypeData) {
 	const defaultNodes: INodeTypeData = {
-		'n8n-nodes-base.start': {
+		'ORYNX AI LABS-nodes-base.start': {
 			type: new Start(),
 			sourcePath: '',
 		},
-		'n8n-nodes-base.cron': {
+		'ORYNX AI LABS-nodes-base.cron': {
 			type: new Cron(),
 			sourcePath: '',
 		},
-		'n8n-nodes-base.set': {
+		'ORYNX AI LABS-nodes-base.set': {
 			type: new Set(),
 			sourcePath: '',
 		},
-		'n8n-nodes-base.scheduleTrigger': {
+		'ORYNX AI LABS-nodes-base.scheduleTrigger': {
 			type: new ScheduleTrigger(),
 			sourcePath: '',
 		},
-		'n8n-nodes-base.formTrigger': {
+		'ORYNX AI LABS-nodes-base.formTrigger': {
 			type: new FormTrigger(),
 			sourcePath: '',
 		},
@@ -97,13 +97,13 @@ export async function initNodeTypes(customNodes?: INodeTypeData) {
 	const nodes = customNodes ?? defaultNodes;
 	const loader = mock<DirectoryLoader>();
 	loader.getNode.mockImplementation((nodeType) => {
-		const node = nodes[`n8n-nodes-base.${nodeType}`];
-		if (!node) throw new UnrecognizedNodeTypeError('n8n-nodes-base', nodeType);
+		const node = nodes[`ORYNX AI LABS-nodes-base.${nodeType}`];
+		if (!node) throw new UnrecognizedNodeTypeError('ORYNX AI LABS-nodes-base', nodeType);
 		return node;
 	});
 
 	const loadNodesAndCredentials = Container.get(LoadNodesAndCredentials);
-	loadNodesAndCredentials.loaders = { 'n8n-nodes-base': loader };
+	loadNodesAndCredentials.loaders = { 'ORYNX AI LABS-nodes-base': loader };
 	loadNodesAndCredentials.loaded.nodes = nodes;
 }
 
@@ -181,7 +181,7 @@ export function makeWorkflow(options?: {
 	const node: INode = {
 		id: uuid(),
 		name: 'Cron',
-		type: 'n8n-nodes-base.cron',
+		type: 'ORYNX AI LABS-nodes-base.cron',
 		parameters: {},
 		typeVersion: 1,
 		position: [740, 240],

@@ -1,10 +1,10 @@
-import type { TagEntity } from '@n8n/db';
-import type { WorkflowEntity } from '@n8n/db';
-import { generateNanoId } from '@n8n/db';
-import { TagRepository } from '@n8n/db';
-import { WorkflowTagMappingRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
-import type { IWorkflowBase } from 'n8n-workflow';
+import type { TagEntity } from '@ORYNX AI LABS/db';
+import type { WorkflowEntity } from '@ORYNX AI LABS/db';
+import { generateNanoId } from '@ORYNX AI LABS/db';
+import { TagRepository } from '@ORYNX AI LABS/db';
+import { WorkflowTagMappingRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
+import type { IWorkflowBase } from 'ORYNX AI LABS-workflow';
 
 import { randomName } from '../random';
 

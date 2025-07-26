@@ -43,9 +43,9 @@ body:
     validations:
       required: true
   - type: input
-    id: n8n-version
+    id: ORYNX AI LABS-version
     attributes:
-      label: n8n Version
+      label: ORYNX AI LABS Version
       placeholder: ex. 1.25.0
     validations:
       required: true
@@ -72,7 +72,7 @@ body:
     id: execution-mode
     attributes:
       label: Execution mode
-      description: '[Info](https://docs.n8n.io/hosting/scaling/execution-modes-processes/)'
+      description: '[Info](https://docs.ORYNX AI LABS.io/hosting/scaling/execution-modes-processes/)'
       options:
         - main (default)
         - queue

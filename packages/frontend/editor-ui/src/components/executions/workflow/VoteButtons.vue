@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import type { AnnotationVote } from 'n8n-workflow';
+import type { AnnotationVote } from 'ORYNX AI LABS-workflow';
 
 defineProps<{
 	vote: AnnotationVote | null;
@@ -16,7 +16,7 @@ const onVoteClick = (vote: AnnotationVote) => {
 
 <template>
 	<div :class="$style.ratingIcon">
-		<n8n-icon-button
+		<ORYNX AI LABS-icon-button
 			:class="{ [$style.up]: vote === 'up' }"
 			type="tertiary"
 			text
@@ -24,7 +24,7 @@ const onVoteClick = (vote: AnnotationVote) => {
 			icon="thumbs-up"
 			@click="onVoteClick('up')"
 		/>
-		<n8n-icon-button
+		<ORYNX AI LABS-icon-button
 			:class="{ [$style.down]: vote === 'down' }"
 			type="tertiary"
 			text

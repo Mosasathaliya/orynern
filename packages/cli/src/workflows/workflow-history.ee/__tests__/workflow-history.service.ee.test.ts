@@ -1,5 +1,5 @@
-import { User } from '@n8n/db';
-import { WorkflowHistoryRepository } from '@n8n/db';
+import { User } from '@ORYNX AI LABS/db';
+import { WorkflowHistoryRepository } from '@ORYNX AI LABS/db';
 import { mockClear } from 'jest-mock-extended';
 
 import { WorkflowFinderService } from '@/workflows/workflow-finder.service';

@@ -1,6 +1,6 @@
-import type { BaseN8nModule } from '@n8n/decorators';
-import { N8nModule, OnLeaderStepdown, OnLeaderTakeover } from '@n8n/decorators';
-import { InstanceSettings, Logger } from 'n8n-core';
+import type { BaseN8nModule } from '@ORYNX AI LABS/decorators';
+import { N8nModule, OnLeaderStepdown, OnLeaderTakeover } from '@ORYNX AI LABS/decorators';
+import { InstanceSettings, Logger } from 'ORYNX AI LABS-core';
 
 import { InsightsService } from './insights.service';
 

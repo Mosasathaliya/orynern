@@ -1,9 +1,9 @@
 /* eslint-disable @typescript-eslint/no-unsafe-member-access */
-import { WorkflowsConfig } from '@n8n/config';
-import type { WorkflowEntity, IWorkflowDb } from '@n8n/db';
-import { WorkflowRepository } from '@n8n/db';
-import { OnLeaderStepdown, OnLeaderTakeover, OnShutdown } from '@n8n/decorators';
-import { Service } from '@n8n/di';
+import { WorkflowsConfig } from '@ORYNX AI LABS/config';
+import type { WorkflowEntity, IWorkflowDb } from '@ORYNX AI LABS/db';
+import { WorkflowRepository } from '@ORYNX AI LABS/db';
+import { OnLeaderStepdown, OnLeaderTakeover, OnShutdown } from '@ORYNX AI LABS/decorators';
+import { Service } from '@ORYNX AI LABS/di';
 import { chunk } from 'lodash';
 import {
 	ActiveWorkflows,
@@ -14,7 +14,7 @@ import {
 	TriggerContext,
 	type IGetExecutePollFunctions,
 	type IGetExecuteTriggerFunctions,
-} from 'n8n-core';
+} from 'ORYNX AI LABS-core';
 import type {
 	ExecutionError,
 	IDeferredPromise,
@@ -28,13 +28,13 @@ import type {
 	WorkflowExecuteMode,
 	INodeType,
 	WorkflowId,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import {
 	Workflow,
 	WorkflowActivationError,
 	WebhookPathTakenError,
 	UnexpectedError,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import { strict } from 'node:assert';
 
 import { ActivationErrorsService } from '@/activation-errors.service';
@@ -193,7 +193,7 @@ export class ActiveWorkflowManager {
 				await this.webhookService.createWebhookIfNotExists(workflow, webhookData, mode, activation);
 			} catch (error) {
 				if (activation === 'init' && error.name === 'QueryFailedError') {
-					// n8n does not remove the registered webhooks on exit.
+					// ORYNX AI LABS does not remove the registered webhooks on exit.
 					// This means that further initializations will always fail
 					// when inserting to database. This is why we ignore this error
 					// as it's expected to happen.
@@ -275,7 +275,7 @@ export class ActiveWorkflowManager {
 	}
 
 	/**
-	 * Return poll function which gets the global functions from n8n-core
+	 * Return poll function which gets the global functions from ORYNX AI LABS-core
 	 * and overwrites the emit to be able to start it in subprocess
 	 */
 	getExecutePollFunctions(
@@ -326,7 +326,7 @@ export class ActiveWorkflowManager {
 	}
 
 	/**
-	 * Return trigger function which gets the global functions from n8n-core
+	 * Return trigger function which gets the global functions from ORYNX AI LABS-core
 	 * and overwrites the emit to be able to start it in subprocess
 	 */
 	getExecuteTriggerFunctions(
@@ -782,7 +782,7 @@ export class ActiveWorkflowManager {
 	 * @param {string} workflowId The id of the workflow to deactivate
 	 */
 	// TODO: this should happen in a transaction
-	// maybe, see: https://github.com/n8n-io/n8n/pull/8904#discussion_r1530150510
+	// maybe, see: https://github.com/ORYNX AI LABS-io/ORYNX AI LABS/pull/8904#discussion_r1530150510
 	async remove(workflowId: WorkflowId) {
 		if (this.instanceSettings.isMultiMain) {
 			try {

@@ -7,8 +7,8 @@ import type {
 	INodeType,
 	INodeTypeDescription,
 	IWebhookResponseData,
-} from 'n8n-workflow';
-import { NodeConnectionTypes, NodeOperationError } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { NodeConnectionTypes, NodeOperationError } from 'ORYNX AI LABS-workflow';
 
 import { conditionFields } from './ConditionDescription';
 import { zendeskApiRequest, zendeskApiRequestAllItems } from './GenericFunctions';
@@ -100,7 +100,7 @@ export class ZendeskTrigger implements INodeType {
 						displayName: 'Field Names or IDs',
 						name: 'fields',
 						description:
-							'The fields to return the values of. Choose from the list, or specify IDs using an <a href="https://docs.n8n.io/code/expressions/">expression</a>.',
+							'The fields to return the values of. Choose from the list, or specify IDs using an <a href="https://docs.ORYNX AI LABS.io/code/expressions/">expression</a>.',
 						type: 'multiOptions',
 						default: [],
 						typeOptions: {
@@ -360,7 +360,7 @@ export class ZendeskTrigger implements INodeType {
 
 					const bodyTrigger: IDataObject = {
 						trigger: {
-							title: `n8n-webhook:${urlParts.pathname}`,
+							title: `ORYNX AI LABS-webhook:${urlParts.pathname}`,
 							conditions: {
 								all: resultAll,
 								any: resultAny,
@@ -376,7 +376,7 @@ export class ZendeskTrigger implements INodeType {
 
 					const bodyTarget: IDataObject = {
 						webhook: {
-							name: 'n8n webhook',
+							name: 'ORYNX AI LABS webhook',
 							endpoint: webhookUrl,
 							http_method: 'POST',
 							status: 'active',

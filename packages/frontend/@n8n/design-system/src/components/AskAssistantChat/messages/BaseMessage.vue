@@ -27,7 +27,7 @@ const isUserMessage = computed(() => props.message.role === 'user');
 			:class="{ [$style.roleName]: true, [$style.userSection]: !isUserMessage }"
 		>
 			<template v-if="isUserMessage">
-				<n8n-avatar :first-name="user?.firstName" :last-name="user?.lastName" size="xsmall" />
+				<ORYNX AI LABS-avatar :first-name="user?.firstName" :last-name="user?.lastName" size="xsmall" />
 				<span>{{ t('assistantChat.you') }}</span>
 			</template>
 			<template v-else>

@@ -1,6 +1,6 @@
-import { GlobalConfig } from '@n8n/config';
-import { WorkflowRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
+import { WorkflowRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
 import { parse as semverParse } from 'semver';
 import request, { type Response } from 'supertest';
 
@@ -22,7 +22,7 @@ const globalConfig = Container.get(GlobalConfig);
 globalConfig.cache.backend = 'memory';
 globalConfig.endpoints.metrics = {
 	enable: true,
-	prefix: 'n8n_test_',
+	prefix: 'ORYNX AI LABS_test_',
 	includeDefaultMetrics: true,
 	includeApiEndpoints: true,
 	includeCacheMetrics: true,
@@ -53,7 +53,7 @@ describe('PrometheusMetricsService', () => {
 		prometheusService.disableAllLabels();
 	});
 
-	it('should return n8n version', async () => {
+	it('should return ORYNX AI LABS version', async () => {
 		/**
 		 * Arrange
 		 */
@@ -70,16 +70,16 @@ describe('PrometheusMetricsService', () => {
 		expect(response.status).toEqual(200);
 		expect(response.type).toEqual('text/plain');
 
-		const n8nVersion = semverParse(N8N_VERSION);
+		const ORYNX AI LABSVersion = semverParse(N8N_VERSION);
 
-		if (!n8nVersion) fail('Failed to parse n8n version');
+		if (!ORYNX AI LABSVersion) fail('Failed to parse ORYNX AI LABS version');
 
-		const { version, major, minor, patch } = n8nVersion;
+		const { version, major, minor, patch } = ORYNX AI LABSVersion;
 
 		const lines = toLines(response);
 
 		expect(lines).toContain(
-			`n8n_test_version_info{version="v${version}",major="${major}",minor="${minor}",patch="${patch}"} 1`,
+			`ORYNX AI LABS_test_version_info{version="v${version}",major="${major}",minor="${minor}",patch="${patch}"} 1`,
 		);
 	});
 
@@ -103,7 +103,7 @@ describe('PrometheusMetricsService', () => {
 
 		const lines = toLines(response);
 
-		expect(lines).toContain('n8n_test_nodejs_heap_space_size_total_bytes{space="read_only"} 0');
+		expect(lines).toContain('ORYNX AI LABS_test_nodejs_heap_space_size_total_bytes{space="read_only"} 0');
 	});
 
 	it('should not return default metrics if disabled', async () => {
@@ -148,9 +148,9 @@ describe('PrometheusMetricsService', () => {
 
 		const lines = toLines(response);
 
-		expect(lines).toContain('n8n_test_cache_hits_total 0');
-		expect(lines).toContain('n8n_test_cache_misses_total 0');
-		expect(lines).toContain('n8n_test_cache_updates_total 0');
+		expect(lines).toContain('ORYNX AI LABS_test_cache_hits_total 0');
+		expect(lines).toContain('ORYNX AI LABS_test_cache_misses_total 0');
+		expect(lines).toContain('ORYNX AI LABS_test_cache_updates_total 0');
 	});
 
 	it('should not return cache metrics if disabled', async () => {
@@ -172,9 +172,9 @@ describe('PrometheusMetricsService', () => {
 
 		const lines = toLines(response);
 
-		expect(lines).not.toContain('n8n_test_cache_hits_total 0');
-		expect(lines).not.toContain('n8n_test_cache_misses_total 0');
-		expect(lines).not.toContain('n8n_test_cache_updates_total 0');
+		expect(lines).not.toContain('ORYNX AI LABS_test_cache_hits_total 0');
+		expect(lines).not.toContain('ORYNX AI LABS_test_cache_misses_total 0');
+		expect(lines).not.toContain('ORYNX AI LABS_test_cache_updates_total 0');
 	});
 
 	it('should return route metrics if enabled', async () => {
@@ -198,12 +198,12 @@ describe('PrometheusMetricsService', () => {
 
 		const lines = toLines(response);
 
-		expect(lines).toContain('n8n_test_http_request_duration_seconds_count 1');
+		expect(lines).toContain('ORYNX AI LABS_test_http_request_duration_seconds_count 1');
 		expect(lines).toContainEqual(
-			expect.stringContaining('n8n_test_http_request_duration_seconds_sum'),
+			expect.stringContaining('ORYNX AI LABS_test_http_request_duration_seconds_sum'),
 		);
 		expect(lines).toContainEqual(
-			expect.stringContaining('n8n_test_http_request_duration_seconds_bucket'),
+			expect.stringContaining('ORYNX AI LABS_test_http_request_duration_seconds_bucket'),
 		);
 	});
 
@@ -228,10 +228,10 @@ describe('PrometheusMetricsService', () => {
 
 		const lines = toLines(response);
 
-		expect(lines).toContainEqual(expect.stringContaining('n8n_test_last_activity'));
+		expect(lines).toContainEqual(expect.stringContaining('ORYNX AI LABS_test_last_activity'));
 
 		const lastActivityLine = lines.find((line) =>
-			line.startsWith('n8n_test_last_activity{timestamp='),
+			line.startsWith('ORYNX AI LABS_test_last_activity{timestamp='),
 		);
 
 		expect(lastActivityLine).toBeDefined();
@@ -244,7 +244,7 @@ describe('PrometheusMetricsService', () => {
 		const updatedLines = toLines(response);
 
 		const newLastActivityLine = updatedLines.find((line) =>
-			line.startsWith('n8n_test_last_activity{timestamp='),
+			line.startsWith('ORYNX AI LABS_test_last_activity{timestamp='),
 		);
 
 		expect(newLastActivityLine).toBeDefined();
@@ -300,10 +300,10 @@ describe('PrometheusMetricsService', () => {
 
 		const lines = toLines(response);
 
-		expect(lines).toContain('n8n_test_scaling_mode_queue_jobs_waiting 0');
-		expect(lines).toContain('n8n_test_scaling_mode_queue_jobs_active 0');
-		expect(lines).toContain('n8n_test_scaling_mode_queue_jobs_completed 0');
-		expect(lines).toContain('n8n_test_scaling_mode_queue_jobs_failed 0');
+		expect(lines).toContain('ORYNX AI LABS_test_scaling_mode_queue_jobs_waiting 0');
+		expect(lines).toContain('ORYNX AI LABS_test_scaling_mode_queue_jobs_active 0');
+		expect(lines).toContain('ORYNX AI LABS_test_scaling_mode_queue_jobs_completed 0');
+		expect(lines).toContain('ORYNX AI LABS_test_scaling_mode_queue_jobs_failed 0');
 	});
 
 	it('should set queue metrics in response to `job-counts-updated` event', async () => {
@@ -329,10 +329,10 @@ describe('PrometheusMetricsService', () => {
 
 		const lines = toLines(response);
 
-		expect(lines).toContain('n8n_test_scaling_mode_queue_jobs_waiting 1');
-		expect(lines).toContain('n8n_test_scaling_mode_queue_jobs_active 2');
-		expect(lines).toContain('n8n_test_scaling_mode_queue_jobs_completed 0');
-		expect(lines).toContain('n8n_test_scaling_mode_queue_jobs_failed 0');
+		expect(lines).toContain('ORYNX AI LABS_test_scaling_mode_queue_jobs_waiting 1');
+		expect(lines).toContain('ORYNX AI LABS_test_scaling_mode_queue_jobs_active 2');
+		expect(lines).toContain('ORYNX AI LABS_test_scaling_mode_queue_jobs_completed 0');
+		expect(lines).toContain('ORYNX AI LABS_test_scaling_mode_queue_jobs_failed 0');
 	});
 
 	it('should return active workflow count', async () => {
@@ -345,7 +345,7 @@ describe('PrometheusMetricsService', () => {
 
 		let lines = toLines(response);
 
-		expect(lines).toContain('n8n_test_active_workflow_count 0');
+		expect(lines).toContain('ORYNX AI LABS_test_active_workflow_count 0');
 
 		const workflow = newWorkflow({ active: true });
 		await createWorkflow(workflow);
@@ -360,7 +360,7 @@ describe('PrometheusMetricsService', () => {
 		lines = toLines(response);
 
 		// Should return cached value
-		expect(lines).toContain('n8n_test_active_workflow_count 0');
+		expect(lines).toContain('ORYNX AI LABS_test_active_workflow_count 0');
 
 		const cacheService = Container.get(CacheService);
 		await cacheService.delete('metrics:active-workflow-count');
@@ -369,6 +369,6 @@ describe('PrometheusMetricsService', () => {
 
 		lines = toLines(response);
 
-		expect(lines).toContain('n8n_test_active_workflow_count 1');
+		expect(lines).toContain('ORYNX AI LABS_test_active_workflow_count 1');
 	});
 });

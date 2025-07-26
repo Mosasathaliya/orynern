@@ -2,7 +2,7 @@
 import type { FontAwesomeIconProps } from '@fortawesome/vue-fontawesome';
 import { FontAwesomeIcon } from '@fortawesome/vue-fontawesome';
 
-import type { IconSize, IconColor } from '@n8n/design-system/types/icon';
+import type { IconSize, IconColor } from '@ORYNX AI LABS/design-system/types/icon';
 
 import N8nText from '../N8nText';
 
@@ -21,7 +21,7 @@ withDefaults(defineProps<IconProps>(), {
 </script>
 
 <template>
-	<N8nText :size="size" :color="color" :compact="true" class="n8n-icon" v-bind="$attrs">
+	<N8nText :size="size" :color="color" :compact="true" class="ORYNX AI LABS-icon" v-bind="$attrs">
 		<FontAwesomeIcon :icon="icon" :spin="spin" :class="$style[size]" />
 	</N8nText>
 </template>

@@ -1,7 +1,7 @@
-import { GlobalConfig } from '@n8n/config';
-import { Container, Service } from '@n8n/di';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
+import { Container, Service } from '@ORYNX AI LABS/di';
 import { caching } from 'cache-manager';
-import { jsonStringify, UserError } from 'n8n-workflow';
+import { jsonStringify, UserError } from 'ORYNX AI LABS-workflow';
 
 import config from '@/config';
 import { Time } from '@/constants';
@@ -45,7 +45,7 @@ export class CacheService extends TypedEmitter<CacheEvents> {
 			);
 
 			const redisClient = redisClientService.createClient({
-				type: 'cache(n8n)',
+				type: 'cache(ORYNX AI LABS)',
 				extraOptions: { keyPrefix: prefix },
 			});
 

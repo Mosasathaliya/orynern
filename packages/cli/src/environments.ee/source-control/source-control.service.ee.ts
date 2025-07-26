@@ -2,13 +2,13 @@ import type {
 	PullWorkFolderRequestDto,
 	PushWorkFolderRequestDto,
 	SourceControlledFile,
-} from '@n8n/api-types';
-import type { Variables, TagEntity, User } from '@n8n/db';
-import { FolderRepository, TagRepository } from '@n8n/db';
-import { Service } from '@n8n/di';
+} from '@ORYNX AI LABS/api-types';
+import type { Variables, TagEntity, User } from '@ORYNX AI LABS/db';
+import { FolderRepository, TagRepository } from '@ORYNX AI LABS/db';
+import { Service } from '@ORYNX AI LABS/di';
 import { writeFileSync } from 'fs';
-import { Logger } from 'n8n-core';
-import { UnexpectedError, UserError } from 'n8n-workflow';
+import { Logger } from 'ORYNX AI LABS-core';
+import { UnexpectedError, UserError } from 'ORYNX AI LABS-workflow';
 import path from 'path';
 import type { PushResult } from 'simple-git';
 

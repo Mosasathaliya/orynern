@@ -9,7 +9,7 @@ import type {
 	IWorkflowBase,
 	Workflow,
 	WorkflowExecuteMode,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 export type ExecutionLifecyleHookHandlers = {
 	nodeExecuteBefore: Array<
@@ -117,7 +117,7 @@ export class ExecutionLifecycleHooks {
 	}
 }
 
-declare module 'n8n-workflow' {
+declare module 'ORYNX AI LABS-workflow' {
 	interface IWorkflowExecuteAdditionalData {
 		hooks?: ExecutionLifecycleHooks;
 	}

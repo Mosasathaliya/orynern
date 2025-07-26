@@ -4,7 +4,7 @@ import { defineConfig, mergeConfig } from 'vite';
 import { viteStaticCopy } from 'vite-plugin-static-copy';
 import svgLoader from 'vite-svg-loader';
 
-import { vitestConfig } from '@n8n/vitest-config/frontend';
+import { vitestConfig } from '@ORYNX AI LABS/vitest-config/frontend';
 import icons from 'unplugin-icons/vite';
 import iconsResolver from 'unplugin-icons/resolver';
 import components from 'unplugin-vue-components/vite';
@@ -24,24 +24,24 @@ const alias = [
 	{ find: '@', replacement: resolve(__dirname, 'src') },
 	{ find: 'stream', replacement: 'stream-browserify' },
 	{
-		find: /^@n8n\/chat(.+)$/,
-		replacement: resolve(packagesDir, 'frontend', '@n8n', 'chat', 'src$1'),
+		find: /^@ORYNX AI LABS\/chat(.+)$/,
+		replacement: resolve(packagesDir, 'frontend', '@ORYNX AI LABS', 'chat', 'src$1'),
 	},
 	{
-		find: /^@n8n\/composables(.+)$/,
-		replacement: resolve(packagesDir, 'frontend', '@n8n', 'composables', 'src$1'),
+		find: /^@ORYNX AI LABS\/composables(.+)$/,
+		replacement: resolve(packagesDir, 'frontend', '@ORYNX AI LABS', 'composables', 'src$1'),
 	},
 	{
-		find: /^@n8n\/design-system(.+)$/,
-		replacement: resolve(packagesDir, 'frontend', '@n8n', 'design-system', 'src$1'),
+		find: /^@ORYNX AI LABS\/design-system(.+)$/,
+		replacement: resolve(packagesDir, 'frontend', '@ORYNX AI LABS', 'design-system', 'src$1'),
 	},
 	{
-		find: /^@n8n\/stores(.+)$/,
-		replacement: resolve(packagesDir, 'frontend', '@n8n', 'stores', 'src$1'),
+		find: /^@ORYNX AI LABS\/stores(.+)$/,
+		replacement: resolve(packagesDir, 'frontend', '@ORYNX AI LABS', 'stores', 'src$1'),
 	},
 	{
-		find: /^@n8n\/utils(.+)$/,
-		replacement: resolve(packagesDir, '@n8n', 'utils', 'src$1'),
+		find: /^@ORYNX AI LABS\/utils(.+)$/,
+		replacement: resolve(packagesDir, '@ORYNX AI LABS', 'utils', 'src$1'),
 	},
 	...['orderBy', 'camelCase', 'cloneDeep', 'startCase'].map((name) => ({
 		find: new RegExp(`^lodash.${name}$`, 'i'),
@@ -121,8 +121,8 @@ export default mergeConfig(
 				scss: {
 					additionalData: [
 						'',
-						'@use "@/n8n-theme-variables.scss" as *;',
-						'@use "@n8n/design-system/css/mixins" as mixins;',
+						'@use "@/ORYNX AI LABS-theme-variables.scss" as *;',
+						'@use "@ORYNX AI LABS/design-system/css/mixins" as mixins;',
 					].join('\n'),
 				},
 			},

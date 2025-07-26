@@ -1,4 +1,4 @@
-/* eslint-disable n8n-nodes-base/node-param-description-excess-final-period */
+/* eslint-disable ORYNX AI LABS-nodes-base/node-param-description-excess-final-period */
 import type {
 	IDataObject,
 	IHookFunctions,
@@ -7,8 +7,8 @@ import type {
 	INodeTypeDescription,
 	IWebhookResponseData,
 	JsonObject,
-} from 'n8n-workflow';
-import { NodeApiError, NodeConnectionTypes } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { NodeApiError, NodeConnectionTypes } from 'ORYNX AI LABS-workflow';
 
 import { stripeApiRequest } from './helpers';
 
@@ -47,7 +47,7 @@ export class StripeTrigger implements INodeType {
 				required: true,
 				default: [],
 				description: 'The event to listen to',
-				// eslint-disable-next-line n8n-nodes-base/node-param-multi-options-type-unsorted-items
+				// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-multi-options-type-unsorted-items
 				options: [
 					{
 						name: '*',
@@ -865,7 +865,7 @@ export class StripeTrigger implements INodeType {
 			async create(this: IHookFunctions): Promise<boolean> {
 				const webhookUrl = this.getNodeWebhookUrl('default');
 
-				const webhookDescription = `Created by n8n for workflow ID: ${this.getWorkflow().id}`;
+				const webhookDescription = `Created by ORYNX AI LABS for workflow ID: ${this.getWorkflow().id}`;
 
 				const events = this.getNodeParameter('events', []);
 

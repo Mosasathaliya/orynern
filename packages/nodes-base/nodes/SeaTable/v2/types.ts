@@ -9,7 +9,7 @@ export type TSeaTableServerEdition = 'enterprise edition';
 //         dtable
 // ----------------------------------
 
-import type { ICredentialDataDecryptedObject } from 'n8n-workflow';
+import type { ICredentialDataDecryptedObject } from 'ORYNX AI LABS-workflow';
 
 import type {
 	IDtableMetadataColumn,

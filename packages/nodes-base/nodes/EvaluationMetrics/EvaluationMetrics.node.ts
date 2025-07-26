@@ -5,8 +5,8 @@ import type {
 	INodeExecutionData,
 	INodeType,
 	INodeTypeDescription,
-} from 'n8n-workflow';
-import { NodeConnectionTypes, NodeOperationError } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { NodeConnectionTypes, NodeOperationError } from 'ORYNX AI LABS-workflow';
 
 import { composeReturnItem, validateEntry } from '../Set/v2/helpers/utils';
 
@@ -28,7 +28,7 @@ export class EvaluationMetrics implements INodeType {
 		properties: [
 			{
 				displayName:
-					"Define the evaluation metrics returned in your report. Only numeric values are supported. <a href='https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.evaluationmetric/' target='_blank'>More Info</a>",
+					"Define the evaluation metrics returned in your report. Only numeric values are supported. <a href='https://docs.ORYNX AI LABS.io/integrations/builtin/core-nodes/ORYNX AI LABS-nodes-base.evaluationmetric/' target='_blank'>More Info</a>",
 				name: 'notice',
 				type: 'notice',
 				default: '',

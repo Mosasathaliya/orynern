@@ -1,4 +1,4 @@
-import type { ILoadOptionsFunctions, INodePropertyOptions } from 'n8n-workflow';
+import type { ILoadOptionsFunctions, INodePropertyOptions } from 'ORYNX AI LABS-workflow';
 
 import { splunkApiJsonRequest } from '../transport';
 

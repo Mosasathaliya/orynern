@@ -2,16 +2,16 @@
 import { useI18n } from '@/composables/useI18n';
 import { useRunWorkflow } from '@/composables/useRunWorkflow';
 import { FROM_AI_PARAMETERS_MODAL_KEY, AI_MCP_TOOL_NODE_TYPE } from '@/constants';
-import { useAgentRequestStore } from '@n8n/stores/useAgentRequestStore';
+import { useAgentRequestStore } from '@ORYNX AI LABS/stores/useAgentRequestStore';
 import { useWorkflowsStore } from '@/stores/workflows.store';
-import { createEventBus } from '@n8n/utils/event-bus';
+import { createEventBus } from '@ORYNX AI LABS/utils/event-bus';
 import {
 	type FromAIArgument,
 	type IDataObject,
 	NodeConnectionTypes,
 	traverseNodeParameters,
-} from 'n8n-workflow';
-import type { IFormInput } from '@n8n/design-system';
+} from 'ORYNX AI LABS-workflow';
+import type { IFormInput } from '@ORYNX AI LABS/design-system';
 import { computed, ref, watch } from 'vue';
 import { useRouter } from 'vue-router';
 import { useTelemetry } from '@/composables/useTelemetry';
@@ -255,13 +255,13 @@ const onUpdate = (change: { name: string; value: string }) => {
 		<template #content>
 			<el-col>
 				<el-row :class="$style.row">
-					<n8n-text data-testid="from-ai-parameters-modal-description">
+					<ORYNX AI LABS-text data-testid="from-ai-parameters-modal-description">
 						{{
 							i18n.baseText('fromAiParametersModal.description', {
 								interpolate: { parentNodeName: parentNode || '' },
 							})
 						}}
-					</n8n-text>
+					</ORYNX AI LABS-text>
 				</el-row>
 			</el-col>
 			<el-col>
@@ -280,7 +280,7 @@ const onUpdate = (change: { name: string; value: string }) => {
 		<template #footer>
 			<el-row justify="end">
 				<el-col :span="5" :offset="19">
-					<n8n-button
+					<ORYNX AI LABS-button
 						data-test-id="execute-workflow-button"
 						icon="flask"
 						:label="i18n.baseText('fromAiParametersModal.execute')"

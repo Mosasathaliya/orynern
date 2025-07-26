@@ -1,4 +1,4 @@
-import type { IDataObject, INodeProperties } from 'n8n-workflow';
+import type { IDataObject, INodeProperties } from 'ORYNX AI LABS-workflow';
 
 export const collectionOperations: INodeProperties[] = [
 	{
@@ -107,7 +107,7 @@ export const collectionFields: INodeProperties[] = [
 				name: 'groups',
 				type: 'multiOptions',
 				description:
-					'The group to assign this collection to. Choose from the list, or specify IDs using an <a href="https://docs.n8n.io/code/expressions/">expression</a>.',
+					'The group to assign this collection to. Choose from the list, or specify IDs using an <a href="https://docs.ORYNX AI LABS.io/code/expressions/">expression</a>.',
 				default: [],
 				typeOptions: {
 					loadOptionsMethod: 'getGroups',

@@ -1,7 +1,7 @@
-import { Service } from '@n8n/di';
-import type { EntityManager, FindManyOptions } from '@n8n/typeorm';
-import { DataSource, In, Repository } from '@n8n/typeorm';
-import { UnexpectedError, type IDataObject } from 'n8n-workflow';
+import { Service } from '@ORYNX AI LABS/di';
+import type { EntityManager, FindManyOptions } from '@ORYNX AI LABS/typeorm';
+import { DataSource, In, Repository } from '@ORYNX AI LABS/typeorm';
+import { UnexpectedError, type IDataObject } from 'ORYNX AI LABS-workflow';
 
 import { TestRun } from '../entities';
 import type {

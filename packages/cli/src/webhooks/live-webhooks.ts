@@ -1,9 +1,9 @@
-import { WorkflowRepository } from '@n8n/db';
-import { Service } from '@n8n/di';
+import { WorkflowRepository } from '@ORYNX AI LABS/db';
+import { Service } from '@ORYNX AI LABS/di';
 import type { Response } from 'express';
-import { Logger } from 'n8n-core';
-import { Workflow, CHAT_TRIGGER_NODE_TYPE } from 'n8n-workflow';
-import type { INode, IWebhookData, IHttpRequestMethods } from 'n8n-workflow';
+import { Logger } from 'ORYNX AI LABS-core';
+import { Workflow, CHAT_TRIGGER_NODE_TYPE } from 'ORYNX AI LABS-workflow';
+import type { INode, IWebhookData, IHttpRequestMethods } from 'ORYNX AI LABS-workflow';
 
 import { NotFoundError } from '@/errors/response-errors/not-found.error';
 import { WebhookNotFoundError } from '@/errors/response-errors/webhook-not-found.error';
@@ -23,7 +23,7 @@ import type {
 /**
  * Service for handling the execution of live webhooks, i.e. webhooks
  * that belong to activated workflows and use the production URL
- * (https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.webhook/#webhook-urls)
+ * (https://docs.ORYNX AI LABS.io/integrations/builtin/core-nodes/ORYNX AI LABS-nodes-base.webhook/#webhook-urls)
  */
 @Service()
 export class LiveWebhooks implements IWebhookManager {

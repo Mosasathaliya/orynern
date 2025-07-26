@@ -5,8 +5,8 @@ import type {
 	ILoadOptionsFunctions,
 	JsonObject,
 	IRequestOptions,
-} from 'n8n-workflow';
-import { NodeApiError, randomInt } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { NodeApiError, randomInt } from 'ORYNX AI LABS-workflow';
 
 const serviceJSONRPC = 'object';
 const methodJSONRPC = 'execute';
@@ -110,7 +110,7 @@ export async function odooJSONRPCRequest(
 	try {
 		const options: IRequestOptions = {
 			headers: {
-				'User-Agent': 'n8n',
+				'User-Agent': 'ORYNX AI LABS',
 				Connection: 'keep-alive',
 				Accept: '*/*',
 				'Content-Type': 'application/json',

@@ -1,8 +1,8 @@
-import { SettingsRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
+import { SettingsRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
 import { mock } from 'jest-mock-extended';
-import { Cipher } from 'n8n-core';
-import type { IDataObject } from 'n8n-workflow';
+import { Cipher } from 'ORYNX AI LABS-core';
+import type { IDataObject } from 'ORYNX AI LABS-workflow';
 
 import config from '@/config';
 import { CREDENTIAL_BLANKING_VALUE } from '@/constants';

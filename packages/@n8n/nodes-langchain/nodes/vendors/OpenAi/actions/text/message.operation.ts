@@ -5,8 +5,8 @@ import type {
 	IExecuteFunctions,
 	INodeExecutionData,
 	IDataObject,
-} from 'n8n-workflow';
-import { jsonParse, updateDisplayOptions } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { jsonParse, updateDisplayOptions } from 'ORYNX AI LABS-workflow';
 
 import { getConnectedTools } from '@utils/helpers';
 
@@ -102,7 +102,7 @@ const properties: INodeProperties[] = [
 		},
 	},
 	{
-		displayName: 'Connect your own custom n8n tools to this node on the canvas',
+		displayName: 'Connect your own custom ORYNX AI LABS tools to this node on the canvas',
 		name: 'noticeTools',
 		type: 'notice',
 		default: '',

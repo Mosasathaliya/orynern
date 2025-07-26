@@ -1,16 +1,16 @@
-/* eslint-disable n8n-nodes-base/node-filename-against-convention */
-/* eslint-disable n8n-nodes-base/node-dirname-against-convention */
-import { NodeConnectionTypes, type INodeTypeDescription } from 'n8n-workflow';
+/* eslint-disable ORYNX AI LABS-nodes-base/node-filename-against-convention */
+/* eslint-disable ORYNX AI LABS-nodes-base/node-dirname-against-convention */
+import { NodeConnectionTypes, type INodeTypeDescription } from 'ORYNX AI LABS-workflow';
 
 import { getConnectionHintNoticeField } from '../../../../utils/sharedFields';
 
 export const versionDescription: INodeTypeDescription = {
-	displayName: 'Call n8n Workflow Tool',
+	displayName: 'Call ORYNX AI LABS Workflow Tool',
 	name: 'toolWorkflow',
 	group: ['transform'],
-	description: 'Uses another n8n workflow as a tool. Allows packaging any n8n node(s) as a tool.',
+	description: 'Uses another ORYNX AI LABS workflow as a tool. Allows packaging any ORYNX AI LABS node(s) as a tool.',
 	defaults: {
-		name: 'Call n8n Workflow Tool',
+		name: 'Call ORYNX AI LABS Workflow Tool',
 	},
 	version: [2, 2.1, 2.2],
 	inputs: [],

@@ -1,9 +1,9 @@
-import type { IExecuteFunctions } from 'n8n-workflow';
+import type { IExecuteFunctions } from 'ORYNX AI LABS-workflow';
 
 import { slackApiRequest, slackApiRequestAllItems } from '../../V2/GenericFunctions';
 
-jest.mock('n8n-workflow', () => ({
-	...jest.requireActual('n8n-workflow'),
+jest.mock('ORYNX AI LABS-workflow', () => ({
+	...jest.requireActual('ORYNX AI LABS-workflow'),
 	NodeApiError: jest.fn(),
 }));
 
@@ -16,7 +16,7 @@ describe('Slack V2 > GenericFunctions', () => {
 			helpers: {
 				requestWithAuthentication: jest.fn(),
 			},
-			getNode: jest.fn().mockReturnValue({ type: 'n8n-nodes-base.slack', typeVersion: 2 }),
+			getNode: jest.fn().mockReturnValue({ type: 'ORYNX AI LABS-nodes-base.slack', typeVersion: 2 }),
 			getNodeParameter: jest.fn().mockReturnValue('accessToken'),
 		} as unknown as IExecuteFunctions;
 	});

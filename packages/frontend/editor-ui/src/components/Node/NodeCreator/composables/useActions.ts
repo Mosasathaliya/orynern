@@ -4,7 +4,7 @@ import {
 	NodeConnectionTypes,
 	type IDataObject,
 	type INodeParameters,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import type {
 	ActionTypeDescription,
 	AddedNode,
@@ -70,7 +70,7 @@ export const useActions = () => {
 				const transformed = transformNodeType(node, subcategory, 'action');
 
 				if (transformed.type === 'action') {
-					const nameBase = node.name.replace('n8n-nodes-base.', '');
+					const nameBase = node.name.replace('ORYNX AI LABS-nodes-base.', '');
 					const localeKey = `nodeCreator.actionsPlaceholderNode.${nameBase}` as BaseTextKey;
 					const overwriteLocale = i18n.baseText(localeKey);
 

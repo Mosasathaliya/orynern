@@ -1,7 +1,7 @@
-/* eslint-disable n8n-nodes-base/node-filename-against-convention */
-/* eslint-disable n8n-nodes-base/node-dirname-against-convention */
-import type { INodeTypeDescription } from 'n8n-workflow';
-import { NodeConnectionTypes } from 'n8n-workflow';
+/* eslint-disable ORYNX AI LABS-nodes-base/node-filename-against-convention */
+/* eslint-disable ORYNX AI LABS-nodes-base/node-dirname-against-convention */
+import type { INodeTypeDescription } from 'ORYNX AI LABS-workflow';
+import { NodeConnectionTypes } from 'ORYNX AI LABS-workflow';
 
 import {
 	inputSchemaField,
@@ -11,13 +11,13 @@ import {
 import { getConnectionHintNoticeField } from '../../../../utils/sharedFields';
 
 export const versionDescription: INodeTypeDescription = {
-	displayName: 'Call n8n Workflow Tool',
+	displayName: 'Call ORYNX AI LABS Workflow Tool',
 	name: 'toolWorkflow',
 	group: ['transform'],
 	version: [1, 1.1, 1.2, 1.3],
-	description: 'Uses another n8n workflow as a tool. Allows packaging any n8n node(s) as a tool.',
+	description: 'Uses another ORYNX AI LABS workflow as a tool. Allows packaging any ORYNX AI LABS node(s) as a tool.',
 	defaults: {
-		name: 'Call n8n Workflow Tool',
+		name: 'Call ORYNX AI LABS Workflow Tool',
 	},
 	codex: {
 		categories: ['AI'],
@@ -28,14 +28,14 @@ export const versionDescription: INodeTypeDescription = {
 		resources: {
 			primaryDocumentation: [
 				{
-					url: 'https://docs.n8n.io/integrations/builtin/cluster-nodes/sub-nodes/n8n-nodes-langchain.toolworkflow/',
+					url: 'https://docs.ORYNX AI LABS.io/integrations/builtin/cluster-nodes/sub-nodes/ORYNX AI LABS-nodes-langchain.toolworkflow/',
 				},
 			],
 		},
 	},
-	// eslint-disable-next-line n8n-nodes-base/node-class-description-inputs-wrong-regular-node
+	// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-class-description-inputs-wrong-regular-node
 	inputs: [],
-	// eslint-disable-next-line n8n-nodes-base/node-class-description-outputs-wrong
+	// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-class-description-outputs-wrong
 	outputs: [NodeConnectionTypes.AiTool],
 	outputNames: ['Tool'],
 	properties: [
@@ -177,7 +177,7 @@ export const versionDescription: INodeTypeDescription = {
 			required: true,
 			hint: 'The field in the last-executed node of the workflow that contains the response',
 			description:
-				'Where to find the data that this tool should return. n8n will look in the output of the last-executed node of the workflow for a field with this name, and return its value.',
+				'Where to find the data that this tool should return. ORYNX AI LABS will look in the output of the last-executed node of the workflow for a field with this name, and return its value.',
 			displayOptions: {
 				show: {
 					'@version': [{ _cnd: { lt: 1.3 } }],
@@ -216,7 +216,7 @@ export const versionDescription: INodeTypeDescription = {
 							name: 'type',
 							type: 'options',
 							description: 'The field value type',
-							// eslint-disable-next-line n8n-nodes-base/node-param-options-type-unsorted-items
+							// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-options-type-unsorted-items
 							options: [
 								{
 									name: 'String',

@@ -1,8 +1,8 @@
-import type { BannerName } from '@n8n/api-types';
-import type { SettingsRepository } from '@n8n/db';
+import type { BannerName } from '@ORYNX AI LABS/api-types';
+import type { SettingsRepository } from '@ORYNX AI LABS/db';
 import { mock } from 'jest-mock-extended';
-import type { ErrorReporter } from 'n8n-core';
-import { UnexpectedError } from 'n8n-workflow';
+import type { ErrorReporter } from 'ORYNX AI LABS-core';
+import { UnexpectedError } from 'ORYNX AI LABS-workflow';
 
 import { BannerService } from '@/services/banner.service';
 

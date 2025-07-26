@@ -1,5 +1,5 @@
-import type { InstalledNodes } from '@n8n/db';
-import type { InstalledPackages } from '@n8n/db';
+import type { InstalledNodes } from '@ORYNX AI LABS/db';
+import type { InstalledPackages } from '@ORYNX AI LABS/db';
 import path from 'path';
 
 import { LoadNodesAndCredentials } from '@/load-nodes-and-credentials';

@@ -1,13 +1,13 @@
-import { inProduction } from '@n8n/backend-common';
-import { GlobalConfig } from '@n8n/config';
-import { type BooleanLicenseFeature } from '@n8n/constants';
-import { ControllerRegistryMetadata } from '@n8n/decorators';
-import type { AccessScope, Controller, RateLimit } from '@n8n/decorators';
-import { Container, Service } from '@n8n/di';
+import { inProduction } from '@ORYNX AI LABS/backend-common';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
+import { type BooleanLicenseFeature } from '@ORYNX AI LABS/constants';
+import { ControllerRegistryMetadata } from '@ORYNX AI LABS/decorators';
+import type { AccessScope, Controller, RateLimit } from '@ORYNX AI LABS/decorators';
+import { Container, Service } from '@ORYNX AI LABS/di';
 import { Router } from 'express';
 import type { Application, Request, Response, RequestHandler } from 'express';
 import { rateLimit as expressRateLimit } from 'express-rate-limit';
-import { UnexpectedError } from 'n8n-workflow';
+import { UnexpectedError } from 'ORYNX AI LABS-workflow';
 import type { ZodClass } from 'zod-class';
 
 import { AuthService } from '@/auth/auth.service';

@@ -23,7 +23,7 @@ import { useViewStacks } from '../composables/useViewStacks';
 
 import ItemsRenderer from '../Renderers/ItemsRenderer.vue';
 import CategorizedItemsRenderer from '../Renderers/CategorizedItemsRenderer.vue';
-import { type IDataObject } from 'n8n-workflow';
+import { type IDataObject } from 'ORYNX AI LABS-workflow';
 import { useTelemetry } from '@/composables/useTelemetry';
 import { useI18n } from '@/composables/useI18n';
 import { useNodeCreatorStore } from '@/stores/nodeCreator.store';
@@ -256,7 +256,7 @@ onMounted(() => {
 				>
 					<!-- Empty state -->
 					<template v-if="hasNoTriggerActions" #empty>
-						<n8n-callout
+						<ORYNX AI LABS-callout
 							v-if="hasNoTriggerActions"
 							theme="info"
 							iconless
@@ -264,18 +264,18 @@ onMounted(() => {
 							data-test-id="actions-panel-no-triggers-callout"
 						>
 							<span
-								v-n8n-html="
+								v-ORYNX AI LABS-html="
 									i18n.baseText('nodeCreator.actionsCallout.noTriggerItems', {
 										interpolate: { nodeName: subcategory ?? '' },
 									})
 								"
 							/>
-						</n8n-callout>
+						</ORYNX AI LABS-callout>
 						<ItemsRenderer :elements="placeholderTriggerActions" @selected="onSelected" />
 					</template>
 					<template v-else #empty>
 						<p
-							v-n8n-html="i18n.baseText('nodeCreator.actionsCategory.noMatchingTriggers')"
+							v-ORYNX AI LABS-html="i18n.baseText('nodeCreator.actionsCategory.noMatchingTriggers')"
 							:class="$style.resetSearch"
 							@click="resetSearch"
 						/>
@@ -292,29 +292,29 @@ onMounted(() => {
 					:expanded="!isTriggerRootView || parsedTriggerActions.length === 0"
 					@selected="onSelected"
 				>
-					<n8n-callout
+					<ORYNX AI LABS-callout
 						v-if="!userActivated && isTriggerRootView"
 						theme="info"
 						iconless
 						slim
 						data-test-id="actions-panel-activation-callout"
 					>
-						<span v-n8n-html="i18n.baseText('nodeCreator.actionsCallout.triggersStartWorkflow')" />
-					</n8n-callout>
+						<span v-ORYNX AI LABS-html="i18n.baseText('nodeCreator.actionsCallout.triggersStartWorkflow')" />
+					</ORYNX AI LABS-callout>
 					<!-- Empty state -->
 					<template #empty>
-						<n8n-info-tip v-if="!search" theme="info" type="note" :class="$style.actionsEmpty">
+						<ORYNX AI LABS-info-tip v-if="!search" theme="info" type="note" :class="$style.actionsEmpty">
 							<span
-								v-n8n-html="
+								v-ORYNX AI LABS-html="
 									i18n.baseText('nodeCreator.actionsCallout.noActionItems', {
 										interpolate: { nodeName: subcategory ?? '' },
 									})
 								"
 							/>
-						</n8n-info-tip>
+						</ORYNX AI LABS-info-tip>
 						<p
 							v-else
-							v-n8n-html="i18n.baseText('nodeCreator.actionsCategory.noMatchingActions')"
+							v-ORYNX AI LABS-html="i18n.baseText('nodeCreator.actionsCategory.noMatchingActions')"
 							:class="$style.resetSearch"
 							data-test-id="actions-panel-no-matching-actions"
 							@click="resetSearch"
@@ -325,7 +325,7 @@ onMounted(() => {
 		</OrderSwitcher>
 		<div v-if="containsAPIAction && !communityNodeDetails" :class="$style.apiHint">
 			<span
-				v-n8n-html="
+				v-ORYNX AI LABS-html="
 					i18n.baseText('nodeCreator.actionsList.apiCall', {
 						interpolate: { node: subcategory ?? '' },
 					})

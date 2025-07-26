@@ -1,17 +1,17 @@
 {
-	"node": "n8n-nodes-base.homeAssistant",
+	"node": "ORYNX AI LABS-nodes-base.homeAssistant",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Miscellaneous"],
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/credentials/homeAssistant/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/credentials/homeAssistant/"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.homeassistant/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/app-nodes/ORYNX AI LABS-nodes-base.homeassistant/"
 			}
 		]
 	}

@@ -1,5 +1,5 @@
 // Primary Theme Color
-$color-primary: var(--color-primary);
+$color-primary: #00BFFF;
 
 // Dialog
 $custom-dialog-text-color: var(--color-text-dark);
@@ -66,15 +66,11 @@ $node-creator-width: 385px;
 $node-creator-text-color: var(--color-text-dark);
 $node-creator-select-background-color: var(--color-background-base);
 $node-creator-background-color: var(--color-background-xlight);
-$node-creator-search-background-color: var(--color-background-xlight);
 $node-creator-border-color: var(--color-foreground-base);
 $node-creator-item-hover-border-color: var(--color-text-light);
 $node-creator-arrow-color: var(--color-text-light);
 $node-creator-no-results-background-color: var(--color-background-xlight);
 $node-creator-close-button-color: var(--color-text-xlight);
-$node-creator-search-clear-color: var(--color-text-xlight);
-$node-creator-search-clear-background-color: var(--color-text-light);
-$node-creator-search-clear-background-color-hover: var(--color-text-base);
 $node-creator-search-placeholder-color: var(--color-text-light);
 $node-creator-subcategory-panel-header-bacground-color: var(--color-background-base);
 $node-creator-description-color: var(--color-text-base);
@@ -95,7 +91,7 @@ $updates-panel-text-color: var(--color-text-dark);
 
 // versions card
 $version-card-name-text-color: var(--color-text-base);
-$version-card-background-color: var(--color-background-xlight);
+$version-card-background-color: #0C1A24;
 $version-card-border: var(--border-base);
 $version-card-description-text-color: var(--color-text-base);
 $version-card-release-date-text-color: var(--color-foreground-xdark);

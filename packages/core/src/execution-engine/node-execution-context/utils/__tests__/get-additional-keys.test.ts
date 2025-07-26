@@ -1,11 +1,11 @@
 import { mock } from 'jest-mock-extended';
-import { LoggerProxy } from 'n8n-workflow';
+import { LoggerProxy } from 'ORYNX AI LABS-workflow';
 import type {
 	IDataObject,
 	IRunExecutionData,
 	IWorkflowExecuteAdditionalData,
 	SecretsHelpersBase,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import { PLACEHOLDER_EMPTY_EXECUTION_ID } from '@/constants';
 

@@ -13,8 +13,8 @@ import type {
 	INodeType,
 	INodeTypes,
 	ICredentialDataDecryptedObject,
-} from 'n8n-workflow';
-import { ApplicationError, ExpressionError, NodeConnectionTypes } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { ApplicationError, ExpressionError, NodeConnectionTypes } from 'ORYNX AI LABS-workflow';
 
 import { describeCommonTests } from './shared-tests';
 import { ExecuteContext } from '../execute-context';
@@ -168,7 +168,7 @@ describe('ExecuteContext', () => {
 		});
 
 		it('should handle expression errors on Set nodes (Ticket #PAY-684)', () => {
-			node.type = 'n8n-nodes-base.set';
+			node.type = 'ORYNX AI LABS-nodes-base.set';
 			node.continueOnFail = true;
 
 			expression.getParameterValue.mockImplementationOnce(() => {

@@ -1,17 +1,17 @@
 {
-	"node": "n8n-nodes-base.helpScout",
+	"node": "ORYNX AI LABS-nodes-base.helpScout",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Communication"],
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/credentials/helpScout/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/credentials/helpScout/"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.helpscout/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/app-nodes/ORYNX AI LABS-nodes-base.helpscout/"
 			}
 		]
 	}

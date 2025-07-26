@@ -1,8 +1,8 @@
 import { CHAT_TRIGGER_NODE_TYPE, MANUAL_CHAT_TRIGGER_NODE_TYPE } from '@/constants';
 import { type IExecutionResponse, type INodeUi, type IWorkflowDb } from '@/Interface';
-import { type ChatMessage } from '@n8n/chat/types';
+import { type ChatMessage } from '@ORYNX AI LABS/chat/types';
 import { get, isEmpty } from 'lodash-es';
-import { NodeConnectionTypes, type IDataObject, type IRunExecutionData } from 'n8n-workflow';
+import { NodeConnectionTypes, type IDataObject, type IRunExecutionData } from 'ORYNX AI LABS-workflow';
 import { v4 as uuid } from 'uuid';
 
 export function isChatNode(node: INodeUi) {

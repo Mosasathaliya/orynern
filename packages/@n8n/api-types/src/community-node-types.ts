@@ -1,4 +1,4 @@
-import type { INodeTypeDescription } from 'n8n-workflow';
+import type { INodeTypeDescription } from 'ORYNX AI LABS-workflow';
 
 export interface CommunityNodeAttributes {
 	authorGithubUrl: string;

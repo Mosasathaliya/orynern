@@ -1,14 +1,14 @@
-import type { LdapConfig } from '@n8n/constants';
-import { LDAP_FEATURE_NAME } from '@n8n/constants';
-import { SettingsRepository } from '@n8n/db';
-import type { User, RunningMode, SyncStatus } from '@n8n/db';
-import { Service } from '@n8n/di';
-// eslint-disable-next-line n8n-local-rules/misplaced-n8n-typeorm-import
-import { QueryFailedError } from '@n8n/typeorm';
+import type { LdapConfig } from '@ORYNX AI LABS/constants';
+import { LDAP_FEATURE_NAME } from '@ORYNX AI LABS/constants';
+import { SettingsRepository } from '@ORYNX AI LABS/db';
+import type { User, RunningMode, SyncStatus } from '@ORYNX AI LABS/db';
+import { Service } from '@ORYNX AI LABS/di';
+// eslint-disable-next-line ORYNX AI LABS-local-rules/misplaced-ORYNX AI LABS-typeorm-import
+import { QueryFailedError } from '@ORYNX AI LABS/typeorm';
 import type { Entry as LdapUser, ClientOptions } from 'ldapts';
 import { Client } from 'ldapts';
-import { Cipher, Logger } from 'n8n-core';
-import { jsonParse, UnexpectedError } from 'n8n-workflow';
+import { Cipher, Logger } from 'ORYNX AI LABS-core';
+import { jsonParse, UnexpectedError } from 'ORYNX AI LABS-workflow';
 import type { ConnectionOptions } from 'tls';
 
 import config from '@/config';

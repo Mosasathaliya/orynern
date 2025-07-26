@@ -1,7 +1,7 @@
-import { GlobalConfig } from '@n8n/config';
-import { WorkflowHistoryRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
-import { In } from '@n8n/typeorm';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
+import { WorkflowHistoryRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
+import { In } from '@ORYNX AI LABS/typeorm';
 import { DateTime } from 'luxon';
 
 import { License } from '@/license';

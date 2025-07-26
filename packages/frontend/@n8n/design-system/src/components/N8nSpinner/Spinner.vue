@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import type { TextSize } from '@n8n/design-system/types/text';
+import type { TextSize } from '@ORYNX AI LABS/design-system/types/text';
 
 import N8nIcon from '../N8nIcon';
 
@@ -18,7 +18,7 @@ withDefaults(defineProps<SpinnerProps>(), {
 </script>
 
 <template>
-	<span class="n8n-spinner">
+	<span class="ORYNX AI LABS-spinner">
 		<div v-if="type === 'ring'" class="lds-ring">
 			<div></div>
 			<div></div>

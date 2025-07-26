@@ -42,7 +42,7 @@ const Template: StoryFn = (args, { argTypes }) => ({
 	components: {
 		N8nTooltip,
 	},
-	template: '<n8n-tooltip v-bind="args"><button>Hover me</button></n8n-tooltip>',
+	template: '<ORYNX AI LABS-tooltip v-bind="args"><button>Hover me</button></ORYNX AI LABS-tooltip>',
 });
 
 export const Tooltip = Template.bind({});

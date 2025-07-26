@@ -2,8 +2,8 @@ import type { BaseLanguageModel } from '@langchain/core/language_models/base';
 import { HumanMessage } from '@langchain/core/messages';
 import { ChatGoogleGenerativeAI } from '@langchain/google-genai';
 import { ChatOllama } from '@langchain/ollama';
-import type { IExecuteFunctions, IBinaryData } from 'n8n-workflow';
-import { NodeOperationError, NodeConnectionTypes, OperationalError } from 'n8n-workflow';
+import type { IExecuteFunctions, IBinaryData } from 'ORYNX AI LABS-workflow';
+import { NodeOperationError, NodeConnectionTypes, OperationalError } from 'ORYNX AI LABS-workflow';
 
 import type { MessageTemplate } from './types';
 

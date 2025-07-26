@@ -4,7 +4,7 @@ import {
 	isResourceLocatorValue,
 	type INodeProperties,
 	type NodeParameterValueType,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import { isValueExpression } from '@/utils/nodeTypesUtils';
 import { computed } from 'vue';
 import { useNDVStore } from '@/stores/ndv.store';
@@ -143,10 +143,10 @@ const getArgument = (argumentName: string) => {
 <template>
 	<div :class="$style.container" data-test-id="parameter-options-container">
 		<div v-if="loading" :class="$style.loader" data-test-id="parameter-options-loader">
-			<n8n-text v-if="loading" size="small">
-				<n8n-icon icon="sync-alt" size="xsmall" :spin="true" />
+			<ORYNX AI LABS-text v-if="loading" size="small">
+				<ORYNX AI LABS-icon icon="sync-alt" size="xsmall" :spin="true" />
 				{{ loadingMessage }}
-			</n8n-text>
+			</ORYNX AI LABS-text>
 		</div>
 		<div v-else :class="$style.controlsContainer">
 			<div
@@ -154,7 +154,7 @@ const getArgument = (argumentName: string) => {
 					[$style.noExpressionSelector]: !shouldShowExpressionSelector,
 				}"
 			>
-				<n8n-action-toggle
+				<ORYNX AI LABS-action-toggle
 					v-if="shouldShowOptions"
 					placement="bottom-end"
 					size="small"
@@ -166,7 +166,7 @@ const getArgument = (argumentName: string) => {
 					@visible-change="onMenuToggle"
 				/>
 			</div>
-			<n8n-radio-buttons
+			<ORYNX AI LABS-radio-buttons
 				v-if="shouldShowExpressionSelector"
 				size="small"
 				:model-value="selectedView"

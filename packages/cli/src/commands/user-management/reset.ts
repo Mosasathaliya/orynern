@@ -1,4 +1,4 @@
-import type { CredentialsEntity } from '@n8n/db';
+import type { CredentialsEntity } from '@ORYNX AI LABS/db';
 import {
 	User,
 	CredentialsRepository,
@@ -7,8 +7,8 @@ import {
 	SharedCredentialsRepository,
 	SharedWorkflowRepository,
 	UserRepository,
-} from '@n8n/db';
-import { Container } from '@n8n/di';
+} from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
 
 import { BaseCommand } from '../base-command';
 
@@ -23,7 +23,7 @@ const defaultUserProps = {
 export class Reset extends BaseCommand {
 	static description = 'Resets the database to the default user state';
 
-	static examples = ['$ n8n user-management:reset'];
+	static examples = ['$ ORYNX AI LABS user-management:reset'];
 
 	async run(): Promise<void> {
 		const owner = await this.getInstanceOwner();

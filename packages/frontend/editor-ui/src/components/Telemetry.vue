@@ -1,6 +1,6 @@
 <script lang="ts" setup>
-import type { ITelemetrySettings } from '@n8n/api-types';
-import { useRootStore } from '@n8n/stores/useRootStore';
+import type { ITelemetrySettings } from '@ORYNX AI LABS/api-types';
+import { useRootStore } from '@ORYNX AI LABS/stores/useRootStore';
 import { useSettingsStore } from '@/stores/settings.store';
 import { useUsersStore } from '@/stores/users.store';
 import { useProjectsStore } from '@/stores/projects.store';
@@ -35,7 +35,7 @@ const isTelemetryEnabled = computed((): boolean => {
 });
 
 const selfInstallSrc = computed((): string => {
-	return `https://n8n.io/self-install?instanceId=${rootStore.instanceId}&userId=${currentUserId.value}`;
+	return `https://ORYNX AI LABS.io/self-install?instanceId=${rootStore.instanceId}&userId=${currentUserId.value}`;
 });
 
 watch(telemetry, () => {

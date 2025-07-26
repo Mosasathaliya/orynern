@@ -65,7 +65,7 @@ export function dollarOptions(): Completion[] {
 				info: createInfoBoxRenderer({
 					name: '$pageCount',
 					returnType: 'number',
-					docURL: 'https://docs.n8n.io/code/builtin/http-node-variables/',
+					docURL: 'https://docs.ORYNX AI LABS.io/code/builtin/http-node-variables/',
 					description: i18n.baseText('codeNodeEditor.completer.$pageCount'),
 				}),
 			},
@@ -75,7 +75,7 @@ export function dollarOptions(): Completion[] {
 				info: createInfoBoxRenderer({
 					name: '$response',
 					returnType: 'HTTPResponse',
-					docURL: 'https://docs.n8n.io/code/builtin/http-node-variables/',
+					docURL: 'https://docs.ORYNX AI LABS.io/code/builtin/http-node-variables/',
 					description: i18n.baseText('codeNodeEditor.completer.$response'),
 				}),
 			},
@@ -85,7 +85,7 @@ export function dollarOptions(): Completion[] {
 				info: createInfoBoxRenderer({
 					name: '$request',
 					returnType: 'Object',
-					docURL: 'https://docs.n8n.io/code/builtin/http-node-variables/',
+					docURL: 'https://docs.ORYNX AI LABS.io/code/builtin/http-node-variables/',
 					description: i18n.baseText('codeNodeEditor.completer.$request'),
 				}),
 			},

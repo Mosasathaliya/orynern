@@ -82,7 +82,7 @@ const onSaveClick = () => {
 };
 
 const onDownloadClick = () => {
-	const filename = 'n8n-recovery-codes.txt';
+	const filename = 'ORYNX AI LABS-recovery-codes.txt';
 	const temporalElement = document.createElement('a');
 	temporalElement.setAttribute(
 		'href',
@@ -164,12 +164,12 @@ onMounted(async () => {
 		<template #content>
 			<div v-if="!showRecoveryCodes" :class="[$style.container, $style.modalContent]">
 				<div :class="$style.textContainer">
-					<n8n-text size="large" color="text-dark" :bold="true">{{
+					<ORYNX AI LABS-text size="large" color="text-dark" :bold="true">{{
 						i18n.baseText('mfa.setup.step1.instruction1.title')
-					}}</n8n-text>
+					}}</ORYNX AI LABS-text>
 				</div>
 				<div>
-					<n8n-text size="medium" :bold="false">
+					<ORYNX AI LABS-text size="medium" :bold="false">
 						<i18n-t keypath="mfa.setup.step1.instruction1.subtitle" tag="span">
 							<template #part1>
 								{{ i18n.baseText('mfa.setup.step1.instruction1.subtitle.part1') }}
@@ -183,24 +183,24 @@ onMounted(async () => {
 								>
 							</template>
 						</i18n-t>
-					</n8n-text>
+					</ORYNX AI LABS-text>
 				</div>
 				<div :class="$style.qrContainer">
 					<QrcodeVue :value="qrCode" :size="150" level="H" />
 				</div>
 				<div :class="$style.textContainer">
-					<n8n-text size="large" color="text-dark" :bold="true">{{
+					<ORYNX AI LABS-text size="large" color="text-dark" :bold="true">{{
 						i18n.baseText('mfa.setup.step1.instruction2.title')
-					}}</n8n-text>
+					}}</ORYNX AI LABS-text>
 				</div>
 				<div :class="[$style.form, infoTextErrorMessage ? $style.error : '']">
-					<n8n-input-label
+					<ORYNX AI LABS-input-label
 						size="medium"
 						:bold="false"
 						:class="$style.labelTooltip"
 						:label="i18n.baseText('mfa.setup.step1.input.label')"
 					>
-						<n8n-input
+						<ORYNX AI LABS-input
 							v-model="authenticatorCode"
 							type="text"
 							:maxlength="6"
@@ -209,7 +209,7 @@ onMounted(async () => {
 							data-test-id="mfa-token-input"
 							@input="onInput"
 						/>
-					</n8n-input-label>
+					</ORYNX AI LABS-input-label>
 					<div :class="[$style.infoText, 'mt-4xs']">
 						<span size="small" v-text="infoTextErrorMessage"></span>
 					</div>
@@ -217,29 +217,29 @@ onMounted(async () => {
 			</div>
 			<div v-else :class="$style.container">
 				<div>
-					<n8n-text size="medium" :bold="false">{{
+					<ORYNX AI LABS-text size="medium" :bold="false">{{
 						i18n.baseText('mfa.setup.step2.description')
-					}}</n8n-text>
+					}}</ORYNX AI LABS-text>
 				</div>
 				<div :class="$style.recoveryCodesContainer">
 					<div v-for="recoveryCode in recoveryCodes" :key="recoveryCode">
-						<n8n-text size="medium">{{ recoveryCode }}</n8n-text>
+						<ORYNX AI LABS-text size="medium">{{ recoveryCode }}</ORYNX AI LABS-text>
 					</div>
 				</div>
-				<n8n-info-tip :bold="false" :class="$style['edit-mode-footer-infotip']">
+				<ORYNX AI LABS-info-tip :bold="false" :class="$style['edit-mode-footer-infotip']">
 					<i18nn-t keypath="mfa.setup.step2.infobox.description" tag="span">
 						<template #part1>
 							{{ i18n.baseText('mfa.setup.step2.infobox.description.part1') }}
 						</template>
 						<template #part2>
-							<n8n-text size="small" :bold="true" :class="$style.loseAccessText">
+							<ORYNX AI LABS-text size="small" :bold="true" :class="$style.loseAccessText">
 								{{ i18n.baseText('mfa.setup.step2.infobox.description.part2') }}
-							</n8n-text>
+							</ORYNX AI LABS-text>
 						</template>
 					</i18nn-t>
-				</n8n-info-tip>
+				</ORYNX AI LABS-info-tip>
 				<div>
-					<n8n-button
+					<ORYNX AI LABS-button
 						type="primary"
 						icon="download"
 						float="right"
@@ -253,7 +253,7 @@ onMounted(async () => {
 		<template #footer>
 			<div v-if="showRecoveryCodes">
 				<div>
-					<n8n-button
+					<ORYNX AI LABS-button
 						float="right"
 						:disabled="!recoveryCodesDownloaded"
 						:label="i18n.baseText('mfa.setup.step2.button.save')"
@@ -265,7 +265,7 @@ onMounted(async () => {
 			</div>
 			<div v-else>
 				<div>
-					<n8n-button
+					<ORYNX AI LABS-button
 						float="right"
 						:label="i18n.baseText('mfa.setup.step1.button.continue')"
 						size="large"

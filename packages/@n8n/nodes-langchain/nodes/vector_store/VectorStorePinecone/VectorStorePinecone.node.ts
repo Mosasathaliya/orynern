@@ -1,7 +1,7 @@
 import type { PineconeStoreParams } from '@langchain/pinecone';
 import { PineconeStore } from '@langchain/pinecone';
 import { Pinecone } from '@pinecone-database/pinecone';
-import { NodeOperationError, type INodeProperties } from 'n8n-workflow';
+import { NodeOperationError, type INodeProperties } from 'ORYNX AI LABS-workflow';
 
 import { metadataFilterField } from '@utils/sharedFields';
 
@@ -58,7 +58,7 @@ export class VectorStorePinecone extends createVectorStoreNode<PineconeStore>({
 		description: 'Work with your data in Pinecone Vector Store',
 		icon: { light: 'file:pinecone.svg', dark: 'file:pinecone.dark.svg' },
 		docsUrl:
-			'https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.vectorstorepinecone/',
+			'https://docs.ORYNX AI LABS.io/integrations/builtin/cluster-nodes/root-nodes/ORYNX AI LABS-nodes-langchain.vectorstorepinecone/',
 		credentials: [
 			{
 				name: 'pineconeApi',

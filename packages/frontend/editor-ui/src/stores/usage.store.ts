@@ -2,7 +2,7 @@ import { computed, reactive } from 'vue';
 import { defineStore } from 'pinia';
 import type { UsageState } from '@/Interface';
 import * as usageApi from '@/api/usage';
-import { useRootStore } from '@n8n/stores/useRootStore';
+import { useRootStore } from '@ORYNX AI LABS/stores/useRootStore';
 import { useSettingsStore } from '@/stores/settings.store';
 
 export type UsageTelemetry = {
@@ -52,8 +52,8 @@ export const useUsageStore = defineStore('usage', () => {
 	);
 	const subscriptionAppUrl = computed(() =>
 		settingsStore.settings.license.environment === 'production'
-			? 'https://subscription.n8n.io'
-			: 'https://staging-subscription.n8n.io',
+			? 'https://subscription.ORYNX AI LABS.io'
+			: 'https://staging-subscription.ORYNX AI LABS.io',
 	);
 
 	const setLoading = (loading: boolean) => {

@@ -16,7 +16,7 @@ import {
 	type LogEntry,
 	type LatestNodeInfo,
 } from '@/components/RunDataAi/utils';
-import { N8nButton, N8nResizeWrapper } from '@n8n/design-system';
+import { N8nButton, N8nResizeWrapper } from '@ORYNX AI LABS/design-system';
 import { computed, useTemplateRef } from 'vue';
 import KeyboardShortcutTooltip from '@/components/KeyboardShortcutTooltip.vue';
 

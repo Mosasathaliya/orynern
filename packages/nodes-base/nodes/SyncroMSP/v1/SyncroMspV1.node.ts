@@ -7,7 +7,7 @@ import type {
 	INodeType,
 	INodeTypeBaseDescription,
 	INodeTypeDescription,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import { router } from './actions/router';
 import { versionDescription } from './actions/versionDescription';

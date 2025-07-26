@@ -28,7 +28,7 @@ const { renderMarkdown } = useMarkdown();
 			</div>
 			<div :class="$style.blockBody">
 				<span
-					v-n8n-html="renderMarkdown(message.content)"
+					v-ORYNX AI LABS-html="renderMarkdown(message.content)"
 					:class="$style['rendered-content']"
 				></span>
 				<BlinkingCursor v-if="streaming && isLastMessage && message.title && message.content" />

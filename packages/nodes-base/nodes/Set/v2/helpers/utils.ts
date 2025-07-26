@@ -8,7 +8,7 @@ import {
 	getValueDescription,
 	jsonParse,
 	validateFieldType,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import type {
 	FieldType,
 	IDataObject,
@@ -16,7 +16,7 @@ import type {
 	INode,
 	INodeExecutionData,
 	ISupplyDataFunctions,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import type { SetNodeOptions } from './interfaces';
 import { INCLUDE } from './interfaces';

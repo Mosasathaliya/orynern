@@ -1,5 +1,5 @@
 import type { MemoryVectorStore } from 'langchain/vectorstores/memory';
-import type { INodeProperties } from 'n8n-workflow';
+import type { INodeProperties } from 'ORYNX AI LABS-workflow';
 
 import { createVectorStoreNode } from '../shared/createVectorStoreNode/createVectorStoreNode';
 import { MemoryVectorStoreManager } from '../shared/MemoryManager/MemoryVectorStoreManager';
@@ -7,7 +7,7 @@ import { MemoryVectorStoreManager } from '../shared/MemoryManager/MemoryVectorSt
 const insertFields: INodeProperties[] = [
 	{
 		displayName:
-			'<strong>For experimental use only</strong>: Data is stored in memory and will be lost if n8n restarts. Data may also be cleared if available memory gets low. <a href="https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.vectorstoreinmemory/">More info</a>',
+			'<strong>For experimental use only</strong>: Data is stored in memory and will be lost if ORYNX AI LABS restarts. Data may also be cleared if available memory gets low. <a href="https://docs.ORYNX AI LABS.io/integrations/builtin/cluster-nodes/root-nodes/ORYNX AI LABS-nodes-langchain.vectorstoreinmemory/">More info</a>',
 		name: 'notice',
 		type: 'notice',
 		default: '',
@@ -30,7 +30,7 @@ export class VectorStoreInMemory extends createVectorStoreNode<MemoryVectorStore
 		icon: 'fa:database',
 		iconColor: 'black',
 		docsUrl:
-			'https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.vectorstoreinmemory/',
+			'https://docs.ORYNX AI LABS.io/integrations/builtin/cluster-nodes/root-nodes/ORYNX AI LABS-nodes-langchain.vectorstoreinmemory/',
 	},
 	sharedFields: [
 		{

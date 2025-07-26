@@ -1,6 +1,6 @@
-import { GlobalConfig } from '@n8n/config';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
 import { captor, mock } from 'jest-mock-extended';
-import type { Logger } from 'n8n-core';
+import type { Logger } from 'ORYNX AI LABS-core';
 
 import config from '@/config';
 import { mockInstance } from '@test/mocking';
@@ -118,7 +118,7 @@ describe('DeprecationService', () => {
 
 			const globalConfig = mockInstance(GlobalConfig, {
 				nodes: {
-					exclude: ['n8n-nodes-base.code'],
+					exclude: ['ORYNX AI LABS-nodes-base.code'],
 				},
 			});
 

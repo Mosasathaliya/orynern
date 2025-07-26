@@ -1,5 +1,5 @@
-import { NodeApiError, type IExecuteFunctions, type INode } from 'n8n-workflow';
-import { NodeOperationError } from 'n8n-workflow';
+import { NodeApiError, type IExecuteFunctions, type INode } from 'ORYNX AI LABS-workflow';
+import { NodeOperationError } from 'ORYNX AI LABS-workflow';
 
 import { SESSION_MODE } from './actions/common/fields';
 import {

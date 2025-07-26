@@ -1,4 +1,4 @@
-import type { AllRolesMap } from '@n8n/permissions';
+import type { AllRolesMap } from '@ORYNX AI LABS/permissions';
 import type { IRestApiContext } from '@/Interface';
 import { makeRestApiRequest } from '@/utils/apiUtils';
 

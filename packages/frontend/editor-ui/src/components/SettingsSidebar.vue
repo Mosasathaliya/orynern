@@ -2,10 +2,10 @@
 import { computed } from 'vue';
 import { ABOUT_MODAL_KEY, VIEWS } from '@/constants';
 import { useUserHelpers } from '@/composables/useUserHelpers';
-import type { IMenuItem } from '@n8n/design-system';
+import type { IMenuItem } from '@ORYNX AI LABS/design-system';
 import { useUIStore } from '@/stores/ui.store';
 import { useSettingsStore } from '@/stores/settings.store';
-import { useRootStore } from '@n8n/stores/useRootStore';
+import { useRootStore } from '@ORYNX AI LABS/stores/useRootStore';
 import { hasPermission } from '@/utils/rbac/permissions';
 import { useRoute, useRouter } from 'vue-router';
 import { useI18n } from '@/composables/useI18n';
@@ -53,7 +53,7 @@ const sidebarMenuItems = computed<IMenuItem[]>(() => {
 		{
 			id: 'settings-api',
 			icon: 'plug',
-			label: i18n.baseText('settings.n8napi'),
+			label: i18n.baseText('settings.ORYNX AI LABSapi'),
 			position: 'top',
 			available: settingsStore.isPublicApiEnabled && canUserAccessRouteByName(VIEWS.API_SETTINGS),
 			route: { to: { name: VIEWS.API_SETTINGS } },
@@ -127,23 +127,23 @@ const sidebarMenuItems = computed<IMenuItem[]>(() => {
 
 <template>
 	<div :class="$style.container">
-		<n8n-menu :items="sidebarMenuItems">
+		<ORYNX AI LABS-menu :items="sidebarMenuItems">
 			<template #header>
 				<div :class="$style.returnButton" data-test-id="settings-back" @click="emit('return')">
 					<i class="mr-xs">
 						<font-awesome-icon icon="arrow-left" />
 					</i>
-					<n8n-heading size="large" :bold="true">{{ i18n.baseText('settings') }}</n8n-heading>
+					<ORYNX AI LABS-heading size="large" :bold="true">{{ i18n.baseText('settings') }}</ORYNX AI LABS-heading>
 				</div>
 			</template>
 			<template #menuSuffix>
 				<div :class="$style.versionContainer">
-					<n8n-link size="small" @click="uiStore.openModal(ABOUT_MODAL_KEY)">
+					<ORYNX AI LABS-link size="small" @click="uiStore.openModal(ABOUT_MODAL_KEY)">
 						{{ i18n.baseText('settings.version') }} {{ rootStore.versionCli }}
-					</n8n-link>
+					</ORYNX AI LABS-link>
 				</div>
 			</template>
-		</n8n-menu>
+		</ORYNX AI LABS-menu>
 	</div>
 </template>
 

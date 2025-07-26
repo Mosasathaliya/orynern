@@ -157,9 +157,9 @@ onBeforeMount(() => {
 });
 </script>
 <template>
-	<n8n-popover trigger="click" :placement="popoverPlacement" width="440">
+	<ORYNX AI LABS-popover trigger="click" :placement="popoverPlacement" width="440">
 		<template #reference>
-			<n8n-button
+			<ORYNX AI LABS-button
 				icon="filter"
 				type="tertiary"
 				size="medium"
@@ -169,21 +169,21 @@ onBeforeMount(() => {
 				:class="$style.filterButton"
 			>
 				<template v-if="!!countSelectedFilterProps" #default>
-					<n8n-badge
+					<ORYNX AI LABS-badge
 						theme="primary"
 						class="mr-4xs"
 						data-test-id="execution-filter-badge"
 						:class="$style.filterBadge"
 					>
 						{{ countSelectedFilterProps }}
-					</n8n-badge>
+					</ORYNX AI LABS-badge>
 				</template>
-			</n8n-button>
+			</ORYNX AI LABS-button>
 		</template>
 		<div data-test-id="execution-filter-form">
 			<div v-if="workflows && workflows.length > 0" :class="$style.group">
 				<label for="execution-filter-workflows">{{ locale.baseText('workflows.heading') }}</label>
-				<n8n-select
+				<ORYNX AI LABS-select
 					id="execution-filter-workflows"
 					v-model="vModel.workflowId"
 					:placeholder="locale.baseText('executionsFilter.selectWorkflow')"
@@ -192,14 +192,14 @@ onBeforeMount(() => {
 					:teleported="teleported"
 				>
 					<div>
-						<n8n-option
+						<ORYNX AI LABS-option
 							v-for="(item, idx) in props.workflows"
 							:key="idx"
 							:label="item.name"
 							:value="item.id"
 						/>
 					</div>
-				</n8n-select>
+				</ORYNX AI LABS-select>
 			</div>
 			<div v-if="showTags" :class="$style.group">
 				<label for="execution-filter-tags">{{ locale.baseText('workflows.filters.tags') }}</label>
@@ -214,7 +214,7 @@ onBeforeMount(() => {
 			</div>
 			<div :class="$style.group">
 				<label for="execution-filter-status">{{ locale.baseText('executionsList.status') }}</label>
-				<n8n-select
+				<ORYNX AI LABS-select
 					id="execution-filter-status"
 					v-model="vModel.status"
 					:placeholder="locale.baseText('executionsFilter.selectStatus')"
@@ -222,13 +222,13 @@ onBeforeMount(() => {
 					data-test-id="executions-filter-status-select"
 					:teleported="teleported"
 				>
-					<n8n-option
+					<ORYNX AI LABS-option
 						v-for="(item, idx) in statuses"
 						:key="idx"
 						:label="item.name"
 						:value="item.id"
 					/>
-				</n8n-select>
+				</ORYNX AI LABS-select>
 			</div>
 			<div :class="$style.group">
 				<label for="execution-filter-start-date">{{
@@ -273,7 +273,7 @@ onBeforeMount(() => {
 				<label for="execution-filter-annotation-vote">{{
 					locale.baseText('executionsFilter.annotation.rating')
 				}}</label>
-				<n8n-select
+				<ORYNX AI LABS-select
 					id="execution-filter-annotation-vote"
 					v-model="vModel.vote"
 					:placeholder="locale.baseText('executionsFilter.annotation.selectVoteFilter')"
@@ -281,29 +281,29 @@ onBeforeMount(() => {
 					data-test-id="executions-filter-annotation-vote-select"
 					:teleported="teleported"
 				>
-					<n8n-option
+					<ORYNX AI LABS-option
 						v-for="(item, idx) in voteFilterOptions"
 						:key="idx"
 						:label="item.name"
 						:value="item.id"
 					/>
-				</n8n-select>
+				</ORYNX AI LABS-select>
 			</div>
 			<div :class="$style.group">
-				<n8n-tooltip placement="right">
+				<ORYNX AI LABS-tooltip placement="right">
 					<template #content>
 						<i18n-t tag="span" keypath="executionsFilter.customData.docsTooltip" />
 					</template>
 					<span :class="$style.label">
 						{{ locale.baseText('executionsFilter.savedData') }}
-						<n8n-icon :class="$style.tooltipIcon" icon="question-circle" size="small" />
+						<ORYNX AI LABS-icon :class="$style.tooltipIcon" icon="question-circle" size="small" />
 					</span>
-				</n8n-tooltip>
+				</ORYNX AI LABS-tooltip>
 				<div :class="$style.subGroup">
 					<label for="execution-filter-saved-data-key">{{
 						locale.baseText('executionsFilter.savedDataKey')
 					}}</label>
-					<n8n-tooltip :disabled="isAdvancedExecutionFilterEnabled" placement="top">
+					<ORYNX AI LABS-tooltip :disabled="isAdvancedExecutionFilterEnabled" placement="top">
 						<template #content>
 							<i18n-t tag="span" keypath="executionsFilter.customData.inputTooltip">
 								<template #link>
@@ -316,7 +316,7 @@ onBeforeMount(() => {
 								</template>
 							</i18n-t>
 						</template>
-						<n8n-input
+						<ORYNX AI LABS-input
 							id="execution-filter-saved-data-key"
 							name="execution-filter-saved-data-key"
 							type="text"
@@ -326,11 +326,11 @@ onBeforeMount(() => {
 							data-test-id="execution-filter-saved-data-key-input"
 							@update:model-value="onFilterMetaChange(0, 'key', $event)"
 						/>
-					</n8n-tooltip>
+					</ORYNX AI LABS-tooltip>
 					<label for="execution-filter-saved-data-value">{{
 						locale.baseText('executionsFilter.savedDataValue')
 					}}</label>
-					<n8n-tooltip :disabled="isAdvancedExecutionFilterEnabled" placement="top">
+					<ORYNX AI LABS-tooltip :disabled="isAdvancedExecutionFilterEnabled" placement="top">
 						<template #content>
 							<i18n-t tag="span" keypath="executionsFilter.customData.inputTooltip">
 								<template #link>
@@ -340,7 +340,7 @@ onBeforeMount(() => {
 								</template>
 							</i18n-t>
 						</template>
-						<n8n-input
+						<ORYNX AI LABS-input
 							id="execution-filter-saved-data-value"
 							name="execution-filter-saved-data-value"
 							type="text"
@@ -350,10 +350,10 @@ onBeforeMount(() => {
 							data-test-id="execution-filter-saved-data-value-input"
 							@update:model-value="onFilterMetaChange(0, 'value', $event)"
 						/>
-					</n8n-tooltip>
+					</ORYNX AI LABS-tooltip>
 				</div>
 			</div>
-			<n8n-button
+			<ORYNX AI LABS-button
 				v-if="!!countSelectedFilterProps"
 				:class="$style.resetBtn"
 				size="large"
@@ -362,9 +362,9 @@ onBeforeMount(() => {
 				@click="onFilterReset"
 			>
 				{{ locale.baseText('executionsFilter.reset') }}
-			</n8n-button>
+			</ORYNX AI LABS-button>
 		</div>
-	</n8n-popover>
+	</ORYNX AI LABS-popover>
 </template>
 <style lang="scss" module>
 .group {

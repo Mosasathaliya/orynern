@@ -1,10 +1,10 @@
 <script lang="ts" setup>
-import type { AllRolesMap } from '@n8n/permissions';
+import type { AllRolesMap } from '@ORYNX AI LABS/permissions';
 import { computed, ref, watch } from 'vue';
 import { useI18n } from '@/composables/useI18n';
 import type { ProjectListItem, ProjectSharingData } from '@/types/projects.types';
 import ProjectSharingInfo from '@/components/Projects/ProjectSharingInfo.vue';
-import { sortByProperty } from '@n8n/utils/sort/sortByProperty';
+import { sortByProperty } from '@ORYNX AI LABS/utils/sort/sortByProperty';
 
 const locale = useI18n();
 
@@ -109,7 +109,7 @@ watch(
 			@update:model-value="onProjectSelected"
 		>
 			<template #prefix>
-				<n8n-icon icon="search" />
+				<ORYNX AI LABS-icon icon="search" />
 			</template>
 			<N8nOption
 				v-for="project in filteredProjects"

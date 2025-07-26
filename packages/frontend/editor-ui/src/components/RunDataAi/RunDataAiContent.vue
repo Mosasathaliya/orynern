@@ -2,7 +2,7 @@
 import type { IAiData, IAiDataContent } from '@/Interface';
 import { useNodeTypesStore } from '@/stores/nodeTypes.store';
 import { useWorkflowsStore } from '@/stores/workflows.store';
-import type { INodeTypeDescription, NodeConnectionType, NodeError } from 'n8n-workflow';
+import type { INodeTypeDescription, NodeConnectionType, NodeError } from 'ORYNX AI LABS-workflow';
 import { computed } from 'vue';
 import NodeIcon from '@/components/NodeIcon.vue';
 import AiRunContentBlock from './AiRunContentBlock.vue';
@@ -91,7 +91,7 @@ const outputError = computed(() => {
 				<ul :class="$style.meta">
 					<li v-if="runMeta?.startTimeMs">{{ runMeta?.executionTimeMs }}ms</li>
 					<li v-if="runMeta?.startTimeMs">
-						<n8n-tooltip>
+						<ORYNX AI LABS-tooltip>
 							<template #content>
 								{{ new Date(runMeta?.startTimeMs).toLocaleString() }}
 							</template>
@@ -102,7 +102,7 @@ const outputError = computed(() => {
 									},
 								})
 							}}
-						</n8n-tooltip>
+						</ORYNX AI LABS-tooltip>
 					</li>
 					<li v-if="runMeta">
 						<ViewSubExecution :task-metadata="runMeta" :display-mode="'ai'" :inline="true" />
@@ -115,9 +115,9 @@ const outputError = computed(() => {
 								},
 							})
 						}}
-						<n8n-info-tip type="tooltip" theme="info-light" tooltip-placement="right">
+						<ORYNX AI LABS-info-tip type="tooltip" theme="info-light" tooltip-placement="right">
 							<ConsumedTokensDetails :consumed-tokens="consumedTokensSum" />
-						</n8n-info-tip>
+						</ORYNX AI LABS-info-tip>
 					</li>
 				</ul>
 			</div>

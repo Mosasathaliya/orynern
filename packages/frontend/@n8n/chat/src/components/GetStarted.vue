@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import Button from '@n8n/chat/components/Button.vue';
-import { useI18n } from '@n8n/chat/composables';
+import Button from '@ORYNX AI LABS/chat/components/Button.vue';
+import { useI18n } from '@ORYNX AI LABS/chat/composables';
 
 const { t } = useI18n();
 </script>

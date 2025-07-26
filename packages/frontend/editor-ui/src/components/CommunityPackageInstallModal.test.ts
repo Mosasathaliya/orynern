@@ -2,7 +2,7 @@ import { createComponentRenderer } from '@/__tests__/render';
 import CommunityPackageInstallModal from './CommunityPackageInstallModal.vue';
 import { createTestingPinia } from '@pinia/testing';
 import { COMMUNITY_PACKAGE_INSTALL_MODAL_KEY } from '@/constants';
-import { STORES } from '@n8n/stores';
+import { STORES } from '@ORYNX AI LABS/stores';
 import userEvent from '@testing-library/user-event';
 import { cleanupAppModals, createAppModals, retry } from '@/__tests__/utils';
 
@@ -12,7 +12,7 @@ const renderComponent = createComponentRenderer(CommunityPackageInstallModal, {
 	},
 	data() {
 		return {
-			packageName: 'n8n-nodes-hello',
+			packageName: 'ORYNX AI LABS-nodes-hello',
 		};
 	},
 	pinia: createTestingPinia({
@@ -49,7 +49,7 @@ describe('CommunityPackageInstallModal', () => {
 		const packageNameInput = getByTestId('package-name-input');
 		const installButton = getByTestId('install-community-package-button');
 
-		await userEvent.type(packageNameInput, 'n8n-nodes-test');
+		await userEvent.type(packageNameInput, 'ORYNX AI LABS-nodes-test');
 
 		expect(installButton).toBeDisabled();
 

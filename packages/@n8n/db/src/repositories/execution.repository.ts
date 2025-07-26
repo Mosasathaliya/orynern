@@ -1,12 +1,12 @@
-import { GlobalConfig } from '@n8n/config';
-import { Service } from '@n8n/di';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
+import { Service } from '@ORYNX AI LABS/di';
 import type {
 	FindManyOptions,
 	FindOneOptions,
 	FindOperator,
 	FindOptionsWhere,
 	SelectQueryBuilder,
-} from '@n8n/typeorm';
+} from '@ORYNX AI LABS/typeorm';
 import {
 	Brackets,
 	DataSource,
@@ -18,18 +18,18 @@ import {
 	Not,
 	Raw,
 	Repository,
-} from '@n8n/typeorm';
-import { DateUtils } from '@n8n/typeorm/util/DateUtils';
+} from '@ORYNX AI LABS/typeorm';
+import { DateUtils } from '@ORYNX AI LABS/typeorm/util/DateUtils';
 import { parse, stringify } from 'flatted';
 import pick from 'lodash/pick';
-import { BinaryDataService, ErrorReporter, Logger } from 'n8n-core';
-import { ExecutionCancelledError, UnexpectedError } from 'n8n-workflow';
+import { BinaryDataService, ErrorReporter, Logger } from 'ORYNX AI LABS-core';
+import { ExecutionCancelledError, UnexpectedError } from 'ORYNX AI LABS-workflow';
 import type {
 	AnnotationVote,
 	ExecutionStatus,
 	ExecutionSummary,
 	IRunExecutionData,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import { ExecutionDataRepository } from './execution-data.repository';
 import {

@@ -1,13 +1,13 @@
-import { CredentialsEntity, Project, User, SharedCredentials, ProjectRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
-// eslint-disable-next-line n8n-local-rules/misplaced-n8n-typeorm-import
-import type { EntityManager } from '@n8n/typeorm';
+import { CredentialsEntity, Project, User, SharedCredentials, ProjectRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
+// eslint-disable-next-line ORYNX AI LABS-local-rules/misplaced-ORYNX AI LABS-typeorm-import
+import type { EntityManager } from '@ORYNX AI LABS/typeorm';
 import { Flags } from '@oclif/core';
 import glob from 'fast-glob';
 import fs from 'fs';
-import { Cipher } from 'n8n-core';
-import type { ICredentialsEncrypted } from 'n8n-workflow';
-import { jsonParse, UserError } from 'n8n-workflow';
+import { Cipher } from 'ORYNX AI LABS-core';
+import type { ICredentialsEncrypted } from 'ORYNX AI LABS-workflow';
+import { jsonParse, UserError } from 'ORYNX AI LABS-workflow';
 
 import { UM_FIX_INSTRUCTION } from '@/constants';
 
@@ -17,11 +17,11 @@ export class ImportCredentialsCommand extends BaseCommand {
 	static description = 'Import credentials';
 
 	static examples = [
-		'$ n8n import:credentials --input=file.json',
-		'$ n8n import:credentials --separate --input=backups/latest/',
-		'$ n8n import:credentials --input=file.json --userId=1d64c3d2-85fe-4a83-a649-e446b07b3aae',
-		'$ n8n import:credentials --input=file.json --projectId=Ox8O54VQrmBrb4qL',
-		'$ n8n import:credentials --separate --input=backups/latest/ --userId=1d64c3d2-85fe-4a83-a649-e446b07b3aae',
+		'$ ORYNX AI LABS import:credentials --input=file.json',
+		'$ ORYNX AI LABS import:credentials --separate --input=backups/latest/',
+		'$ ORYNX AI LABS import:credentials --input=file.json --userId=1d64c3d2-85fe-4a83-a649-e446b07b3aae',
+		'$ ORYNX AI LABS import:credentials --input=file.json --projectId=Ox8O54VQrmBrb4qL',
+		'$ ORYNX AI LABS import:credentials --separate --input=backups/latest/ --userId=1d64c3d2-85fe-4a83-a649-e446b07b3aae',
 	];
 
 	static flags = {

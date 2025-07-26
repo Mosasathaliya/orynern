@@ -2,7 +2,7 @@
 import { computed, ref } from 'vue';
 import { listenForModalChanges, useUIStore } from '@/stores/ui.store';
 import { listenForCredentialChanges, useCredentialsStore } from '@/stores/credentials.store';
-import { assert } from '@n8n/utils/assert';
+import { assert } from '@ORYNX AI LABS/utils/assert';
 import CredentialsDropdown from './CredentialsDropdown.vue';
 import { useI18n } from '@/composables/useI18n';
 import { CREDENTIAL_EDIT_MODAL_KEY } from '@/constants';
@@ -106,7 +106,7 @@ listenForModalChanges({
 				@new-credential="createNewCredential"
 			/>
 
-			<n8n-icon-button
+			<ORYNX AI LABS-icon-button
 				icon="pen"
 				type="secondary"
 				:class="{
@@ -119,7 +119,7 @@ listenForModalChanges({
 			/>
 		</div>
 
-		<n8n-button
+		<ORYNX AI LABS-button
 			v-else
 			:label="`Create new ${props.appName} credential`"
 			data-test-id="create-credential"

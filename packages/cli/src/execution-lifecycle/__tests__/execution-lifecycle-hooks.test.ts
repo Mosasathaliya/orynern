@@ -1,5 +1,5 @@
-import type { Project } from '@n8n/db';
-import { ExecutionRepository } from '@n8n/db';
+import type { Project } from '@ORYNX AI LABS/db';
+import { ExecutionRepository } from '@ORYNX AI LABS/db';
 import { stringify } from 'flatted';
 import { mock } from 'jest-mock-extended';
 import {
@@ -9,8 +9,8 @@ import {
 	Logger,
 	ExecutionLifecycleHooks,
 	BinaryDataConfig,
-} from 'n8n-core';
-import { ExpressionError } from 'n8n-workflow';
+} from 'ORYNX AI LABS-core';
+import { ExpressionError } from 'ORYNX AI LABS-workflow';
 import type {
 	IRunExecutionData,
 	ITaskData,
@@ -21,7 +21,7 @@ import type {
 	IWorkflowBase,
 	WorkflowExecuteMode,
 	ITaskStartedData,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import { EventService } from '@/events/event.service';
 import { ExternalHooks } from '@/external-hooks';

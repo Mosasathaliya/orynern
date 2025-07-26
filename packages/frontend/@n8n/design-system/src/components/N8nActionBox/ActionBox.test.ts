@@ -14,7 +14,7 @@ describe('N8NActionBox', () => {
 				buttonType: 'primary',
 			},
 			global: {
-				stubs: ['n8n-heading', 'n8n-text', 'n8n-button', 'n8n-callout'],
+				stubs: ['ORYNX AI LABS-heading', 'ORYNX AI LABS-text', 'ORYNX AI LABS-button', 'ORYNX AI LABS-callout'],
 			},
 		});
 		expect(wrapper.html()).toMatchSnapshot();

@@ -43,7 +43,7 @@ const onClick = (
 <template>
 	<div
 		role="radiogroup"
-		:class="{ 'n8n-radio-buttons': true, [$style.radioGroup]: true, [$style.disabled]: disabled }"
+		:class="{ 'ORYNX AI LABS-radio-buttons': true, [$style.radioGroup]: true, [$style.disabled]: disabled }"
 	>
 		<RadioButton
 			v-for="option in options"

@@ -2,7 +2,7 @@
 import { useBuilderStore } from '@/stores/builder.store';
 import { useUsersStore } from '@/stores/users.store';
 import { computed, watch, ref, onBeforeUnmount } from 'vue';
-import AskAssistantChat from '@n8n/design-system/components/AskAssistantChat/AskAssistantChat.vue';
+import AskAssistantChat from '@ORYNX AI LABS/design-system/components/AskAssistantChat/AskAssistantChat.vue';
 import { useTelemetry } from '@/composables/useTelemetry';
 import type { IWorkflowDataUpdate } from '@/Interface';
 import { nodeViewEventBus } from '@/event-bus';
@@ -174,7 +174,7 @@ onBeforeUnmount(() => {
 			:loading-message="loadingMessage"
 			:session-id="builderStore.currentSessionId"
 			:mode="i18n.baseText('aiAssistant.builder.mode')"
-			:title="'n8n AI'"
+			:title="'ORYNX AI LABS AI'"
 			:placeholder="i18n.baseText('aiAssistant.builder.placeholder')"
 			@close="emit('close')"
 			@message="onUserMessage"
@@ -187,23 +187,23 @@ onBeforeUnmount(() => {
 				<slot name="header" />
 			</template>
 			<template #placeholder>
-				<n8n-text :class="$style.topText">{{
+				<ORYNX AI LABS-text :class="$style.topText">{{
 					i18n.baseText('aiAssistant.builder.placeholder')
-				}}</n8n-text>
+				}}</ORYNX AI LABS-text>
 			</template>
 			<template v-if="workflowGenerated" #inputPlaceholder>
 				<div :class="$style.newWorkflowButtonWrapper">
-					<n8n-button
+					<ORYNX AI LABS-button
 						type="secondary"
 						size="small"
 						:class="$style.newWorkflowButton"
 						@click="onNewWorkflow"
 					>
 						{{ i18n.baseText('aiAssistant.builder.generateNew') }}
-					</n8n-button>
-					<n8n-text :class="$style.newWorkflowText">
+					</ORYNX AI LABS-button>
+					<ORYNX AI LABS-text :class="$style.newWorkflowText">
 						{{ i18n.baseText('aiAssistant.builder.newWorkflowNotice') }}
-					</n8n-text>
+					</ORYNX AI LABS-text>
 				</div>
 			</template>
 		</AskAssistantChat>

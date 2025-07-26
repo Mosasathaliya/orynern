@@ -1,5 +1,5 @@
-import { WorkflowSharingRole } from '@n8n/permissions';
-import { Column, Entity, ManyToOne, PrimaryColumn } from '@n8n/typeorm';
+import { WorkflowSharingRole } from '@ORYNX AI LABS/permissions';
+import { Column, Entity, ManyToOne, PrimaryColumn } from '@ORYNX AI LABS/typeorm';
 
 import { WithTimestamps } from './abstract-entity';
 import { Project } from './project';

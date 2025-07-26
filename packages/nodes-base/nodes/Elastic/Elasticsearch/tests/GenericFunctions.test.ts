@@ -1,4 +1,4 @@
-import { type IExecuteFunctions, NodeApiError } from 'n8n-workflow';
+import { type IExecuteFunctions, NodeApiError } from 'ORYNX AI LABS-workflow';
 
 import { elasticsearchApiRequest } from '../GenericFunctions';
 

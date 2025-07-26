@@ -6,11 +6,11 @@ import type {
 	ListQueryDb,
 	ScopesField,
 	ProjectRelation,
-} from '@n8n/db';
-import { Service } from '@n8n/di';
-import type { AllRoleTypes, Scope } from '@n8n/permissions';
-import { ALL_ROLES, combineScopes, getRoleScopes } from '@n8n/permissions';
-import { UnexpectedError } from 'n8n-workflow';
+} from '@ORYNX AI LABS/db';
+import { Service } from '@ORYNX AI LABS/di';
+import type { AllRoleTypes, Scope } from '@ORYNX AI LABS/permissions';
+import { ALL_ROLES, combineScopes, getRoleScopes } from '@ORYNX AI LABS/permissions';
+import { UnexpectedError } from 'ORYNX AI LABS-workflow';
 
 import { License } from '@/license';
 

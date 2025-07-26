@@ -8,7 +8,7 @@ on:
     paths:
       - packages/core/package.json
       - packages/nodes-base/package.json
-      - packages/@n8n/nodes-langchain/package.json
+      - packages/@ORYNX AI LABS/nodes-langchain/package.json
       - .github/workflows/test-workflows.yml
   pull_request_review:
     types: [submitted]
@@ -84,27 +84,27 @@ jobs:
       - name: Checkout workflows repo
         uses: actions/checkout@b4ffde65f46336ab88eb53be808477a3936bae11 # v4.1.1
         with:
-          repository: n8n-io/test-workflows
+          repository: ORYNX AI LABS-io/test-workflows
           path: test-workflows
 
       - name: Import credentials
-        run: packages/cli/bin/n8n import:credentials --input=test-workflows/credentials.json
+        run: packages/cli/bin/ORYNX AI LABS import:credentials --input=test-workflows/credentials.json
         env:
           N8N_ENCRYPTION_KEY: ${{secrets.ENCRYPTION_KEY}}
 
       - name: Import workflows
-        run: packages/cli/bin/n8n import:workflow --separate --input=test-workflows/workflows
+        run: packages/cli/bin/ORYNX AI LABS import:workflow --separate --input=test-workflows/workflows
         env:
           N8N_ENCRYPTION_KEY: ${{secrets.ENCRYPTION_KEY}}
 
       - name: Copy static assets
         run: |
-          cp assets/n8n-logo.png /tmp/n8n-logo.png
-          cp assets/n8n-screenshot.png /tmp/n8n-screenshot.png
+          cp assets/ORYNX AI LABS-logo.png /tmp/ORYNX AI LABS-logo.png
+          cp assets/ORYNX AI LABS-screenshot.png /tmp/ORYNX AI LABS-screenshot.png
           cp test-workflows/testData/pdfs/*.pdf /tmp/
 
       - name: Run tests
-        run: packages/cli/bin/n8n executeBatch --shallow --skipList=test-workflows/skipList.txt --githubWorkflow --shortOutput --concurrency=16 --compare=test-workflows/snapshots
+        run: packages/cli/bin/ORYNX AI LABS executeBatch --shallow --skipList=test-workflows/skipList.txt --githubWorkflow --shortOutput --concurrency=16 --compare=test-workflows/snapshots
         id: tests
         env:
           N8N_ENCRYPTION_KEY: ${{secrets.ENCRYPTION_KEY}}

@@ -1,6 +1,6 @@
 import type { MockProxy } from 'jest-mock-extended';
 import { mock } from 'jest-mock-extended';
-import type { ILoadOptionsFunctions } from 'n8n-workflow';
+import type { ILoadOptionsFunctions } from 'ORYNX AI LABS-workflow';
 
 import { getMappingColumns } from '../../methods/resourceMapping';
 
@@ -608,7 +608,7 @@ describe('Microsoft SharePoint Node', () => {
 									allowUnlimitedLength: false,
 									columnName: 'Title',
 									displayFormUrl:
-										'https://mydomain.sharepoint.com/sites/n8ntest10/_layouts/15/listform.aspx?PageType=4&ListId=58a279af-1f06-4392-a5ed-2b37fa1d6c1d',
+										'https://mydomain.sharepoint.com/sites/ORYNX AI LABStest10/_layouts/15/listform.aspx?PageType=4&ListId=58a279af-1f06-4392-a5ed-2b37fa1d6c1d',
 									listId: '58a279af-1f06-4392-a5ed-2b37fa1d6c1d',
 								},
 							},

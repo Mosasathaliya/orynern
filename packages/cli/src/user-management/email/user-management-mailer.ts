@@ -1,13 +1,13 @@
-import { inTest } from '@n8n/backend-common';
-import { GlobalConfig } from '@n8n/config';
-import type { User } from '@n8n/db';
-import { UserRepository } from '@n8n/db';
-import { Container, Service } from '@n8n/di';
+import { inTest } from '@ORYNX AI LABS/backend-common';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
+import type { User } from '@ORYNX AI LABS/db';
+import { UserRepository } from '@ORYNX AI LABS/db';
+import { Container, Service } from '@ORYNX AI LABS/di';
 import { existsSync } from 'fs';
 import { readFile } from 'fs/promises';
 import Handlebars from 'handlebars';
-import { Logger } from 'n8n-core';
-import type { IWorkflowBase } from 'n8n-workflow';
+import { Logger } from 'ORYNX AI LABS-core';
+import type { IWorkflowBase } from 'ORYNX AI LABS-workflow';
 import { join as pathJoin } from 'path';
 
 import { InternalServerError } from '@/errors/response-errors/internal-server.error';
@@ -58,7 +58,7 @@ export class UserManagementMailer {
 		const template = await this.getTemplate('user-invited');
 		return await this.mailer.sendMail({
 			emailRecipients: inviteEmailData.email,
-			subject: 'You have been invited to n8n',
+			subject: 'You have been invited to ORYNX AI LABS',
 			body: template({ ...this.basePayload, ...inviteEmailData }),
 		});
 	}
@@ -69,7 +69,7 @@ export class UserManagementMailer {
 		const template = await this.getTemplate('password-reset-requested');
 		return await this.mailer.sendMail({
 			emailRecipients: passwordResetData.email,
-			subject: 'n8n password reset',
+			subject: 'ORYNX AI LABS password reset',
 			body: template({ ...this.basePayload, ...passwordResetData }),
 		});
 	}
@@ -98,7 +98,7 @@ export class UserManagementMailer {
 		try {
 			const result = await this.mailer.sendMail({
 				emailRecipients,
-				subject: `${sharer.firstName} has shared an n8n workflow with you`,
+				subject: `${sharer.firstName} has shared an ORYNX AI LABS workflow with you`,
 				body: populateTemplate({
 					workflowName: workflow.name,
 					workflowUrl: `${baseUrl}/workflow/${workflow.id}`,
@@ -153,7 +153,7 @@ export class UserManagementMailer {
 		try {
 			const result = await this.mailer.sendMail({
 				emailRecipients,
-				subject: `${sharer.firstName} has shared an n8n credential with you`,
+				subject: `${sharer.firstName} has shared an ORYNX AI LABS credential with you`,
 				body: populateTemplate({
 					credentialsName,
 					credentialsListUrl: `${baseUrl}/home/credentials`,

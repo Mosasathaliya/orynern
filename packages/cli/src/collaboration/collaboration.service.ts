@@ -1,10 +1,10 @@
-import type { PushPayload } from '@n8n/api-types';
-import type { User } from '@n8n/db';
-import { UserRepository } from '@n8n/db';
-import { Service } from '@n8n/di';
-import { ErrorReporter } from 'n8n-core';
-import type { Workflow } from 'n8n-workflow';
-import { UnexpectedError } from 'n8n-workflow';
+import type { PushPayload } from '@ORYNX AI LABS/api-types';
+import type { User } from '@ORYNX AI LABS/db';
+import { UserRepository } from '@ORYNX AI LABS/db';
+import { Service } from '@ORYNX AI LABS/di';
+import { ErrorReporter } from 'ORYNX AI LABS-core';
+import type { Workflow } from 'ORYNX AI LABS-workflow';
+import { UnexpectedError } from 'ORYNX AI LABS-workflow';
 
 import { CollaborationState } from '@/collaboration/collaboration.state';
 import { Push } from '@/push';

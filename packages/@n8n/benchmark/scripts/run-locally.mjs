@@ -25,24 +25,24 @@ const paths = {
 /**
  * @typedef {Object} Config
  * @property {boolean} isVerbose
- * @property {string[]} n8nSetupsToUse
- * @property {string} n8nTag
+ * @property {string[]} ORYNX AI LABSSetupsToUse
+ * @property {string} ORYNX AI LABSTag
  * @property {string} benchmarkTag
  * @property {string} [runDir]
  * @property {string} [k6ApiToken]
  * @property {string} [resultWebhookUrl]
  * @property {string} [resultWebhookAuthHeader]
- * @property {string} [n8nLicenseCert]
+ * @property {string} [ORYNX AI LABSLicenseCert]
  * @property {string} [vus]
  * @property {string} [duration]
  *
  * @param {Config} config
  */
 export async function runLocally(config) {
-	const runScriptPath = path.join(paths.scriptsDir, 'run-for-n8n-setup.mjs');
+	const runScriptPath = path.join(paths.scriptsDir, 'run-for-ORYNX AI LABS-setup.mjs');
 
 	const cliArgs = flagsObjectToCliArgs({
-		n8nDockerTag: config.n8nTag,
+		ORYNX AI LABSDockerTag: config.ORYNX AI LABSTag,
 		benchmarkDockerTag: config.benchmarkTag,
 		runDir: config.runDir,
 		vus: config.vus,
@@ -51,8 +51,8 @@ export async function runLocally(config) {
 	});
 
 	try {
-		for (const n8nSetup of config.n8nSetupsToUse) {
-			console.log(`Running benchmarks for n8n setup: ${n8nSetup}`);
+		for (const ORYNX AI LABSSetup of config.ORYNX AI LABSSetupsToUse) {
+			console.log(`Running benchmarks for ORYNX AI LABS setup: ${ORYNX AI LABSSetup}`);
 
 			await $({
 				env: {
@@ -60,9 +60,9 @@ export async function runLocally(config) {
 					K6_API_TOKEN: config.k6ApiToken,
 					BENCHMARK_RESULT_WEBHOOK_URL: config.resultWebhookUrl,
 					BENCHMARK_RESULT_WEBHOOK_AUTH_HEADER: config.resultWebhookAuthHeader,
-					N8N_LICENSE_CERT: config.n8nLicenseCert,
+					N8N_LICENSE_CERT: config.ORYNX AI LABSLicenseCert,
 				},
-			})`npx ${runScriptPath} ${cliArgs} ${n8nSetup}`;
+			})`npx ${runScriptPath} ${cliArgs} ${ORYNX AI LABSSetup}`;
 		}
 	} catch (error) {
 		console.error('An error occurred while running the benchmarks:');

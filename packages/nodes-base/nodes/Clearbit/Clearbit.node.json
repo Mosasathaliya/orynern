@@ -1,17 +1,17 @@
 {
-	"node": "n8n-nodes-base.clearbit",
+	"node": "ORYNX AI LABS-nodes-base.clearbit",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Sales"],
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/credentials/clearbit/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/credentials/clearbit/"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.clearbit/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/app-nodes/ORYNX AI LABS-nodes-base.clearbit/"
 			}
 		]
 	}

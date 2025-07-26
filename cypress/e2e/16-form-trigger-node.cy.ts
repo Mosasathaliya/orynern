@@ -4,7 +4,7 @@ import { getVisibleSelect } from '../utils';
 const workflowPage = new WorkflowPage();
 const ndv = new NDV();
 
-describe('n8n Form Trigger', () => {
+describe('ORYNX AI LABS Form Trigger', () => {
 	beforeEach(() => {
 		workflowPage.actions.visit();
 	});
@@ -19,9 +19,9 @@ describe('n8n Form Trigger', () => {
 	});
 
 	it('should fill up form fields', () => {
-		workflowPage.actions.addInitialNodeToCanvas('n8n Form Trigger', {
+		workflowPage.actions.addInitialNodeToCanvas('ORYNX AI LABS Form Trigger', {
 			isTrigger: true,
-			action: 'On new n8n Form event',
+			action: 'On new ORYNX AI LABS Form event',
 		});
 		ndv.getters.parameterInput('formTitle').type('Test Form');
 		ndv.getters.parameterInput('formDescription').type('Test Form Description');

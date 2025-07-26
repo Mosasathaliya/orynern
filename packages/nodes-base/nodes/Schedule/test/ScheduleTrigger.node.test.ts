@@ -1,11 +1,11 @@
-import * as n8nWorkflow from 'n8n-workflow';
+import * as ORYNX AI LABSWorkflow from 'ORYNX AI LABS-workflow';
 
 import { testTriggerNode } from '@test/nodes/TriggerHelpers';
 
 import { ScheduleTrigger } from '../ScheduleTrigger.node';
 
 describe('ScheduleTrigger', () => {
-	Object.defineProperty(n8nWorkflow, 'randomInt', {
+	Object.defineProperty(ORYNX AI LABSWorkflow, 'randomInt', {
 		value: (min: number, max: number) => Math.floor((min + max) / 2),
 	});
 
@@ -104,7 +104,7 @@ describe('ScheduleTrigger', () => {
 					},
 					workflowStaticData: {},
 				}),
-			).rejects.toBeInstanceOf(n8nWorkflow.NodeOperationError);
+			).rejects.toBeInstanceOf(ORYNX AI LABSWorkflow.NodeOperationError);
 		});
 
 		it('should emit when manually executed', async () => {
@@ -152,7 +152,7 @@ describe('ScheduleTrigger', () => {
 					},
 					workflowStaticData: {},
 				}),
-			).rejects.toBeInstanceOf(n8nWorkflow.NodeOperationError);
+			).rejects.toBeInstanceOf(ORYNX AI LABSWorkflow.NodeOperationError);
 		});
 	});
 });

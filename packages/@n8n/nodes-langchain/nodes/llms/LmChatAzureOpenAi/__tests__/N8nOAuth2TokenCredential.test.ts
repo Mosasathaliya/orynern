@@ -1,12 +1,12 @@
-import { ClientOAuth2 } from '@n8n/client-oauth2';
-import type { INode } from 'n8n-workflow';
-import { NodeOperationError } from 'n8n-workflow';
+import { ClientOAuth2 } from '@ORYNX AI LABS/client-oauth2';
+import type { INode } from 'ORYNX AI LABS-workflow';
+import { NodeOperationError } from 'ORYNX AI LABS-workflow';
 
 import { N8nOAuth2TokenCredential } from '../credentials/N8nOAuth2TokenCredential';
 import type { AzureEntraCognitiveServicesOAuth2ApiCredential } from '../types';
 
 // Mock ClientOAuth2
-jest.mock('@n8n/client-oauth2', () => {
+jest.mock('@ORYNX AI LABS/client-oauth2', () => {
 	return {
 		ClientOAuth2: jest.fn().mockImplementation(() => {
 			return {
@@ -27,7 +27,7 @@ const mockNode: INode = {
 	id: '1',
 	name: 'Mock node',
 	typeVersion: 2,
-	type: 'n8n-nodes-base.mock',
+	type: 'ORYNX AI LABS-nodes-base.mock',
 	position: [0, 0],
 	parameters: {},
 };

@@ -1,7 +1,7 @@
 import * as workflowsApi from '@/api/workflows.ee';
 import { EnterpriseEditionFeature } from '@/constants';
-import { STORES } from '@n8n/stores';
-import { useRootStore } from '@n8n/stores/useRootStore';
+import { STORES } from '@ORYNX AI LABS/stores';
+import { useRootStore } from '@ORYNX AI LABS/stores/useRootStore';
 import { useSettingsStore } from '@/stores/settings.store';
 import { defineStore } from 'pinia';
 import { useWorkflowsStore } from '@/stores/workflows.store';

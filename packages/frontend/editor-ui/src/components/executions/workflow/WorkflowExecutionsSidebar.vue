@@ -7,7 +7,7 @@ import WorkflowExecutionsCard from '@/components/executions/workflow/WorkflowExe
 import WorkflowExecutionsInfoAccordion from '@/components/executions/workflow/WorkflowExecutionsInfoAccordion.vue';
 import ExecutionsFilter from '@/components/executions/ExecutionsFilter.vue';
 import { VIEWS } from '@/constants';
-import type { ExecutionSummary } from 'n8n-workflow';
+import type { ExecutionSummary } from 'ORYNX AI LABS-workflow';
 import { useExecutionsStore } from '@/stores/executions.store';
 import type { ExecutionFilterType, IWorkflowDb } from '@/Interface';
 import { isComponentPublicInstance } from '@/utils/typeGuards';
@@ -191,9 +191,9 @@ const goToUpgrade = () => {
 		data-test-id="executions-sidebar"
 	>
 		<div :class="$style.heading">
-			<n8n-heading tag="h2" size="medium" color="text-dark">
+			<ORYNX AI LABS-heading tag="h2" size="medium" color="text-dark">
 				{{ i18n.baseText('generic.executions') }}
-			</n8n-heading>
+			</ORYNX AI LABS-heading>
 
 			<ConcurrentExecutionsHeader
 				v-if="settingsStore.isConcurrencyEnabled"
@@ -220,16 +220,16 @@ const goToUpgrade = () => {
 			@scroll="loadMore(20)"
 		>
 			<div v-if="loading" class="mr-l">
-				<n8n-loading variant="rect" />
+				<ORYNX AI LABS-loading variant="rect" />
 			</div>
 			<div
 				v-if="!loading && executions.length === 0"
 				:class="$style.noResultsContainer"
 				data-test-id="execution-list-empty"
 			>
-				<n8n-text color="text-base" size="medium" align="center">
+				<ORYNX AI LABS-text color="text-base" size="medium" align="center">
 					{{ i18n.baseText('executionsLandingPage.noResults') }}
-				</n8n-text>
+				</ORYNX AI LABS-text>
 			</div>
 			<WorkflowExecutionsCard
 				v-else-if="temporaryExecution"
@@ -253,7 +253,7 @@ const goToUpgrade = () => {
 				/>
 			</TransitionGroup>
 			<div v-if="loadingMore" class="mr-m">
-				<n8n-loading variant="p" :rows="1" />
+				<ORYNX AI LABS-loading variant="p" :rows="1" />
 			</div>
 		</div>
 		<div :class="$style.infoAccordion">

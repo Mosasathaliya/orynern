@@ -100,7 +100,7 @@ watch(
 </script>
 
 <template>
-	<n8n-input
+	<ORYNX AI LABS-input
 		ref="inputRef"
 		data-test-id="ndv-search"
 		:class="{
@@ -116,9 +116,9 @@ watch(
 		@blur="onBlur"
 	>
 		<template #prefix>
-			<n8n-icon :class="$style.ioSearchIcon" icon="search" />
+			<ORYNX AI LABS-icon :class="$style.ioSearchIcon" icon="search" />
 		</template>
-	</n8n-input>
+	</ORYNX AI LABS-input>
 </template>
 
 <style lang="scss" module>

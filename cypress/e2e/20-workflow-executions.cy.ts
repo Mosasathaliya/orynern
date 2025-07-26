@@ -186,7 +186,7 @@ describe('Workflow Executions', () => {
 				.should('eq', newWorkflowName);
 		});
 		// This should be a component test. Abstracting this away into to ensure our lists work.
-		// eslint-disable-next-line n8n-local-rules/no-skipped-tests
+		// eslint-disable-next-line ORYNX AI LABS-local-rules/no-skipped-tests
 		it.skip('should load items and auto scroll after filter change', () => {
 			createMockExecutions();
 			createMockExecutions();

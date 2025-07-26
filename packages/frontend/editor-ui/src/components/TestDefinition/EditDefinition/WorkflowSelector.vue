@@ -5,8 +5,8 @@ import { SAMPLE_EVALUATION_WORKFLOW } from '@/constants.workflows';
 import type { IWorkflowDataCreate } from '@/Interface';
 import { useProjectsStore } from '@/stores/projects.store';
 import { useWorkflowsStore } from '@/stores/workflows.store';
-import { N8nButton, N8nLink } from '@n8n/design-system';
-import type { INodeParameterResourceLocator, IPinData } from 'n8n-workflow';
+import { N8nButton, N8nLink } from '@ORYNX AI LABS/design-system';
+import type { INodeParameterResourceLocator, IPinData } from 'ORYNX AI LABS-workflow';
 import { computed, ref } from 'vue';
 import { useRouter } from 'vue-router';
 

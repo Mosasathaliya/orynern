@@ -8,8 +8,8 @@ import type {
 	INodeType,
 	INodeTypeDescription,
 	IWebhookResponseData,
-} from 'n8n-workflow';
-import { jsonParse, NodeConnectionTypes, NodeOperationError } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { jsonParse, NodeConnectionTypes, NodeOperationError } from 'ORYNX AI LABS-workflow';
 
 import { awsApiRequestSOAP } from './GenericFunctions';
 

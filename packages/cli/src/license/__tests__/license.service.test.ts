@@ -1,5 +1,5 @@
-import type { WorkflowRepository } from '@n8n/db';
-import type { TEntitlement } from '@n8n_io/license-sdk';
+import type { WorkflowRepository } from '@ORYNX AI LABS/db';
+import type { TEntitlement } from '@ORYNX AI LABS_io/license-sdk';
 import axios, { AxiosError } from 'axios';
 import { mock } from 'jest-mock-extended';
 

@@ -3,7 +3,7 @@ import type {
 	IExecuteFunctions,
 	INodeExecutionData,
 	INodeProperties,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import { updateDisplayOptions } from '@utils/utilities';
 
@@ -79,7 +79,7 @@ const properties: INodeProperties[] = [
 				displayName: 'RAW Data',
 				name: 'rawData',
 				type: 'boolean',
-				// eslint-disable-next-line n8n-nodes-base/node-param-default-wrong-for-boolean
+				// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-default-wrong-for-boolean
 				default: 0,
 				description:
 					'Whether the data should be returned RAW instead of parsed into keys according to their header',

@@ -1,6 +1,6 @@
-import { CreateProjectDto, DeleteProjectDto, UpdateProjectDto } from '@n8n/api-types';
-import { ProjectRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
+import { CreateProjectDto, DeleteProjectDto, UpdateProjectDto } from '@ORYNX AI LABS/api-types';
+import { ProjectRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
 import type { Response } from 'express';
 
 import { ProjectController } from '@/controllers/project.controller';

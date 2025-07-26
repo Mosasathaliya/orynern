@@ -1,9 +1,9 @@
-import { NodeVM } from '@n8n/vm2';
+import { NodeVM } from '@ORYNX AI LABS/vm2';
 import { NodeTestHarness } from '@nodes-testing/node-test-harness';
 import { anyNumber, mock } from 'jest-mock-extended';
-import { normalizeItems } from 'n8n-core';
-import type { IExecuteFunctions, IWorkflowDataProxyData } from 'n8n-workflow';
-import { ApplicationError } from 'n8n-workflow';
+import { normalizeItems } from 'ORYNX AI LABS-core';
+import type { IExecuteFunctions, IWorkflowDataProxyData } from 'ORYNX AI LABS-workflow';
+import { ApplicationError } from 'ORYNX AI LABS-workflow';
 
 import { Code } from '../Code.node';
 import { ValidationError } from '../ValidationError';

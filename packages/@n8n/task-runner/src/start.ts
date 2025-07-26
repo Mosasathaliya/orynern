@@ -1,6 +1,6 @@
 import './polyfills';
-import { Container } from '@n8n/di';
-import { ensureError, setGlobalState } from 'n8n-workflow';
+import { Container } from '@ORYNX AI LABS/di';
+import { ensureError, setGlobalState } from 'ORYNX AI LABS-workflow';
 
 import { MainConfig } from './config/main-config';
 import type { HealthCheckServer } from './health-check-server';

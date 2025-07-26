@@ -1,7 +1,7 @@
 import type { Ref } from 'vue';
 import { ref } from 'vue';
-import { NodeConnectionTypes } from 'n8n-workflow';
-import type { Workflow, INode, NodeApiError } from 'n8n-workflow';
+import { NodeConnectionTypes } from 'ORYNX AI LABS-workflow';
+import type { Workflow, INode, NodeApiError } from 'ORYNX AI LABS-workflow';
 import { setActivePinia } from 'pinia';
 
 import { useCanvasMapping } from '@/composables/useCanvasMapping';
@@ -13,7 +13,7 @@ import {
 	mockNodes,
 	mockNodeTypeDescription,
 } from '@/__tests__/mocks';
-import { STORES } from '@n8n/stores';
+import { STORES } from '@ORYNX AI LABS/stores';
 import { MANUAL_TRIGGER_NODE_TYPE, SET_NODE_TYPE, STICKY_NODE_TYPE } from '@/constants';
 import { useWorkflowsStore } from '@/stores/workflows.store';
 import { createCanvasConnectionHandleString, createCanvasConnectionId } from '@/utils/canvasUtils';
@@ -22,7 +22,7 @@ import { MarkerType } from '@vue-flow/core';
 import { createTestingPinia } from '@pinia/testing';
 import { mockedStore } from '@/__tests__/utils';
 import { mock } from 'vitest-mock-extended';
-import { useRootStore } from '@n8n/stores/useRootStore';
+import { useRootStore } from '@ORYNX AI LABS/stores/useRootStore';
 
 beforeEach(() => {
 	const pinia = createTestingPinia({
@@ -845,7 +845,7 @@ describe('useCanvasMapping', () => {
 				});
 
 				expect(nodeIssuesById.value[node.id]).toEqual([
-					'Node Type "n8n-nodes-base.set" is not known.',
+					'Node Type "ORYNX AI LABS-nodes-base.set" is not known.',
 				]);
 			});
 
@@ -884,7 +884,7 @@ describe('useCanvasMapping', () => {
 
 				expect(nodeIssuesById.value[node.id]).toEqual([
 					'Execution error (Error description)',
-					'Node Type "n8n-nodes-base.set" is not known.',
+					'Node Type "ORYNX AI LABS-nodes-base.set" is not known.',
 				]);
 			});
 
@@ -923,7 +923,7 @@ describe('useCanvasMapping', () => {
 				});
 
 				expect(nodeIssuesById.value[node1.id]).toEqual([
-					'Node Type "n8n-nodes-base.set" is not known.',
+					'Node Type "ORYNX AI LABS-nodes-base.set" is not known.',
 				]);
 				expect(nodeIssuesById.value[node2.id]).toEqual(['Execution error (Error description)']);
 			});

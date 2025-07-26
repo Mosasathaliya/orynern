@@ -1,5 +1,5 @@
-import { TaskRunnersConfig } from '@n8n/config';
-import { Service } from '@n8n/di';
+import { TaskRunnersConfig } from '@ORYNX AI LABS/config';
+import { Service } from '@ORYNX AI LABS/di';
 
 import type { DisconnectErrorOptions } from '@/task-runners/task-broker/task-broker-types';
 

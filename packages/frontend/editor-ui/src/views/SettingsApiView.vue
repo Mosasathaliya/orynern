@@ -13,7 +13,7 @@ import { usePageRedirectionHelper } from '@/composables/usePageRedirectionHelper
 import { useUIStore } from '@/stores/ui.store';
 import { useApiKeysStore } from '@/stores/apiKeys.store';
 import { storeToRefs } from 'pinia';
-import { useRootStore } from '@n8n/stores/useRootStore';
+import { useRootStore } from '@ORYNX AI LABS/stores/useRootStore';
 
 const settingsStore = useSettingsStore();
 const uiStore = useUIStore();
@@ -59,7 +59,7 @@ onMounted(async () => {
 });
 
 function onUpgrade() {
-	void goToUpgrade('settings-n8n-api', 'upgrade-api', 'redirect');
+	void goToUpgrade('settings-ORYNX AI LABS-api', 'upgrade-api', 'redirect');
 }
 
 async function getApiKeysAndScopes() {
@@ -109,20 +109,20 @@ function onEdit(id: string) {
 <template>
 	<div :class="$style.container">
 		<div :class="$style.header">
-			<n8n-heading size="2xlarge">
+			<ORYNX AI LABS-heading size="2xlarge">
 				{{ i18n.baseText('settings.api') }}
 				<span :style="{ fontSize: 'var(--font-size-s)', color: 'var(--color-text-light)' }">
 					({{ i18n.baseText('generic.beta') }})
 				</span>
-			</n8n-heading>
+			</ORYNX AI LABS-heading>
 		</div>
 		<p v-if="isPublicApiEnabled && apiKeysSortByCreationDate.length" :class="$style.topHint">
-			<n8n-text>
+			<ORYNX AI LABS-text>
 				<i18n-t keypath="settings.api.view.info" tag="span">
 					<template #apiAction>
 						<a
 							data-test-id="api-docs-link"
-							href="https://docs.n8n.io/api"
+							href="https://docs.ORYNX AI LABS.io/api"
 							target="_blank"
 							v-text="i18n.baseText('settings.api.view.info.api')"
 						/>
@@ -130,13 +130,13 @@ function onEdit(id: string) {
 					<template #webhookAction>
 						<a
 							data-test-id="webhook-docs-link"
-							href="https://docs.n8n.io/integrations/core-nodes/n8n-nodes-base.webhook/"
+							href="https://docs.ORYNX AI LABS.io/integrations/core-nodes/ORYNX AI LABS-nodes-base.webhook/"
 							target="_blank"
 							v-text="i18n.baseText('settings.api.view.info.webhook')"
 						/>
 					</template>
 				</i18n-t>
-			</n8n-text>
+			</ORYNX AI LABS-text>
 		</p>
 
 		<div :class="$style.apiKeysContainer">
@@ -163,7 +163,7 @@ function onEdit(id: string) {
 				}}
 			</N8nText>
 			{{ ' ' }}
-			<n8n-link
+			<ORYNX AI LABS-link
 				v-if="isSwaggerUIEnabled"
 				data-test-id="api-playground-link"
 				:to="apiDocsURL"
@@ -171,8 +171,8 @@ function onEdit(id: string) {
 				size="small"
 			>
 				{{ i18n.baseText('settings.api.view.apiPlayground') }}
-			</n8n-link>
-			<n8n-link
+			</ORYNX AI LABS-link>
+			<ORYNX AI LABS-link
 				v-else
 				data-test-id="api-endpoint-docs-link"
 				:to="apiDocsURL"
@@ -180,19 +180,19 @@ function onEdit(id: string) {
 				size="small"
 			>
 				{{ i18n.baseText(`settings.api.view.external-docs`) }}
-			</n8n-link>
+			</ORYNX AI LABS-link>
 		</div>
 		<div class="mt-m text-right">
-			<n8n-button
+			<ORYNX AI LABS-button
 				v-if="isPublicApiEnabled && apiKeysSortByCreationDate.length"
 				size="large"
 				@click="onCreateApiKey"
 			>
 				{{ i18n.baseText('settings.api.create.button') }}
-			</n8n-button>
+			</ORYNX AI LABS-button>
 		</div>
 
-		<n8n-action-box
+		<ORYNX AI LABS-action-box
 			v-if="!isPublicApiEnabled && cloudPlanStore.userIsTrialing"
 			data-test-id="public-api-upgrade-cta"
 			:heading="i18n.baseText('settings.api.trial.upgradePlan.title')"
@@ -201,7 +201,7 @@ function onEdit(id: string) {
 			@click:button="onUpgrade"
 		/>
 
-		<n8n-action-box
+		<ORYNX AI LABS-action-box
 			v-if="isPublicApiEnabled && !apiKeysSortByCreationDate.length"
 			:button-text="
 				i18n.baseText(loading ? 'settings.api.create.button.loading' : 'settings.api.create.button')

@@ -2,9 +2,9 @@
 import LogsViewConsumedTokenCountText from '@/components/CanvasChat/future/components/LogsViewConsumedTokenCountText.vue';
 import { useI18n } from '@/composables/useI18n';
 import { type LlmTokenUsageData } from '@/Interface';
-import { N8nText } from '@n8n/design-system';
+import { N8nText } from '@ORYNX AI LABS/design-system';
 import { upperFirst } from 'lodash-es';
-import { type ExecutionStatus } from 'n8n-workflow';
+import { type ExecutionStatus } from 'ORYNX AI LABS-workflow';
 import { computed } from 'vue';
 
 const { status, consumedTokens, timeTook } = defineProps<{

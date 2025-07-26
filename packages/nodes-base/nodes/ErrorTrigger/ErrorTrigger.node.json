@@ -1,20 +1,20 @@
 {
-	"node": "n8n-nodes-base.errorTrigger",
+	"node": "ORYNX AI LABS-nodes-base.errorTrigger",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
-	"details": "In n8n, when a workflow execution fails, it can start another workflow. This second workflow can be any arbitrary workflow on your n8n instance. Use the Error Trigger node as your Trigger in the Error workflow.",
+	"details": "In ORYNX AI LABS, when a workflow execution fails, it can start another workflow. This second workflow can be any arbitrary workflow on your ORYNX AI LABS instance. Use the Error Trigger node as your Trigger in the Error workflow.",
 	"categories": ["Development", "Core Nodes"],
 	"resources": {
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.errortrigger/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/core-nodes/ORYNX AI LABS-nodes-base.errortrigger/"
 			}
 		],
 		"generic": [
 			{
-				"label": "Creating Error Workflows in n8n",
+				"label": "Creating Error Workflows in ORYNX AI LABS",
 				"icon": "🌪",
-				"url": "https://n8n.io/blog/creating-error-workflows-in-n8n/"
+				"url": "https://ORYNX AI LABS.io/blog/creating-error-workflows-in-ORYNX AI LABS/"
 			}
 		]
 	},

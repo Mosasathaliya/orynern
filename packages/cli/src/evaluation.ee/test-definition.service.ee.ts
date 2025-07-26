@@ -1,6 +1,6 @@
-import type { MockedNodeItem, TestDefinition } from '@n8n/db';
-import { AnnotationTagRepository, TestDefinitionRepository } from '@n8n/db';
-import { Service } from '@n8n/di';
+import type { MockedNodeItem, TestDefinition } from '@ORYNX AI LABS/db';
+import { AnnotationTagRepository, TestDefinitionRepository } from '@ORYNX AI LABS/db';
+import { Service } from '@ORYNX AI LABS/di';
 
 import { BadRequestError } from '@/errors/response-errors/bad-request.error';
 import { NotFoundError } from '@/errors/response-errors/not-found.error';

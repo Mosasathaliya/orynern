@@ -1,7 +1,7 @@
-import type { CredentialsEntity } from '@n8n/db';
-import type { WorkflowEntity } from '@n8n/db';
-import { CredentialsRepository } from '@n8n/db';
-import { WorkflowRepository } from '@n8n/db';
+import type { CredentialsEntity } from '@ORYNX AI LABS/db';
+import type { WorkflowEntity } from '@ORYNX AI LABS/db';
+import { CredentialsRepository } from '@ORYNX AI LABS/db';
+import { WorkflowRepository } from '@ORYNX AI LABS/db';
 
 import { NamingService } from '@/services/naming.service';
 import { mockInstance } from '@test/mocking';

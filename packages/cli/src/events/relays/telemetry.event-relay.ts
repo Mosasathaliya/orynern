@@ -1,15 +1,15 @@
-import { GlobalConfig } from '@n8n/config';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
 import {
 	CredentialsRepository,
 	ProjectRelationRepository,
 	SharedWorkflowRepository,
 	WorkflowRepository,
-} from '@n8n/db';
-import { Service } from '@n8n/di';
+} from '@ORYNX AI LABS/db';
+import { Service } from '@ORYNX AI LABS/di';
 import { snakeCase } from 'change-case';
-import { BinaryDataConfig, InstanceSettings } from 'n8n-core';
-import type { ExecutionStatus, INodesGraphResult, ITelemetryTrackProperties } from 'n8n-workflow';
-import { TelemetryHelpers } from 'n8n-workflow';
+import { BinaryDataConfig, InstanceSettings } from 'ORYNX AI LABS-core';
+import type { ExecutionStatus, INodesGraphResult, ITelemetryTrackProperties } from 'ORYNX AI LABS-workflow';
+import { TelemetryHelpers } from 'ORYNX AI LABS-workflow';
 import os from 'node:os';
 import { get as pslGet } from 'psl';
 
@@ -805,8 +805,8 @@ export class TelemetryEventRelay extends EventRelay {
 		const info = {
 			version_cli: N8N_VERSION,
 			db_type: this.globalConfig.database.type,
-			n8n_version_notifications_enabled: this.globalConfig.versionNotifications.enabled,
-			n8n_disable_production_main_process:
+			ORYNX AI LABS_version_notifications_enabled: this.globalConfig.versionNotifications.enabled,
+			ORYNX AI LABS_disable_production_main_process:
 				this.globalConfig.endpoints.disableProductionWebhooksOnMainProcess,
 			system_info: {
 				os: {
@@ -834,8 +834,8 @@ export class TelemetryEventRelay extends EventRelay {
 				executions_data_prune: this.globalConfig.executions.pruneData,
 				executions_data_max_age: this.globalConfig.executions.pruneDataMaxAge,
 			},
-			n8n_deployment_type: config.getEnv('deployment.type'),
-			n8n_binary_data_mode: this.binaryDataConfig.mode,
+			ORYNX AI LABS_deployment_type: config.getEnv('deployment.type'),
+			ORYNX AI LABS_binary_data_mode: this.binaryDataConfig.mode,
 			smtp_set_up: this.globalConfig.userManagement.emails.mode === 'smtp',
 			ldap_allowed: authenticationMethod === 'ldap',
 			saml_enabled: authenticationMethod === 'saml',

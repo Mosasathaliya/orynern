@@ -24,17 +24,17 @@ function onButtonClick() {
 		<font-awesome-icon icon="exclamation-triangle" :class="$style.icon" />
 		<div :class="$style.message">
 			<div>
-				<n8n-heading size="2xlarge">
+				<ORYNX AI LABS-heading size="2xlarge">
 					{{ i18n.baseText(messageKey) }}
-				</n8n-heading>
+				</ORYNX AI LABS-heading>
 			</div>
 			<div>
-				<n8n-text v-if="errorCode" size="large">
+				<ORYNX AI LABS-text v-if="errorCode" size="large">
 					{{ errorCode }} {{ i18n.baseText('error') }}
-				</n8n-text>
+				</ORYNX AI LABS-text>
 			</div>
 		</div>
-		<n8n-button :label="i18n.baseText(redirectTextKey)" @click="onButtonClick" />
+		<ORYNX AI LABS-button :label="i18n.baseText(redirectTextKey)" @click="onButtonClick" />
 	</div>
 </template>
 

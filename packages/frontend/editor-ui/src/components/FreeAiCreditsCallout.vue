@@ -10,11 +10,11 @@ import { useProjectsStore } from '@/stores/projects.store';
 import { useSettingsStore } from '@/stores/settings.store';
 import { useUsersStore } from '@/stores/users.store';
 import { computed, ref } from 'vue';
-import { OPEN_AI_API_CREDENTIAL_TYPE } from 'n8n-workflow';
+import { OPEN_AI_API_CREDENTIAL_TYPE } from 'ORYNX AI LABS-workflow';
 
-const LANGCHAIN_NODES_PREFIX = '@n8n/n8n-nodes-langchain.';
+const LANGCHAIN_NODES_PREFIX = '@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.';
 
-const N8N_NODES_PREFIX = '@n8n/n8n-nodes.';
+const N8N_NODES_PREFIX = '@ORYNX AI LABS/ORYNX AI LABS-nodes.';
 
 const NODES_WITH_OPEN_AI_API_CREDENTIAL = [
 	`${LANGCHAIN_NODES_PREFIX}openAi`,
@@ -90,7 +90,7 @@ const onClaimCreditsClicked = async () => {
 </script>
 <template>
 	<div class="mt-xs">
-		<n8n-callout
+		<ORYNX AI LABS-callout
 			v-if="userCanClaimOpenAiCredits && !showSuccessCallout"
 			theme="secondary"
 			icon="exclamation-circle"
@@ -101,7 +101,7 @@ const onClaimCreditsClicked = async () => {
 				})
 			}}
 			<template #trailingContent>
-				<n8n-button
+				<ORYNX AI LABS-button
 					type="tertiary"
 					size="small"
 					:label="i18n.baseText('freeAi.credits.callout.claim.button.label')"
@@ -109,18 +109,18 @@ const onClaimCreditsClicked = async () => {
 					@click="onClaimCreditsClicked"
 				/>
 			</template>
-		</n8n-callout>
-		<n8n-callout v-else-if="showSuccessCallout" theme="success" icon="check-circle">
-			<n8n-text size="small">
+		</ORYNX AI LABS-callout>
+		<ORYNX AI LABS-callout v-else-if="showSuccessCallout" theme="success" icon="check-circle">
+			<ORYNX AI LABS-text size="small">
 				{{
 					i18n.baseText('freeAi.credits.callout.success.title.part1', {
 						interpolate: { credits: settingsStore.aiCreditsQuota },
 					})
-				}}</n8n-text
+				}}</ORYNX AI LABS-text
 			>&nbsp;
-			<n8n-text size="small" bold="true">
-				{{ i18n.baseText('freeAi.credits.callout.success.title.part2') }}</n8n-text
+			<ORYNX AI LABS-text size="small" bold="true">
+				{{ i18n.baseText('freeAi.credits.callout.success.title.part2') }}</ORYNX AI LABS-text
 			>
-		</n8n-callout>
+		</ORYNX AI LABS-callout>
 	</div>
 </template>

@@ -1,10 +1,10 @@
-const sharedOptions = require('@n8n/eslint-config/shared');
+const sharedOptions = require('@ORYNX AI LABS/eslint-config/shared');
 
 /**
  * @type {import('@types/eslint').ESLint.ConfigData}
  */
 module.exports = {
-	extends: ['@n8n/eslint-config/base'],
+	extends: ['@ORYNX AI LABS/eslint-config/base'],
 
 	...sharedOptions(__dirname),
 };

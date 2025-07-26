@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import TitledList from '@/components/TitledList.vue';
 import { useI18n } from '@/composables/useI18n';
-import { N8nTooltip, N8nIcon } from '@n8n/design-system';
+import { N8nTooltip, N8nIcon } from '@ORYNX AI LABS/design-system';
 
 defineProps<{
 	issues: string[];

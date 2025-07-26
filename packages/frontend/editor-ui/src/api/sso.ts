@@ -1,4 +1,4 @@
-import type { SamlPreferences, SamlToggleDto } from '@n8n/api-types';
+import type { SamlPreferences, SamlToggleDto } from '@ORYNX AI LABS/api-types';
 import { makeRestApiRequest } from '@/utils/apiUtils';
 import type { IRestApiContext, SamlPreferencesExtractedData } from '@/Interface';
 

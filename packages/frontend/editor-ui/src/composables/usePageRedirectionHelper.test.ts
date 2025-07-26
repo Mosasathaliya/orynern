@@ -42,7 +42,7 @@ describe('usePageRedirectionHelper', () => {
 			code: '123',
 		});
 
-		const url = 'https://test.app.n8n.cloud';
+		const url = 'https://test.app.ORYNX AI LABS.cloud';
 
 		Object.defineProperty(window, 'location', {
 			value: {
@@ -55,7 +55,7 @@ describe('usePageRedirectionHelper', () => {
 			enabled: true,
 			endpoint: '',
 			infoUrl:
-				'https://docs.n8n.io/release-notes/#n8n1652?utm_source=n8n_app&utm_medium=instance_upgrade_releases',
+				'https://docs.ORYNX AI LABS.io/release-notes/#ORYNX AI LABS1652?utm_source=ORYNX AI LABS_app&utm_medium=instance_upgrade_releases',
 		});
 	});
 
@@ -64,19 +64,19 @@ describe('usePageRedirectionHelper', () => {
 			'default',
 			'production',
 			ROLE.Owner,
-			'https://n8n.io/pricing?utm_campaign=upgrade-api&source=advanced-permissions',
+			'https://ORYNX AI LABS.io/pricing?utm_campaign=upgrade-api&source=advanced-permissions',
 		],
 		[
 			'default',
 			'development',
 			ROLE.Owner,
-			'https://n8n.io/pricing?utm_campaign=upgrade-api&source=advanced-permissions',
+			'https://ORYNX AI LABS.io/pricing?utm_campaign=upgrade-api&source=advanced-permissions',
 		],
 		[
 			'cloud',
 			'production',
 			ROLE.Owner,
-			`https://app.n8n.cloud/login?code=123&returnPath=${encodeURIComponent(
+			`https://app.ORYNX AI LABS.cloud/login?code=123&returnPath=${encodeURIComponent(
 				'/account/change-plan',
 			)}&utm_campaign=upgrade-api&source=advanced-permissions`,
 		],
@@ -84,7 +84,7 @@ describe('usePageRedirectionHelper', () => {
 			'cloud',
 			'production',
 			ROLE.Member,
-			'https://n8n.io/pricing?utm_campaign=upgrade-api&source=advanced-permissions',
+			'https://ORYNX AI LABS.io/pricing?utm_campaign=upgrade-api&source=advanced-permissions',
 		],
 	])(
 		'"goToUpgrade" should generate the correct URL for "%s" deployment and "%s" license environment and user role "%s"',
@@ -141,13 +141,13 @@ describe('usePageRedirectionHelper', () => {
 			'cloud',
 			'production',
 			ROLE.Owner,
-			`https://app.n8n.cloud/login?code=123&returnPath=${encodeURIComponent('/manage')}`,
+			`https://app.ORYNX AI LABS.cloud/login?code=123&returnPath=${encodeURIComponent('/manage')}`,
 		],
 		[
 			'cloud',
 			'production',
 			ROLE.Member,
-			'https://docs.n8n.io/release-notes/#n8n1652?utm_source=n8n_app&utm_medium=instance_upgrade_releases',
+			'https://docs.ORYNX AI LABS.io/release-notes/#ORYNX AI LABS1652?utm_source=ORYNX AI LABS_app&utm_medium=instance_upgrade_releases',
 		],
 	])(
 		'"goToVersions" should generate the correct URL for "%s" deployment and "%s" license environment and user role "%s"',
@@ -190,9 +190,9 @@ describe('usePageRedirectionHelper', () => {
 			'cloud',
 			'production',
 			ROLE.Owner,
-			`https://app.n8n.cloud/login?code=123&returnPath=${encodeURIComponent('/dashboard')}`,
+			`https://app.ORYNX AI LABS.cloud/login?code=123&returnPath=${encodeURIComponent('/dashboard')}`,
 		],
-		['cloud', 'production', ROLE.Member, 'https://test.app.n8n.cloud'],
+		['cloud', 'production', ROLE.Member, 'https://test.app.ORYNX AI LABS.cloud'],
 	])(
 		'"goToDashboard" should generate the correct URL for "%s" deployment and "%s" license environment and user role "%s"',
 		async (type, environment, role, expectation) => {

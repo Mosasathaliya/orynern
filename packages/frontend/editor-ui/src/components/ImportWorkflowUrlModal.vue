@@ -42,7 +42,7 @@ const focusInput = async () => {
 	>
 		<template #content>
 			<div :class="$style.noScrollbar">
-				<n8n-input
+				<ORYNX AI LABS-input
 					ref="inputRef"
 					v-model="url"
 					:placeholder="i18n.baseText('mainSidebar.prompt.workflowUrl')"
@@ -57,7 +57,7 @@ const focusInput = async () => {
 		</template>
 		<template #footer>
 			<div :class="$style.footer">
-				<n8n-button
+				<ORYNX AI LABS-button
 					type="primary"
 					float="right"
 					:disabled="!url || !isValid"
@@ -65,15 +65,15 @@ const focusInput = async () => {
 					@click="confirm"
 				>
 					{{ i18n.baseText('mainSidebar.prompt.import') }}
-				</n8n-button>
-				<n8n-button
+				</ORYNX AI LABS-button>
+				<ORYNX AI LABS-button
 					type="secondary"
 					float="right"
 					data-test-id="cancel-workflow-import-url-button"
 					@click="closeModal"
 				>
 					{{ i18n.baseText('mainSidebar.prompt.cancel') }}
-				</n8n-button>
+				</ORYNX AI LABS-button>
 			</div>
 		</template>
 	</Modal>

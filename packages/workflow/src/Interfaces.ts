@@ -1,6 +1,6 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
 import type { CallbackManager as CallbackManagerLC } from '@langchain/core/callbacks/manager';
-import type { LogScope } from '@n8n/config';
+import type { LogScope } from '@ORYNX AI LABS/config';
 import type { AxiosProxyConfig, GenericAbortSignal } from 'axios';
 import type * as express from 'express';
 import type FormData from 'form-data';
@@ -1919,7 +1919,7 @@ export type ExpressionString = `={{${string}}}`;
 
 export type NodeDefaults = Partial<{
 	/**
-	 * @deprecated Use {@link INodeTypeBaseDescription.iconColor|iconColor} instead. `iconColor` supports dark mode and uses preset colors from n8n's design system.
+	 * @deprecated Use {@link INodeTypeBaseDescription.iconColor|iconColor} instead. `iconColor` supports dark mode and uses preset colors from ORYNX AI LABS's design system.
 	 */
 	color: string;
 	name: string;
@@ -2580,11 +2580,11 @@ export interface INodeGraphItem {
 	method?: string; // HTTP Request node v2
 	src_node_id?: string;
 	src_instance_id?: string;
-	agent?: string; //@n8n/n8n-nodes-langchain.agent
+	agent?: string; //@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.agent
 	prompts?: IDataObject[] | IDataObject; //ai node's prompts, cloud only
 	toolSettings?: IDataObject; //various langchain tool's settings
 	sql?: string; //merge node combineBySql, cloud only
-	workflow_id?: string; //@n8n/n8n-nodes-langchain.toolWorkflow and n8n-nodes-base.executeWorkflow
+	workflow_id?: string; //@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.toolWorkflow and ORYNX AI LABS-nodes-base.executeWorkflow
 	runs?: number;
 	items_total?: number;
 	metric_names?: string[];
@@ -2894,7 +2894,7 @@ export type CallbackManager = CallbackManagerLC;
 export type IPersonalizationSurveyAnswersV4 = {
 	version: 'v4';
 	personalization_survey_submitted_at: string;
-	personalization_survey_n8n_version: string;
+	personalization_survey_ORYNX AI LABS_version: string;
 	automationGoalDevops?: string[] | null;
 	automationGoalDevopsOther?: string | null;
 	companyIndustryExtended?: string[] | null;

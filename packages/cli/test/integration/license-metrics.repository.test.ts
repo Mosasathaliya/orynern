@@ -1,7 +1,7 @@
-import { StatisticsNames } from '@n8n/db';
-import { LicenseMetricsRepository } from '@n8n/db';
-import { WorkflowStatisticsRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
+import { StatisticsNames } from '@ORYNX AI LABS/db';
+import { LicenseMetricsRepository } from '@ORYNX AI LABS/db';
+import { WorkflowStatisticsRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
 
 import { createManyCredentials } from './shared/db/credentials';
 import { createAdmin, createMember, createOwner, createUser } from './shared/db/users';

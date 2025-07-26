@@ -1,17 +1,17 @@
 {
-	"node": "n8n-nodes-base.Brandfetch",
+	"node": "ORYNX AI LABS-nodes-base.Brandfetch",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Utility", "Sales"],
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/credentials/brandfetch/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/credentials/brandfetch/"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.brandfetch/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/app-nodes/ORYNX AI LABS-nodes-base.brandfetch/"
 			}
 		]
 	}

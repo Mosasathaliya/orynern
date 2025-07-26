@@ -1,8 +1,8 @@
-import { GlobalConfig } from '@n8n/config';
-import type { Project, User, CreateExecutionPayload } from '@n8n/db';
-import { ExecutionRepository, WorkflowRepository } from '@n8n/db';
-import { Service } from '@n8n/di';
-import { ErrorReporter, Logger } from 'n8n-core';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
+import type { Project, User, CreateExecutionPayload } from '@ORYNX AI LABS/db';
+import { ExecutionRepository, WorkflowRepository } from '@ORYNX AI LABS/db';
+import { Service } from '@ORYNX AI LABS/di';
+import { ErrorReporter, Logger } from 'ORYNX AI LABS-core';
 import type {
 	IDeferredPromise,
 	IExecuteData,
@@ -15,8 +15,8 @@ import type {
 	WorkflowExecuteMode,
 	IWorkflowExecutionDataProcess,
 	IWorkflowBase,
-} from 'n8n-workflow';
-import { SubworkflowOperationError, Workflow } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { SubworkflowOperationError, Workflow } from 'ORYNX AI LABS-workflow';
 
 import config from '@/config';
 import { ExecutionDataService } from '@/executions/execution-data.service';
@@ -371,11 +371,11 @@ export class WorkflowExecutionService {
 	 * Select the pinned activator node to use as starter for a manual execution.
 	 *
 	 * In a full manual execution, select the pinned activator that was first added
-	 * to the workflow, prioritizing `n8n-nodes-base.webhook` over other activators.
+	 * to the workflow, prioritizing `ORYNX AI LABS-nodes-base.webhook` over other activators.
 	 *
 	 * In a partial manual execution, if the executed node has parent nodes among the
 	 * pinned activators, select the pinned activator that was first added to the workflow,
-	 * prioritizing `n8n-nodes-base.webhook` over other activators. If the executed node
+	 * prioritizing `ORYNX AI LABS-nodes-base.webhook` over other activators. If the executed node
 	 * has no upstream nodes and is itself is a pinned activator, select it.
 	 */
 	selectPinnedActivatorStarter(workflow: IWorkflowBase, startNodes?: string[], pinData?: IPinData) {
@@ -424,7 +424,7 @@ export class WorkflowExecutionService {
 					!node.disabled &&
 					pinData?.[node.name] &&
 					['trigger', 'webhook'].some((suffix) => node.type.toLowerCase().endsWith(suffix)) &&
-					node.type !== 'n8n-nodes-base.respondToWebhook',
+					node.type !== 'ORYNX AI LABS-nodes-base.respondToWebhook',
 			)
 			.sort((a) => (a.type.endsWith('webhook') ? -1 : 1));
 	}

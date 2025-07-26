@@ -1,6 +1,6 @@
-import { Container } from '@n8n/di';
-import type { FileSystemHelperFunctions, INode } from 'n8n-workflow';
-import { NodeOperationError } from 'n8n-workflow';
+import { Container } from '@ORYNX AI LABS/di';
+import type { FileSystemHelperFunctions, INode } from 'ORYNX AI LABS-workflow';
+import { NodeOperationError } from 'ORYNX AI LABS-workflow';
 import { createReadStream } from 'node:fs';
 import { access as fsAccess, writeFile as fsWriteFile } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
@@ -44,10 +44,10 @@ export function isFilePathBlocked(filePath: string): boolean {
 		return true;
 	}
 
-	//restrict access to .n8n folder, ~/.cache/n8n/public, and other .env config related paths
+	//restrict access to .ORYNX AI LABS folder, ~/.cache/ORYNX AI LABS/public, and other .env config related paths
 	if (blockFileAccessToN8nFiles) {
-		const { n8nFolder, staticCacheDir } = Container.get(InstanceSettings);
-		const restrictedPaths = [n8nFolder, staticCacheDir];
+		const { ORYNX AI LABSFolder, staticCacheDir } = Container.get(InstanceSettings);
+		const restrictedPaths = [ORYNX AI LABSFolder, staticCacheDir];
 
 		if (process.env[CONFIG_FILES]) {
 			restrictedPaths.push(...process.env[CONFIG_FILES].split(','));
@@ -107,7 +107,7 @@ export const getFileSystemHelperFunctions = (node: INode): FileSystemHelperFunct
 	},
 
 	getStoragePath() {
-		return join(Container.get(InstanceSettings).n8nFolder, `storage/${node.type}`);
+		return join(Container.get(InstanceSettings).ORYNX AI LABSFolder, `storage/${node.type}`);
 	},
 
 	async writeContentToFile(filePath, content, flag) {

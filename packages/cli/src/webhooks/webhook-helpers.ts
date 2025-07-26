@@ -6,12 +6,12 @@
 /* eslint-disable prefer-spread */
 /* eslint-disable @typescript-eslint/no-unsafe-member-access */
 /* eslint-disable @typescript-eslint/restrict-template-expressions */
-import { GlobalConfig } from '@n8n/config';
-import type { Project } from '@n8n/db';
-import { Container } from '@n8n/di';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
+import type { Project } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
 import type express from 'express';
 import get from 'lodash/get';
-import { BinaryDataService, ErrorReporter, Logger } from 'n8n-core';
+import { BinaryDataService, ErrorReporter, Logger } from 'ORYNX AI LABS-core';
 import type {
 	IBinaryData,
 	IBinaryKeyData,
@@ -32,7 +32,7 @@ import type {
 	IWorkflowExecutionDataProcess,
 	IWorkflowBase,
 	WebhookResponseData,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import {
 	BINARY_ENCODING,
 	createDeferredPromise,
@@ -43,7 +43,7 @@ import {
 	OperationalError,
 	UnexpectedError,
 	WAIT_NODE_TYPE,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import { finished } from 'stream/promises';
 
 import { ActiveExecutions } from '@/active-executions';

@@ -24,15 +24,15 @@ import { computed, onBeforeUnmount, onMounted, ref, toRaw, toValue } from 'vue';
 
 import { useExpressionEditor } from '@/composables/useExpressionEditor';
 import { htmlEditorEventBus } from '@/event-bus';
-import { n8nCompletionSources } from '@/plugins/codemirror/completions/addCompletions';
+import { ORYNX AI LABSCompletionSources } from '@/plugins/codemirror/completions/addCompletions';
 import { dropInExpressionEditor, mappingDropCursor } from '@/plugins/codemirror/dragAndDrop';
 import {
 	expressionCloseBrackets,
 	expressionCloseBracketsConfig,
 } from '@/plugins/codemirror/expressionCloseBrackets';
 import { editorKeymap } from '@/plugins/codemirror/keymap';
-import { n8nAutocompletion } from '@/plugins/codemirror/n8nLang';
-import { autoCloseTags, htmlLanguage } from 'codemirror-lang-html-n8n';
+import { ORYNX AI LABSAutocompletion } from '@/plugins/codemirror/ORYNX AI LABSLang';
+import { autoCloseTags, htmlLanguage } from 'codemirror-lang-html-ORYNX AI LABS';
 import { codeEditorTheme } from '../CodeNodeEditor/theme';
 import type { Range, Section } from './types';
 import { nonTakenRanges } from './utils';
@@ -57,10 +57,10 @@ const emit = defineEmits<{
 const htmlEditor = ref<HTMLElement>();
 const extensions = computed(() => [
 	bracketMatching(),
-	n8nAutocompletion(),
+	ORYNX AI LABSAutocompletion(),
 	new LanguageSupport(htmlLanguage, [
 		htmlLanguage.data.of({ closeBrackets: expressionCloseBracketsConfig }),
-		n8nCompletionSources().map((source) => htmlLanguage.data.of(source)),
+		ORYNX AI LABSCompletionSources().map((source) => htmlLanguage.data.of(source)),
 	]),
 	autoCloseTags,
 	expressionCloseBrackets(),

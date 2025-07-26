@@ -21,11 +21,11 @@ describe('components', () => {
 					title: 'Title',
 					default: 'Message',
 					aside: '<button>Click me</button>',
-					icon: '<n8n-icon icon="plus-circle" />',
+					icon: '<ORYNX AI LABS-icon icon="plus-circle" />',
 				},
 				global: {
 					components: {
-						'n8n-icon': N8nIcon,
+						'ORYNX AI LABS-icon': N8nIcon,
 					},
 				},
 			});
@@ -33,7 +33,7 @@ describe('components', () => {
 			expect(screen.getByText('Title')).toBeVisible();
 			expect(screen.getByText('Message')).toBeVisible();
 			expect(screen.getByRole('button')).toBeVisible();
-			expect(container.querySelector('.n8n-icon')).toBeInTheDocument();
+			expect(container.querySelector('.ORYNX AI LABS-icon')).toBeInTheDocument();
 		});
 	});
 });

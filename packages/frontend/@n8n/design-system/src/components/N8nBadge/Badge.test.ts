@@ -13,10 +13,10 @@ describe('components', () => {
 						bold: true,
 					},
 					slots: {
-						default: '<n8n-text>Default badge</n8n-text>',
+						default: '<ORYNX AI LABS-text>Default badge</ORYNX AI LABS-text>',
 					},
 					global: {
-						stubs: ['n8n-text'],
+						stubs: ['ORYNX AI LABS-text'],
 					},
 				});
 				expect(wrapper.html()).toMatchSnapshot();
@@ -29,10 +29,10 @@ describe('components', () => {
 						bold: false,
 					},
 					slots: {
-						default: '<n8n-text>Secondary badge</n8n-text>',
+						default: '<ORYNX AI LABS-text>Secondary badge</ORYNX AI LABS-text>',
 					},
 					global: {
-						stubs: ['n8n-text'],
+						stubs: ['ORYNX AI LABS-text'],
 					},
 				});
 				expect(wrapper.html()).toMatchSnapshot();
@@ -40,10 +40,10 @@ describe('components', () => {
 			it('should render with default values correctly', () => {
 				const wrapper = render(N8nBadge, {
 					slots: {
-						default: '<n8n-text>A Badge</n8n-text>',
+						default: '<ORYNX AI LABS-text>A Badge</ORYNX AI LABS-text>',
 					},
 					global: {
-						stubs: ['n8n-text'],
+						stubs: ['ORYNX AI LABS-text'],
 					},
 				});
 				expect(wrapper.html()).toMatchSnapshot();

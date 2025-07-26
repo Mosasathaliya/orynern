@@ -13,19 +13,19 @@ import { runInCloud } from './run-in-cloud.mjs';
 import { runLocally } from './run-locally.mjs';
 
 const paths = {
-	n8nSetupsDir: path.join(path.resolve('scripts'), 'n8n-setups'),
+	ORYNX AI LABSSetupsDir: path.join(path.resolve('scripts'), 'ORYNX AI LABS-setups'),
 };
 
 async function main() {
 	const config = await parseAndValidateConfig();
 
-	const n8nSetupsToUse =
-		config.n8nSetupToUse === 'all' ? readAvailableN8nSetups() : [config.n8nSetupToUse];
+	const ORYNX AI LABSSetupsToUse =
+		config.ORYNX AI LABSSetupToUse === 'all' ? readAvailableN8nSetups() : [config.ORYNX AI LABSSetupToUse];
 
-	console.log('Using n8n tag', config.n8nTag);
+	console.log('Using ORYNX AI LABS tag', config.ORYNX AI LABSTag);
 	console.log('Using benchmark cli tag', config.benchmarkTag);
 	console.log('Using environment', config.env);
-	console.log('Using n8n setups', n8nSetupsToUse.join(', '));
+	console.log('Using ORYNX AI LABS setups', ORYNX AI LABSSetupsToUse.join(', '));
 	console.log('');
 
 	if (config.env === 'cloud') {
@@ -35,9 +35,9 @@ async function main() {
 			k6ApiToken: config.k6ApiToken,
 			resultWebhookUrl: config.resultWebhookUrl,
 			resultWebhookAuthHeader: config.resultWebhookAuthHeader,
-			n8nLicenseCert: config.n8nLicenseCert,
-			n8nTag: config.n8nTag,
-			n8nSetupsToUse,
+			ORYNX AI LABSLicenseCert: config.ORYNX AI LABSLicenseCert,
+			ORYNX AI LABSTag: config.ORYNX AI LABSTag,
+			ORYNX AI LABSSetupsToUse,
 			vus: config.vus,
 			duration: config.duration,
 		});
@@ -48,10 +48,10 @@ async function main() {
 			k6ApiToken: config.k6ApiToken,
 			resultWebhookUrl: config.resultWebhookUrl,
 			resultWebhookAuthHeader: config.resultWebhookAuthHeader,
-			n8nLicenseCert: config.n8nLicenseCert,
-			n8nTag: config.n8nTag,
+			ORYNX AI LABSLicenseCert: config.ORYNX AI LABSLicenseCert,
+			ORYNX AI LABSTag: config.ORYNX AI LABSTag,
 			runDir: config.runDir,
-			n8nSetupsToUse,
+			ORYNX AI LABSSetupsToUse,
 			vus: config.vus,
 			duration: config.duration,
 		});
@@ -63,7 +63,7 @@ async function main() {
 }
 
 function readAvailableN8nSetups() {
-	const setups = fs.readdirSync(paths.n8nSetupsDir);
+	const setups = fs.readdirSync(paths.ORYNX AI LABSSetupsDir);
 
 	return setups;
 }
@@ -72,13 +72,13 @@ function readAvailableN8nSetups() {
  * @typedef {Object} Config
  * @property {boolean} isVerbose
  * @property {'cloud' | 'local'} env
- * @property {string} n8nSetupToUse
- * @property {string} n8nTag
+ * @property {string} ORYNX AI LABSSetupToUse
+ * @property {string} ORYNX AI LABSTag
  * @property {string} benchmarkTag
  * @property {string} [k6ApiToken]
  * @property {string} [resultWebhookUrl]
  * @property {string} [resultWebhookAuthHeader]
- * @property {string} [n8nLicenseCert]
+ * @property {string} [ORYNX AI LABSLicenseCert]
  * @property {string} [runDir]
  * @property {string} [vus]
  * @property {string} [duration]
@@ -95,16 +95,16 @@ async function parseAndValidateConfig() {
 		process.exit(0);
 	}
 
-	const n8nSetupToUse = await getAndValidateN8nSetup(args);
+	const ORYNX AI LABSSetupToUse = await getAndValidateN8nSetup(args);
 	const isVerbose = args.debug || false;
-	const n8nTag = args.n8nTag || process.env.N8N_DOCKER_TAG || 'latest';
+	const ORYNX AI LABSTag = args.ORYNX AI LABSTag || process.env.N8N_DOCKER_TAG || 'latest';
 	const benchmarkTag = args.benchmarkTag || process.env.BENCHMARK_DOCKER_TAG || 'latest';
 	const k6ApiToken = args.k6ApiToken || process.env.K6_API_TOKEN || undefined;
 	const resultWebhookUrl =
 		args.resultWebhookUrl || process.env.BENCHMARK_RESULT_WEBHOOK_URL || undefined;
 	const resultWebhookAuthHeader =
 		args.resultWebhookAuthHeader || process.env.BENCHMARK_RESULT_WEBHOOK_AUTH_HEADER || undefined;
-	const n8nLicenseCert = args.n8nLicenseCert || process.env.N8N_LICENSE_CERT || undefined;
+	const ORYNX AI LABSLicenseCert = args.ORYNX AI LABSLicenseCert || process.env.N8N_LICENSE_CERT || undefined;
 	const runDir = args.runDir || undefined;
 	const env = args.env || 'local';
 	const vus = args.vus;
@@ -118,13 +118,13 @@ async function parseAndValidateConfig() {
 	return {
 		isVerbose,
 		env,
-		n8nSetupToUse,
-		n8nTag,
+		ORYNX AI LABSSetupToUse,
+		ORYNX AI LABSTag,
 		benchmarkTag,
 		k6ApiToken,
 		resultWebhookUrl,
 		resultWebhookAuthHeader,
-		n8nLicenseCert,
+		ORYNX AI LABSLicenseCert,
 		runDir,
 		vus,
 		duration,
@@ -135,37 +135,37 @@ async function parseAndValidateConfig() {
  * @param {minimist.ParsedArgs} args
  */
 async function getAndValidateN8nSetup(args) {
-	// Last parameter is the n8n setup to use
-	const n8nSetupToUse = args._[args._.length - 1];
-	if (!n8nSetupToUse || n8nSetupToUse === 'all') {
+	// Last parameter is the ORYNX AI LABS setup to use
+	const ORYNX AI LABSSetupToUse = args._[args._.length - 1];
+	if (!ORYNX AI LABSSetupToUse || ORYNX AI LABSSetupToUse === 'all') {
 		return 'all';
 	}
 
 	const availableSetups = readAvailableN8nSetups();
 
-	if (!availableSetups.includes(n8nSetupToUse)) {
+	if (!availableSetups.includes(ORYNX AI LABSSetupToUse)) {
 		printUsage();
 		process.exit(1);
 	}
 
-	return n8nSetupToUse;
+	return ORYNX AI LABSSetupToUse;
 }
 
 function printUsage() {
 	const availableSetups = readAvailableN8nSetups();
 
-	console.log(`Usage: zx scripts/${path.basename(__filename)} [n8n setup name]`);
+	console.log(`Usage: zx scripts/${path.basename(__filename)} [ORYNX AI LABS setup name]`);
 	console.log(`   eg: zx scripts/${path.basename(__filename)}`);
 	console.log('');
 	console.log('Options:');
 	console.log(
-		`  [n8n setup name]     Against which n8n setup to run the benchmarks. One of: ${['all', ...availableSetups].join(', ')}. Default is all`,
+		`  [ORYNX AI LABS setup name]     Against which ORYNX AI LABS setup to run the benchmarks. One of: ${['all', ...availableSetups].join(', ')}. Default is all`,
 	);
 	console.log(
 		'  --env                Env where to run the benchmarks. Either cloud or local. Default is local.',
 	);
 	console.log('  --debug              Enable verbose output');
-	console.log('  --n8nTag             Docker tag for n8n image. Default is latest');
+	console.log('  --ORYNX AI LABSTag             Docker tag for ORYNX AI LABS image. Default is latest');
 	console.log('  --benchmarkTag       Docker tag for benchmark cli image. Default is latest');
 	console.log('  --vus                How many concurrent requests to make');
 	console.log('  --duration           Test duration, e.g. 1m or 30s');
@@ -173,7 +173,7 @@ function printUsage() {
 		'  --k6ApiToken         API token for k6 cloud. Default is read from K6_API_TOKEN env var. If omitted, k6 cloud will not be used',
 	);
 	console.log(
-		'  --runDir         Directory to share with the n8n container for storing data. Needed only for local runs.',
+		'  --runDir         Directory to share with the ORYNX AI LABS container for storing data. Needed only for local runs.',
 	);
 	console.log('');
 }

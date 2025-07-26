@@ -1,8 +1,8 @@
 import { defineStore } from 'pinia';
-import { hasScope as genericHasScope } from '@n8n/permissions';
-import type { ScopeOptions, Scope, Resource } from '@n8n/permissions';
+import { hasScope as genericHasScope } from '@ORYNX AI LABS/permissions';
+import type { ScopeOptions, Scope, Resource } from '@ORYNX AI LABS/permissions';
 import { ref } from 'vue';
-import { STORES } from '@n8n/stores';
+import { STORES } from '@ORYNX AI LABS/stores';
 import type { IRole } from '@/Interface';
 
 export const useRBACStore = defineStore(STORES.RBAC, () => {

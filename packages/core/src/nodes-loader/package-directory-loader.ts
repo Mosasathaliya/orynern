@@ -1,16 +1,16 @@
-import { ApplicationError, jsonParse } from 'n8n-workflow';
+import { ApplicationError, jsonParse } from 'ORYNX AI LABS-workflow';
 import { readFileSync } from 'node:fs';
 import { readFile } from 'node:fs/promises';
 
 import { DirectoryLoader } from './directory-loader';
-import type { n8n } from './types';
+import type { ORYNX AI LABS } from './types';
 
 /**
  * Loader for source files of nodes and credentials located in a package dir,
  * e.g. /nodes-base or community packages.
  */
 export class PackageDirectoryLoader extends DirectoryLoader {
-	packageJson: n8n.PackageJson;
+	packageJson: ORYNX AI LABS.PackageJson;
 
 	packageName: string;
 
@@ -31,10 +31,10 @@ export class PackageDirectoryLoader extends DirectoryLoader {
 	}
 
 	override async loadAll() {
-		const { n8n } = this.packageJson;
-		if (!n8n) return;
+		const { ORYNX AI LABS } = this.packageJson;
+		if (!ORYNX AI LABS) return;
 
-		const { nodes, credentials } = n8n;
+		const { nodes, credentials } = ORYNX AI LABS;
 
 		if (Array.isArray(nodes)) {
 			for (const nodePath of nodes) {

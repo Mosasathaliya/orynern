@@ -2,7 +2,7 @@ import { WorkflowsPage } from '../pages';
 
 const workflowsPage = new WorkflowsPage();
 
-describe('n8n.io iframe', () => {
+describe('ORYNX AI LABS.io iframe', () => {
 	describe('when telemetry is disabled', () => {
 		it('should not load the iframe when visiting /home/workflows', () => {
 			cy.overrideSettings({ telemetry: { enabled: false } });
@@ -21,7 +21,7 @@ describe('n8n.io iframe', () => {
 
 			const testUserId = Cypress.env('currentUserId');
 
-			const iframeUrl = `https://n8n.io/self-install?instanceId=${testInstanceId}&userId=${testUserId}`;
+			const iframeUrl = `https://ORYNX AI LABS.io/self-install?instanceId=${testInstanceId}&userId=${testUserId}`;
 
 			cy.intercept(iframeUrl, (req) => req.reply(200)).as('iframeRequest');
 

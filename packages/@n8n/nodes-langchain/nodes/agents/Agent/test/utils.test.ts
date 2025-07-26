@@ -1,7 +1,7 @@
 import type { Tool } from 'langchain/tools';
 import { DynamicStructuredTool } from 'langchain/tools';
-import { NodeOperationError } from 'n8n-workflow';
-import type { INode } from 'n8n-workflow';
+import { NodeOperationError } from 'ORYNX AI LABS-workflow';
+import type { INode } from 'ORYNX AI LABS-workflow';
 import { z } from 'zod';
 
 import { checkForStructuredTools } from '../agents/utils';

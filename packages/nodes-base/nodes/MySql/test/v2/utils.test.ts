@@ -1,4 +1,4 @@
-import type { INode } from 'n8n-workflow';
+import type { INode } from 'ORYNX AI LABS-workflow';
 
 import type { SortRule, WhereClause } from '../../v2/helpers/interfaces';
 import {
@@ -15,7 +15,7 @@ const mySqlMockNode: INode = {
 	id: '1',
 	name: 'MySQL node',
 	typeVersion: 2,
-	type: 'n8n-nodes-base.mySql',
+	type: 'ORYNX AI LABS-nodes-base.mySql',
 	position: [60, 760],
 	parameters: {
 		operation: 'select',

@@ -1,4 +1,4 @@
-import type { INodeProperties, INodePropertyOptions } from 'n8n-workflow';
+import type { INodeProperties, INodePropertyOptions } from 'ORYNX AI LABS-workflow';
 
 export const resource = {
 	name: 'Locale',

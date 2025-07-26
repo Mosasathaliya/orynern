@@ -1,5 +1,5 @@
-import { loadWorkflowInputMappings } from 'n8n-nodes-base/dist/utils/workflowInputsResourceMapping/GenericFunctions';
-import type { ILocalLoadOptionsFunctions, ResourceMapperFields } from 'n8n-workflow';
+import { loadWorkflowInputMappings } from 'ORYNX AI LABS-nodes-base/dist/utils/workflowInputsResourceMapping/GenericFunctions';
+import type { ILocalLoadOptionsFunctions, ResourceMapperFields } from 'ORYNX AI LABS-workflow';
 
 export async function loadSubWorkflowInputs(
 	this: ILocalLoadOptionsFunctions,

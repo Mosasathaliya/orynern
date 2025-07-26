@@ -1,4 +1,4 @@
-import type { IExecuteFunctions, INodeTypeBaseDescription } from 'n8n-workflow';
+import type { IExecuteFunctions, INodeTypeBaseDescription } from 'ORYNX AI LABS-workflow';
 
 import { HttpRequestV3 } from '../../V3/HttpRequestV3.node';
 
@@ -31,7 +31,7 @@ describe('HttpRequestV3', () => {
 			getNodeParameter: jest.fn(),
 			getNode: jest.fn(() => {
 				return {
-					type: 'n8n-nodes-base.httpRequest',
+					type: 'ORYNX AI LABS-nodes-base.httpRequest',
 					typeVersion: 3,
 				};
 			}),

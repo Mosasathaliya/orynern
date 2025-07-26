@@ -1,7 +1,7 @@
 import { watch, computed, ref } from 'vue';
 import { isChatNode } from '../../utils';
 import { type IExecutionResponse } from '@/Interface';
-import { Workflow, type IRunExecutionData } from 'n8n-workflow';
+import { Workflow, type IRunExecutionData } from 'ORYNX AI LABS-workflow';
 import { useWorkflowsStore } from '@/stores/workflows.store';
 import { useNodeHelpers } from '@/composables/useNodeHelpers';
 import { useThrottleFn } from '@vueuse/core';

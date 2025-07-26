@@ -2,7 +2,7 @@
 	"nodes": [
 		{
 			"parameters": {},
-			"type": "n8n-nodes-base.manualTrigger",
+			"type": "ORYNX AI LABS-nodes-base.manualTrigger",
 			"typeVersion": 1,
 			"position": [0, 0],
 			"id": "37ab6212-d506-4b53-b63e-14b6a2a05907",
@@ -189,7 +189,7 @@
 				},
 				"requestOptions": {}
 			},
-			"type": "n8n-nodes-base.microsoftSharePoint",
+			"type": "ORYNX AI LABS-nodes-base.microsoftSharePoint",
 			"typeVersion": 1,
 			"position": [220, 0],
 			"id": "f9037af8-4f52-4f9f-b8ae-de860f890792",
@@ -234,7 +234,7 @@
 					"lastModifiedBy": {
 						"application": {
 							"id": "b9c26603-3c9b-4050-b848-27dfab0a52fa",
-							"displayName": "sharepoint-n8n-test"
+							"displayName": "sharepoint-ORYNX AI LABS-test"
 						},
 						"user": {
 							"displayName": "John Doe",
@@ -248,7 +248,7 @@
 						"listId": "list1",
 						"siteId": "site1"
 					},
-					"webUrl": "https://mydomain.sharepoint.com/sites/n8ntest10/Lists/test/41_.000",
+					"webUrl": "https://mydomain.sharepoint.com/sites/ORYNX AI LABStest10/Lists/test/41_.000",
 					"contentType": {
 						"id": "0x0100362657F7588C5C438072A77E0EF184F4000272C0D1046D984B8097B3C00D199EDE",
 						"name": "Item"

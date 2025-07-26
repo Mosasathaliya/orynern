@@ -1,5 +1,5 @@
-import type { User } from '@n8n/db';
-import type { ExecutionEntity } from '@n8n/db';
+import type { User } from '@ORYNX AI LABS/db';
+import type { ExecutionEntity } from '@ORYNX AI LABS/db';
 
 import type { ActiveWorkflowManager } from '@/active-workflow-manager';
 import { Telemetry } from '@/telemetry';

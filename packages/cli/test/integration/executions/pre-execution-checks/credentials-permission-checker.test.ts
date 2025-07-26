@@ -1,12 +1,12 @@
-import type { Project } from '@n8n/db';
-import type { User } from '@n8n/db';
-import { ProjectRepository } from '@n8n/db';
-import { SharedCredentialsRepository } from '@n8n/db';
-import { SharedWorkflowRepository } from '@n8n/db';
-import { WorkflowRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
-import type { INode, IWorkflowBase } from 'n8n-workflow';
-import { randomInt } from 'n8n-workflow';
+import type { Project } from '@ORYNX AI LABS/db';
+import type { User } from '@ORYNX AI LABS/db';
+import { ProjectRepository } from '@ORYNX AI LABS/db';
+import { SharedCredentialsRepository } from '@ORYNX AI LABS/db';
+import { SharedWorkflowRepository } from '@ORYNX AI LABS/db';
+import { WorkflowRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
+import type { INode, IWorkflowBase } from 'ORYNX AI LABS-workflow';
+import { randomInt } from 'ORYNX AI LABS-workflow';
 import { v4 as uuid } from 'uuid';
 
 import { CredentialsPermissionChecker } from '@/executions/pre-execution-checks';
@@ -93,7 +93,7 @@ describe('check()', () => {
 			{
 				id: uuid(),
 				name: 'Start',
-				type: 'n8n-nodes-base.start',
+				type: 'ORYNX AI LABS-nodes-base.start',
 				typeVersion: 1,
 				parameters: {},
 				position: [0, 0],
@@ -122,7 +122,7 @@ describe('check()', () => {
 			{
 				id: uuid(),
 				name: 'Action Network',
-				type: 'n8n-nodes-base.actionNetwork',
+				type: 'ORYNX AI LABS-nodes-base.actionNetwork',
 				parameters: {},
 				typeVersion: 1,
 				position: [0, 0],
@@ -136,7 +136,7 @@ describe('check()', () => {
 			{
 				id: uuid(),
 				name: 'Action Network 2',
-				type: 'n8n-nodes-base.actionNetwork',
+				type: 'ORYNX AI LABS-nodes-base.actionNetwork',
 				parameters: {},
 				typeVersion: 1,
 				position: [0, 0],
@@ -164,7 +164,7 @@ describe('check()', () => {
 			{
 				id: uuid(),
 				name: 'Action Network',
-				type: 'n8n-nodes-base.actionNetwork',
+				type: 'ORYNX AI LABS-nodes-base.actionNetwork',
 				parameters: {},
 				typeVersion: 1,
 				position: [0, 0] as [number, number],
@@ -178,7 +178,7 @@ describe('check()', () => {
 			{
 				id: uuid(),
 				name: 'Action Network 2',
-				type: 'n8n-nodes-base.actionNetwork',
+				type: 'ORYNX AI LABS-nodes-base.actionNetwork',
 				parameters: {},
 				typeVersion: 1,
 				position: [0, 0] as [number, number],
@@ -206,7 +206,7 @@ describe('check()', () => {
 			{
 				id: uuid(),
 				name: 'Action Network',
-				type: 'n8n-nodes-base.actionNetwork',
+				type: 'ORYNX AI LABS-nodes-base.actionNetwork',
 				parameters: {},
 				typeVersion: 1,
 				position: [0, 0] as [number, number],
@@ -220,7 +220,7 @@ describe('check()', () => {
 			{
 				id: uuid(),
 				name: 'Action Network 2',
-				type: 'n8n-nodes-base.actionNetwork',
+				type: 'ORYNX AI LABS-nodes-base.actionNetwork',
 				parameters: {},
 				typeVersion: 1,
 				position: [0, 0] as [number, number],

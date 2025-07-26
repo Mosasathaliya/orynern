@@ -1,30 +1,30 @@
-# n8n benchmarking tool
+# ORYNX AI LABS benchmarking tool
 
-Tool for executing benchmarks against an n8n instance.
+Tool for executing benchmarks against an ORYNX AI LABS instance.
 
 ## Directory structure
 
 ```text
-packages/@n8n/benchmark
+packages/@ORYNX AI LABS/benchmark
 ├── scenarios        Benchmark scenarios
-├── src              Source code for the n8n-benchmark cli
-├── Dockerfile       Dockerfile for the n8n-benchmark cli
+├── src              Source code for the ORYNX AI LABS-benchmark cli
+├── Dockerfile       Dockerfile for the ORYNX AI LABS-benchmark cli
 ├── scripts          Orchestration scripts
 ```
 
-## Benchmarking an existing n8n instance
+## Benchmarking an existing ORYNX AI LABS instance
 
 The easiest way to run the existing benchmark scenarios is to use the benchmark docker image:
 
 ```sh
-docker pull ghcr.io/n8n-io/n8n-benchmark:latest
+docker pull ghcr.io/ORYNX AI LABS-io/ORYNX AI LABS-benchmark:latest
 # Print the help to list all available flags
-docker run ghcr.io/n8n-io/n8n-benchmark:latest run --help
+docker run ghcr.io/ORYNX AI LABS-io/ORYNX AI LABS-benchmark:latest run --help
 # Run all available benchmark scenarios for 1 minute with 5 concurrent requests
-docker run ghcr.io/n8n-io/n8n-benchmark:latest run \
-	--n8nBaseUrl=https://instance.url \
-	--n8nUserEmail=InstanceOwner@email.com \
-	--n8nUserPassword=InstanceOwnerPassword \
+docker run ghcr.io/ORYNX AI LABS-io/ORYNX AI LABS-benchmark:latest run \
+	--ORYNX AI LABSBaseUrl=https://instance.url \
+	--ORYNX AI LABSUserEmail=InstanceOwner@email.com \
+	--ORYNX AI LABSUserPassword=InstanceOwnerPassword \
 	--vus=5 \
 	--duration=1m \
 	--scenarioFilter=single-webhook
@@ -36,10 +36,10 @@ It is also possible to create your own [benchmark scenarios](#benchmark-scenario
 
 ```sh
 # Assuming your scenarios are located in `./scenarios`, mount them into `/scenarios` in the container
-docker run -v ./scenarios:/scenarios ghcr.io/n8n-io/n8n-benchmark:latest run \
-	--n8nBaseUrl=https://instance.url \
-	--n8nUserEmail=InstanceOwner@email.com \
-	--n8nUserPassword=InstanceOwnerPassword \
+docker run -v ./scenarios:/scenarios ghcr.io/ORYNX AI LABS-io/ORYNX AI LABS-benchmark:latest run \
+	--ORYNX AI LABSBaseUrl=https://instance.url \
+	--ORYNX AI LABSUserEmail=InstanceOwner@email.com \
+	--ORYNX AI LABSUserPassword=InstanceOwnerPassword \
 	--vus=5 \
 	--duration=1m \
 	--testScenariosPath=/scenarios
@@ -47,7 +47,7 @@ docker run -v ./scenarios:/scenarios ghcr.io/n8n-io/n8n-benchmark:latest run \
 
 ## Running the entire benchmark suite
 
-The benchmark suite consists of [benchmark scenarios](#benchmark-scenarios) and different [n8n setups](#n8n-setups).
+The benchmark suite consists of [benchmark scenarios](#benchmark-scenarios) and different [ORYNX AI LABS setups](#ORYNX AI LABS-setups).
 
 ### locally
 
@@ -61,9 +61,9 @@ pnpm benchmark-locally
 pnpm benchmark-in-cloud
 ```
 
-## Running the `n8n-benchmark` cli
+## Running the `ORYNX AI LABS-benchmark` cli
 
-The `n8n-benchmark` cli is a node.js program that runs one or more scenarios against a single n8n instance.
+The `ORYNX AI LABS-benchmark` cli is a node.js program that runs one or more scenarios against a single ORYNX AI LABS instance.
 
 ### Locally with Docker
 
@@ -72,18 +72,18 @@ Build the Docker image:
 ```sh
 # Must be run in the repository root
 # k6 doesn't have an arm64 build available for linux, we need to build against amd64
-docker build --platform linux/amd64 -t n8n-benchmark -f packages/@n8n/benchmark/Dockerfile .
+docker build --platform linux/amd64 -t ORYNX AI LABS-benchmark -f packages/@ORYNX AI LABS/benchmark/Dockerfile .
 ```
 
 Run the image
 
 ```sh
 docker run \
-  -e N8N_USER_EMAIL=user@n8n.io \
+  -e N8N_USER_EMAIL=user@ORYNX AI LABS.io \
   -e N8N_USER_PASSWORD=password \
-  # For macos, n8n running outside docker
+  # For macos, ORYNX AI LABS running outside docker
   -e N8N_BASE_URL=http://host.docker.internal:5678 \
-  n8n-benchmark
+  ORYNX AI LABS-benchmark
 ```
 
 ### Locally without Docker
@@ -97,7 +97,7 @@ Requirements:
 pnpm build
 
 # Run tests against http://localhost:5678 with specified email and password
-N8N_USER_EMAIL=user@n8n.io N8N_USER_PASSWORD=password ./bin/n8n-benchmark run
+N8N_USER_EMAIL=user@ORYNX AI LABS.io N8N_USER_PASSWORD=password ./bin/ORYNX AI LABS-benchmark run
 ```
 
 ## Benchmark scenarios
@@ -110,6 +110,6 @@ A benchmark scenario defines one or multiple steps to execute and measure. It co
 
 Available scenarios are located in [`./scenarios`](./scenarios/).
 
-## n8n setups
+## ORYNX AI LABS setups
 
-A n8n setup defines a single n8n runtime configuration using Docker compose. Different n8n setups are located in [`./scripts/n8nSetups`](./scripts/n8nSetups).
+A ORYNX AI LABS setup defines a single ORYNX AI LABS runtime configuration using Docker compose. Different ORYNX AI LABS setups are located in [`./scripts/ORYNX AI LABSSetups`](./scripts/ORYNX AI LABSSetups).

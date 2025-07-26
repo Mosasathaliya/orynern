@@ -3,7 +3,7 @@
 	"nodes": [
 		{
 			"parameters": {},
-			"type": "n8n-nodes-base.manualTrigger",
+			"type": "ORYNX AI LABS-nodes-base.manualTrigger",
 			"typeVersion": 1,
 			"position": [-220, 500],
 			"id": "660a58a4-9e3c-4d66-908c-26f4d99daff1",
@@ -22,7 +22,7 @@
 					"listMemberships": true
 				}
 			},
-			"type": "n8n-nodes-base.hubspot",
+			"type": "ORYNX AI LABS-nodes-base.hubspot",
 			"typeVersion": 2.1,
 			"position": [0, 400],
 			"id": "c8a9eacd-7b90-4c7e-9a01-6d417c8595de",
@@ -43,7 +43,7 @@
 					"mode": "id"
 				}
 			},
-			"type": "n8n-nodes-base.hubspot",
+			"type": "ORYNX AI LABS-nodes-base.hubspot",
 			"typeVersion": 2.1,
 			"position": [0, 0],
 			"id": "f580a3eb-ac70-4838-8229-f4b1a9c0fe31",
@@ -57,7 +57,7 @@
 		},
 		{
 			"parameters": {
-				"email": "elias@n8n.io",
+				"email": "elias@ORYNX AI LABS.io",
 				"additionalFields": {
 					"annualRevenue": 123,
 					"associatedCompanyId": "=123",
@@ -74,11 +74,11 @@
 					"firstName": "Elias",
 					"postalCode": "9000",
 					"websiteUrl": "example.com",
-					"workEmail": "elias@n8n.io"
+					"workEmail": "elias@ORYNX AI LABS.io"
 				},
 				"options": {}
 			},
-			"type": "n8n-nodes-base.hubspot",
+			"type": "ORYNX AI LABS-nodes-base.hubspot",
 			"typeVersion": 2.1,
 			"position": [0, 200],
 			"id": "6d013a2d-284b-44e3-b1ab-6cd980058d78",
@@ -96,7 +96,7 @@
 				"limit": 2,
 				"additionalFields": {}
 			},
-			"type": "n8n-nodes-base.hubspot",
+			"type": "ORYNX AI LABS-nodes-base.hubspot",
 			"typeVersion": 2.1,
 			"position": [0, 600],
 			"id": "be09f310-c593-41ae-b79c-b44661918e8f",
@@ -114,7 +114,7 @@
 				"limit": 2,
 				"additionalFields": {}
 			},
-			"type": "n8n-nodes-base.hubspot",
+			"type": "ORYNX AI LABS-nodes-base.hubspot",
 			"typeVersion": 2.1,
 			"position": [0, 800],
 			"id": "95b4d7da-612b-4159-b283-36d55d0b6cce",
@@ -152,7 +152,7 @@
 									{
 										"propertyName": "=email",
 										"operator": "CONTAINS_TOKEN",
-										"value": "n8n.io"
+										"value": "ORYNX AI LABS.io"
 									}
 								]
 							}
@@ -163,7 +163,7 @@
 					"direction": "ASCENDING"
 				}
 			},
-			"type": "n8n-nodes-base.hubspot",
+			"type": "ORYNX AI LABS-nodes-base.hubspot",
 			"typeVersion": 2.1,
 			"position": [0, 1000],
 			"id": "68f5e362-b554-48fd-8b1b-982940dd6e7a",

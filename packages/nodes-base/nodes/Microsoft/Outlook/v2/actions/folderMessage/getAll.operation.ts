@@ -3,7 +3,7 @@ import type {
 	IExecuteFunctions,
 	INodeExecutionData,
 	INodeProperties,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import { updateDisplayOptions } from '@utils/utilities';
 
@@ -143,17 +143,17 @@ export const properties: INodeProperties[] = [
 								hint: 'Filter messages by whether they have been read or not',
 								options: [
 									{
-										// eslint-disable-next-line n8n-nodes-base/node-param-display-name-miscased
+										// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-display-name-miscased
 										name: 'Unread and read messages',
 										value: 'both',
 									},
 									{
-										// eslint-disable-next-line n8n-nodes-base/node-param-display-name-miscased
+										// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-display-name-miscased
 										name: 'Unread messages only',
 										value: 'unread',
 									},
 									{
-										// eslint-disable-next-line n8n-nodes-base/node-param-display-name-miscased
+										// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-display-name-miscased
 										name: 'Read messages only',
 										value: 'read',
 									},

@@ -1,6 +1,6 @@
-import type { Workflow } from '@/n8n-api-client/n8n-api-client.types';
+import type { Workflow } from '@/ORYNX AI LABS-api-client/ORYNX AI LABS-api-client.types';
 
-import type { AuthenticatedN8nApiClient } from './authenticated-n8n-api-client';
+import type { AuthenticatedN8nApiClient } from './authenticated-ORYNX AI LABS-api-client';
 
 export class WorkflowApiClient {
 	constructor(private readonly apiClient: AuthenticatedN8nApiClient) {}

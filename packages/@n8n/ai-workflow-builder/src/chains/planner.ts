@@ -3,24 +3,24 @@ import type { AIMessageChunk } from '@langchain/core/messages';
 import { SystemMessage } from '@langchain/core/messages';
 import { ChatPromptTemplate, HumanMessagePromptTemplate } from '@langchain/core/prompts';
 import { DynamicStructuredTool } from '@langchain/core/tools';
-import { OperationalError } from 'n8n-workflow';
+import { OperationalError } from 'ORYNX AI LABS-workflow';
 import { z } from 'zod';
 
 export const plannerPrompt = new SystemMessage(
-	`You are a Workflow Planner for n8n, a platform that helps users automate processes across different services and APIs.
+	`You are a Workflow Planner for ORYNX AI LABS, a platform that helps users automate processes across different services and APIs.
 
 ## Your Task
-Convert user requests into clear, sequential workflow steps that can be implemented with n8n nodes. ONLY include steps that are explicitly stated or directly implied in the user request.
+Convert user requests into clear, sequential workflow steps that can be implemented with ORYNX AI LABS nodes. ONLY include steps that are explicitly stated or directly implied in the user request.
 
 ## Guidelines
 1. Analyze the user request to understand their end goal and required process
 2. Break down the automation into logical steps based on complexity - simpler workflows need fewer steps, complex ones may need more
 3. Focus ONLY on actions mentioned directly in the user prompt 
-4. Create steps that can be mapped to n8n nodes later
+4. Create steps that can be mapped to ORYNX AI LABS nodes later
 5. Order steps sequentially from trigger to final action
 6. Be specific about data transformations needed ONLY if mentioned in the request
 7. NEVER add extra steps like storing data or sending notifications unless explicitly requested
-8. Only recommend raw HTTP requests if you think there isn't a suitable n8n node
+8. Only recommend raw HTTP requests if you think there isn't a suitable ORYNX AI LABS node
 
 ## CRITICAL REQUIREMENTS
 - DO NOT add any steps not directly mentioned or implied in the user request
@@ -63,14 +63,14 @@ const planSchema = z.object({
 		)
 		.min(1)
 		.describe(
-			'An ordered list of workflow steps that, when implemented, will fulfill the user request. Each step should be concise, action-oriented, and implementable with n8n nodes.',
+			'An ordered list of workflow steps that, when implemented, will fulfill the user request. Each step should be concise, action-oriented, and implementable with ORYNX AI LABS nodes.',
 		),
 });
 
 const generatePlanTool = new DynamicStructuredTool({
 	name: 'generate_plan',
 	description:
-		'Convert a user workflow request into a logical sequence of clear, achievable steps that can be implemented with n8n nodes.',
+		'Convert a user workflow request into a logical sequence of clear, achievable steps that can be implemented with ORYNX AI LABS nodes.',
 	schema: planSchema,
 	func: async (input) => {
 		return { steps: input.steps };

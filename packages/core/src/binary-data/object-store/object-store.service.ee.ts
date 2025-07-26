@@ -14,8 +14,8 @@ import {
 	DeleteObjectsCommand,
 	ListObjectsV2Command,
 } from '@aws-sdk/client-s3';
-import { Service } from '@n8n/di';
-import { UnexpectedError } from 'n8n-workflow';
+import { Service } from '@ORYNX AI LABS/di';
+import { UnexpectedError } from 'ORYNX AI LABS-workflow';
 import { createHash } from 'node:crypto';
 import { Readable } from 'node:stream';
 

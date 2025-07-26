@@ -1,13 +1,13 @@
-import type { InsightsDateRange } from '@n8n/api-types';
-import type { LicenseState } from '@n8n/backend-common';
-import type { Project } from '@n8n/db';
-import type { WorkflowEntity } from '@n8n/db';
-import type { IWorkflowDb } from '@n8n/db';
-import type { WorkflowExecuteAfterContext } from '@n8n/decorators';
-import { Container } from '@n8n/di';
+import type { InsightsDateRange } from '@ORYNX AI LABS/api-types';
+import type { LicenseState } from '@ORYNX AI LABS/backend-common';
+import type { Project } from '@ORYNX AI LABS/db';
+import type { WorkflowEntity } from '@ORYNX AI LABS/db';
+import type { IWorkflowDb } from '@ORYNX AI LABS/db';
+import type { WorkflowExecuteAfterContext } from '@ORYNX AI LABS/decorators';
+import { Container } from '@ORYNX AI LABS/di';
 import { mock } from 'jest-mock-extended';
 import { DateTime } from 'luxon';
-import type { IRun } from 'n8n-workflow';
+import type { IRun } from 'ORYNX AI LABS-workflow';
 
 import { mockLogger } from '@test/mocking';
 import { createTeamProject } from '@test-integration/db/projects';

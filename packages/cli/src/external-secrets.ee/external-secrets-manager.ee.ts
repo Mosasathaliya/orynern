@@ -1,8 +1,8 @@
-import { SettingsRepository } from '@n8n/db';
-import { OnShutdown } from '@n8n/decorators';
-import { Service } from '@n8n/di';
-import { Cipher, Logger } from 'n8n-core';
-import { jsonParse, type IDataObject, ensureError, UnexpectedError } from 'n8n-workflow';
+import { SettingsRepository } from '@ORYNX AI LABS/db';
+import { OnShutdown } from '@ORYNX AI LABS/decorators';
+import { Service } from '@ORYNX AI LABS/di';
+import { Cipher, Logger } from 'ORYNX AI LABS-core';
+import { jsonParse, type IDataObject, ensureError, UnexpectedError } from 'ORYNX AI LABS-workflow';
 
 import { EventService } from '@/events/event.service';
 import { License } from '@/license';

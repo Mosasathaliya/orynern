@@ -2,7 +2,7 @@ import { ref } from 'vue';
 import { useHistoryStore } from '@/stores/history.store';
 import { CUSTOM_API_CALL_KEY, PLACEHOLDER_FILLED_AT_EXECUTION_TIME } from '@/constants';
 
-import { NodeHelpers, NodeConnectionTypes } from 'n8n-workflow';
+import { NodeHelpers, NodeConnectionTypes } from 'ORYNX AI LABS-workflow';
 import type {
 	INodeProperties,
 	INodeCredentialDescription,
@@ -26,7 +26,7 @@ import type {
 	NodeConnectionType,
 	IRunExecutionData,
 	NodeHint,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import type {
 	ICredentialsResponse,
@@ -837,28 +837,28 @@ export function useNodeHelpers() {
 
 	/** nodes that would execute only once with such parameters add 'undefined' to parameters values if it is parameter's default value */
 	const SINGLE_EXECUTION_NODES: { [key: string]: { [key: string]: NodeParameterValue[] } } = {
-		'n8n-nodes-base.code': {
+		'ORYNX AI LABS-nodes-base.code': {
 			mode: [undefined, 'runOnceForAllItems'],
 		},
-		'n8n-nodes-base.executeWorkflow': {
+		'ORYNX AI LABS-nodes-base.executeWorkflow': {
 			mode: [undefined, 'once'],
 		},
-		'n8n-nodes-base.crateDb': {
+		'ORYNX AI LABS-nodes-base.crateDb': {
 			operation: [undefined, 'update'], // default insert
 		},
-		'n8n-nodes-base.timescaleDb': {
+		'ORYNX AI LABS-nodes-base.timescaleDb': {
 			operation: [undefined, 'update'], // default insert
 		},
-		'n8n-nodes-base.microsoftSql': {
+		'ORYNX AI LABS-nodes-base.microsoftSql': {
 			operation: [undefined, 'update', 'delete'], // default insert
 		},
-		'n8n-nodes-base.questDb': {
+		'ORYNX AI LABS-nodes-base.questDb': {
 			operation: [undefined], // default insert
 		},
-		'n8n-nodes-base.mongoDb': {
+		'ORYNX AI LABS-nodes-base.mongoDb': {
 			operation: ['insert', 'update'],
 		},
-		'n8n-nodes-base.redis': {
+		'ORYNX AI LABS-nodes-base.redis': {
 			operation: [undefined], // default info
 		},
 	};

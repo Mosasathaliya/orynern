@@ -171,16 +171,16 @@ onMounted(() => {
 <template>
 	<div :class="$style.container">
 		<Logo location="authView" :release-channel="releaseChannel" />
-		<n8n-card>
+		<ORYNX AI LABS-card>
 			<div :class="$style.headerContainer">
-				<n8n-heading size="xlarge" color="text-dark">{{
+				<ORYNX AI LABS-heading size="xlarge" color="text-dark">{{
 					showRecoveryCodeForm
 						? i18.baseText('mfa.recovery.modal.title')
 						: i18.baseText('mfa.code.modal.title')
-				}}</n8n-heading>
+				}}</ORYNX AI LABS-heading>
 			</div>
 			<div :class="[$style.formContainer, reportError ? $style.formError : '']">
-				<n8n-form-inputs
+				<ORYNX AI LABS-form-inputs
 					v-if="formInputs"
 					data-test-id="mfa-login-form"
 					:inputs="formInputs"
@@ -189,7 +189,7 @@ onMounted(() => {
 					@submit="onSubmit"
 				/>
 				<div :class="$style.infoBox">
-					<n8n-text
+					<ORYNX AI LABS-text
 						v-if="!showRecoveryCodeForm && !reportError"
 						size="small"
 						color="text-base"
@@ -197,9 +197,9 @@ onMounted(() => {
 						>{{ i18.baseText('mfa.code.input.info') }}
 						<a data-test-id="mfa-enter-recovery-code-button" @click="onRecoveryCodeClick">{{
 							i18.baseText('mfa.code.input.info.action')
-						}}</a></n8n-text
+						}}</a></ORYNX AI LABS-text
 					>
-					<n8n-text v-if="reportError" color="danger" size="small"
+					<ORYNX AI LABS-text v-if="reportError" color="danger" size="small"
 						>{{ formError }}
 						<a
 							v-if="!showRecoveryCodeForm"
@@ -208,11 +208,11 @@ onMounted(() => {
 						>
 							{{ i18.baseText('mfa.recovery.input.info.action') }}</a
 						>
-					</n8n-text>
+					</ORYNX AI LABS-text>
 				</div>
 			</div>
 			<div>
-				<n8n-button
+				<ORYNX AI LABS-button
 					float="right"
 					:loading="verifyingMfaCode"
 					:label="
@@ -224,7 +224,7 @@ onMounted(() => {
 					:disabled="!hasAnyChanges"
 					@click="onSaveClick"
 				/>
-				<n8n-button
+				<ORYNX AI LABS-button
 					float="left"
 					:label="i18.baseText('mfa.button.back')"
 					size="large"
@@ -232,7 +232,7 @@ onMounted(() => {
 					@click="onBackClick"
 				/>
 			</div>
-		</n8n-card>
+		</ORYNX AI LABS-card>
 	</div>
 </template>
 

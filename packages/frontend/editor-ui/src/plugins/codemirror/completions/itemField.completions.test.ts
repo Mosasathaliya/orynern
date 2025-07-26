@@ -2,7 +2,7 @@ import { createTestingPinia } from '@pinia/testing';
 import { setActivePinia } from 'pinia';
 import { CompletionContext } from '@codemirror/autocomplete';
 import { EditorState } from '@codemirror/state';
-import { n8nLang } from '@/plugins/codemirror/n8nLang';
+import { ORYNX AI LABSLang } from '@/plugins/codemirror/ORYNX AI LABSLang';
 import { useItemFieldCompletions } from '@/components/CodeNodeEditor/completions/itemField.completions';
 
 describe('itemFieldCompletions', () => {
@@ -19,7 +19,7 @@ describe('itemFieldCompletions', () => {
 			const state = EditorState.create({
 				doc: doc.replace('|', ''),
 				selection: { anchor: cursorPosition },
-				extensions: [n8nLang()],
+				extensions: [ORYNX AI LABSLang()],
 			});
 			context = new CompletionContext(state, cursorPosition, true);
 
@@ -40,7 +40,7 @@ describe('itemFieldCompletions', () => {
 			const state = EditorState.create({
 				doc: doc.replace('|', ''),
 				selection: { anchor: cursorPosition },
-				extensions: [n8nLang()],
+				extensions: [ORYNX AI LABSLang()],
 			});
 			context = new CompletionContext(state, cursorPosition, true);
 
@@ -58,7 +58,7 @@ describe('itemFieldCompletions', () => {
 			const state = EditorState.create({
 				doc: doc.replace('|', ''),
 				selection: { anchor: cursorPosition },
-				extensions: [n8nLang()],
+				extensions: [ORYNX AI LABSLang()],
 			});
 			context = new CompletionContext(state, cursorPosition, true);
 
@@ -75,7 +75,7 @@ describe('itemFieldCompletions', () => {
 			const state = EditorState.create({
 				doc: doc.replace('|', ''),
 				selection: { anchor: cursorPosition },
-				extensions: [n8nLang()],
+				extensions: [ORYNX AI LABSLang()],
 			});
 			context = new CompletionContext(state, cursorPosition, true);
 
@@ -93,7 +93,7 @@ describe('itemFieldCompletions', () => {
 			const state = EditorState.create({
 				doc: doc.replace('|', ''),
 				selection: { anchor: cursorPosition },
-				extensions: [n8nLang()],
+				extensions: [ORYNX AI LABSLang()],
 			});
 			context = new CompletionContext(state, cursorPosition, true);
 

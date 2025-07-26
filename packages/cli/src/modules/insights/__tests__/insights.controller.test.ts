@@ -1,5 +1,5 @@
-import { LicenseState } from '@n8n/backend-common';
-import { Container } from '@n8n/di';
+import { LicenseState } from '@ORYNX AI LABS/backend-common';
+import { Container } from '@ORYNX AI LABS/di';
 import { mock } from 'jest-mock-extended';
 
 import type { AuthenticatedRequest } from '@/requests';

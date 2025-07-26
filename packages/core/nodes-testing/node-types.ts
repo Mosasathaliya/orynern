@@ -1,6 +1,6 @@
-import { Service } from '@n8n/di';
-import { NodeHelpers } from 'n8n-workflow';
-import type { INodeType, INodeTypes, IVersionedNodeType } from 'n8n-workflow';
+import { Service } from '@ORYNX AI LABS/di';
+import { NodeHelpers } from 'ORYNX AI LABS-workflow';
+import type { INodeType, INodeTypes, IVersionedNodeType } from 'ORYNX AI LABS-workflow';
 
 import { LoadNodesAndCredentials } from './load-nodes-and-credentials';
 

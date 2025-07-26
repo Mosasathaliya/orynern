@@ -2,9 +2,9 @@ import {
 	ImportWorkflowFromUrlDto,
 	ManualRunQueryDto,
 	TransferWorkflowBodyDto,
-} from '@n8n/api-types';
-import { GlobalConfig } from '@n8n/config';
-import type { Project } from '@n8n/db';
+} from '@ORYNX AI LABS/api-types';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
+import type { Project } from '@ORYNX AI LABS/db';
 import {
 	SharedWorkflow,
 	WorkflowEntity,
@@ -13,7 +13,7 @@ import {
 	TagRepository,
 	SharedWorkflowRepository,
 	WorkflowRepository,
-} from '@n8n/db';
+} from '@ORYNX AI LABS/db';
 import {
 	Body,
 	Delete,
@@ -26,13 +26,13 @@ import {
 	Put,
 	Query,
 	RestController,
-} from '@n8n/decorators';
-// eslint-disable-next-line n8n-local-rules/misplaced-n8n-typeorm-import
-import { In, type FindOptionsRelations } from '@n8n/typeorm';
+} from '@ORYNX AI LABS/decorators';
+// eslint-disable-next-line ORYNX AI LABS-local-rules/misplaced-ORYNX AI LABS-typeorm-import
+import { In, type FindOptionsRelations } from '@ORYNX AI LABS/typeorm';
 import axios from 'axios';
 import express from 'express';
-import { Logger } from 'n8n-core';
-import { UnexpectedError } from 'n8n-workflow';
+import { Logger } from 'ORYNX AI LABS-core';
+import { UnexpectedError } from 'ORYNX AI LABS-workflow';
 import { v4 as uuid } from 'uuid';
 
 import { BadRequestError } from '@/errors/response-errors/bad-request.error';
@@ -264,7 +264,7 @@ export class WorkflowsController {
 			throw new BadRequestError('The URL does not point to valid JSON file!');
 		}
 
-		// Do a very basic check if it is really a n8n-workflow-json
+		// Do a very basic check if it is really a ORYNX AI LABS-workflow-json
 		if (
 			workflowData?.nodes === undefined ||
 			!Array.isArray(workflowData.nodes) ||
@@ -273,7 +273,7 @@ export class WorkflowsController {
 			Array.isArray(workflowData.connections)
 		) {
 			throw new BadRequestError(
-				'The data in the file does not seem to be a n8n workflow JSON file!',
+				'The data in the file does not seem to be a ORYNX AI LABS workflow JSON file!',
 			);
 		}
 

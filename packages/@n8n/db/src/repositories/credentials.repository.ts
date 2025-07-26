@@ -1,6 +1,6 @@
-import { Service } from '@n8n/di';
-import { DataSource, In, Repository, Like } from '@n8n/typeorm';
-import type { FindManyOptions } from '@n8n/typeorm';
+import { Service } from '@ORYNX AI LABS/di';
+import { DataSource, In, Repository, Like } from '@ORYNX AI LABS/typeorm';
+import type { FindManyOptions } from '@ORYNX AI LABS/typeorm';
 
 import { CredentialsEntity } from '../entities';
 import type { User } from '../entities';

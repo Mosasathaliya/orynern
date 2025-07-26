@@ -1,4 +1,4 @@
-import { UserError } from 'n8n-workflow';
+import { UserError } from 'ORYNX AI LABS-workflow';
 
 import { WorkflowEntity } from '../../entities';
 import type { IrreversibleMigration, MigrationContext } from '../migration-types';
@@ -9,7 +9,7 @@ export class PurgeInvalidWorkflowConnections1675940580449 implements Irreversibl
 
 		if (workflowCount > 0) {
 			throw new UserError(
-				'Migration "PurgeInvalidWorkflowConnections1675940580449" is no longer supported. Please upgrade to n8n@1.0.0 first.',
+				'Migration "PurgeInvalidWorkflowConnections1675940580449" is no longer supported. Please upgrade to ORYNX AI LABS@1.0.0 first.',
 			);
 		}
 	}

@@ -7,7 +7,7 @@ import {
 	type INodeTypeDescription,
 	type INodeExecutionData,
 	NodeConnectionTypes,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import type { N8nJsonLoader } from '@utils/N8nJsonLoader';
 
@@ -19,7 +19,7 @@ export class VectorStoreZepInsert implements INodeType {
 		displayName: 'Zep Vector Store: Insert',
 		name: 'vectorStoreZepInsert',
 		hidden: true,
-		// eslint-disable-next-line n8n-nodes-base/node-class-description-icon-not-svg
+		// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-class-description-icon-not-svg
 		icon: 'file:zep.png',
 		group: ['transform'],
 		version: 1,
@@ -35,7 +35,7 @@ export class VectorStoreZepInsert implements INodeType {
 			resources: {
 				primaryDocumentation: [
 					{
-						url: 'https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.vectorstorezep/',
+						url: 'https://docs.ORYNX AI LABS.io/integrations/builtin/cluster-nodes/root-nodes/ORYNX AI LABS-nodes-langchain.vectorstorezep/',
 					},
 				],
 			},

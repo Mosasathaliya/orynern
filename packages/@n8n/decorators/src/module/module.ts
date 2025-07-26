@@ -1,4 +1,4 @@
-import { Container, Service, type Constructable } from '@n8n/di';
+import { Container, Service, type Constructable } from '@ORYNX AI LABS/di';
 
 import { ModuleMetadata } from './module-metadata';
 

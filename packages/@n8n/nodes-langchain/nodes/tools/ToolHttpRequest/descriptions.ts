@@ -1,4 +1,4 @@
-import type { INodeProperties } from 'n8n-workflow';
+import type { INodeProperties } from 'ORYNX AI LABS-workflow';
 
 export const specifyBySelector: INodeProperties = {
 	displayName: 'Specify By',
@@ -53,12 +53,12 @@ export const parametersCollection: INodeProperties = {
 					type: 'options',
 					options: [
 						{
-							// eslint-disable-next-line n8n-nodes-base/node-param-display-name-miscased
+							// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-display-name-miscased
 							name: 'By Model (and is required)',
 							value: 'modelRequired',
 						},
 						{
-							// eslint-disable-next-line n8n-nodes-base/node-param-display-name-miscased
+							// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-display-name-miscased
 							name: 'By Model (but is optional)',
 							value: 'modelOptional',
 						},
@@ -115,7 +115,7 @@ export const placeholderDefinitionsCollection: INodeProperties = {
 					displayName: 'Type',
 					name: 'type',
 					type: 'options',
-					// eslint-disable-next-line n8n-nodes-base/node-param-options-type-unsorted-items
+					// eslint-disable-next-line ORYNX AI LABS-nodes-base/node-param-options-type-unsorted-items
 					options: [
 						{
 							name: 'Not Specified (Default)',
@@ -161,7 +161,7 @@ export const authenticationProperties: INodeProperties[] = [
 		displayName: 'Authentication',
 		name: 'authentication',
 		description:
-			'Select the type of authentication to use if needed, authentication would be done by n8n and your credentials will not be shared with the LLM',
+			'Select the type of authentication to use if needed, authentication would be done by ORYNX AI LABS and your credentials will not be shared with the LLM',
 		noDataExpression: true,
 		type: 'options',
 		options: [

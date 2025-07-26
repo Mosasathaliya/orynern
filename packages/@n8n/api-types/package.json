@@ -1,5 +1,5 @@
 {
-  "name": "@n8n/api-types",
+  "name": "@ORYNX AI LABS/api-types",
   "version": "0.28.0",
   "scripts": {
     "clean": "rimraf dist .turbo",
@@ -21,14 +21,14 @@
     "dist/**/*"
   ],
   "devDependencies": {
-    "@n8n/typescript-config": "workspace:*",
-    "@n8n/config": "workspace:*"
+    "@ORYNX AI LABS/typescript-config": "workspace:*",
+    "@ORYNX AI LABS/config": "workspace:*"
   },
   "dependencies": {
-    "n8n-workflow": "workspace:*",
+    "ORYNX AI LABS-workflow": "workspace:*",
     "xss": "catalog:",
     "zod": "catalog:",
     "zod-class": "0.0.16",
-    "@n8n/permissions": "workspace:*"
+    "@ORYNX AI LABS/permissions": "workspace:*"
   }
 }

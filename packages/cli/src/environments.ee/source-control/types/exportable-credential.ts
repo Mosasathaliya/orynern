@@ -1,4 +1,4 @@
-import type { ICredentialDataDecryptedObject } from 'n8n-workflow';
+import type { ICredentialDataDecryptedObject } from 'ORYNX AI LABS-workflow';
 
 import type { ResourceOwner } from './resource-owner';
 

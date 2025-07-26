@@ -1,6 +1,6 @@
 import { mock } from 'jest-mock-extended';
-import type { PostgresNodeCredentials } from 'n8n-nodes-base/nodes/Postgres/v2/helpers/interfaces';
-import type { IExecuteFunctions } from 'n8n-workflow';
+import type { PostgresNodeCredentials } from 'ORYNX AI LABS-nodes-base/nodes/Postgres/v2/helpers/interfaces';
+import type { IExecuteFunctions } from 'ORYNX AI LABS-workflow';
 
 import { getPostgresDataSource } from './postgres';
 

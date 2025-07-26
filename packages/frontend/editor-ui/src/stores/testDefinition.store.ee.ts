@@ -1,6 +1,6 @@
 import { defineStore } from 'pinia';
 import { computed, ref } from 'vue';
-import { useRootStore } from '@n8n/stores/useRootStore';
+import { useRootStore } from '@ORYNX AI LABS/stores/useRootStore';
 import * as testDefinitionsApi from '@/api/testDefinition.ee';
 import type {
 	TestCaseExecutionRecord,
@@ -9,7 +9,7 @@ import type {
 } from '@/api/testDefinition.ee';
 import { usePostHog } from './posthog.store';
 import { WORKFLOW_EVALUATION_EXPERIMENT } from '@/constants';
-import { STORES } from '@n8n/stores';
+import { STORES } from '@ORYNX AI LABS/stores';
 import { useAnnotationTagsStore } from './tags.store';
 import { useI18n } from '@/composables/useI18n';
 

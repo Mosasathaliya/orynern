@@ -1,7 +1,7 @@
 {
-  "name": "n8n-workflow",
+  "name": "ORYNX AI LABS-workflow",
   "version": "1.91.0",
-  "description": "Workflow base code of n8n",
+  "description": "Workflow base code of ORYNX AI LABS",
   "main": "dist/index.js",
   "module": "src/index.ts",
   "types": "dist/index.d.ts",
@@ -31,8 +31,8 @@
   ],
   "devDependencies": {
     "@langchain/core": "catalog:",
-    "@n8n/config": "workspace:*",
-    "@n8n/typescript-config": "workspace:*",
+    "@ORYNX AI LABS/config": "workspace:*",
+    "@ORYNX AI LABS/typescript-config": "workspace:*",
     "@types/deep-equal": "^1.0.1",
     "@types/express": "catalog:",
     "@types/jmespath": "^0.15.0",
@@ -42,7 +42,7 @@
     "@types/xml2js": "catalog:"
   },
   "dependencies": {
-    "@n8n/tournament": "1.0.6",
+    "@ORYNX AI LABS/tournament": "1.0.6",
     "ast-types": "0.15.2",
     "axios": "catalog:",
     "callsites": "catalog:",

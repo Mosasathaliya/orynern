@@ -10,7 +10,7 @@
 import { $, minimist } from 'zx';
 import { TerraformClient } from './clients/terraform-client.mjs';
 
-const RESOURCE_GROUP_NAME = 'n8n-benchmarking';
+const RESOURCE_GROUP_NAME = 'ORYNX AI LABS-benchmarking';
 
 const args = minimist(process.argv.slice(3), {
 	boolean: ['debug'],

@@ -3,13 +3,13 @@
 exports[`FormBox > should render the component 1`] = `
 <div>
   <div
-    class="n8n-form-box container"
+    class="ORYNX AI LABS-form-box container"
   >
     <div
       class="heading"
     >
       <span
-        class="n8n-heading size-xlarge regular"
+        class="ORYNX AI LABS-heading size-xlarge regular"
       >
         
         Title
@@ -37,7 +37,7 @@ exports[`FormBox > should render the component 1`] = `
                 class="labelRow"
               >
                 <label
-                  class="n8n-input-label inputLabel heading small"
+                  class="ORYNX AI LABS-input-label inputLabel heading small"
                   for="name"
                 >
                   <div
@@ -47,12 +47,12 @@ exports[`FormBox > should render the component 1`] = `
                       class="title"
                     >
                       <span
-                        class="n8n-text size-small bold"
+                        class="ORYNX AI LABS-text size-small bold"
                       >
                         
                         Name 
                         <span
-                          class="n8n-text primary size-small bold"
+                          class="ORYNX AI LABS-text primary size-small bold"
                         >
                           
                           *
@@ -78,7 +78,7 @@ exports[`FormBox > should render the component 1`] = `
                 class=""
               >
                 <div
-                  class="el-input el-input--small n8n-input"
+                  class="el-input el-input--small ORYNX AI LABS-input"
                 >
                   <!-- input -->
                   
@@ -123,7 +123,7 @@ exports[`FormBox > should render the component 1`] = `
                 class="labelRow"
               >
                 <label
-                  class="n8n-input-label inputLabel heading medium"
+                  class="ORYNX AI LABS-input-label inputLabel heading medium"
                   for="email"
                 >
                   <div
@@ -133,12 +133,12 @@ exports[`FormBox > should render the component 1`] = `
                       class="title"
                     >
                       <span
-                        class="n8n-text size-medium bold"
+                        class="ORYNX AI LABS-text size-medium bold"
                       >
                         
                         Email 
                         <span
-                          class="n8n-text primary size-medium bold"
+                          class="ORYNX AI LABS-text primary size-medium bold"
                         >
                           
                           *
@@ -164,7 +164,7 @@ exports[`FormBox > should render the component 1`] = `
                 class=""
               >
                 <div
-                  class="el-input el-input--default n8n-input"
+                  class="el-input el-input--default ORYNX AI LABS-input"
                 >
                   <!-- input -->
                   
@@ -209,7 +209,7 @@ exports[`FormBox > should render the component 1`] = `
                 class="labelRow"
               >
                 <label
-                  class="n8n-input-label inputLabel heading medium"
+                  class="ORYNX AI LABS-input-label inputLabel heading medium"
                   for="password"
                 >
                   <div
@@ -219,12 +219,12 @@ exports[`FormBox > should render the component 1`] = `
                       class="title"
                     >
                       <span
-                        class="n8n-text size-medium bold"
+                        class="ORYNX AI LABS-text size-medium bold"
                       >
                         
                         Password 
                         <span
-                          class="n8n-text primary size-medium bold"
+                          class="ORYNX AI LABS-text primary size-medium bold"
                         >
                           
                           *
@@ -250,7 +250,7 @@ exports[`FormBox > should render the component 1`] = `
                 class=""
               >
                 <div
-                  class="el-input el-input--large n8n-input ph-no-capture"
+                  class="el-input el-input--large ORYNX AI LABS-input ph-no-capture"
                 >
                   <!-- input -->
                   

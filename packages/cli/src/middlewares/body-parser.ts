@@ -1,8 +1,8 @@
-import { GlobalConfig } from '@n8n/config';
-import { Container } from '@n8n/di';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
+import { Container } from '@ORYNX AI LABS/di';
 import type { Request, RequestHandler } from 'express';
-import { parseIncomingMessage } from 'n8n-core';
-import { jsonParse } from 'n8n-workflow';
+import { parseIncomingMessage } from 'ORYNX AI LABS-core';
+import { jsonParse } from 'ORYNX AI LABS-workflow';
 import { parse as parseQueryString } from 'querystring';
 import getRawBody from 'raw-body';
 import { type Readable } from 'stream';

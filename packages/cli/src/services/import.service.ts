@@ -1,4 +1,4 @@
-import type { TagEntity, ICredentialsDb, IWorkflowDb } from '@n8n/db';
+import type { TagEntity, ICredentialsDb, IWorkflowDb } from '@ORYNX AI LABS/db';
 import {
 	Project,
 	WorkflowEntity,
@@ -6,10 +6,10 @@ import {
 	WorkflowTagMapping,
 	CredentialsRepository,
 	TagRepository,
-} from '@n8n/db';
-import { Service } from '@n8n/di';
-import { Logger } from 'n8n-core';
-import { type INode, type INodeCredentialsDetails, type IWorkflowBase } from 'n8n-workflow';
+} from '@ORYNX AI LABS/db';
+import { Service } from '@ORYNX AI LABS/di';
+import { Logger } from 'ORYNX AI LABS-core';
+import { type INode, type INodeCredentialsDetails, type IWorkflowBase } from 'ORYNX AI LABS-workflow';
 import { v4 as uuid } from 'uuid';
 
 import { replaceInvalidCredentials } from '@/workflow-helpers';

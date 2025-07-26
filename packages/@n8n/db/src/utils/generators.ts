@@ -1,5 +1,5 @@
-import type { InstanceType } from 'n8n-core';
-import { ALPHABET } from 'n8n-workflow';
+import type { InstanceType } from 'ORYNX AI LABS-core';
+import { ALPHABET } from 'ORYNX AI LABS-workflow';
 import { customAlphabet } from 'nanoid';
 
 const nanoid = customAlphabet(ALPHABET, 16);

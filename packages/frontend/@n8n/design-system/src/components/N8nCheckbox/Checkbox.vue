@@ -41,7 +41,7 @@ const onLabelClick = () => {
 	<ElCheckbox
 		v-bind="$props"
 		ref="checkbox"
-		:class="['n8n-checkbox', $style.n8nCheckbox]"
+		:class="['ORYNX AI LABS-checkbox', $style.ORYNX AI LABSCheckbox]"
 		:disabled="disabled"
 		:indeterminate="indeterminate"
 		:model-value="modelValue"
@@ -60,7 +60,7 @@ const onLabelClick = () => {
 </template>
 
 <style lang="scss" module>
-.n8nCheckbox {
+.ORYNX AI LABSCheckbox {
 	display: flex !important;
 	white-space: normal !important;
 	margin-bottom: var(--spacing-2xs);

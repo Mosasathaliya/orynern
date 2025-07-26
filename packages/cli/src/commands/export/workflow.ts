@@ -1,8 +1,8 @@
-import { WorkflowRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
+import { WorkflowRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
 import { Flags } from '@oclif/core';
 import fs from 'fs';
-import { UserError } from 'n8n-workflow';
+import { UserError } from 'ORYNX AI LABS-workflow';
 import path from 'path';
 
 import { BaseCommand } from '../base-command';
@@ -11,10 +11,10 @@ export class ExportWorkflowsCommand extends BaseCommand {
 	static description = 'Export workflows';
 
 	static examples = [
-		'$ n8n export:workflow --all',
-		'$ n8n export:workflow --id=5 --output=file.json',
-		'$ n8n export:workflow --all --output=backups/latest/',
-		'$ n8n export:workflow --backup --output=backups/latest/',
+		'$ ORYNX AI LABS export:workflow --all',
+		'$ ORYNX AI LABS export:workflow --id=5 --output=file.json',
+		'$ ORYNX AI LABS export:workflow --all --output=backups/latest/',
+		'$ ORYNX AI LABS export:workflow --backup --output=backups/latest/',
 	];
 
 	static flags = {

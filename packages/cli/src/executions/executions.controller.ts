@@ -1,6 +1,6 @@
-import type { User, ExecutionSummaries } from '@n8n/db';
-import { Get, Patch, Post, RestController } from '@n8n/decorators';
-import type { Scope } from '@n8n/permissions';
+import type { User, ExecutionSummaries } from '@ORYNX AI LABS/db';
+import { Get, Patch, Post, RestController } from '@ORYNX AI LABS/decorators';
+import type { Scope } from '@ORYNX AI LABS/permissions';
 
 import { BadRequestError } from '@/errors/response-errors/bad-request.error';
 import { NotFoundError } from '@/errors/response-errors/not-found.error';

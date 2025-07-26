@@ -5,7 +5,7 @@ import { PROMPT_MFA_CODE_MODAL_KEY } from '@/constants';
 import { useI18n } from '@/composables/useI18n';
 import { promptMfaCodeBus } from '@/event-bus';
 import type { IFormInputs } from '@/Interface';
-import { createFormEventBus } from '@n8n/design-system/utils';
+import { createFormEventBus } from '@ORYNX AI LABS/design-system/utils';
 import { validate as validateUuid } from 'uuid';
 
 const i18n = useI18n();
@@ -60,7 +60,7 @@ function onFormReady(isReady: boolean) {
 	>
 		<template #content>
 			<div :class="[$style.formContainer]">
-				<n8n-form-inputs
+				<ORYNX AI LABS-form-inputs
 					data-test-id="mfa-code-or-recovery-code-input"
 					:inputs="formFields"
 					:event-bus="formBus"
@@ -71,7 +71,7 @@ function onFormReady(isReady: boolean) {
 		</template>
 		<template #footer>
 			<div>
-				<n8n-button
+				<ORYNX AI LABS-button
 					float="right"
 					:disabled="!readyToSubmit"
 					:label="i18n.baseText('settings.personal.save')"

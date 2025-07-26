@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { useI18n } from '@/composables/useI18n';
-import { N8nBadge, N8nButton, N8nText } from '@n8n/design-system';
+import { N8nBadge, N8nButton, N8nText } from '@ORYNX AI LABS/design-system';
 import { computed } from 'vue';
 
 defineEmits<{ 'create-test': [] }>();

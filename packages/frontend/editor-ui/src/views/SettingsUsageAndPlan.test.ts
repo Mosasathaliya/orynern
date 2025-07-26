@@ -36,8 +36,8 @@ describe('SettingsUsageAndPlan', () => {
 		uiStore = mockedStore(useUIStore);
 		usersStore = mockedStore(useUsersStore);
 
-		usageStore.viewPlansUrl = 'https://subscription.n8n.io';
-		usageStore.managePlanUrl = 'https://subscription.n8n.io';
+		usageStore.viewPlansUrl = 'https://subscription.ORYNX AI LABS.io';
+		usageStore.managePlanUrl = 'https://subscription.ORYNX AI LABS.io';
 	});
 
 	it('should not throw errors when rendering', async () => {
@@ -58,7 +58,7 @@ describe('SettingsUsageAndPlan', () => {
 		} as IUser;
 		const { getByRole, container } = renderComponent();
 		expect(getByRole('heading', { level: 3 })).toHaveTextContent('Community');
-		expect(container.querySelector('.n8n-badge')).toBeNull();
+		expect(container.querySelector('.ORYNX AI LABS-badge')).toBeNull();
 
 		expect(getByRole('button', { name: 'Unlock' })).toBeVisible();
 
@@ -73,7 +73,7 @@ describe('SettingsUsageAndPlan', () => {
 		usageStore.planName = 'Registered Community';
 		const { getByRole, container } = renderComponent();
 		expect(getByRole('heading', { level: 3 })).toHaveTextContent('Community Edition');
-		expect(getByRole('heading', { level: 3 })).toContain(container.querySelector('.n8n-badge'));
-		expect(container.querySelector('.n8n-badge')).toHaveTextContent('Registered');
+		expect(getByRole('heading', { level: 3 })).toContain(container.querySelector('.ORYNX AI LABS-badge'));
+		expect(container.querySelector('.ORYNX AI LABS-badge')).toHaveTextContent('Registered');
 	});
 });

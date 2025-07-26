@@ -1,5 +1,5 @@
-/* eslint-disable n8n-nodes-base/node-param-display-name-miscased */
-import { type ILoadOptionsFunctions } from 'n8n-workflow';
+/* eslint-disable ORYNX AI LABS-nodes-base/node-param-display-name-miscased */
+import { type ILoadOptionsFunctions } from 'ORYNX AI LABS-workflow';
 
 import { getSheetHeaderRow } from '../../Google/Sheet/v2/methods/loadOptions';
 import { getSheetHeaderRowWithGeneratedColumnNames } from '../methods/loadOptions';

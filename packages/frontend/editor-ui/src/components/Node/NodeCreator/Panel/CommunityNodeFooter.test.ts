@@ -25,7 +25,7 @@ describe('CommunityNodeInfo - links & bugs URL', () => {
 			ok: true,
 			json: async () => ({
 				bugs: {
-					url: 'https://github.com/n8n-io/n8n/issues',
+					url: 'https://github.com/ORYNX AI LABS-io/ORYNX AI LABS/issues',
 				},
 			}),
 		});
@@ -39,7 +39,7 @@ describe('CommunityNodeInfo - links & bugs URL', () => {
 
 	it('calls router.push to open settings page when "Manage" is clicked', async () => {
 		const { getByText } = createComponentRenderer(CommunityNodeFooter)({
-			props: { packageName: 'n8n-nodes-test', showManage: true },
+			props: { packageName: 'ORYNX AI LABS-nodes-test', showManage: true },
 		});
 
 		const manageLink = getByText('Manage');
@@ -50,7 +50,7 @@ describe('CommunityNodeInfo - links & bugs URL', () => {
 
 	it('Manage should not be in the footer', async () => {
 		const { queryByText } = createComponentRenderer(CommunityNodeFooter)({
-			props: { packageName: 'n8n-nodes-test', showManage: false },
+			props: { packageName: 'ORYNX AI LABS-nodes-test', showManage: false },
 		});
 
 		expect(queryByText('Manage')).not.toBeInTheDocument();

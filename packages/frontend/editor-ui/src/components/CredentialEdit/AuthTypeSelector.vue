@@ -15,7 +15,7 @@ import type {
 	INodeProperties,
 	INodeTypeDescription,
 	NodeParameterValue,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 import { computed, onMounted, ref } from 'vue';
 
 export interface Props {
@@ -135,7 +135,7 @@ defineExpose({
 			/>
 		</div>
 		<div>
-			<n8n-input-label
+			<ORYNX AI LABS-input-label
 				:label="i18n.baseText('credentialEdit.credentialConfig.authTypeSelectorLabel')"
 				:tooltip-text="i18n.baseText('credentialEdit.credentialConfig.authTypeSelectorTooltip')"
 				:required="true"

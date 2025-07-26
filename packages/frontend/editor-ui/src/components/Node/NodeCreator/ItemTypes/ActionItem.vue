@@ -95,7 +95,7 @@ const { draggableDataTransfer, dragging } = toRefs(state);
 </script>
 
 <template>
-	<n8n-node-creator-node
+	<ORYNX AI LABS-node-creator-node
 		draggable
 		:class="$style.action"
 		:title="action.displayName"
@@ -113,7 +113,7 @@ const { draggableDataTransfer, dragging } = toRefs(state);
 		<template #icon>
 			<NodeIcon :node-type="action" />
 		</template>
-	</n8n-node-creator-node>
+	</ORYNX AI LABS-node-creator-node>
 </template>
 
 <style lang="scss" module>

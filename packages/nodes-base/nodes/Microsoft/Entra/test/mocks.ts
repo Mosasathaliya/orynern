@@ -1,5 +1,5 @@
-/* eslint-disable n8n-nodes-base/node-param-display-name-miscased-id */
-/* eslint-disable n8n-nodes-base/node-param-display-name-miscased */
+/* eslint-disable ORYNX AI LABS-nodes-base/node-param-display-name-miscased-id */
+/* eslint-disable ORYNX AI LABS-nodes-base/node-param-display-name-miscased */
 
 export const microsoftEntraApiResponse = {
 	postGroup: {

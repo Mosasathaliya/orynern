@@ -1,5 +1,5 @@
-import type { QueryRunner } from '@n8n/typeorm';
-import { TableIndex, TypeORMError } from '@n8n/typeorm';
+import type { QueryRunner } from '@ORYNX AI LABS/typeorm';
+import { TableIndex, TypeORMError } from '@ORYNX AI LABS/typeorm';
 import LazyPromise from 'p-lazy';
 
 abstract class IndexOperation extends LazyPromise<void> {

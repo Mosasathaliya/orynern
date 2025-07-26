@@ -1,12 +1,12 @@
-import type { ProjectIcon, ProjectType } from '@n8n/api-types';
-import type { Variables, Project, User, ListQueryDb, WorkflowHistory } from '@n8n/db';
-import type { AssignableGlobalRole, GlobalRole, ProjectRole, Scope } from '@n8n/permissions';
+import type { ProjectIcon, ProjectType } from '@ORYNX AI LABS/api-types';
+import type { Variables, Project, User, ListQueryDb, WorkflowHistory } from '@ORYNX AI LABS/db';
+import type { AssignableGlobalRole, GlobalRole, ProjectRole, Scope } from '@ORYNX AI LABS/permissions';
 import type express from 'express';
 import type {
 	ICredentialDataDecryptedObject,
 	INodeCredentialTestRequest,
 	IPersonalizationSurveyAnswersV4,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 export type APIRequest<
 	RouteParams = {},

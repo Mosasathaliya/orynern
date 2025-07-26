@@ -1,4 +1,4 @@
-import type { User } from '@n8n/db';
+import type { User } from '@ORYNX AI LABS/db';
 
 import { ConcurrencyControlService } from '@/concurrency/concurrency-control.service';
 import { WaitTracker } from '@/wait-tracker';

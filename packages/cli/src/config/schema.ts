@@ -1,5 +1,5 @@
-import { GlobalConfig } from '@n8n/config';
-import { Container } from '@n8n/di';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
+import { Container } from '@ORYNX AI LABS/di';
 
 export const schema = {
 	executions: {
@@ -118,12 +118,12 @@ export const schema = {
 		format: String,
 		default: '',
 		env: 'N8N_EDITOR_BASE_URL',
-		doc: 'Public URL where the editor is accessible. Also used for emails sent from n8n.',
+		doc: 'Public URL where the editor is accessible. Also used for emails sent from ORYNX AI LABS.',
 	},
 
 	userManagement: {
 		jwtSecret: {
-			doc: 'Set a specific JWT secret (optional - n8n can generate one)', // Generated @ start.ts
+			doc: 'Set a specific JWT secret (optional - ORYNX AI LABS can generate one)', // Generated @ start.ts
 			format: String,
 			default: '',
 			env: 'N8N_USER_MANAGEMENT_JWT_SECRET',
@@ -145,7 +145,7 @@ export const schema = {
 		 * @important Do not remove until after cloud hooks are updated to stop using convict config.
 		 */
 		isInstanceOwnerSetUp: {
-			// n8n loads this setting from DB on startup
+			// ORYNX AI LABS loads this setting from DB on startup
 			doc: "Whether the instance owner's account has been set up",
 			format: Boolean,
 			default: false,
@@ -250,9 +250,9 @@ export const schema = {
 
 	redis: {
 		prefix: {
-			doc: 'Prefix for all n8n related keys',
+			doc: 'Prefix for all ORYNX AI LABS related keys',
 			format: String,
-			default: 'n8n',
+			default: 'ORYNX AI LABS',
 			env: 'N8N_REDIS_KEY_PREFIX',
 		},
 	},
@@ -283,7 +283,7 @@ export const schema = {
 		format: Number,
 		default: 0,
 		env: 'N8N_PROXY_HOPS',
-		doc: 'Number of reverse-proxies n8n is running behind',
+		doc: 'Number of reverse-proxies ORYNX AI LABS is running behind',
 	},
 
 	logs_view: {

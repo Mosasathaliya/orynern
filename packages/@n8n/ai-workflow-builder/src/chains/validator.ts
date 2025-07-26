@@ -3,11 +3,11 @@ import type { AIMessageChunk } from '@langchain/core/messages';
 import { SystemMessage } from '@langchain/core/messages';
 import { ChatPromptTemplate, HumanMessagePromptTemplate } from '@langchain/core/prompts';
 import { DynamicStructuredTool } from '@langchain/core/tools';
-import { OperationalError } from 'n8n-workflow';
+import { OperationalError } from 'ORYNX AI LABS-workflow';
 import { z } from 'zod';
 
 const validatorPrompt = new SystemMessage(
-	`You are a workflow prompt validator for n8n. You need to analyze the user's prompt and determine
+	`You are a workflow prompt validator for ORYNX AI LABS. You need to analyze the user's prompt and determine
 if they're actually trying to build a workflow that connects different online services or automates a task.
 
 A workflow prompt should:
@@ -25,7 +25,7 @@ Examples of VALID workflow prompts:
 Examples of INVALID workflow prompts:
 - "What's the weather like today?"
 - "Tell me a joke"
-- "What is n8n?"
+- "What is ORYNX AI LABS?"
 - "Help me fix my computer"
 - "What time is it?"
 

@@ -108,9 +108,9 @@ onBeforeMount(async () => {
 </script>
 
 <template>
-	<n8n-popover trigger="click" width="304" size="large">
+	<ORYNX AI LABS-popover trigger="click" width="304" size="large">
 		<template #reference>
-			<n8n-button
+			<ORYNX AI LABS-button
 				icon="filter"
 				type="tertiary"
 				size="small"
@@ -121,18 +121,18 @@ onBeforeMount(async () => {
 				}"
 				data-test-id="resources-list-filters-trigger"
 			>
-				<n8n-badge
+				<ORYNX AI LABS-badge
 					v-if="filtersLength > 0"
 					:class="$style['filter-button-count']"
 					data-test-id="resources-list-filters-count"
 					theme="primary"
 				>
 					{{ filtersLength }}
-				</n8n-badge>
+				</ORYNX AI LABS-badge>
 				<span v-if="!justIcon" :class="$style['filter-button-text']">
 					{{ i18n.baseText('forms.resourceFiltersDropdown.filters') }}
 				</span>
-			</n8n-button>
+			</ORYNX AI LABS-button>
 		</template>
 		<div :class="$style['filters-dropdown']" data-test-id="resources-list-filters-dropdown">
 			<slot :filters="modelValue" :set-key-value="setKeyValue" />
@@ -140,7 +140,7 @@ onBeforeMount(async () => {
 				v-if="shareable && projectsStore.isProjectHome"
 				:features="[EnterpriseEditionFeature.Sharing]"
 			>
-				<n8n-input-label
+				<ORYNX AI LABS-input-label
 					:label="i18n.baseText('forms.resourceFiltersDropdown.owner')"
 					:bold="false"
 					size="small"
@@ -156,12 +156,12 @@ onBeforeMount(async () => {
 				/>
 			</enterprise-edition>
 			<div v-if="hasFilters" :class="[$style['filters-dropdown-footer'], 'mt-s']">
-				<n8n-link @click="resetFilters">
+				<ORYNX AI LABS-link @click="resetFilters">
 					{{ i18n.baseText('forms.resourceFiltersDropdown.reset') }}
-				</n8n-link>
+				</ORYNX AI LABS-link>
 			</div>
 		</div>
-	</n8n-popover>
+	</ORYNX AI LABS-popover>
 </template>
 
 <style lang="scss" module>

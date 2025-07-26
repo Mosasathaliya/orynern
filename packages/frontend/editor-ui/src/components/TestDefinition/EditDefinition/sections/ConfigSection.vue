@@ -8,8 +8,8 @@ import { useI18n } from '@/composables/useI18n';
 import { useMessage } from '@/composables/useMessage';
 import { NODE_PINNING_MODAL_KEY } from '@/constants';
 import type { ITag } from '@/Interface';
-import { N8nButton, N8nHeading, N8nTag, N8nText } from '@n8n/design-system';
-import type { IPinData } from 'n8n-workflow';
+import { N8nButton, N8nHeading, N8nTag, N8nText } from '@ORYNX AI LABS/design-system';
+import type { IPinData } from 'ORYNX AI LABS-workflow';
 import { computed } from 'vue';
 
 const props = defineProps<{

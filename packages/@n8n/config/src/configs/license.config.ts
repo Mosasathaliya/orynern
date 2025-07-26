@@ -4,7 +4,7 @@ import { Config, Env } from '../decorators';
 export class LicenseConfig {
 	/** License server URL to retrieve license. */
 	@Env('N8N_LICENSE_SERVER_URL')
-	serverUrl: string = 'https://license.n8n.io/v1';
+	serverUrl: string = 'https://license.ORYNX AI LABS.io/v1';
 
 	/** Whether autorenewal for licenses is enabled. */
 	@Env('N8N_LICENSE_AUTO_RENEW_ENABLED')
@@ -22,7 +22,7 @@ export class LicenseConfig {
 	@Env('N8N_LICENSE_TENANT_ID')
 	tenantId: number = 1;
 
-	/** Ephemeral license certificate. See: https://github.com/n8n-io/license-management?tab=readme-ov-file#concept-ephemeral-entitlements */
+	/** Ephemeral license certificate. See: https://github.com/ORYNX AI LABS-io/license-management?tab=readme-ov-file#concept-ephemeral-entitlements */
 	@Env('N8N_LICENSE_CERT')
 	cert: string = '';
 }

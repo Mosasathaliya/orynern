@@ -1,7 +1,7 @@
 import * as fs from 'node:fs';
 import * as path from 'node:path';
 
-import type { Workflow } from '@/n8n-api-client/n8n-api-client.types';
+import type { Workflow } from '@/ORYNX AI LABS-api-client/ORYNX AI LABS-api-client.types';
 import type { Scenario } from '@/types/scenario';
 
 /**

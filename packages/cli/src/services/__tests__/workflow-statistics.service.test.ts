@@ -1,24 +1,24 @@
-import { GlobalConfig } from '@n8n/config';
-import type { Project } from '@n8n/db';
-import type { User } from '@n8n/db';
-import type { WorkflowStatistics } from '@n8n/db';
-import { WorkflowStatisticsRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
+import type { Project } from '@ORYNX AI LABS/db';
+import type { User } from '@ORYNX AI LABS/db';
+import type { WorkflowStatistics } from '@ORYNX AI LABS/db';
+import { WorkflowStatisticsRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
 import {
 	QueryFailedError,
 	type DataSource,
 	type EntityManager,
 	type EntityMetadata,
-} from '@n8n/typeorm';
+} from '@ORYNX AI LABS/typeorm';
 import { mocked } from 'jest-mock';
 import { mock } from 'jest-mock-extended';
-import type { IWorkflowBase } from 'n8n-workflow';
+import type { IWorkflowBase } from 'ORYNX AI LABS-workflow';
 import {
 	type ExecutionStatus,
 	type INode,
 	type IRun,
 	type WorkflowExecuteMode,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import config from '@/config';
 import type { EventService } from '@/events/event.service';
@@ -47,7 +47,7 @@ describe('WorkflowStatisticsService', () => {
 	Object.assign(entityManager, { connection: dataSource });
 
 	globalConfig.diagnostics.enabled = true;
-	config.set('deployment.type', 'n8n-testing');
+	config.set('deployment.type', 'ORYNX AI LABS-testing');
 	mocked(ownershipService.getWorkflowProjectCached).mockResolvedValue(fakeProject);
 	mocked(ownershipService.getPersonalProjectOwnerCached).mockResolvedValue(fakeUser);
 	const updateSettingsMock = jest.spyOn(userService, 'updateSettings').mockImplementation();
@@ -259,7 +259,7 @@ describe('WorkflowStatisticsService', () => {
 		test('should emit event with no `userId` if workflow is owned by team project', async () => {
 			const workflowId = '123';
 			ownershipService.getPersonalProjectOwnerCached.mockResolvedValueOnce(null);
-			const node = mock<INode>({ id: '123', type: 'n8n-nodes-base.noOp', credentials: {} });
+			const node = mock<INode>({ id: '123', type: 'ORYNX AI LABS-nodes-base.noOp', credentials: {} });
 
 			await workflowStatisticsService.nodeFetchedData(workflowId, node);
 

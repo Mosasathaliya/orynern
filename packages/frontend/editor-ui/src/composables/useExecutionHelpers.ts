@@ -1,4 +1,4 @@
-import type { ExecutionSummary, RelatedExecution } from 'n8n-workflow';
+import type { ExecutionSummary, RelatedExecution } from 'ORYNX AI LABS-workflow';
 import { convertToDisplayDate } from '@/utils/formatters/dateFormatter';
 import { useI18n } from '@/composables/useI18n';
 import { useRouter } from 'vue-router';

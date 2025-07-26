@@ -4,8 +4,8 @@ import type {
 	INodeTypeDescription,
 	ITriggerResponse,
 	TriggerTime,
-} from 'n8n-workflow';
-import { NodeConnectionTypes, NodeHelpers, toCronExpression } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { NodeConnectionTypes, NodeHelpers, toCronExpression } from 'ORYNX AI LABS-workflow';
 
 export class Cron implements INodeType {
 	description: INodeTypeDescription = {

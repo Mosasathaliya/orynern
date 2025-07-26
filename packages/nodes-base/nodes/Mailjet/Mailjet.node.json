@@ -1,17 +1,17 @@
 {
-	"node": "n8n-nodes-base.mailjet",
+	"node": "ORYNX AI LABS-nodes-base.mailjet",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Communication", "Development"],
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/credentials/mailjet/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/credentials/mailjet/"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.mailjet/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/app-nodes/ORYNX AI LABS-nodes-base.mailjet/"
 			}
 		]
 	}

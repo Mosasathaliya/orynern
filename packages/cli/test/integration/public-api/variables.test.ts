@@ -1,4 +1,4 @@
-import type { User, Variables } from '@n8n/db';
+import type { User, Variables } from '@ORYNX AI LABS/db';
 
 import { FeatureNotLicensedError } from '@/errors/feature-not-licensed.error';
 import { createOwnerWithApiKey } from '@test-integration/db/users';

@@ -1,5 +1,5 @@
-import type { IVersionedNodeType, INodeTypeBaseDescription } from 'n8n-workflow';
-import { VersionedNodeType } from 'n8n-workflow';
+import type { IVersionedNodeType, INodeTypeBaseDescription } from 'ORYNX AI LABS-workflow';
+import { VersionedNodeType } from 'ORYNX AI LABS-workflow';
 
 import { ToolWorkflowV1 } from './v1/ToolWorkflowV1.node';
 import { ToolWorkflowV2 } from './v2/ToolWorkflowV2.node';
@@ -7,13 +7,13 @@ import { ToolWorkflowV2 } from './v2/ToolWorkflowV2.node';
 export class ToolWorkflow extends VersionedNodeType {
 	constructor() {
 		const baseDescription: INodeTypeBaseDescription = {
-			displayName: 'Call n8n Sub-Workflow Tool',
+			displayName: 'Call ORYNX AI LABS Sub-Workflow Tool',
 			name: 'toolWorkflow',
 			icon: 'fa:network-wired',
 			iconColor: 'black',
 			group: ['transform'],
 			description:
-				'Uses another n8n workflow as a tool. Allows packaging any n8n node(s) as a tool.',
+				'Uses another ORYNX AI LABS workflow as a tool. Allows packaging any ORYNX AI LABS node(s) as a tool.',
 			codex: {
 				categories: ['AI'],
 				subcategories: {
@@ -23,7 +23,7 @@ export class ToolWorkflow extends VersionedNodeType {
 				resources: {
 					primaryDocumentation: [
 						{
-							url: 'https://docs.n8n.io/integrations/builtin/cluster-nodes/sub-nodes/n8n-nodes-langchain.toolworkflow/',
+							url: 'https://docs.ORYNX AI LABS.io/integrations/builtin/cluster-nodes/sub-nodes/ORYNX AI LABS-nodes-langchain.toolworkflow/',
 						},
 					],
 				},

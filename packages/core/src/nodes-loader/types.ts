@@ -1,8 +1,8 @@
-export namespace n8n {
+export namespace ORYNX AI LABS {
 	export interface PackageJson {
 		name: string;
 		version: string;
-		n8n?: {
+		ORYNX AI LABS?: {
 			credentials?: string[];
 			nodes?: string[];
 		};

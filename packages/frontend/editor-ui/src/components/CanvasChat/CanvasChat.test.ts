@@ -4,16 +4,16 @@ import { waitFor } from '@testing-library/vue';
 import { userEvent } from '@testing-library/user-event';
 import { createRouter, createWebHistory } from 'vue-router';
 import { computed, ref } from 'vue';
-import type { INodeTypeDescription } from 'n8n-workflow';
-import { NodeConnectionTypes } from 'n8n-workflow';
+import type { INodeTypeDescription } from 'ORYNX AI LABS-workflow';
+import { NodeConnectionTypes } from 'ORYNX AI LABS-workflow';
 
 import CanvasChat from './CanvasChat.vue';
 import { createComponentRenderer } from '@/__tests__/render';
 import { createTestWorkflowObject } from '@/__tests__/mocks';
 import { mockedStore } from '@/__tests__/utils';
-import { STORES } from '@n8n/stores';
-import { ChatOptionsSymbol, ChatSymbol } from '@n8n/chat/constants';
-import { chatEventBus } from '@n8n/chat/event-buses';
+import { STORES } from '@ORYNX AI LABS/stores';
+import { ChatOptionsSymbol, ChatSymbol } from '@ORYNX AI LABS/chat/constants';
+import { chatEventBus } from '@ORYNX AI LABS/chat/event-buses';
 
 import { useWorkflowsStore } from '@/stores/workflows.store';
 import * as useChatMessaging from './composables/useChatMessaging';
@@ -21,7 +21,7 @@ import * as useChatTrigger from './composables/useChatTrigger';
 import { useToast } from '@/composables/useToast';
 
 import type { IExecutionResponse, INodeUi } from '@/Interface';
-import type { ChatMessage } from '@n8n/chat/types';
+import type { ChatMessage } from '@ORYNX AI LABS/chat/types';
 import { useNodeTypesStore } from '@/stores/nodeTypes.store';
 import { LOGS_PANEL_STATE } from './types/logs';
 import { useLogsStore } from '@/stores/logs.store';
@@ -56,7 +56,7 @@ const mockNodes: INodeUi[] = [
 		},
 		id: 'chat-trigger-id',
 		name: 'When chat message received',
-		type: '@n8n/n8n-nodes-langchain.chatTrigger',
+		type: '@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.chatTrigger',
 		typeVersion: 1.1,
 		position: [740, 860],
 		webhookId: 'webhook-id',
@@ -65,7 +65,7 @@ const mockNodes: INodeUi[] = [
 		parameters: {},
 		id: 'agent-id',
 		name: 'AI Agent',
-		type: '@n8n/n8n-nodes-langchain.agent',
+		type: '@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.agent',
 		typeVersion: 1.7,
 		position: [960, 860],
 	},
@@ -73,7 +73,7 @@ const mockNodes: INodeUi[] = [
 const mockNodeTypes: INodeTypeDescription[] = [
 	{
 		displayName: 'AI Agent',
-		name: '@n8n/n8n-nodes-langchain.agent',
+		name: '@ORYNX AI LABS/ORYNX AI LABS-nodes-langchain.agent',
 		properties: [],
 		defaults: {
 			name: 'AI Agent',

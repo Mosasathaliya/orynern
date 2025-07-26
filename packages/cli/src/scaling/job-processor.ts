@@ -1,14 +1,14 @@
-import type { RunningJobSummary } from '@n8n/api-types';
-import { ExecutionRepository, WorkflowRepository } from '@n8n/db';
-import { Service } from '@n8n/di';
-import { WorkflowHasIssuesError, InstanceSettings, WorkflowExecute, Logger } from 'n8n-core';
+import type { RunningJobSummary } from '@ORYNX AI LABS/api-types';
+import { ExecutionRepository, WorkflowRepository } from '@ORYNX AI LABS/db';
+import { Service } from '@ORYNX AI LABS/di';
+import { WorkflowHasIssuesError, InstanceSettings, WorkflowExecute, Logger } from 'ORYNX AI LABS-core';
 import type {
 	ExecutionStatus,
 	IExecuteResponsePromiseData,
 	IRun,
 	IWorkflowExecutionDataProcess,
-} from 'n8n-workflow';
-import { BINARY_ENCODING, Workflow, UnexpectedError } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { BINARY_ENCODING, Workflow, UnexpectedError } from 'ORYNX AI LABS-workflow';
 import type PCancelable from 'p-cancelable';
 
 import config from '@/config';
@@ -59,7 +59,7 @@ export class JobProcessor {
 		}
 
 		/**
-		 * Bull's implicit retry mechanism and n8n's execution recovery mechanism may
+		 * Bull's implicit retry mechanism and ORYNX AI LABS's execution recovery mechanism may
 		 * cause a crashed execution to be enqueued. We refrain from processing it,
 		 * until we have reworked both mechanisms to prevent this scenario.
 		 */

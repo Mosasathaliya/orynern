@@ -16,26 +16,26 @@ const Template: StoryFn = (args, { argTypes }) => ({
 	components: {
 		N8nUserInfo,
 	},
-	template: '<n8n-user-info v-bind="args" />',
+	template: '<ORYNX AI LABS-user-info v-bind="args" />',
 });
 
 export const Member = Template.bind({});
 Member.args = {
 	firstName: 'Oscar',
 	lastName: 'Wilde',
-	email: 'test@n8n.io',
+	email: 'test@ORYNX AI LABS.io',
 };
 
 export const Current = Template.bind({});
 Current.args = {
 	firstName: 'Ham',
 	lastName: 'Sam',
-	email: 'test@n8n.io',
+	email: 'test@ORYNX AI LABS.io',
 	isCurrentUser: true,
 };
 
 export const Invited = Template.bind({});
 Invited.args = {
-	email: 'test@n8n.io',
+	email: 'test@ORYNX AI LABS.io',
 	isPendingUser: true,
 };

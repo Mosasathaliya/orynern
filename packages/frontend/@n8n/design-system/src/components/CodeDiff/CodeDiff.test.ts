@@ -2,7 +2,7 @@ import { render } from '@testing-library/vue';
 
 import CodeDiff from './CodeDiff.vue';
 
-const stubs = ['n8n-button', 'n8n-icon'];
+const stubs = ['ORYNX AI LABS-button', 'ORYNX AI LABS-icon'];
 
 describe('CodeDiff', () => {
 	it('renders code diff correctly', () => {

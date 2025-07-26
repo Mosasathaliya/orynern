@@ -47,14 +47,14 @@ const onClick = () => {
 					<span :class="theme === 'success' ? $style.message : $style.dangerMessage">
 						{{ message }}&nbsp;
 					</span>
-					<n8n-link v-if="details && !expanded" :bold="true" size="small" @click="expand">
+					<ORYNX AI LABS-link v-if="details && !expanded" :bold="true" size="small" @click="expand">
 						<span :class="$style.moreDetails">More details</span>
-					</n8n-link>
+					</ORYNX AI LABS-link>
 				</div>
 			</div>
 
 			<slot v-if="$slots.button" name="button" />
-			<n8n-button
+			<ORYNX AI LABS-button
 				v-else-if="buttonLabel"
 				:label="buttonLoading && buttonLoadingLabel ? buttonLoadingLabel : buttonLabel"
 				:title="buttonTitle"

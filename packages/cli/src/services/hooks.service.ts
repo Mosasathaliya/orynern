@@ -1,15 +1,15 @@
-import type { Settings, CredentialsEntity, User, WorkflowEntity, AuthUser } from '@n8n/db';
+import type { Settings, CredentialsEntity, User, WorkflowEntity, AuthUser } from '@ORYNX AI LABS/db';
 import {
 	AuthUserRepository,
 	CredentialsRepository,
 	WorkflowRepository,
 	SettingsRepository,
 	UserRepository,
-} from '@n8n/db';
-import { Service } from '@n8n/di';
-// eslint-disable-next-line n8n-local-rules/misplaced-n8n-typeorm-import
-import type { FindManyOptions, FindOneOptions, FindOptionsWhere } from '@n8n/typeorm';
-import type { QueryDeepPartialEntity } from '@n8n/typeorm/query-builder/QueryPartialEntity';
+} from '@ORYNX AI LABS/db';
+import { Service } from '@ORYNX AI LABS/di';
+// eslint-disable-next-line ORYNX AI LABS-local-rules/misplaced-ORYNX AI LABS-typeorm-import
+import type { FindManyOptions, FindOneOptions, FindOptionsWhere } from '@ORYNX AI LABS/typeorm';
+import type { QueryDeepPartialEntity } from '@ORYNX AI LABS/typeorm/query-builder/QueryPartialEntity';
 import RudderStack, { type constructorOptions } from '@rudderstack/rudder-sdk-node';
 import type { NextFunction, Response } from 'express';
 
@@ -42,7 +42,7 @@ export class HooksService {
 	}
 
 	/**
-	 * Set the n8n-auth cookie in the response to auto-login
+	 * Set the ORYNX AI LABS-auth cookie in the response to auto-login
 	 * the user after instance is provisioned
 	 */
 	issueCookie(res: Response, user: AuthUser) {

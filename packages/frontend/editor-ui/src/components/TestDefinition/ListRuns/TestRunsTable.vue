@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import type { TestRunRecord } from '@/api/testDefinition.ee';
 import { useI18n } from '@/composables/useI18n';
-import { N8nIcon, N8nText } from '@n8n/design-system';
-import type { IconColor } from '@n8n/design-system/types/icon';
+import { N8nIcon, N8nText } from '@ORYNX AI LABS/design-system';
+import type { IconColor } from '@ORYNX AI LABS/design-system/types/icon';
 import { computed } from 'vue';
 import type { TestTableColumn } from '../shared/TestTableBase.vue';
 import TestTableBase from '../shared/TestTableBase.vue';

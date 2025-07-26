@@ -84,10 +84,10 @@ import {
 import { useToast } from '@/composables/useToast';
 import Modal from '@/components/Modal.vue';
 import type { IFormInputs, IPersonalizationLatestVersion } from '@/Interface';
-import { useRootStore } from '@n8n/stores/useRootStore';
+import { useRootStore } from '@ORYNX AI LABS/stores/useRootStore';
 import { useUsersStore } from '@/stores/users.store';
-import { createFormEventBus } from '@n8n/design-system/utils';
-import { createEventBus } from '@n8n/utils/event-bus';
+import { createFormEventBus } from '@ORYNX AI LABS/design-system/utils';
+import { createEventBus } from '@ORYNX AI LABS/utils/event-bus';
 import { usePostHog } from '@/stores/posthog.store';
 import { useExternalHooks } from '@/composables/useExternalHooks';
 import { useI18n } from '@/composables/useI18n';
@@ -583,7 +583,7 @@ const onSubmit = async (values: IPersonalizationLatestVersion) => {
 			...values,
 			version: SURVEY_VERSION,
 			personalization_survey_submitted_at: new Date().toISOString(),
-			personalization_survey_n8n_version: rootStore.versionCli,
+			personalization_survey_ORYNX AI LABS_version: rootStore.versionCli,
 		};
 
 		await externalHooks.run('personalizationModal.onSubmit', completedSurvey);
@@ -616,7 +616,7 @@ const onSubmit = async (values: IPersonalizationLatestVersion) => {
 	>
 		<template #content>
 			<div :class="$style.container">
-				<n8n-form-inputs
+				<ORYNX AI LABS-form-inputs
 					v-model="formValues"
 					:inputs="survey"
 					:column-view="true"
@@ -629,7 +629,7 @@ const onSubmit = async (values: IPersonalizationLatestVersion) => {
 		</template>
 		<template #footer>
 			<div>
-				<n8n-button
+				<ORYNX AI LABS-button
 					:loading="isSaving"
 					:label="i18n.baseText('personalizationModal.getStarted')"
 					float="right"

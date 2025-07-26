@@ -1,8 +1,8 @@
-import type { WorkflowStatistics } from '@n8n/db';
-import { StatisticsNames, WorkflowStatisticsRepository } from '@n8n/db';
-import { Get, Middleware, RestController } from '@n8n/decorators';
+import type { WorkflowStatistics } from '@ORYNX AI LABS/db';
+import { StatisticsNames, WorkflowStatisticsRepository } from '@ORYNX AI LABS/db';
+import { Get, Middleware, RestController } from '@ORYNX AI LABS/decorators';
 import { Response, NextFunction } from 'express';
-import { Logger } from 'n8n-core';
+import { Logger } from 'ORYNX AI LABS-core';
 
 import { NotFoundError } from '@/errors/response-errors/not-found.error';
 import type { IWorkflowStatisticsDataLoaded } from '@/interfaces';

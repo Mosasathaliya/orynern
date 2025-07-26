@@ -1,6 +1,6 @@
 import type { VectorStore } from '@langchain/core/vectorstores';
-import type { INodeProperties } from 'n8n-workflow';
-import { NodeConnectionTypes } from 'n8n-workflow';
+import type { INodeProperties } from 'ORYNX AI LABS-workflow';
+import { NodeConnectionTypes } from 'ORYNX AI LABS-workflow';
 
 import { DEFAULT_OPERATION_MODES } from '../constants';
 import type { VectorStoreNodeConstructorArgs, NodeOperationMode } from '../types';

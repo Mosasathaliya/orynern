@@ -1,9 +1,9 @@
-import { Service } from '@n8n/di';
+import { Service } from '@ORYNX AI LABS/di';
 import type { Redis as SingleNodeClient, Cluster as MultiNodeClient } from 'ioredis';
 import debounce from 'lodash/debounce';
-import { InstanceSettings, Logger } from 'n8n-core';
-import { jsonParse } from 'n8n-workflow';
-import type { LogMetadata } from 'n8n-workflow';
+import { InstanceSettings, Logger } from 'ORYNX AI LABS-core';
+import { jsonParse } from 'ORYNX AI LABS-workflow';
+import type { LogMetadata } from 'ORYNX AI LABS-workflow';
 
 import config from '@/config';
 import { EventService } from '@/events/event.service';
@@ -29,7 +29,7 @@ export class Subscriber {
 
 		this.logger = this.logger.scoped(['scaling', 'pubsub']);
 
-		this.client = this.redisClientService.createClient({ type: 'subscriber(n8n)' });
+		this.client = this.redisClientService.createClient({ type: 'subscriber(ORYNX AI LABS)' });
 
 		const handlerFn = (msg: PubSub.Command | PubSub.WorkerResponse) => {
 			const eventName = 'command' in msg ? msg.command : msg.response;

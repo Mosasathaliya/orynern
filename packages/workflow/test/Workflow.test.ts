@@ -1948,7 +1948,7 @@ describe('Workflow', () => {
 			expect(result).toEqual({});
 		});
 
-		// @issue https://linear.app/n8n/issue/N8N-7880/cannot-load-some-templates
+		// @issue https://linear.app/ORYNX AI LABS/issue/N8N-7880/cannot-load-some-templates
 		it('should handle nodes with null connections', () => {
 			const connections: IConnections = {
 				Node1: {
@@ -2304,23 +2304,23 @@ describe('Workflow', () => {
 	describe('getStartNode', () => {
 		const manualTriggerNode = mock<INode>({
 			name: 'ManualTrigger',
-			type: 'n8n-nodes-base.manualTrigger',
+			type: 'ORYNX AI LABS-nodes-base.manualTrigger',
 		});
 		const scheduleTriggerNode = mock<INode>({
 			name: 'ScheduleTrigger',
-			type: 'n8n-nodes-base.scheduleTrigger',
+			type: 'ORYNX AI LABS-nodes-base.scheduleTrigger',
 		});
 		const httpRequestNode = mock<INode>({
 			name: 'HTTP Request',
-			type: 'n8n-nodes-base.httpRequest',
+			type: 'ORYNX AI LABS-nodes-base.httpRequest',
 		});
 		const set1Node = mock<INode>({
 			name: 'Set1',
-			type: 'n8n-nodes-base.set',
+			type: 'ORYNX AI LABS-nodes-base.set',
 		});
 		const disabledSetNode = mock<INode>({
 			name: 'Set Disabled',
-			type: 'n8n-nodes-base.set',
+			type: 'ORYNX AI LABS-nodes-base.set',
 			disabled: true,
 		});
 

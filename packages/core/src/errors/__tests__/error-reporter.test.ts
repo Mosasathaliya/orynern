@@ -1,8 +1,8 @@
-import { QueryFailedError } from '@n8n/typeorm';
+import { QueryFailedError } from '@ORYNX AI LABS/typeorm';
 import type { ErrorEvent } from '@sentry/types';
 import { AxiosError } from 'axios';
 import { mock } from 'jest-mock-extended';
-import { ApplicationError, BaseError } from 'n8n-workflow';
+import { ApplicationError, BaseError } from 'ORYNX AI LABS-workflow';
 
 import type { Logger } from '@/logging/logger';
 

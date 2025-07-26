@@ -1,8 +1,8 @@
-import type { WebhookEntity } from '@n8n/db';
-import { WebhookRepository } from '@n8n/db';
-import { Service } from '@n8n/di';
-import { HookContext, WebhookContext, Logger } from 'n8n-core';
-import { Node, NodeHelpers, UnexpectedError } from 'n8n-workflow';
+import type { WebhookEntity } from '@ORYNX AI LABS/db';
+import { WebhookRepository } from '@ORYNX AI LABS/db';
+import { Service } from '@ORYNX AI LABS/di';
+import { HookContext, WebhookContext, Logger } from 'ORYNX AI LABS-core';
+import { Node, NodeHelpers, UnexpectedError } from 'ORYNX AI LABS-workflow';
 import type {
 	IHttpRequestMethods,
 	INode,
@@ -14,7 +14,7 @@ import type {
 	Workflow,
 	WorkflowActivateMode,
 	WorkflowExecuteMode,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import { NodeTypes } from '@/node-types';
 import { CacheService } from '@/services/cache/cache.service';

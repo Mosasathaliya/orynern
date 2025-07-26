@@ -1,7 +1,7 @@
-import type { LifecycleContext } from '@n8n/decorators';
-import { LifecycleMetadata, ModuleMetadata } from '@n8n/decorators';
-import { Container, Service } from '@n8n/di';
-import type { ExecutionLifecycleHooks } from 'n8n-core';
+import type { LifecycleContext } from '@ORYNX AI LABS/decorators';
+import { LifecycleMetadata, ModuleMetadata } from '@ORYNX AI LABS/decorators';
+import { Container, Service } from '@ORYNX AI LABS/di';
+import type { ExecutionLifecycleHooks } from 'ORYNX AI LABS-core';
 import type {
 	IDataObject,
 	IRun,
@@ -10,7 +10,7 @@ import type {
 	ITaskStartedData,
 	IWorkflowBase,
 	Workflow,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 @Service()
 export class ModuleRegistry {

@@ -8,7 +8,7 @@ import { useWorkflowsEEStore } from '@/stores/workflows.ee.store';
 import { useTagsStore } from '@/stores/tags.store';
 import { useUIStore } from '@/stores/ui.store';
 import { createTestWorkflow } from '@/__tests__/mocks';
-import { WEBHOOK_NODE_TYPE, type AssignmentCollectionValue } from 'n8n-workflow';
+import { WEBHOOK_NODE_TYPE, type AssignmentCollectionValue } from 'ORYNX AI LABS-workflow';
 import * as apiWebhooks from '../api/webhooks';
 
 const getDuplicateTestWorkflow = (): IWorkflowDataUpdate => ({
@@ -22,7 +22,7 @@ const getDuplicateTestWorkflow = (): IWorkflowDataUpdate => ({
 			},
 			id: 'c1e1b6e7-df13-41b1-95f6-42903b85e438',
 			name: 'Webhook',
-			type: 'n8n-nodes-base.webhook',
+			type: 'ORYNX AI LABS-nodes-base.webhook',
 			typeVersion: 2,
 			position: [680, 20],
 			webhookId: '5340ae49-2c96-4492-9073-7744d2e52b8a',
@@ -34,7 +34,7 @@ const getDuplicateTestWorkflow = (): IWorkflowDataUpdate => ({
 			},
 			id: 'aa5150d8-1d7d-4247-88d8-44c96fe3a37b',
 			name: 'Webhook 2',
-			type: 'n8n-nodes-base.webhook',
+			type: 'ORYNX AI LABS-nodes-base.webhook',
 			typeVersion: 2,
 			position: [700, 40],
 			webhookId: 'aa5150d8-1d7d-4247-88d8-44c96fe3a37b',
@@ -48,7 +48,7 @@ const getDuplicateTestWorkflow = (): IWorkflowDataUpdate => ({
 			},
 			id: '979d8443-51b1-48e2-b239-acf399b66509',
 			name: 'Wait',
-			type: 'n8n-nodes-base.wait',
+			type: 'ORYNX AI LABS-nodes-base.wait',
 			typeVersion: 1.1,
 			position: [900, 20],
 			webhookId: '5340ae49-2c96-4492-9073-7744d2e52b8a',
@@ -417,7 +417,7 @@ describe('useWorkflowHelpers', () => {
 						method: 'GET',
 						path: 'test-path',
 					},
-					type: 'n8n-nodes-base.webhook',
+					type: 'ORYNX AI LABS-nodes-base.webhook',
 				},
 			});
 		});

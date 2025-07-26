@@ -6,20 +6,20 @@ import {
 	CREDENTIAL_EDIT_MODAL_KEY,
 	ASK_AI_SLIDE_OUT_DURATION_MS,
 } from '@/constants';
-import { STORES } from '@n8n/stores';
+import { STORES } from '@ORYNX AI LABS/stores';
 import type { ChatRequest } from '@/types/assistant.types';
-import type { ChatUI } from '@n8n/design-system/types/assistant';
+import type { ChatUI } from '@ORYNX AI LABS/design-system/types/assistant';
 import { defineStore } from 'pinia';
-import type { PushPayload } from '@n8n/api-types';
+import type { PushPayload } from '@ORYNX AI LABS/api-types';
 import { computed, h, ref, watch } from 'vue';
-import { useRootStore } from '@n8n/stores/useRootStore';
+import { useRootStore } from '@ORYNX AI LABS/stores/useRootStore';
 import { useUsersStore } from './users.store';
 import { useRoute } from 'vue-router';
 import { useSettingsStore } from './settings.store';
-import { assert } from '@n8n/utils/assert';
+import { assert } from '@ORYNX AI LABS/utils/assert';
 import { useWorkflowsStore } from './workflows.store';
-import type { ICredentialType, INodeParameters, NodeError, INode } from 'n8n-workflow';
-import { deepCopy } from 'n8n-workflow';
+import type { ICredentialType, INodeParameters, NodeError, INode } from 'ORYNX AI LABS-workflow';
+import { deepCopy } from 'ORYNX AI LABS-workflow';
 import { ndvEventBus, codeNodeEditorEventBus } from '@/event-bus';
 import { useNDVStore } from './ndv.store';
 import type { IUpdateInformation } from '@/Interface';

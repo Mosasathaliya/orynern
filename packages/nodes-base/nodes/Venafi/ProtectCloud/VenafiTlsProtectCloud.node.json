@@ -1,17 +1,17 @@
 {
-	"node": "n8n-nodes-base.venafiTlsProtectCloud",
+	"node": "ORYNX AI LABS-nodes-base.venafiTlsProtectCloud",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Development"],
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/credentials/venafiTlsProtectCloud/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/credentials/venafiTlsProtectCloud/"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.venafitlsprotectcloud/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/app-nodes/ORYNX AI LABS-nodes-base.venafitlsprotectcloud/"
 			}
 		]
 	}

@@ -9,8 +9,8 @@ import type {
 	INodeTypeDescription,
 	JsonObject,
 	NodeExecutionHint,
-} from 'n8n-workflow';
-import { NodeConnectionTypes, NodeApiError, NodeOperationError } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { NodeConnectionTypes, NodeApiError, NodeOperationError } from 'ORYNX AI LABS-workflow';
 import { v4 as uuid } from 'uuid';
 
 import { calendarFields, calendarOperations } from './CalendarDescription';
@@ -76,7 +76,7 @@ export class GoogleCalendar implements INodeType {
 			...eventFields,
 			{
 				displayName:
-					'This node will use the time zone set in n8n’s settings, but you can override this in the workflow settings',
+					'This node will use the time zone set in ORYNX AI LABS’s settings, but you can override this in the workflow settings',
 				name: 'useN8nTimeZone',
 				type: 'notice',
 				default: '',

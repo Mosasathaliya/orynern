@@ -22,8 +22,8 @@ import type {
 	INodePropertyOptions,
 	IParameterLabel,
 	NodeParameterValueType,
-} from 'n8n-workflow';
-import { CREDENTIAL_EMPTY_VALUE, isResourceLocatorValue, NodeHelpers } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { CREDENTIAL_EMPTY_VALUE, isResourceLocatorValue, NodeHelpers } from 'ORYNX AI LABS-workflow';
 
 import CodeNodeEditor from '@/components/CodeNodeEditor/CodeNodeEditor.vue';
 import CredentialsSelect from '@/components/CredentialsSelect.vue';
@@ -61,9 +61,9 @@ import { useNodeTypesStore } from '@/stores/nodeTypes.store';
 import { useSettingsStore } from '@/stores/settings.store';
 import { useWorkflowsStore } from '@/stores/workflows.store';
 import { isCredentialOnlyNodeType } from '@/utils/credentialOnlyNodes';
-import { N8nIcon, N8nInput, N8nInputNumber, N8nOption, N8nSelect } from '@n8n/design-system';
-import type { EventBus } from '@n8n/utils/event-bus';
-import { createEventBus } from '@n8n/utils/event-bus';
+import { N8nIcon, N8nInput, N8nInputNumber, N8nOption, N8nSelect } from '@ORYNX AI LABS/design-system';
+import type { EventBus } from '@ORYNX AI LABS/utils/event-bus';
+import { createEventBus } from '@ORYNX AI LABS/utils/event-bus';
 import { useRouter } from 'vue-router';
 import { useElementSize } from '@vueuse/core';
 import { captureMessage } from '@sentry/vue';
@@ -698,7 +698,7 @@ function trackExpressionEditOpen() {
 		return;
 	}
 
-	if (node.value.type.startsWith('n8n-nodes-base') || isCredentialOnlyNodeType(node.value.type)) {
+	if (node.value.type.startsWith('ORYNX AI LABS-nodes-base') || isCredentialOnlyNodeType(node.value.type)) {
 		telemetry.track('User opened Expression Editor', {
 			node_type: node.value.type,
 			parameter_name: props.parameter.displayName,
@@ -1138,7 +1138,7 @@ watch(isModelValueExpression, async (isExpression, wasExpression) => {
 });
 
 // Investigate invalid parameter options
-// Sentry issue: https://n8nio.sentry.io/issues/6275981089/?project=4503960699273216
+// Sentry issue: https://ORYNX AI LABSio.sentry.io/issues/6275981089/?project=4503960699273216
 const unwatchParameterOptions = watch(
 	[remoteParameterOptions, () => props.parameter.options],
 	([remoteOptions, options]) => {
@@ -1646,7 +1646,7 @@ onUpdated(async () => {
 						</div>
 						<div
 							v-if="option.description"
-							v-n8n-html="getOptionsOptionDescription(option)"
+							v-ORYNX AI LABS-html="getOptionsOptionDescription(option)"
 							class="option-description"
 						></div>
 					</div>
@@ -1679,7 +1679,7 @@ onUpdated(async () => {
 						<div class="option-headline">{{ getOptionsOptionDisplayName(option) }}</div>
 						<div
 							v-if="option.description"
-							v-n8n-html="getOptionsOptionDescription(option)"
+							v-ORYNX AI LABS-html="getOptionsOptionDescription(option)"
 							class="option-description"
 						></div>
 					</div>

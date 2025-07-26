@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import type { IVersionNode, SimplifiedNodeType } from '@/Interface';
 import { getNodeIconSource, type NodeIconSource } from '@/utils/nodeIcon';
-import { N8nNodeIcon } from '@n8n/design-system';
+import { N8nNodeIcon } from '@ORYNX AI LABS/design-system';
 import { computed } from 'vue';
 
 type Props = {

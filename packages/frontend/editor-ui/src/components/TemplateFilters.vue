@@ -93,7 +93,7 @@ watch(
 	<div :class="$style.filters" class="template-filters" data-test-id="templates-filter-container">
 		<div :class="$style.title" v-text="i18n.baseText('templates.categoriesHeading')" />
 		<div v-if="loading" :class="$style.list">
-			<n8n-loading :loading="loading" :rows="expandLimit" />
+			<ORYNX AI LABS-loading :loading="loading" :rows="expandLimit" />
 		</div>
 		<ul v-if="!loading" :class="$style.categories">
 			<li :class="$style.item" data-test-id="template-filter-all-categories">
@@ -123,9 +123,9 @@ watch(
 			data-test-id="expand-categories-button"
 			@click="collapseAction"
 		>
-			<n8n-text size="small" color="primary">
+			<ORYNX AI LABS-text size="small" color="primary">
 				+ {{ `${sortedCategories.length - expandLimit} more` }}
-			</n8n-text>
+			</ORYNX AI LABS-text>
 		</div>
 	</div>
 </template>

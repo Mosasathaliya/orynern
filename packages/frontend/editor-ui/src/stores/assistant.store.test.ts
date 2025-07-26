@@ -18,7 +18,7 @@ import { reactive } from 'vue';
 import * as chatAPI from '@/api/ai';
 import * as telemetryModule from '@/composables/useTelemetry';
 import type { Telemetry } from '@/plugins/telemetry';
-import type { ChatUI } from '@n8n/design-system/types/assistant';
+import type { ChatUI } from '@ORYNX AI LABS/design-system/types/assistant';
 
 let settingsStore: ReturnType<typeof useSettingsStore>;
 let posthogStore: ReturnType<typeof usePostHog>;
@@ -324,7 +324,7 @@ describe('AI Assistant store', () => {
 			},
 			node: {
 				id: '1',
-				type: 'n8n-nodes-base.stopAndError',
+				type: 'ORYNX AI LABS-nodes-base.stopAndError',
 				typeVersion: 1,
 				name: 'Stop and Error',
 				position: [250, 250],
@@ -345,7 +345,7 @@ describe('AI Assistant store', () => {
 			},
 			node: {
 				id: '1',
-				type: 'n8n-nodes-base.stopAndError',
+				type: 'ORYNX AI LABS-nodes-base.stopAndError',
 				typeVersion: 1,
 				name: 'Stop and Error',
 				position: [250, 250],
@@ -375,7 +375,7 @@ describe('AI Assistant store', () => {
 			'Assistant session started',
 			{
 				chat_session_id: 'test',
-				node_type: 'n8n-nodes-base.stopAndError',
+				node_type: 'ORYNX AI LABS-nodes-base.stopAndError',
 				task: 'error',
 				credential_type: undefined,
 			},
@@ -392,7 +392,7 @@ describe('AI Assistant store', () => {
 				name: 'NodeOperationError',
 			},
 			has_existing_session: true,
-			node_type: 'n8n-nodes-base.stopAndError',
+			node_type: 'ORYNX AI LABS-nodes-base.stopAndError',
 			source: 'error',
 			task: 'error',
 			workflow_id: '__EMPTY__',

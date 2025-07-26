@@ -1,24 +1,24 @@
 {
-	"node": "n8n-nodes-base.mailchimp",
+	"node": "ORYNX AI LABS-nodes-base.mailchimp",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Marketing", "Communication"],
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/credentials/mailchimp/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/credentials/mailchimp/"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.mailchimp/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/app-nodes/ORYNX AI LABS-nodes-base.mailchimp/"
 			}
 		],
 		"generic": [
 			{
 				"label": "6 e-commerce workflows to power up your Shopify s",
 				"icon": "store",
-				"url": "https://n8n.io/blog/no-code-ecommerce-workflow-automations/"
+				"url": "https://ORYNX AI LABS.io/blog/no-code-ecommerce-workflow-automations/"
 			}
 		]
 	}

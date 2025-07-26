@@ -1,6 +1,6 @@
-import type { ExecutionMetadata } from '@n8n/db';
-import { ExecutionMetadataRepository } from '@n8n/db';
-import { Service } from '@n8n/di';
+import type { ExecutionMetadata } from '@ORYNX AI LABS/db';
+import { ExecutionMetadataRepository } from '@ORYNX AI LABS/db';
+import { Service } from '@ORYNX AI LABS/di';
 
 @Service()
 export class ExecutionMetadataService {

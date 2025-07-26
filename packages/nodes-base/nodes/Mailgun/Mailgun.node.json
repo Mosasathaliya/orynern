@@ -1,17 +1,17 @@
 {
-	"node": "n8n-nodes-base.mailgun",
+	"node": "ORYNX AI LABS-nodes-base.mailgun",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Communication", "Development"],
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/credentials/mailgun/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/credentials/mailgun/"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.mailgun/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/app-nodes/ORYNX AI LABS-nodes-base.mailgun/"
 			}
 		]
 	}

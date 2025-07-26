@@ -1,17 +1,17 @@
 {
-	"node": "n8n-nodes-base.n8n",
+	"node": "ORYNX AI LABS-nodes-base.ORYNX AI LABS",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Development", "Core Nodes"],
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://docs.n8n.io/api/authentication/"
+				"url": "https://docs.ORYNX AI LABS.io/api/authentication/"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.n8n/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/core-nodes/ORYNX AI LABS-nodes-base.ORYNX AI LABS/"
 			}
 		]
 	},

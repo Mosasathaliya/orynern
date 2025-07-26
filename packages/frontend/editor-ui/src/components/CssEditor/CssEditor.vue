@@ -13,14 +13,14 @@ import {
 import { computed, ref, toRaw } from 'vue';
 
 import { useExpressionEditor } from '@/composables/useExpressionEditor';
-import { n8nCompletionSources } from '@/plugins/codemirror/completions/addCompletions';
+import { ORYNX AI LABSCompletionSources } from '@/plugins/codemirror/completions/addCompletions';
 import { dropInExpressionEditor, mappingDropCursor } from '@/plugins/codemirror/dragAndDrop';
 import {
 	expressionCloseBrackets,
 	expressionCloseBracketsConfig,
 } from '@/plugins/codemirror/expressionCloseBrackets';
 import { editorKeymap } from '@/plugins/codemirror/keymap';
-import { n8nAutocompletion } from '@/plugins/codemirror/n8nLang';
+import { ORYNX AI LABSAutocompletion } from '@/plugins/codemirror/ORYNX AI LABSLang';
 import { codeEditorTheme } from '../CodeNodeEditor/theme';
 
 type Props = {
@@ -45,10 +45,10 @@ const editorValue = ref<string>(props.modelValue);
 
 const extensions = computed(() => [
 	bracketMatching(),
-	n8nAutocompletion(),
+	ORYNX AI LABSAutocompletion(),
 	new LanguageSupport(cssLanguage, [
 		cssLanguage.data.of({ closeBrackets: expressionCloseBracketsConfig }),
-		n8nCompletionSources().map((source) => cssLanguage.data.of(source)),
+		ORYNX AI LABSCompletionSources().map((source) => cssLanguage.data.of(source)),
 	]),
 	expressionCloseBrackets(),
 	Prec.highest(keymap.of(editorKeymap)),

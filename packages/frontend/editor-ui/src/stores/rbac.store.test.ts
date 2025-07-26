@@ -1,11 +1,11 @@
 import { createPinia, setActivePinia } from 'pinia';
 import { useRBACStore } from '@/stores/rbac.store';
-import type { Scope } from '@n8n/permissions';
-import { hasScope } from '@n8n/permissions';
+import type { Scope } from '@ORYNX AI LABS/permissions';
+import { hasScope } from '@ORYNX AI LABS/permissions';
 
-vi.mock('@n8n/permissions', async () => {
+vi.mock('@ORYNX AI LABS/permissions', async () => {
 	// eslint-disable-next-line @typescript-eslint/consistent-type-imports
-	const { hasScope } = await vi.importActual<typeof import('@n8n/permissions')>('@n8n/permissions');
+	const { hasScope } = await vi.importActual<typeof import('@ORYNX AI LABS/permissions')>('@ORYNX AI LABS/permissions');
 	return {
 		hasScope: vi.fn().mockImplementation(hasScope),
 	};

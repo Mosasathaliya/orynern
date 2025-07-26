@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { ref, watch, onMounted, nextTick } from 'vue';
-import type { INodeProperties } from 'n8n-workflow';
+import type { INodeProperties } from 'ORYNX AI LABS-workflow';
 import { APP_MODALS_ELEMENT_ID } from '@/constants';
 import { useI18n } from '@/composables/useI18n';
 
@@ -72,9 +72,9 @@ const closeDialog = () => {
 			:before-close="closeDialog"
 		>
 			<div class="ignore-key-press-canvas">
-				<n8n-input-label :label="i18n.nodeText().inputLabelDisplayName(parameter, path)">
+				<ORYNX AI LABS-input-label :label="i18n.nodeText().inputLabelDisplayName(parameter, path)">
 					<div @keydown.stop @keydown.esc="onKeyDownEsc">
-						<n8n-input
+						<ORYNX AI LABS-input
 							ref="inputField"
 							v-model="tempValue"
 							type="textarea"
@@ -84,7 +84,7 @@ const closeDialog = () => {
 							@update:model-value="valueChanged"
 						/>
 					</div>
-				</n8n-input-label>
+				</ORYNX AI LABS-input-label>
 			</div>
 		</el-dialog>
 	</div>

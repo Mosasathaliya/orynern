@@ -1,10 +1,10 @@
-import type { LoginRequestDto } from '@n8n/api-types';
-import type { User } from '@n8n/db';
-import { UserRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
+import type { LoginRequestDto } from '@ORYNX AI LABS/api-types';
+import type { User } from '@ORYNX AI LABS/db';
+import { UserRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
 import type { Response } from 'express';
 import { mock } from 'jest-mock-extended';
-import { Logger } from 'n8n-core';
+import { Logger } from 'ORYNX AI LABS-core';
 
 import * as auth from '@/auth';
 import { AuthService } from '@/auth/auth.service';

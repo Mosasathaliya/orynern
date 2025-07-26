@@ -1,7 +1,7 @@
-import { GlobalConfig } from '@n8n/config';
-import { Container } from '@n8n/di';
-import { ErrorReporter, Logger } from 'n8n-core';
-import type { IRun, IWorkflowBase, WorkflowExecuteMode } from 'n8n-workflow';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
+import { Container } from '@ORYNX AI LABS/di';
+import { ErrorReporter, Logger } from 'ORYNX AI LABS-core';
+import type { IRun, IWorkflowBase, WorkflowExecuteMode } from 'ORYNX AI LABS-workflow';
 
 import type { IWorkflowErrorData } from '@/interfaces';
 import { OwnershipService } from '@/services/ownership.service';

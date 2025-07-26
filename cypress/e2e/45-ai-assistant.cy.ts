@@ -1,4 +1,4 @@
-import { type ICredentialType } from 'n8n-workflow';
+import { type ICredentialType } from 'ORYNX AI LABS-workflow';
 
 import { clickCreateNewCredential, openCredentialSelect } from '../composables/ndv';
 import { GMAIL_NODE_NAME, SCHEDULE_TRIGGER_NODE_NAME } from '../constants';
@@ -503,7 +503,7 @@ describe('General help', () => {
 		aiAssistant.getters
 			.chatMessagesAssistant()
 			.eq(0)
-			.should('contain.text', 'To use expressions in n8n, follow these steps:');
+			.should('contain.text', 'To use expressions in ORYNX AI LABS, follow these steps:');
 
 		aiAssistant.getters
 			.chatMessagesAssistant()
@@ -513,7 +513,7 @@ describe('General help', () => {
 				`<pre><code class="language-json">[
   {
     "headers": {
-      "host": "n8n.instance.address",
+      "host": "ORYNX AI LABS.instance.address",
       ...
     },
     "params": {},

@@ -1,6 +1,6 @@
 import get from 'lodash/get';
-import { constructExecutionMetaData } from 'n8n-core';
-import type { IDataObject, IExecuteFunctions, IGetNodeParameterOptions, INode } from 'n8n-workflow';
+import { constructExecutionMetaData } from 'ORYNX AI LABS-core';
+import type { IDataObject, IExecuteFunctions, IGetNodeParameterOptions, INode } from 'ORYNX AI LABS-workflow';
 
 import type { SetNodeOptions } from '../../v2/helpers/interfaces';
 import { composeReturnItem, parseJsonParameter, validateEntry } from '../../v2/helpers/utils';
@@ -8,7 +8,7 @@ import { composeReturnItem, parseJsonParameter, validateEntry } from '../../v2/h
 export const node: INode = {
 	id: '11',
 	name: 'Edit Fields',
-	type: 'n8n-nodes-base.set',
+	type: 'ORYNX AI LABS-nodes-base.set',
 	typeVersion: 3,
 	position: [42, 42],
 	parameters: {

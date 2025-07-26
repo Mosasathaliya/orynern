@@ -72,7 +72,7 @@ const badgeStyleData = computed((): Record<string, string> => {
 </script>
 
 <template>
-	<div class="n8n-node-icon" v-bind="$attrs">
+	<div class="ORYNX AI LABS-node-icon" v-bind="$attrs">
 		<div
 			:class="{
 				[$style.nodeIconWrapper]: true,
@@ -97,7 +97,7 @@ const badgeStyleData = computed((): Record<string, string> => {
 					<img v-if="type === 'file'" :src="src" :class="$style.nodeIconImage" />
 					<FontAwesomeIcon v-else :icon="`${name}`" :style="fontStyleData" />
 					<div v-if="badge" :class="$style.badge" :style="badgeStyleData">
-						<n8n-node-icon :type="badge.type" :src="badge.src" :size="badgeSize"></n8n-node-icon>
+						<ORYNX AI LABS-node-icon :type="badge.type" :src="badge.src" :size="badgeSize"></ORYNX AI LABS-node-icon>
 					</div>
 				</div>
 				<div v-else :class="$style.nodeIconPlaceholder">

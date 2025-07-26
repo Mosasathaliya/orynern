@@ -1,6 +1,6 @@
-import { GlobalConfig } from '@n8n/config';
-import { Container } from '@n8n/di';
-import type { ColumnOptions } from '@n8n/typeorm';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
+import { Container } from '@ORYNX AI LABS/di';
+import type { ColumnOptions } from '@ORYNX AI LABS/typeorm';
 import {
 	BeforeInsert,
 	BeforeUpdate,
@@ -8,8 +8,8 @@ import {
 	CreateDateColumn,
 	PrimaryColumn,
 	UpdateDateColumn,
-} from '@n8n/typeorm';
-import type { Class } from 'n8n-core';
+} from '@ORYNX AI LABS/typeorm';
+import type { Class } from 'ORYNX AI LABS-core';
 
 import { generateNanoId } from '../utils/generators';
 

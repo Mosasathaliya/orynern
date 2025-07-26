@@ -364,10 +364,10 @@ const table = useVueTable({
 
 <template>
 	<div>
-		<div class="n8n-data-table-server-wrapper">
+		<div class="ORYNX AI LABS-data-table-server-wrapper">
 			<div class="table-scroll">
 				<table
-					class="n8n-data-table-server"
+					class="ORYNX AI LABS-data-table-server"
 					:class="{ 'table--loading': loading }"
 					:style="{
 						width: `${table.getCenterTotalSize()}px`,
@@ -478,7 +478,7 @@ const table = useVueTable({
 </template>
 
 <style lang="scss" scoped>
-.n8n-data-table-server {
+.ORYNX AI LABS-data-table-server {
 	height: 100%;
 	font-size: var(--font-size-s);
 
@@ -551,7 +551,7 @@ const table = useVueTable({
 	}
 }
 
-.n8n-data-table-server-wrapper {
+.ORYNX AI LABS-data-table-server-wrapper {
 	border-radius: 8px;
 	border: 1px solid var(--color-foreground-base);
 	overflow: hidden;

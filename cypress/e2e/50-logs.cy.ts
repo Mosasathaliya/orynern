@@ -76,7 +76,7 @@ describe('Logs', () => {
 	});
 
 	// TODO: make it possible to test workflows with AI model end-to-end
-	// eslint-disable-next-line n8n-local-rules/no-skipped-tests
+	// eslint-disable-next-line ORYNX AI LABS-local-rules/no-skipped-tests
 	it.skip('should show input and output data in the selected display mode', () => {
 		workflow.navigateToNewWorkflowPage();
 		workflow.pasteWorkflow(Workflow_chat);
@@ -173,7 +173,7 @@ describe('Logs', () => {
 	});
 
 	// TODO: make it possible to test workflows with AI model end-to-end
-	// eslint-disable-next-line n8n-local-rules/no-skipped-tests
+	// eslint-disable-next-line ORYNX AI LABS-local-rules/no-skipped-tests
 	it.skip('should show logs for a past execution', () => {
 		workflow.navigateToNewWorkflowPage();
 		workflow.pasteWorkflow(Workflow_chat);

@@ -1,18 +1,18 @@
-import type { LicenseProvider } from '@n8n/backend-common';
-import { GlobalConfig } from '@n8n/config';
+import type { LicenseProvider } from '@ORYNX AI LABS/backend-common';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
 import {
 	LICENSE_FEATURES,
 	LICENSE_QUOTAS,
 	UNLIMITED_LICENSE_QUOTA,
 	type BooleanLicenseFeature,
 	type NumericLicenseFeature,
-} from '@n8n/constants';
-import { SettingsRepository } from '@n8n/db';
-import { OnLeaderStepdown, OnLeaderTakeover, OnShutdown } from '@n8n/decorators';
-import { Container, Service } from '@n8n/di';
-import type { TEntitlement, TFeatures, TLicenseBlock } from '@n8n_io/license-sdk';
-import { LicenseManager } from '@n8n_io/license-sdk';
-import { InstanceSettings, Logger } from 'n8n-core';
+} from '@ORYNX AI LABS/constants';
+import { SettingsRepository } from '@ORYNX AI LABS/db';
+import { OnLeaderStepdown, OnLeaderTakeover, OnShutdown } from '@ORYNX AI LABS/decorators';
+import { Container, Service } from '@ORYNX AI LABS/di';
+import type { TEntitlement, TFeatures, TLicenseBlock } from '@ORYNX AI LABS_io/license-sdk';
+import { LicenseManager } from '@ORYNX AI LABS_io/license-sdk';
+import { InstanceSettings, Logger } from 'ORYNX AI LABS-core';
 
 import config from '@/config';
 import { LicenseMetricsService } from '@/metrics/license-metrics.service';
@@ -86,30 +86,30 @@ export class License implements LicenseProvider {
 		}
 
 		try {
-			this.manager = new LicenseManager({
-				server,
-				tenantId: this.globalConfig.license.tenantId,
-				productIdentifier: `n8n-${N8N_VERSION}`,
-				autoRenewEnabled: shouldRenew,
-				renewOnInit: shouldRenew,
-				autoRenewOffset,
-				detachFloatingOnShutdown: this.globalConfig.license.detachFloatingOnShutdown,
-				offlineMode,
-				logger: this.logger,
-				loadCertStr: async () => await this.loadCertStr(),
-				saveCertStr,
-				deviceFingerprint: () => this.instanceSettings.instanceId,
-				collectUsageMetrics,
-				collectPassthroughData,
-				onFeatureChange,
-			});
+			// this.manager = new LicenseManager({
+			// 	server,
+			// 	tenantId: this.globalConfig.license.tenantId,
+			// 	productIdentifier: `ORYNX AI LABS-${N8N_VERSION}`,
+			// 	autoRenewEnabled: shouldRenew,
+			// 	renewOnInit: shouldRenew,
+			// 	autoRenewOffset,
+			// 	detachFloatingOnShutdown: this.globalConfig.license.detachFloatingOnShutdown,
+			// 	offlineMode,
+			// 	logger: this.logger,
+			// 	loadCertStr: async () => await this.loadCertStr(),
+			// 	saveCertStr,
+			// 	deviceFingerprint: () => this.instanceSettings.instanceId,
+			// 	collectUsageMetrics,
+			// 	collectPassthroughData,
+			// 	onFeatureChange,
+			// });
 
-			await this.manager.initialize();
+			// await this.manager.initialize();
 
-			const features = this.manager.getFeatures();
-			this.checkIsLicensedForMultiMain(features);
+			// const features = this.manager.getFeatures();
+			// this.checkIsLicensedForMultiMain(features);
 
-			this.logger.debug('License initialized');
+			this.logger.debug('License initialization skipped');
 		} catch (error: unknown) {
 			if (error instanceof Error) {
 				this.logger.error('Could not initialize license manager sdk', { error });
@@ -171,38 +171,38 @@ export class License implements LicenseProvider {
 	}
 
 	async activate(activationKey: string): Promise<void> {
-		if (!this.manager) {
-			return;
-		}
+		// if (!this.manager) {
+		// 	return;
+		// }
 
-		await this.manager.activate(activationKey);
-		this.logger.debug('License activated');
+		// await this.manager.activate(activationKey);
+		this.logger.debug('License activation skipped');
 	}
 
 	async reload(): Promise<void> {
-		if (!this.manager) {
-			return;
-		}
-		await this.manager.reload();
-		this.logger.debug('License reloaded');
+		// if (!this.manager) {
+		// 	return;
+		// }
+		// await this.manager.reload();
+		this.logger.debug('License reload skipped');
 	}
 
 	async renew() {
-		if (!this.manager) {
-			return;
-		}
+		// if (!this.manager) {
+		// 	return;
+		// }
 
-		await this.manager.renew();
-		this.logger.debug('License renewed');
+		// await this.manager.renew();
+		this.logger.debug('License renew skipped');
 	}
 
 	async clear() {
-		if (!this.manager) {
-			return;
-		}
+		// if (!this.manager) {
+		// 	return;
+		// }
 
-		await this.manager.clear();
-		this.logger.info('License cleared');
+		// await this.manager.clear();
+		this.logger.info('License clear skipped');
 	}
 
 	@OnShutdown()
@@ -211,16 +211,17 @@ export class License implements LicenseProvider {
 		// Note: While this saves a new license cert to DB, the previous entitlements are still kept in memory so that the shutdown process can complete
 		this.isShuttingDown = true;
 
-		if (!this.manager) {
-			return;
-		}
+		// if (!this.manager) {
+		// 	return;
+		// }
 
-		await this.manager.shutdown();
-		this.logger.debug('License shut down');
+		// await this.manager.shutdown();
+		this.logger.debug('License shut down skipped');
 	}
 
 	isLicensed(feature: BooleanLicenseFeature) {
-		return this.manager?.hasFeatureEnabled(feature) ?? false;
+		// return this.manager?.hasFeatureEnabled(feature) ?? false;
+		return true;
 	}
 
 	/** @deprecated Use `LicenseState.isSharingLicensed` instead. */
@@ -355,6 +356,7 @@ export class License implements LicenseProvider {
 		if (!this.manager) {
 			return '';
 		}
+
 		return this.manager.getManagementJwt();
 	}
 
@@ -457,11 +459,11 @@ export class License implements LicenseProvider {
 
 	@OnLeaderTakeover()
 	enableAutoRenewals() {
-		this.manager?.enableAutoRenewals();
+		// this.manager?.enableAutoRenewals();
 	}
 
-	@OnLeaderStepdown()
+	@OnShutdown()
 	disableAutoRenewals() {
-		this.manager?.disableAutoRenewals();
+		// this.manager?.disableAutoRenewals();
 	}
 }

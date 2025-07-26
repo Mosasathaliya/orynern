@@ -1,13 +1,13 @@
 <script setup lang="ts">
 import { computed, onMounted, onBeforeUnmount, ref } from 'vue';
-import type { WorkerStatus } from '@n8n/api-types';
+import type { WorkerStatus } from '@ORYNX AI LABS/api-types';
 
 import { useOrchestrationStore } from '@/stores/orchestration.store';
 import { averageWorkerLoadFromLoadsAsString, memAsGb } from '../../utils/workerUtils';
 import WorkerJobAccordion from './WorkerJobAccordion.ee.vue';
 import WorkerNetAccordion from './WorkerNetAccordion.ee.vue';
 import WorkerChartsAccordion from './WorkerChartsAccordion.ee.vue';
-import { sortByProperty } from '@n8n/utils/sort/sortByProperty';
+import { sortByProperty } from '@ORYNX AI LABS/utils/sort/sortByProperty';
 import { useI18n } from '@/composables/useI18n';
 
 let interval: NodeJS.Timer;
@@ -59,9 +59,9 @@ onBeforeUnmount(() => {
 </script>
 
 <template>
-	<n8n-card v-if="worker" :class="$style.cardLink">
+	<ORYNX AI LABS-card v-if="worker" :class="$style.cardLink">
 		<template #header>
-			<n8n-heading
+			<ORYNX AI LABS-heading
 				tag="h2"
 				bold
 				:class="stale ? [$style.cardHeading, $style.stale] : [$style.cardHeading]"
@@ -71,26 +71,26 @@ onBeforeUnmount(() => {
 				Average Load: {{ averageWorkerLoadFromLoadsAsString(worker.loadAvg ?? [0]) }} | Free Memory:
 				{{ memAsGb(worker.freeMem).toFixed(2) }}GB / {{ memAsGb(worker.totalMem).toFixed(2) }}GB
 				{{ stale ? ' (stale)' : '' }}
-			</n8n-heading>
+			</ORYNX AI LABS-heading>
 		</template>
 		<div :class="$style.cardDescription">
-			<n8n-text color="text-light" size="small" :class="$style.container">
+			<ORYNX AI LABS-text color="text-light" size="small" :class="$style.container">
 				<span
 					>{{ i18n.baseText('workerList.item.lastUpdated') }} {{ secondsSinceLastUpdateString }}s
-					ago | n8n-Version: {{ worker.version }} | Architecture: {{ worker.arch }} (
+					ago | ORYNX AI LABS-Version: {{ worker.version }} | Architecture: {{ worker.arch }} (
 					{{ worker.platform }}) | Uptime: {{ upTime(worker.uptime) }}</span
 				>
 				<WorkerJobAccordion :items="worker.runningJobsSummary" />
 				<WorkerNetAccordion :items="sortedWorkerInterfaces" />
 				<WorkerChartsAccordion :worker-id="worker.senderId" />
-			</n8n-text>
+			</ORYNX AI LABS-text>
 		</div>
 		<template #append>
 			<div ref="cardActions" :class="$style.cardActions">
 				<!-- For future Worker actions -->
 			</div>
 		</template>
-	</n8n-card>
+	</ORYNX AI LABS-card>
 </template>
 
 <style lang="scss" module>

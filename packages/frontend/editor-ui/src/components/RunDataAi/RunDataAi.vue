@@ -15,7 +15,7 @@ import NodeIcon from '@/components/NodeIcon.vue';
 import RunDataAiContent from './RunDataAiContent.vue';
 import { ElTree } from 'element-plus';
 import { useI18n } from '@/composables/useI18n';
-import type { Workflow } from 'n8n-workflow';
+import type { Workflow } from 'ORYNX AI LABS-workflow';
 
 export interface Props {
 	node: INodeUi;
@@ -119,7 +119,7 @@ watch(() => props.runIndex, selectFirst, { immediate: true });
 							>
 								<font-awesome-icon :icon="node.expanded ? 'angle-down' : 'angle-right'" />
 							</button>
-							<n8n-tooltip :disabled="!slim" placement="right">
+							<ORYNX AI LABS-tooltip :disabled="!slim" placement="right">
 								<template #content>
 									{{ node.label }}
 								</template>
@@ -131,14 +131,14 @@ watch(() => props.runIndex, selectFirst, { immediate: true });
 									/>
 									<span v-if="!slim" v-text="node.label" />
 								</span>
-							</n8n-tooltip>
+							</ORYNX AI LABS-tooltip>
 						</div>
 					</template>
 				</ElTree>
 			</div>
 			<div :class="$style.runData">
 				<div v-if="selectedRun.length === 0" :class="$style.empty">
-					<n8n-text size="large">
+					<ORYNX AI LABS-text size="large">
 						{{
 							i18n.baseText('ndv.output.ai.empty', {
 								interpolate: {
@@ -146,7 +146,7 @@ watch(() => props.runIndex, selectFirst, { immediate: true });
 								},
 							})
 						}}
-					</n8n-text>
+					</ORYNX AI LABS-text>
 				</div>
 				<div
 					v-for="(data, index) in selectedRun"

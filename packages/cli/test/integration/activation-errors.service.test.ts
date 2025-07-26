@@ -1,4 +1,4 @@
-import { GlobalConfig } from '@n8n/config';
+import { GlobalConfig } from '@ORYNX AI LABS/config';
 
 import { ActivationErrorsService } from '@/activation-errors.service';
 import { CacheService } from '@/services/cache/cache.service';

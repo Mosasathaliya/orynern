@@ -1,5 +1,5 @@
-import { WorkflowRepository } from '@n8n/db';
-import { Container } from '@n8n/di';
+import { WorkflowRepository } from '@ORYNX AI LABS/db';
+import { Container } from '@ORYNX AI LABS/di';
 import { Flags } from '@oclif/core';
 
 import { BaseCommand } from '../base-command';
@@ -8,9 +8,9 @@ export class ListWorkflowCommand extends BaseCommand {
 	static description = '\nList workflows';
 
 	static examples = [
-		'$ n8n list:workflow',
-		'$ n8n list:workflow --active=true --onlyId',
-		'$ n8n list:workflow --active=false',
+		'$ ORYNX AI LABS list:workflow',
+		'$ ORYNX AI LABS list:workflow --active=true --onlyId',
+		'$ ORYNX AI LABS list:workflow --active=false',
 	];
 
 	static flags = {

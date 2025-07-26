@@ -1,10 +1,10 @@
-import { Service } from '@n8n/di';
+import { Service } from '@ORYNX AI LABS/di';
 import type { NodeOptions } from '@sentry/node';
 import { close } from '@sentry/node';
 import type { ErrorEvent, EventHint } from '@sentry/types';
 import { AxiosError } from 'axios';
-import type { ReportingOptions } from 'n8n-workflow';
-import { ApplicationError, ExecutionCancelledError, BaseError } from 'n8n-workflow';
+import type { ReportingOptions } from 'ORYNX AI LABS-workflow';
+import { ApplicationError, ExecutionCancelledError, BaseError } from 'ORYNX AI LABS-workflow';
 import { createHash } from 'node:crypto';
 
 import type { InstanceType } from '@/instance-settings';

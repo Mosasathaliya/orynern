@@ -12,7 +12,7 @@ import {
 	type INodeTypeBaseDescription,
 	type INodeTypeDescription,
 	type JsonObject,
-} from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
 
 import { directMessageFields, directMessageOperations } from './DirectMessageDescription';
 import {

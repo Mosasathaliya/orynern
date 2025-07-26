@@ -8,8 +8,8 @@ import type {
 	WorkflowExecuteMode,
 	TriggerTime,
 	CronExpression,
-} from 'n8n-workflow';
-import { LoggerProxy, TriggerCloseError, WorkflowActivationError } from 'n8n-workflow';
+} from 'ORYNX AI LABS-workflow';
+import { LoggerProxy, TriggerCloseError, WorkflowActivationError } from 'ORYNX AI LABS-workflow';
 
 import type { ErrorReporter } from '@/errors/error-reporter';
 

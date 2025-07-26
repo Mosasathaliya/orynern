@@ -1,17 +1,17 @@
 {
-	"node": "n8n-nodes-base.acuitySchedulingTrigger",
+	"node": "ORYNX AI LABS-nodes-base.acuitySchedulingTrigger",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Productivity"],
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/credentials/acuityScheduling/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/credentials/acuityScheduling/"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/trigger-nodes/n8n-nodes-base.acuityschedulingtrigger/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/trigger-nodes/ORYNX AI LABS-nodes-base.acuityschedulingtrigger/"
 			}
 		]
 	}

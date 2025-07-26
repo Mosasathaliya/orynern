@@ -1,93 +1,93 @@
 {
-	"node": "n8n-nodes-base.googleSheets",
+	"node": "ORYNX AI LABS-nodes-base.googleSheets",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Data & Storage", "Productivity"],
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/credentials/google/oauth-single-service/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/credentials/google/oauth-single-service/"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.googlesheets/"
+				"url": "https://docs.ORYNX AI LABS.io/integrations/builtin/app-nodes/ORYNX AI LABS-nodes-base.googlesheets/"
 			}
 		],
 		"generic": [
 			{
-				"label": "Love at first sight: Ricardo’s n8n journey",
+				"label": "Love at first sight: Ricardo’s ORYNX AI LABS journey",
 				"icon": "❤️",
-				"url": "https://n8n.io/blog/love-at-first-sight-ricardos-n8n-journey/"
+				"url": "https://ORYNX AI LABS.io/blog/love-at-first-sight-ricardos-ORYNX AI LABS-journey/"
 			},
 			{
-				"label": "Why business process automation with n8n can change your daily life",
+				"label": "Why business process automation with ORYNX AI LABS can change your daily life",
 				"icon": "🧬",
-				"url": "https://n8n.io/blog/why-business-process-automation-with-n8n-can-change-your-daily-life/"
+				"url": "https://ORYNX AI LABS.io/blog/why-business-process-automation-with-ORYNX AI LABS-can-change-your-daily-life/"
 			},
 			{
-				"label": "Automatically Adding Expense Receipts to Google Sheets with Telegram, Mindee, Twilio, and n8n",
+				"label": "Automatically Adding Expense Receipts to Google Sheets with Telegram, Mindee, Twilio, and ORYNX AI LABS",
 				"icon": "🧾",
-				"url": "https://n8n.io/blog/automatically-adding-expense-receipts-to-google-sheets-with-telegram-mindee-twilio-and-n8n/"
+				"url": "https://ORYNX AI LABS.io/blog/automatically-adding-expense-receipts-to-google-sheets-with-telegram-mindee-twilio-and-ORYNX AI LABS/"
 			},
 			{
-				"label": "Supercharging your conference registration process with n8n",
+				"label": "Supercharging your conference registration process with ORYNX AI LABS",
 				"icon": "🎫",
-				"url": "https://n8n.io/blog/supercharging-your-conference-registration-process-with-n8n/"
+				"url": "https://ORYNX AI LABS.io/blog/supercharging-your-conference-registration-process-with-ORYNX AI LABS/"
 			},
 			{
-				"label": "Creating triggers for n8n workflows using polling",
+				"label": "Creating triggers for ORYNX AI LABS workflows using polling",
 				"icon": "⏲",
-				"url": "https://n8n.io/blog/creating-triggers-for-n8n-workflows-using-polling/"
+				"url": "https://ORYNX AI LABS.io/blog/creating-triggers-for-ORYNX AI LABS-workflows-using-polling/"
 			},
 			{
 				"label": "6 e-commerce workflows to power up your Shopify s",
 				"icon": "store",
-				"url": "https://n8n.io/blog/no-code-ecommerce-workflow-automations/"
+				"url": "https://ORYNX AI LABS.io/blog/no-code-ecommerce-workflow-automations/"
 			},
 			{
-				"label": "Migrating Community Metrics to Orbit using n8n",
+				"label": "Migrating Community Metrics to Orbit using ORYNX AI LABS",
 				"icon": "📈",
-				"url": "https://n8n.io/blog/migrating-community-metrics-to-orbit-using-n8n/"
+				"url": "https://ORYNX AI LABS.io/blog/migrating-community-metrics-to-orbit-using-ORYNX AI LABS/"
 			},
 			{
 				"label": "15 Google apps you can combine and automate to increase productivity",
 				"icon": "💡",
-				"url": "https://n8n.io/blog/automate-google-apps-for-productivity/"
+				"url": "https://ORYNX AI LABS.io/blog/automate-google-apps-for-productivity/"
 			},
 			{
 				"label": "Hey founders! Your business doesn't need you to operate",
 				"icon": " 🖥️",
-				"url": "https://n8n.io/blog/your-business-doesnt-need-you-to-operate/"
+				"url": "https://ORYNX AI LABS.io/blog/your-business-doesnt-need-you-to-operate/"
 			},
 			{
 				"label": "How Honest Burgers Use Automation to Save $100k per year",
 				"icon": "🍔",
-				"url": "https://n8n.io/blog/how-honest-burgers-use-automation-to-save-100k-per-year/"
+				"url": "https://ORYNX AI LABS.io/blog/how-honest-burgers-use-automation-to-save-100k-per-year/"
 			},
 			{
-				"label": "How a digital strategist uses n8n for online marketing",
+				"label": "How a digital strategist uses ORYNX AI LABS for online marketing",
 				"icon": "💻",
-				"url": "https://n8n.io/blog/how-a-digital-strategist-uses-n8n-for-online-marketing/"
+				"url": "https://ORYNX AI LABS.io/blog/how-a-digital-strategist-uses-ORYNX AI LABS-for-online-marketing/"
 			},
 			{
-				"label": "Why this Product Manager loves workflow automation with n8n",
+				"label": "Why this Product Manager loves workflow automation with ORYNX AI LABS",
 				"icon": "🧠",
-				"url": "https://n8n.io/blog/why-this-product-manager-loves-workflow-automation-with-n8n/"
+				"url": "https://ORYNX AI LABS.io/blog/why-this-product-manager-loves-workflow-automation-with-ORYNX AI LABS/"
 			},
 			{
-				"label": "Sending Automated Congratulations with Google Sheets, Twilio, and n8n ",
+				"label": "Sending Automated Congratulations with Google Sheets, Twilio, and ORYNX AI LABS ",
 				"icon": "🙌",
-				"url": "https://n8n.io/blog/sending-automated-congratulations-with-google-sheets-twilio-and-n8n/"
+				"url": "https://ORYNX AI LABS.io/blog/sending-automated-congratulations-with-google-sheets-twilio-and-ORYNX AI LABS/"
 			},
 			{
 				"label": "How a Membership Development Manager automates his work and investments",
 				"icon": "📈",
-				"url": "https://n8n.io/blog/how-a-membership-development-manager-automates-his-work-and-investments/"
+				"url": "https://ORYNX AI LABS.io/blog/how-a-membership-development-manager-automates-his-work-and-investments/"
 			},
 			{
 				"label": "7 no-code workflow automations for Amazon Web Services",
-				"url": "https://n8n.io/blog/aws-workflow-automation/"
+				"url": "https://ORYNX AI LABS.io/blog/aws-workflow-automation/"
 			}
 		]
 	},
