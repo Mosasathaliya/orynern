@@ -3,9 +3,9 @@
 set -euo pipefail
 
 PROJECT_ID=alphabet-sound-board
-IMAGE_NAME=us-central1-docker.pkg.dev/$PROJECT_ID/cloud-run-source-deploy/flask-app:latest
+IMAGE_NAME=us-central1-docker.pkg.dev/$PROJECT_ID/cloud-run-source-deploy/orynx-ai-labs:latest
 REGION=us-central1
-SERVICE_NAME=flask-app
+SERVICE_NAME=orynx-ai-labs-app
 
 # Check if gcloud is installed
 if ! command -v gcloud &> /dev/null
@@ -16,7 +16,7 @@ fi
 
 # Enable required services (ignore errors if already enabled)
 echo "Enabling required Google Cloud services..."
-gcloud services enable run.googleapis.com 2>/dev/null || true
+gcloud services enable run.googleapis.com cloudbuild.googleapis.com artifactregistry.googleapis.com 2>/dev/null || true
 
 # Configure gcloud project
 echo "Configuring gcloud project..."
@@ -43,9 +43,17 @@ retry() {
   return 1
 }
 
-# Build and push the Docker image and deploy in One Command
-echo "Building and deploying Docker image using gcloud builds submit..."
-if ! retry gcloud builds submit --tag "$IMAGE_NAME" --region "$REGION" --platform managed --allow-unauthenticated --min-instances=1  .;
+# Build and push the Docker image using gcloud builds submit
+echo "Building and pushing Docker image using gcloud builds submit..."
+if ! retry gcloud builds submit --config cloudbuild.yaml  .;
+then
+  echo "Cloud Run deploy failed."
+  exit 1
+fi
+
+# Deploy to Cloud Run
+echo "Deploying the app to Cloud Run..."
+if ! retry gcloud run deploy $SERVICE_NAME --image $IMAGE_NAME --platform managed --region $REGION --allow-unauthenticated --min-instances=1;
 then
   echo "Cloud Run deploy failed."
   exit 1

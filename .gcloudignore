@@ -1,5 +1,2 @@
-.git/
-.gitignore
-.gcloudignore
-Dockerfile
-README.md
+# .gcloudignore file to prevent uploading large node_modules
+node_modules/

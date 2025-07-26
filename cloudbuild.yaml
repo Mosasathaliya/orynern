@@ -1,5 +1,5 @@
 steps:
 - name: 'gcr.io/cloud-builders/docker'
-  args: ['build', '-t', 'us-central1-docker.pkg.dev/alphabet-sound-board/cloud-run-source-deploy/flask-app:latest', '.']
+  args: ['build', '-t', 'us-central1-docker.pkg.dev/alphabet-sound-board/cloud-run-source-deploy/orynx-ai-labs:latest', '.']
 images:
-- us-central1-docker.pkg.dev/alphabet-sound-board/cloud-run-source-deploy/flask-app:latest
+- us-central1-docker.pkg.dev/alphabet-sound-board/cloud-run-source-deploy/orynx-ai-labs:latest

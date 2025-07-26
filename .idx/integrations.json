@@ -1,4 +1,8 @@
 {
   "firebase_hosting": {},
-  "cloud_run_deploy": {}
+  "cloud_run_deploy": {
+    "region": "asia-south2",
+    "sourceFlag": "--source .",
+    "allowUnauthenticatedInvocationsFlag": "--allow-unauthenticated"
+  }
 }
