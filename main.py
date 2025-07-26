@@ -7,7 +7,7 @@ app = Flask(__name__)
 @app.route('/')
 def hello_world():
     try:
-        with open("CHANGELOG.md", 'r') as f:
+        with open("/app/CHANGELOG.md", 'r') as f:
             changelog_content = f.read()
         html = markdown.markdown(changelog_content)
         return html
