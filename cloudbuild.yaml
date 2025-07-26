@@ -1,4 +1,12 @@
 steps:
+- name: 'gcr.io/cloud-builders/npm'
+  args: ['install', '-g', 'pnpm']
+- name: 'gcr.io/cloud-builders/npm'
+  args: ['install']
+dir: 'hosting'
+- name: 'gcr.io/cloud-builders/npm'
+  args: ['run', 'build']
+  dir: 'hosting'
 - name: 'gcr.io/cloud-builders/docker'
   args: ['build', '-t', 'us-central1-docker.pkg.dev/alphabet-sound-board/cloud-run-source-deploy/orynx-ai-labs:latest', '.']
 images:

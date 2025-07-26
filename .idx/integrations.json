@@ -4,5 +4,6 @@
     "region": "asia-south2",
     "sourceFlag": "--source .",
     "allowUnauthenticatedInvocationsFlag": "--allow-unauthenticated"
-  }
+  },
+  "gemini_api": {}
 }

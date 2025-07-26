@@ -15,11 +15,11 @@
     "build:frontend": "turbo run build:frontend",
     "build:nodes": "turbo run build:nodes",
     "typecheck": "turbo typecheck",
-    "dev": "turbo run dev --parallel --env-mode=loose --filter=!@ORYNX AI LABS/design-system --filter=!@ORYNX AI LABS/chat --filter=!@ORYNX AI LABS/task-runner",
-    "dev:be": "turbo run dev --parallel --env-mode=loose --filter=!@ORYNX AI LABS/design-system --filter=!@ORYNX AI LABS/chat --filter=!@ORYNX AI LABS/task-runner --filter=!ORYNX AI LABS-editor-ui",
-    "dev:ai": "turbo run dev --parallel --env-mode=loose --filter=@ORYNX AI LABS/nodes-langchain --filter=ORYNX AI LABS --filter=ORYNX AI LABS-core",
-    "dev:fe": "run-p start 'dev:fe:editor --filter=@ORYNX AI LABS/design-system'",
-    "dev:fe:editor": "turbo run dev --parallel --env-mode=loose --filter=ORYNX AI LABS-editor-ui",
+    "dev": "turbo run dev --parallel --env-mode=loose --filter=!@orynx-ai-labs/design-system --filter=!@orynx-ai-labs/chat --filter=!@orynx-ai-labs/task-runner",
+    "dev:be": "turbo run dev --parallel --env-mode=loose --filter=!@orynx-ai-labs/design-system --filter=!@orynx-ai-labs/chat --filter=!@orynx-ai-labs/task-runner --filter=!orynx-ai-labs-editor-ui",
+    "dev:ai": "turbo run dev --parallel --env-mode=loose --filter=@orynx-ai-labs/nodes-langchain --filter=orynx-ai-labs --filter=orynx-ai-labs-core",
+    "dev:fe": "run-p start 'dev:fe:editor --filter=@orynx-ai-labs/design-system'",
+    "dev:fe:editor": "turbo run dev --parallel --env-mode=loose --filter=orynx-ai-labs-editor-ui",
     "dev:e2e": "cd cypress && pnpm run test:e2e:dev",
     "dev:e2e:v1": "cd cypress && pnpm run test:e2e:dev:v1",
     "debug:flaky:e2e": "cd cypress && pnpm run test:flaky",
@@ -48,7 +48,7 @@
   },
   "devDependencies": {
     "@biomejs/biome": "^1.9.0",
-    "@ORYNX AI LABS/eslint-config": "workspace:*",
+    "@orynx-ai-labs/eslint-config": "workspace:*",
     "@types/jest": "^29.5.3",
     "@types/node": "*",
     "@types/supertest": "^6.0.3",
@@ -97,7 +97,7 @@
       "@types/ws@8.5.4": "patches/@types__ws@8.5.4.patch",
       "@types/uuencode@0.0.3": "patches/@types__uuencode@0.0.3.patch",
       "vue-tsc@2.2.8": "patches/vue-tsc@2.2.8.patch",
-      "eslint-plugin-ORYNX AI LABS-local-rules": "patches/eslint-plugin-ORYNX AI LABS-local-rules.patch",
+      "eslint-plugin-ORYNX AI LABS-local-rules": "patches/eslint-plugin-n8n-local-rules.patch",
       "element-plus@2.4.3": "patches/element-plus@2.4.3.patch"
     }
   }
