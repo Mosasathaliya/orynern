@@ -1,3 +1,18 @@
-# Placeholder Dockerfile
-# Please replace this with a real Dockerfile
-# Use node:16-alpine as the base image, copy the necessary files, install dependencies, and define the command to start the application.
+
+FROM node:20-slim
+
+WORKDIR /app
+
+COPY package*.json ./
+
+RUN npm install
+
+COPY . .
+
+ENV NODE_ENV production
+
+RUN npm run build
+
+EXPOSE 3000
+
+CMD ["npm", "start"]

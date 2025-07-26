@@ -1,5 +1,13 @@
 # CHANGELOG
 
+## [Unreleased] - 2025-07-26
+
+-   Fixed issue with root package.json name containing spaces, causing errors during dependency installation.
+-   Created .env file to store the Gemini API key.
+-   Generated basic Dockerfile and docker-compose.yml files.
+-   Created deploy.sh script to build and run the Docker containers.
+-   Updated README.md with setup and deployment instructions.
+
 ## [1.0.17] - 2024-09-12
 
 ### Added
@@ -31,7 +39,7 @@
 ### Changed
 
 - Removed telemetry calls by modifying `packages/cli/src/telemetry/index.ts`.
- - Added a placeholder for the `Powered by ORYX AI` footer.
+ - Added a placeholder for the `Powered by ORYNX AI` footer.
 
 ## [1.0.9] - 2024-09-12
 

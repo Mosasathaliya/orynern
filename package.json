@@ -1,5 +1,5 @@
 {
-  "name": "ORYNX AI LABS-monorepo",
+  "name": "orynx-ai-labs-monorepo",
   "version": "1.93.0",
   "private": true,
   "engines": {
@@ -18,7 +18,7 @@
     "dev": "turbo run dev --parallel --env-mode=loose --filter=!@ORYNX AI LABS/design-system --filter=!@ORYNX AI LABS/chat --filter=!@ORYNX AI LABS/task-runner",
     "dev:be": "turbo run dev --parallel --env-mode=loose --filter=!@ORYNX AI LABS/design-system --filter=!@ORYNX AI LABS/chat --filter=!@ORYNX AI LABS/task-runner --filter=!ORYNX AI LABS-editor-ui",
     "dev:ai": "turbo run dev --parallel --env-mode=loose --filter=@ORYNX AI LABS/nodes-langchain --filter=ORYNX AI LABS --filter=ORYNX AI LABS-core",
-    "dev:fe": "run-p start \"dev:fe:editor --filter=@ORYNX AI LABS/design-system\"",
+    "dev:fe": "run-p start "dev:fe:editor --filter=@ORYNX AI LABS/design-system"",
     "dev:fe:editor": "turbo run dev --parallel --env-mode=loose --filter=ORYNX AI LABS-editor-ui",
     "dev:e2e": "cd cypress && pnpm run test:e2e:dev",
     "dev:e2e:v1": "cd cypress && pnpm run test:e2e:dev:v1",
@@ -35,16 +35,16 @@
     "lint:frontend": "turbo run lint:frontend",
     "optimize-svg": "find ./packages -name '*.svg' ! -name 'pipedrive.svg' -print0 | xargs -0 -P16 -L20 npx svgo",
     "start": "run-script-os",
-    "start:default": "cd packages/cli/bin && ./ORYNX AI LABS",
-    "start:tunnel": "./packages/cli/bin/ORYNX AI LABS start --tunnel",
-    "start:windows": "cd packages/cli/bin && ORYNX AI LABS",
+    "start:default": "cd packages/cli/bin && ./orynx-ai-labs-monorepo",
+    "start:tunnel": "./packages/cli/bin/orynx-ai-labs-monorepo start --tunnel",
+    "start:windows": "cd packages/cli/bin && orynx-ai-labs-monorepo",
     "test": "JEST_JUNIT_CLASSNAME={filepath} turbo run test",
     "test:backend": "turbo run test:backend --concurrency=1",
     "test:frontend": "turbo run test:frontend --concurrency=1",
     "test:nodes": "turbo run test:nodes --concurrency=1",
     "watch": "turbo run watch --parallel",
-    "webhook": "./packages/cli/bin/ORYNX AI LABS webhook",
-    "worker": "./packages/cli/bin/ORYNX AI LABS worker"
+    "webhook": "./packages/cli/bin/orynx-ai-labs-monorepo webhook",
+    "worker": "./packages/cli/bin/orynx-ai-labs-monorepo worker"
   },
   "devDependencies": {
     "@biomejs/biome": "^1.9.0",
