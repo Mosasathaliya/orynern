@@ -1,0 +1,1 @@
+export const backendUrl = process.env.REACT_APP_BACKEND_URL || 'https://orynx-ai-labs-app-108473853069.us-central1.run.app/';

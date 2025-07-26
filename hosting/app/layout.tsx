@@ -1,3 +1,5 @@
+import { backendUrl } from './config';
+
 export default function RootLayout({
   children,
 }: {
@@ -5,7 +7,11 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body>{children}</body>
+      <body>
+        {/* Example of using backendUrl.  You might use it in a component rendered here */}
+        {/* <MyComponent backendUrl={backendUrl} /> */}
+        {children}
+      </body>
     </html>
   );
 }
